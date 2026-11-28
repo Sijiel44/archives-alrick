@@ -1,0 +1,62 @@
+import assert from 'node:assert/strict'
+import fs from 'node:fs/promises'
+import path from 'node:path'
+import {createHash} from 'node:crypto'
+import {pathToFileURL} from 'node:url'
+
+const root=path.resolve(process.argv[2]??process.cwd()),dist=path.join(root,'dist')
+const {bestiaryProposalEntries:entries}=await import(pathToFileURL(path.join(dist,'bestiary-proposals.mjs')))
+const {bestiaryEntries,bestiarySource}=await import(pathToFileURL(path.join(dist,'bestiary-data.mjs')))
+const load=async p=>JSON.parse(await fs.readFile(path.join(root,p),'utf8'))
+const manifest=await load('docs/BESTIAIRE_009_010_PUBLICATION.json')
+const index=await load('dist/library-index.json')
+const canonical=await load('dist/studio/catalogue-bestiaire.json')
+const hash=b=>createHash('sha256').update(b).digest('hex')
+assert.equal(entries.length,20);assert.equal(new Set(entries.map(e=>e.id)).size,20)
+assert.equal(bestiaryEntries.length,35);assert.equal(bestiarySource.entries.length,35);assert.equal(canonical.entries.length,35)
+assert.equal(index.entries.length,manifest.libraryCards);assert.equal(index.entries.length,manifest.priorLibraryCards+20)
+assert.equal(index.entries.filter(e=>e.category==='bestiaire').length,69)
+const allIds=new Set(index.entries.map(e=>e.id))
+for(const e of entries){
+ assert.match(e.id,/^BEST-ER-(009|010)-\d{3}$/)
+ assert.equal(e.publish,true);assert.equal(e.publicationStatus,'published_proposal')
+ assert.equal(e.sourcePublish,false);assert.equal(e.sourceEditorialStatus,'en_chantier')
+ assert.equal(e.canon_statut,'proposition_non_jouee');assert.equal(e.canonValidated,false)
+ assert.equal(e.permanentRegistryId,null);assert.equal(e.mechanics.profile,null)
+ assert.match(e.status,/Proposition.*non canonique/);assert.doesNotMatch(e.status,/Bestiaire validé/)
+ assert.ok(e.notice.includes('pas encore canonique'))
+ const m=manifest.entries.find(m=>m.id===e.id)
+ assert.ok(m);const article=await fs.readFile(path.resolve(dist,e.articlePath))
+ const text=article.toString('utf8')
+ assert.equal(hash(article),m.articleSha256);assert.equal(hash(article),e.sourceVersion)
+ assert.match(text,/canon_statut: proposition_non_jouee/);assert.match(text,/source_etat_editorial: en_chantier/)
+ assert.doesNotMatch(text,/canon_statut:\s*lore_valide|https?:\/\/|github\.com|siwc_bypass|Bearer /)
+ assert.ok(text.includes('## Quatre amorces de jeu'))
+ assert.equal([...text.matchAll(/\*\*Choix possibles :\*\*/g)].length,4)
+ assert.equal([...text.matchAll(/\*\*Contre-mesures :\*\*/g)].length,3)
+ assert.ok(text.trim().split(/\s+/).length>500)
+ const image=await fs.readFile(path.resolve(dist,e.art.src))
+ assert.equal(hash(image),m.imageSha256);assert.equal(image.toString('ascii',8,12),'WEBP');assert.ok(image.length<3*1024*1024)
+ assert.ok(e.links.every(id=>allIds.has(id)))
+ const card=index.entries.find(c=>c.id===e.id)
+ assert.equal(card.variants.length,1);assert.equal(card.variants[0].kind,'reading')
+ assert.equal(card.variants[0].status,e.status);assert.equal(card.image,e.art.src)
+}
+assert.ok(entries.find(e=>e.id==='BEST-ER-010-059').notice.includes('variante'))
+const app=await fs.readFile(path.join(dist,'app.mjs'),'utf8')
+assert.match(app,/\.\.\.bestiaryProposalEntries/)
+const html=await fs.readFile(path.join(dist,'bibliotheque.html'),'utf8')
+assert.match(html,/id="bestiary-proposal-note"/);assert.match(html,/non canoniques/)
+if(process.argv[3]){
+ const base=new URL(process.argv[3])
+ assert.equal(base.origin,'https://chroniques-entre-rives-studio.adaptableclove.chatgpt.site')
+ const resources=manifest.entries.flatMap(e=>[{path:e.articlePath,sha:e.articleSha256},{path:e.image,sha:e.imageSha256}])
+ for(const file of ['bestiary-proposals.mjs','bestiary-data.mjs','studio/catalogue-bestiaire.json','library-index.json'])resources.push({path:'./'+file,sha:hash(await fs.readFile(path.join(dist,file)))})
+ await Promise.all(resources.map(async resource=>{
+  const response=await fetch(new URL(resource.path,base),{cache:'no-store'})
+  assert.equal(response.status,200,resource.path)
+  assert.equal(hash(Buffer.from(await response.arrayBuffer())),resource.sha,resource.path)
+ }))
+ console.log(JSON.stringify({publishedResourcesVerified:resources.length,publicOrigin:base.origin}))
+}
+console.log(JSON.stringify({result:'OK',proposals:20,canonicalCreaturesPreserved:35,libraryCards:index.entries.length,bestiaryCards:69,articles:20,images:20,canonizations:0,profiles:0}))
