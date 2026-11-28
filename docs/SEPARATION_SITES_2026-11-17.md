@@ -5,7 +5,7 @@
 | `https://sijiel44.github.io/archives-alrick/` | L’Odyssée d’Orin : récit, personnes rencontrées, lieux, faits, projets et documents de campagne | Dépôt `Sijiel44/archives-alrick`, branche dédiée, PR et workflow Pages |
 | `https://chroniques-entre-rives-studio.adaptableclove.chatgpt.site/` | Les Chroniques d’Entre-Rives : univers, jeu de rôle, fiches, Studio MJ et espace joueur | Projet Sites existant `appgprj_6aefa21ad1bc819198e86d83a74b3484` ; ouvrir, vérifier, enregistrer et déployer une version |
 
-Le créateur autorise la publication des travaux d’univers dans ce cadre. Un élément peut appartenir aux Chroniques sans avoir été joué dans l’Odyssée. Cette décision ne transforme ni les hypothèses en canon ni les créations en faits joués. Les sauvegardes privées et notes sensibles restent hors publication.
+Depuis le 28 novembre, chaque chat du projet publie les créations publiques de son domaine sur les Chroniques. L’appartenance à l’univers est acquise dès la création. L’attribution d’un événement à Orin demeure documentée dans les Archives. Les notes et sauvegardes de table restent privées. Voir le [parcours commun](../CONTRIBUTING.md) et le [bilan des parcours publics](AUDIT_PARCOURS_2026-11-28.md).
 
 ## Contrat de construction
 

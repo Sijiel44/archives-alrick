@@ -1,0 +1,38 @@
+{
+  "id": "ATL-ORI-PARCOURS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Voyager en Orinor",
+  "description": "Cinq régions pour choisir où commencer un voyage dans le Saint Royaume d’Orinor.",
+  "introduction": "Pour préparer une étape, commencez par la région, puis ouvrez les cités et les localités qui lui sont rattachées.",
+  "sections": [
+    {
+      "title": "Choisir une région",
+      "body": "Orignac offre une entrée par les vignes, les tables et les métiers. Les Côtes lumineuses invitent à commencer au bord de la mer. Les Hautes Terres brumeuses, les Bassins de la Reprise et les Marches des Passages ouvrent trois autres chemins à travers le royaume."
+    },
+    {
+      "title": "Passer du lieu à la séance",
+      "body": "Les dossiers sur l’hospitalité, les habitants et les parcours d’aventure aident à choisir qui accueille les voyageurs et ce qui peut les retenir sur place. Le déroulement de la rencontre appartient à votre table."
+    }
+  ],
+  "links": [
+    "ORI-REG-001",
+    "ORI-REG-002",
+    "ORI-REG-003",
+    "ORI-REG-004",
+    "ORI-REG-005",
+    "ATL-ORG-001",
+    "LORE-ORI-PARCOURS"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Vignobles en terrasses et toits de pierre à Orignac."
+  },
+  "provenance": "Guide de lecture des cinq fiches régionales d’Orinor et du dossier de parcours.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "guide"
+  }
+}

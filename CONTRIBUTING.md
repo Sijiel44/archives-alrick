@@ -1,14 +1,24 @@
 # Enrichir Les Chroniques d’Entre-Rives
 
-**Destination obligatoire depuis le 17 novembre 2026 :** GitHub Pages est réservé à **L’Odyssée d’Orin**. L’univers et les outils des **Chroniques d’Entre-Rives** se publient sur le projet Sites existant. Lire le [contrat de séparation et les commandes de maintenance](docs/SEPARATION_SITES_2026-11-17.md) avant tout changement. Ne jamais republier l’ancien assemblage `public/` sur Pages.
+Chaque chat du projet a mandat de publier ses créations publiques. Un boulanger d’Orignac peut avoir une fiche dès sa création. Pour écrire qu’Orin l’a rencontré, il faut pouvoir retrouver cette scène dans la campagne.
 
-Pour une nouvelle fiche, indiquer `portee: jdr_alrick` (campagne) ou `portee: univers_partage` (Chroniques). Une création d’univers autorisée par le créateur peut être publiée sans avoir été jouée dans la campagne. L’autorisation donnée dans la conversation prévaut sur le passage systématique en brouillon décrit ci-dessous ; elle ne s’étend pas aux secrets et sauvegardes privées.
+| Ce que tu prépares | Source dans GitHub | Où le lecteur le trouve |
+| --- | --- | --- |
+| Nouvelle fiche de l’univers | Un fichier JSON dans `univers-public/fiches/`, sur le modèle de la fiche pilote | Bibliothèque et lecteur du site Chroniques. Les lieux ont la catégorie `atlas`. |
+| Correction d’une fiche existante | Reprendre son code et sa source déjà en usage, y compris pour les anciens lots | Même fiche, même adresse |
+| Récit, rencontre ou mise à jour de la partie d’Orin | `content/`, portée `jdr_alrick`, références de séance lorsqu’elles existent | Archives d’Alrick sur GitHub Pages |
+| Note ou sauvegarde de table | Espace privé du MJ | Studio ou fichier de sauvegarde personnel |
 
-Les Archives d’Alrick servent de source à l’univers. Les fiches vivent dans `content/`. Les sources, décisions éditoriales et chemins de publication sont détaillés dans le [contrat éditorial](CONTRAT_EDITORIAL.md). Les contenus générés dans `public/` sont reconstruits par GitHub Actions.
+## Publier depuis le chat qui rédige
 
-1. Dans Codex ou un assistant ChatGPT relié à GitHub, ouvrir le dépôt `Sijiel44/archives-alrick` si ton compte y a accès. Un contributeur externe peut proposer un changement depuis son fork GitHub. Travailler sur une branche dédiée à une fiche ou à un ensemble cohérent.
-2. Rechercher les fiches liées et les sources primaires du dépôt avant d’écrire. Préserver les codes existants et les liens. Indiquer pour chaque ajout la source précise et distinguer les faits joués, les éléments de lore validés et les propositions.
-3. Préparer les nouvelles fiches comme brouillons avec `publish: false`. Les avertissements et le retrait des index servent aux révélations déjà approuvées pour publication. Les dossiers réellement privés restent dans `private/` sur le poste du MJ. Garder aussi les sauvegardes et paquets de scénario privés en dehors des commits.
-4. Lancer `npm ci` puis `npm test`. Ouvrir une pull request avec les sources, les fiches liées et le résultat des contrôles. Le créateur valide le statut éditorial et décide du lot à mettre en ligne.
+1. Repartir de `main` sur une branche dédiée. Chercher le sujet par nom, alias et code. Pour une création originale, indiquer son origine éditoriale en quelques mots. Pour une adaptation, indiquer les sources réellement consultées.
+2. Pour une nouvelle fiche publique, copier [l’exemple d’Orinor](univers-public/fiches/ATL-ORI-PARCOURS.json), adapter le code, la catégorie, le texte, les liens et le visuel public du Site. Le bloc facultatif `geographie` associe un territoire, son libellé et le type de lieu. Une fiche de type `region` alimente le menu régional. Ses localités référencent son code dans `geographie.region`. Un nouveau territoire apparaît au premier ajout. Un fichier correspond à une fiche. Les sections contiennent du texte et les liens des codes de dossiers lisibles. Le dossier accueille exclusivement du contenu diffusable.
+3. Ouvrir la dernière source du [Site Chroniques](https://chroniques-entre-rives-studio.adaptableclove.chatgpt.site/), projet `appgprj_6aefa21ad1bc819198e86d83a74b3484`. Depuis le dépôt GitHub, lancer `node scripts/publier-univers.mjs <checkout-Sites/dist>`. Cette commande prépare le lecteur, la navigation et le catalogue. Elle détecte les collisions de codes et s’arrête si la structure attendue a changé.
+4. Lancer `node scripts/verifier-atlas-commun.mjs <checkout-Sites/dist>` et `npm test`, contrôler les résultats dans la Bibliothèque et ouvrir la PR. Le chat qui possède les accès GitHub et Sites peut publier lui-même le lot sur le projet existant. Si un autre chat a publié entre-temps, rouvrir sa dernière version et rejouer l’intégration avant de déployer.
+5. Donner la PR et le lien vers la fiche vérifiée en ligne. Si seule la PR est prête, l’indiquer. Une fusion GitHub et une mise en ligne Sites sont deux opérations distinctes.
 
-Pour lancer un travail depuis un chat, donner un sujet précis. Par exemple, demander de « préparer une proposition de fiche sur un lieu de Valbrume, sourcer les éléments et ouvrir une pull request pour relecture ». Les contributions suivent le même parcours que les corrections humaines. Le [workflow Pages](.github/workflows/pages.yml) déploie le lot explicitement approuvé sur `main`.
+Pour les Archives, utiliser le [parcours de maintenance de campagne](docs/SEPARATION_SITES_2026-11-17.md). Le workflow Pages sélectionne `public-archives/`. Garder les sources de séance privées, les secrets MJ et les sauvegardes hors des deux publications.
+
+## Rappel à reprendre dans une mission
+
+« Publie le contenu public de ton domaine dans le site existant des Chroniques à partir du dépôt Sijiel44/archives-alrick. Réutilise la fiche et son identifiant si elle existe. Un lieu rejoint l’Atlas de la Bibliothèque. Termine avec la PR, le contrôle effectué et le lien de lecture. »

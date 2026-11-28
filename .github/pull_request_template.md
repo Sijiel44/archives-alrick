@@ -1,14 +1,14 @@
-## Changement proposé
+## Destination et lecture
 
-Indiquer le sujet, les fiches touchées et les liens associés.
+Indiquer la destination (Chroniques ou Archives d’Orin), les identifiants, les liens entre les fiches et l’adresse où les lire.
 
-## Sources et statut
+## Origine du contenu
 
-Indiquer le chemin et la section des sources, puis les faits joués, le lore validé et les propositions concernés.
+Indiquer les créations originales et les sources des adaptations. Pour un événement attribué à la partie d’Orin, préciser sa source de séance. Signaler les questions encore ouvertes.
 
 ## Vérifications
 
-- [ ] J’ai vérifié les liens et les identifiants.
-- [ ] Les nouvelles fiches restent en brouillon jusqu’à la décision éditoriale.
-- [ ] Le changement contient uniquement les données destinées au dépôt public.
-- [ ] J’ai indiqué le résultat de `npm test`.
+- [ ] Codes uniques et liens internes vérifiés
+- [ ] Contenu du dépôt et du lot destiné au public
+- [ ] Résultat de `npm test` indiqué
+- [ ] État de publication indiqué avec le lien public vérifié ou le blocage restant
