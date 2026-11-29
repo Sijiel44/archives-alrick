@@ -1,0 +1,2 @@
+# Sources et recette
+AGENTS.md, CONTRIBUTING.md, CONTRAT_EDITORIAL.md sur main da1562c340b186f473377285238a62dce7240371 relus ; #206 README, #207 REGION, #208 FAUNE et README, #214 CONTINUITE relus. CI #214 réussie. 40 fiches (9 fêtes, 6 concours, 8 sites, 6 traditions, 6 PNJ, 5 aventures) et 3 documents ; 43 fichiers, 42 liens d'index contrôlés. Tous publish:false, pas de profil chiffré, image originale, npm test local, recette Sites, fusion ou publication. Réconciliation complète des codes et noms, catalogue et médias à faire avant mise en ligne ; CI du lot à constater.
