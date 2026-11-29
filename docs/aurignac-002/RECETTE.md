@@ -1,0 +1,9 @@
+# Recette et passation
+
+- Périmètre : 12 personnes (3 reprises du lot local 001, 3 reprises PR #184, 6 nouvelles), 6 établissements, 3 familles. Aucun code PNJ définitif attribué. Les trois personnes PR #184 doivent enrichir leurs notices existantes, pas être dupliquées.
+- Les lieux rejoindront la catégorie atlas de la Bibliothèque et les personnes le rayon PNJ. Les familles rejoindront le rayon adapté après contrôle du catalogue. Les identifiants historiques ORI-REG-001, ORI-CIT-003, ORI-LOC-001/002/011/012/013 sont préservés. Les nouveaux établissements ont des slugs de travail seulement.
+- Aucun fichier de production, sauvegarde, secret MJ ou récit de l'Odyssée n'est ajouté. Tous les 21 articles portent publish:false. Le lot demeure sous docs/ ; aucun import automatique.
+- Portraits et paysages : 21 briefs artistiques ; aucune image effectivement générée ou téléversée. Réutiliser l'identité visuelle du site ; rechercher des portraits préexistants avant toute génération. Aucune clé API nécessaire à cette rédaction.
+- Contrôles avant publication : réconcilier le lot local 001 avec #184 et la dernière version Sites ; résoudre les collisions par nom, alias et code ; convertir les entrées au format JSON officiel et attribuer des IDs après contrôle ; contrôler liens, médias et filtres ; npm test puis scripts/publier-univers.mjs et scripts/verifier-atlas-commun.mjs sur une copie Sites à jour ; ouvrir une fiche publique après déploiement autorisé.
+- Atelier PNJ : relire les 12 habitants et les 3 maisons ; atelier Bestiaire : contrôler habitats proposés ; atelier Quêtes : développer les amorces si souhaité. Aucun mandat envoyé automatiquement.
+- Limites : recherche exacte des trois noms du lot 001 sur main sans résultat, mais index Sites complet non accessible ; absence de doublon global non certifiée. Aucun test npm local ou recette navigateur effectué par ce lot.
