@@ -1,0 +1,247 @@
+{
+  "lot": "BRUMES-004",
+  "publish": false,
+  "identifiants": "travail",
+  "produits": [
+    {
+      "id": "BRU004-PROD-01",
+      "nom": "Thé des Trois Érables",
+      "origine": "Avelenn",
+      "referenceLieu": "ORI-LOC-005",
+      "categorie": "gastronomie",
+      "description": "Infusion de feuilles cultivées et herbes identifiées, notes douces ; pas de vertu de soin.",
+      "production": "Auberge des Trois Érables et producteurs partenaires",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-02",
+      "nom": "Pain de Cèdre",
+      "origine": "Avelenn",
+      "referenceLieu": "ORI-LOC-005",
+      "categorie": "gastronomie",
+      "description": "Pain de céréales aux graines ; nom de tradition des bains, pas d'écorce de cèdre dans la recette.",
+      "production": "Boulangers locaux",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-03",
+      "nom": "Étoffe d'Avelenn",
+      "origine": "Avelenn",
+      "referenceLieu": "ORI-LOC-005",
+      "categorie": "textile",
+      "description": "Tissu de chambre souple, motifs de feuilles et d'eau, fibres déclarées.",
+      "production": "Ateliers locaux et Tirenn",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-04",
+      "nom": "Galet de Veille Tiède",
+      "origine": "Avelenn",
+      "referenceLieu": "ORI-LOC-005",
+      "categorie": "merveille",
+      "description": "Pierre enchantée d'appoint pour maintenir temporairement une chaleur modeste, pas un chauffage illimité ni un soin.",
+      "production": "Artisans de confort ; validation Magie/MATH requise",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-05",
+      "nom": "Tomme de Kerlen",
+      "origine": "Pâture-Ronde",
+      "referenceLieu": "ORI-LOC-006",
+      "categorie": "gastronomie",
+      "description": "Fromage de montagne à pâte pressée, goût évoluant avec l'affinage.",
+      "production": "Cercle des Bergers et fromagerie locale, lait tracé",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-06",
+      "nom": "Bleu de la Lande",
+      "origine": "Pâture-Ronde",
+      "referenceLieu": "ORI-LOC-006",
+      "categorie": "gastronomie",
+      "description": "Fromage à pâte persillée, affinage contrôlé ; couleur sans magie.",
+      "production": "Fromagers qualifiés",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-07",
+      "nom": "Laine d'Ardelenn",
+      "origine": "Pâture-Ronde",
+      "referenceLieu": "ORI-LOC-006",
+      "categorie": "textile",
+      "description": "Gamme de laine de montagne à motifs et fibres déclarés ; aucune résistance magique.",
+      "production": "Éleveurs et tisserands ; ESP-ER-025 seulement si transfert validé",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-08",
+      "nom": "Cape des Pluies",
+      "origine": "Pâture-Ronde",
+      "referenceLieu": "ORI-LOC-006",
+      "categorie": "textile",
+      "description": "Cape de laine serrée et doublure, entretien courant, aucune résistance magique.",
+      "production": "Tirenn et Pâture-Ronde",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-09",
+      "nom": "Fumé d'Eirann",
+      "origine": "Viellebrume",
+      "referenceLieu": "ORI-LOC-017",
+      "categorie": "gastronomie",
+      "description": "Poisson de lac fumé issu de prises ordinaires autorisées ; espèce à préciser.",
+      "production": "Pêcheurs et fumoir local",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-10",
+      "nom": "Carnet des Vallées",
+      "origine": "Viellebrume",
+      "referenceLieu": "ORI-LOC-017",
+      "categorie": "artisanat",
+      "description": "Carnet à couverture de cuir, pages adaptées aux relevés, sans cartographie automatique.",
+      "production": "Relieurs et Archive des Pluies",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-11",
+      "nom": "Eirann Réserve",
+      "origine": "Viellebrume",
+      "referenceLieu": "ORI-LOC-017",
+      "categorie": "spiritueux",
+      "description": "Spiritueux de grains vieilli, profil doux et boisé ; durée de garde et prix non fixés.",
+      "production": "Distillerie d'Eirann",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-12",
+      "nom": "Étui des Pluies",
+      "origine": "Viellebrume",
+      "referenceLieu": "ORI-LOC-017",
+      "categorie": "équipement",
+      "description": "Étui de carte réparables avec protection ordinaire contre les éclaboussures, pas étanche en immersion.",
+      "production": "Artisans du cuir",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-13",
+      "nom": "Malt de Kerval",
+      "origine": "Haut-Pont-des-Landes",
+      "referenceLieu": "ORI-LOC-018",
+      "categorie": "spiritueux",
+      "description": "Whisky de malt de montagne, notes de céréales grillées et de bois ; pas de recette de distillation.",
+      "production": "Maison Kerval, malt et grains tracés",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-14",
+      "nom": "Brume Ambrée",
+      "origine": "Haut-Pont-des-Landes",
+      "referenceLieu": "ORI-LOC-018",
+      "categorie": "spiritueux",
+      "description": "Whisky de garde au caractère légèrement fumé, issu d'un assemblage déclaré.",
+      "production": "Maison Kerval ; bois et ressources gérés",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-15",
+      "nom": "Boucle des Relais",
+      "origine": "Haut-Pont-des-Landes",
+      "referenceLieu": "ORI-LOC-018",
+      "categorie": "équipement",
+      "description": "Boucle et ferrure réparables pour sacs et accessoires, usage déclaré, aucune homologation implicite.",
+      "production": "Forge du Relais",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-16",
+      "nom": "Lanterne de Halte",
+      "origine": "Haut-Pont-des-Landes",
+      "referenceLieu": "ORI-LOC-018",
+      "categorie": "merveille",
+      "description": "Lampe runique à lumière douce, secours ordinaire et recharge à étudier, pas une balise infaillible.",
+      "production": "Runistes et relais",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-17",
+      "nom": "Ragoût des Retours",
+      "origine": "Les Trois-Foyers",
+      "referenceLieu": "ORI-LOC-019",
+      "categorie": "gastronomie",
+      "description": "Ragoût de légumes, céréales et viande selon version, option végétale.",
+      "production": "Grand Foyer et fermes",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-18",
+      "nom": "Couverture de Tirenn",
+      "origine": "Les Trois-Foyers",
+      "referenceLieu": "ORI-LOC-019",
+      "categorie": "textile",
+      "description": "Étoffe de laine épaisse à motifs familiaux déclarés, réparation possible.",
+      "production": "Ateliers de Tirenn et Trois-Foyers",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-19",
+      "nom": "Pierre du Foyer",
+      "origine": "Les Trois-Foyers",
+      "referenceLieu": "ORI-LOC-019",
+      "categorie": "merveille",
+      "description": "Support runique de chaleur d'appoint pour un foyer équipé, pas de combustible infini.",
+      "production": "Artisans de confort, contrôle et limites à définir",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-20",
+      "nom": "Skis de Kervan",
+      "origine": "Kervan",
+      "referenceLieu": "BRU003-CAND-KERVAN",
+      "categorie": "équipement",
+      "description": "Skis de bois et pièces remplaçables, variantes initiation et usage confirmé selon validation artisanale.",
+      "production": "Aya Kervan et Cour des Glisseurs",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-21",
+      "nom": "Bâtons de Lysarn",
+      "origine": "Kervan",
+      "referenceLieu": "BRU003-CAND-KERVAN",
+      "categorie": "équipement",
+      "description": "Bâtons de marche ou glisse avec choix d'usage et pièces de rechange ; aucun bonus.",
+      "production": "Ateliers de Kervan",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-22",
+      "nom": "Boîte de Miravel",
+      "origine": "Névara",
+      "referenceLieu": "BRU003-CAND-NEVARA",
+      "categorie": "artisanat",
+      "description": "Coffret de bois issu de filières autorisées, motifs forestiers sculptés.",
+      "production": "Menuisiers de Névara",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-23",
+      "nom": "Luth de Névara",
+      "origine": "Névara",
+      "referenceLieu": "BRU003-CAND-NEVARA",
+      "categorie": "artisanat",
+      "description": "Instrument de bois à cordes, conçu pour veillées et concerts.",
+      "production": "Luthiers de Névara",
+      "publish": false
+    },
+    {
+      "id": "BRU004-PROD-24",
+      "nom": "Veilleuse des Mousses",
+      "origine": "Névara",
+      "referenceLieu": "BRU003-CAND-NEVARA",
+      "categorie": "merveille",
+      "description": "Lampe décorative inspirée des lueurs de tourbière, sans animal captif, intensité à étudier.",
+      "production": "Verriers et menuisiers ; aucune extraction de faune",
+      "publish": false
+    }
+  ]
+}
