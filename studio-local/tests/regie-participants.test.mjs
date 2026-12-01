@@ -58,6 +58,16 @@ test('Le répertoire passe entre PJ, PNJ et créatures sans écrire dans la camp
   const { page } = await f.open('regie-fiches');
   await seed(page, f.url);
   const before = await archive(page);
+  const prepareRoll = page.getByRole('button', { name: 'Préparer un jet 5d6 pour Éloïse des Saules', exact: true });
+  await prepareRoll.focus();
+  await page.keyboard.press('Enter');
+  await page.locator('#play-action-form').waitFor();
+  assert.equal(await page.locator('#play-actor').inputValue(), 'Éloïse des Saules');
+  assert.equal(await page.locator('#play-raw-stat').inputValue(), '3');
+  assert.equal(await page.locator('#play-profile-mastery option[value="navigation"]').textContent(), 'navigation · rang 2');
+  await page.keyboard.press('Escape');
+  await page.locator('#play-action-form').waitFor({ state: 'hidden' });
+  assert.equal(await prepareRoll.evaluate(button => button === document.activeElement), true);
   await page.locator('#open-session-roster').click();
   const dialog = page.locator('#resource-dialog');
   await page.locator('#roster-count').getByText('3 fiches · 3 affichées', { exact: true }).waitFor();

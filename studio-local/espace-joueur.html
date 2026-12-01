@@ -74,7 +74,10 @@
           <h2 id="player-name" tabindex="-1"></h2>
           <p id="player-resources" class="resource-line"></p>
           <p id="player-portrait-message" class="muted" role="status" hidden></p>
-          <a class="player-quick-action" href="#player-rolls">Préparer une action <span aria-hidden="true">↗</span></a>
+          <div class="player-session-actions" role="group" aria-label="Accès pendant la séance">
+            <a class="player-quick-action" href="#player-rolls">Préparer une action</a>
+            <button id="player-session-resources" class="secondary" type="button">Ajuster PV et mana</button>
+          </div>
         </div>
       </header>
       <div class="actions sheet-nav" role="tablist" aria-label="Sections de la fiche">
@@ -91,7 +94,7 @@
         <p class="eyebrow accent">Les forces de mon personnage</p>
         <h3>Caractéristiques et maîtrises</h3><div id="player-stat-line" class="character-stats"></div><div id="player-mastery-line" class="mastery-chips"></div>
         <details id="player-story" hidden><summary>Histoire et liens</summary><dl id="player-story-fields"></dl></details>
-        <details>
+        <details id="player-resource-settings">
           <summary>Ajuster mes PV et mon mana</summary>
           <form id="player-resources-form">
             <div class="creation-fields">
@@ -111,6 +114,7 @@
             <div><label for="roll-mastery">Maîtrise</label><select id="roll-mastery"></select></div>
             <div><label for="roll-threshold">Seuil annoncé par le MJ</label><input id="roll-threshold" type="number" min="0" max="999" value="15" required></div>
           </div>
+          <p id="player-roll-modifiers" class="field-help" role="status"></p>
           <div class="actions"><button type="submit">Lancer une action 5d6</button><button id="player-free-roll" class="secondary" type="button">Lancer 5d6 libres</button></div>
         </form>
         <div id="player-dice" class="dice-tray" aria-hidden="true"></div>

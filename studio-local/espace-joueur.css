@@ -52,7 +52,8 @@
 .has-character .player-invitation { margin-bottom: 0; font-size: 1.05rem; }
 .has-character .player-hero-copy > .muted { display: none; }
 .has-character .player-status { position: absolute; right: 2rem; bottom: 1.5rem; max-width: 40%; margin-top: 0; }
-.player-quick-action { display: inline-flex; gap: .8rem; align-items: center; min-height: 2.75rem; margin-top: .6rem; color: #b8e3ef; font-weight: 650; text-underline-offset: .25em; }
+.player-session-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .75rem; margin-top: .6rem; }
+.player-quick-action { display: inline-flex; align-items: center; min-height: 2.75rem; color: #b8e3ef; font-weight: 650; text-underline-offset: .25em; }
 .character-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
 .character-stats > div { display: grid; gap: .5rem; justify-items: center; min-width: 0; padding: 1rem .3rem; border: 1px solid #8b775c88; border-radius: .6rem; background: radial-gradient(ellipse at top, #3d4a49, #192932); text-align: center; }
 .character-stats span { color: #d2dcd9; font-size: .78rem; }
@@ -173,8 +174,8 @@
   .character-portrait { flex-basis: 5rem; }
   .character-portrait > button { font-size: .6rem; min-height: 2.75rem; }
   .character-portrait .portrait-placeholder { min-height: 0; font-size: 1.6rem; }
-  .resource-line { font-size: .8rem; line-height: 1.7; }
-  .player-quick-action { font-size: .78rem; }
+  .resource-line { font-size: .875rem; line-height: 1.7; }
+  .player-session-actions > * { font-size: .875rem; }
   .character-stats { gap: .35rem; }
   .character-stats strong { font-size: 1.8rem; }
   .character-stats span, .character-stats small { font-size: .7rem; }

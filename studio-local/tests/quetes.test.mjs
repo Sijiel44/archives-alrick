@@ -71,6 +71,36 @@ test('La projection ne reçoit que le texte choisi, sans titre, notes, liens ni 
   assert.equal(await page.locator('#projection-dialog').isVisible(), false);
 });
 
+test('La scène ouvre ses fiches reliées et prépare uniquement le texte joueur de son indice', { timeout: 45000 }, async t => {
+  const fixture = await browserFixture(t);
+  const { page, context } = await fixture.open('quete-en-scene', { viewport: { width: 390, height: 900 } });
+  await seedQuestCampaign(page, fixture.url);
+  await createClue(page);
+  await page.locator('#nav-prepare').click();
+  await page.getByRole('button', { name: 'Jouer Le quai', exact: true }).click();
+  const link = page.locator('#play-adventure-references').getByRole('link', { name: 'La batelière', exact: true });
+  await link.focus();
+  await page.keyboard.press('Enter');
+  await page.locator('#resource-title').getByText('La batelière', { exact: true }).waitFor();
+  await page.keyboard.press('Escape');
+  await page.locator('#resource-dialog').waitFor({ state: 'hidden' });
+  assert.equal(await link.evaluate(anchor => anchor === document.activeElement), true);
+
+  await page.locator('#play-scene-clues').getByRole('button', { name: /Préparer pour les joueurs.*Une corde bleue/ }).click();
+  assert.equal(await page.locator('#open-player-window').isDisabled(), true);
+  assert.equal(context.pages().length, 1);
+  await page.locator('#scene-share-fields').getByRole('checkbox', { name: 'Texte destiné aux joueurs', exact: true }).check();
+  const [receiver] = await Promise.all([context.waitForEvent('page'), page.locator('#open-player-window').click()]);
+  const frame = receiver.locator('#player-sheet iframe');
+  await frame.waitFor();
+  const html = await frame.getAttribute('srcdoc');
+  assert.match(html, /Une corde bleue est prise dans les roseaux/);
+  assert.doesNotMatch(html, /CANARI|creation-temoin|Le quai/);
+  await page.locator('#stop-player-window').click();
+  assert.equal(await page.locator('#current-scene-title').textContent(), 'Le quai');
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+});
+
 test('Les filtres et formulaires restent utilisables au clavier et de 320 à 1440 pixels', { timeout: 45000 }, async t => {
   const f = await browserFixture(t), { page } = await f.open('quete-mobile'); await seedQuestCampaign(page, f.url); await createClue(page);
   await page.locator('#quests-search').fill('introuvable'); assert.match(await page.locator('#quests-board').innerText(), /Aucun résultat/); await page.locator('#quests-search').fill('');

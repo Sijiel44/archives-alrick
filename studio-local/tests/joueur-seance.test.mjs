@@ -48,6 +48,26 @@ async function download(page, button) {
   return JSON.parse(await readFile(await file.path(), 'utf8'));
 }
 
+test('La fiche mobile rejoint les ressources et affiche les bonus employés par les dés', { timeout: 45000 }, async t => {
+  const fixture = await browserFixture(t);
+  const { page } = await fixture.open('joueur-acces-seance', { viewport: { width: 320, height: 900 } });
+  await page.goto(fixture.url + 'espace-joueur.html#player-rolls');
+  await importFile(page, await fixtureFile(page));
+  await page.locator('#player-session-resources').click();
+  await page.locator('#player-resource-settings[open]').waitFor();
+  assert.equal(await page.locator('#player-pv').evaluate(input => input === document.activeElement), true);
+  await page.getByRole('link', { name: 'Préparer une action', exact: true }).click();
+  await page.locator('#player-rolls').waitFor();
+  const modifiers = page.locator('#player-roll-modifiers');
+  await modifiers.getByText('Maîtrise +0', { exact: false }).waitFor();
+  await page.locator('#roll-mastery').selectOption('magie');
+  await modifiers.getByText('Maîtrise +1', { exact: false }).waitFor();
+  await page.getByRole('button', { name: 'Lancer une action 5d6', exact: true }).click();
+  const result = page.locator('#player-roll-result');
+  await result.getByText('maîtrise +1', { exact: false }).waitFor();
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+});
+
 test('Les panneaux et l’inventaire préservent les anciens objets et refusent une modification périmée', { timeout: 55000 }, async t => {
   const fixture = await browserFixture(t);
   const { page, context } = await fixture.open('table-04-inventaire', { reducedMotion: 'reduce' });
