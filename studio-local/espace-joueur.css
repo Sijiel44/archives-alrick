@@ -24,10 +24,12 @@
 .character-heading > div:last-child { flex: 1 1 14rem; min-width: 0; }
 .character-heading h2 { margin-block: .6rem; font-size: clamp(1.9rem, 4vw, 3rem); }
 .character-portrait { flex: 0 0 8rem; overflow: hidden; border: 1px solid #a4875f; border-radius: .65rem; background: #172730; box-shadow: 0 .45rem 1.7rem #07101666; }
-.character-portrait > img, .portrait-preview > img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.character-portrait > img, .character-portrait .portrait-placeholder { height: auto; aspect-ratio: 3 / 4; }
+.character-portrait img, .portrait-preview > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.character-portrait img, .character-portrait .portrait-placeholder { height: auto; aspect-ratio: 3 / 4; }
+#player-portrait-original { display: block; }
+#player-portrait-original[href] img { cursor: zoom-in; }
 .character-portrait > button { display: block; width: 100%; min-height: 2.75rem; padding: .45rem .3rem; border: 0; border-top: 1px solid #a4875f7a; border-radius: 0; font-size: .875rem; background: #15222b; }
-.character-portrait > button:focus-visible { outline-offset: -4px; }
+.character-portrait > :is(a, button):focus-visible { outline-offset: -4px; }
 .character-portrait .portrait-placeholder { min-height: 0; font-size: 2.5rem; letter-spacing: .05em; }
 .portrait-placeholder { display: grid; width: 100%; height: 100%; min-height: 8rem; place-items: center; font: 4rem/1 Georgia, serif; color: #d2ad72; background: radial-gradient(ellipse at 50% 35%, #38515a, #16252e 72%); }
 .resource-line { color: #edd0a6; line-height: 1.8; }

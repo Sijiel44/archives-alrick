@@ -55,7 +55,7 @@ test('Ancienne origine : récupérer puis restaurer la campagne sur les Chroniqu
 });
 
 test('Fiches internes et Studio : bureau, mobile, liens sans GitHub ni Archives', { timeout: 45000 }, async t => {
-  const f = await browserFixture(t), { page } = await f.open('bibliotheque');
+  const f = await browserFixture(t), { page } = await f.open('bibliotheque', { hasTouch: true });
   const target = await serve(t, '.publication/chroniques');
   const errors = []; page.on('pageerror', error => errors.push(error.message));
   for (const width of [1365, 390]) {
@@ -80,14 +80,40 @@ test('Fiches internes et Studio : bureau, mobile, liens sans GitHub ni Archives'
     assert.ok(Math.abs(image.ratio - image.naturalRatio) < .015, 'L’illustration garde son format naturel.');
     const original = page.getByRole('link', { name: /Voir l’image en grand/ });
     assert.equal(await original.getAttribute('href'), image.src);
+    const [enlarged] = await Promise.all([
+      page.waitForEvent('popup'),
+      width === 1365 ? illustration.click() : illustration.tap(),
+    ]);
+    await enlarged.waitForURL(image.src);
+    assert.equal(await enlarged.evaluate(() => window.opener === null), true);
+    await enlarged.close();
+    if (width === 1365) {
+      const [keyboard] = await Promise.all([page.waitForEvent('popup'), original.press('Enter')]);
+      await keyboard.waitForURL(image.src);
+      await keyboard.close();
+    }
+    assert.equal(await page.locator('#reader').isVisible(), true);
     await mkdir('artifacts/separation', { recursive: true });
     await page.screenshot({ path: `artifacts/separation/fiche-${width}.png`, fullPage: true });
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), true,
       JSON.stringify(await page.evaluate(() => [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > innerWidth + 1).map(e => e.tagName + '.' + e.className).slice(0, 10))));
   }
+  await page.setViewportSize({ width: 1365, height: 844 });
   await page.goto(`${target}/studio/`);
   await page.locator('#save-status').getByText('Stockage local prêt').waitFor();
   assert.equal(await page.locator('a[href*="github.com"],a[href*="sijiel44.github.io"]').count(), 0);
+  await page.locator('#nav-library').click();
+  await page.locator('#library-shelves a[href="#rayon/bestiaire"]').click();
+  await page.locator('#catalogue-search').fill('Huppe des vergers');
+  await page.getByRole('button', { name: 'Voir la fiche de Huppe des vergers', exact: true }).click();
+  const preview = page.locator('#resource-dialog');
+  const previewImage = preview.locator('#resource-image-link img');
+  await previewImage.waitFor();
+  const source = await previewImage.evaluate(image => image.currentSrc);
+  const [original] = await Promise.all([page.waitForEvent('popup'), previewImage.click()]);
+  await original.waitForURL(source);
+  await original.close();
+  assert.equal(await preview.isVisible(), true);
   await page.goto(`${target}/studio/espace-joueur.html`);
   await page.locator('#player-save-status').waitFor();
   assert.equal(await page.locator('a[href*="github.com"],a[href*="sijiel44.github.io"]').count(), 0);

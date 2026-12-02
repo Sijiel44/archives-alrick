@@ -23,7 +23,8 @@
   object-fit: contain;
   border-radius: .4rem;
 }
-#illustration-frame figcaption { margin-top: .25rem; text-align: center; }
-#illustration-original { display: inline-block; padding: .65rem .3rem; font-size: .875rem; text-underline-offset: .2em; }
-#illustration-original span { color: #c0cbcc; }
+#illustration-original { display: grid; justify-items: center; max-width: 100%; border-radius: .4rem; font-size: .875rem; text-align: center; text-underline-offset: .2em; }
+#illustration-original img { cursor: zoom-in; }
+.illustration-action { padding: .75rem .3rem .55rem; }
+.illustration-action span { color: #c0cbcc; }
 
