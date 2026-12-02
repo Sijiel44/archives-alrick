@@ -28,6 +28,8 @@ const AUDIO_BACKUP_VERSION = 18;
 const VIDEO_BACKUP_VERSION = 19;
 const SCENE_IMAGE_BACKUP_VERSION = 20;
 const QUEST_BACKUP_VERSION = 21;
+// Les versions 22 et 23 sont utilisées par les profils et PNJ liés sur le Site.
+const TURN_ORDER_BACKUP_VERSION = 24;
 const ADVENTURE_PACKAGE_FORMAT = 'chroniques-entre-rives.aventure';
 export const MAX_ADVENTURE_PACKAGE_BYTES = 512 * 1024;
 export const ADVENTURE_SOURCE_KEY = 'entreRivesAdventurePackageV16';
@@ -51,6 +53,7 @@ export const PJ_UPDATES_KEY = 'entreRivesPJUpdatesV17';
 export const CREATIONS_KEY = 'entreRivesCreationsV10';
 export const ADVENTURE_SCENE_KEY = 'entreRivesAdventureSceneV11';
 export const SCENE_AMBIANCES_KEY = 'entreRivesSceneAmbiancesV12';
+export const SCENE_TURNS_KEY = 'entreRivesSceneTurnsV24';
 export const SCENE_AMBIANCE_LIMIT = 12;
 export const BESTIARY_SCHEMA = 'alrick.bestiary.v1';
 export const LIBRARY_SOURCE_SCHEMAS = Object.freeze({
@@ -206,6 +209,23 @@ function validBestiarySource(source, profile) {
 function validScene(value) {
   return isRecord(value) && isId(value.id) && isTitle(value.title) && isText(value.description) &&
     isText(value.privateNotes) && Array.isArray(value.participantIds) && value.participantIds.every(isId);
+}
+
+function validTurnOrder(order) {
+  return Array.isArray(order) && order.every(isId) && new Set(order).size === order.length;
+}
+
+function validateSceneTurns(scene) {
+  const turns = scene[SCENE_TURNS_KEY];
+  if (!exactKeys(turns, ['order', 'round', 'activeId']) || !validTurnOrder(turns.order) ||
+      !turns.order.length || !Number.isSafeInteger(turns.round) || turns.round < 0 ||
+      (turns.round === 0 ? turns.activeId !== null : !turns.order.includes(turns.activeId))) {
+    fail('invalid-data', 'L’ordre des tours de la scène est incohérent.');
+  }
+  const participants = new Set(scene.participantIds);
+  if (turns.order.some(id => !participants.has(id))) {
+    fail('foreign-key', 'Les tours doivent appartenir aux participants de cette scène.');
+  }
 }
 
 const ambianceFields = ['id', 'name', 'title', 'description', 'imageId'];
@@ -537,6 +557,16 @@ const operations = {
   },
   'save-creature': { fields: ['id', 'name', 'description'], valid: validCreatureInfo },
   'save-scene': { fields: sceneFields, valid: validScene },
+  'set-scene-turn-order': {
+    fields: ['sceneId', 'order'],
+    valid: value => isId(value.sceneId) && validTurnOrder(value.order),
+    backupVersion: TURN_ORDER_BACKUP_VERSION,
+  },
+  'mark-scene-turn': {
+    fields: ['sceneId', 'action'],
+    valid: value => isId(value.sceneId) && ['start', 'previous', 'next', 'stop'].includes(value.action),
+    backupVersion: TURN_ORDER_BACKUP_VERSION,
+  },
   'save-interlude': { fields: interludeFields, valid: validInterlude, backupVersion: INTERLUDE_BACKUP_VERSION },
   'remove-interlude': { fields: ['id'], valid: value => isId(value.id), backupVersion: INTERLUDE_BACKUP_VERSION },
   'record-interlude': {
@@ -682,6 +712,7 @@ function validateCampaign(campaign) {
       fail('foreign-key', 'Les participants doivent appartenir à la campagne et être uniques dans la scène.');
     }
     if (Object.hasOwn(scene, SCENE_AMBIANCES_KEY)) validateSceneAmbiances(scene[SCENE_AMBIANCES_KEY]);
+    if (Object.hasOwn(scene, SCENE_TURNS_KEY)) validateSceneTurns(scene);
     if (Object.hasOwn(scene, FRESQUE_LANE_KEY) && !laneIds.has(scene[FRESQUE_LANE_KEY])) {
       fail('foreign-key', 'Un couloir de scène doit appartenir à la campagne.');
     }
@@ -927,6 +958,7 @@ function backupVersionFor({ campaign, journal }) {
   if (Object.hasOwn(campaign, VIDEO_KEY)) version = VIDEO_BACKUP_VERSION;
   if (Object.hasOwn(campaign, SCENE_IMAGES_KEY)) version = SCENE_IMAGE_BACKUP_VERSION;
   if (Object.hasOwn(campaign, QUESTS_KEY)) version = QUEST_BACKUP_VERSION;
+  if (campaign.scenes.some(scene => Object.hasOwn(scene, SCENE_TURNS_KEY))) version = TURN_ORDER_BACKUP_VERSION;
   return journal.reduce((minimum, event) => Math.max(minimum, operations[event.type].backupVersion ?? LEGACY_BACKUP_VERSION), version);
 }
 
@@ -942,6 +974,40 @@ function upsert(items, data) {
   const existing = items.find(item => item.id === data.id);
   if (existing) Object.assign(existing, data);
   else items.push(data);
+}
+
+function setTurnOrder(scene, order) {
+  if (!order.length) {
+    delete scene[SCENE_TURNS_KEY];
+    return;
+  }
+  const previous = scene[SCENE_TURNS_KEY];
+  const round = previous?.round ?? 0;
+  let activeId = round ? previous.activeId : null;
+  if (round && !order.includes(activeId)) activeId = order[0];
+  scene[SCENE_TURNS_KEY] = { order, round, activeId };
+}
+
+function markTurn(turns, action) {
+  if (!turns) fail('invalid-command', 'Préparez l’ordre des tours de cette scène.');
+  if (action === 'start') {
+    if (turns.round) fail('invalid-command', 'Le suivi des tours est déjà en cours.');
+    turns.round = 1;
+    turns.activeId = turns.order[0];
+    return;
+  }
+  if (!turns.round) fail('invalid-command', 'Commencez le suivi des tours.');
+  if (action === 'stop') {
+    turns.round = 0;
+    turns.activeId = null;
+    return;
+  }
+  const count = turns.order.length;
+  const index = turns.order.indexOf(turns.activeId) + (action === 'next' ? 1 : -1);
+  const round = turns.round + Math.floor(index / count);
+  if (round < 1 || !Number.isSafeInteger(round)) fail('limit', 'La manche demandée est hors limites.');
+  turns.round = round;
+  turns.activeId = turns.order[(index + count) % count];
 }
 
 function moveScene(scenes, { id, direction }) {
@@ -1156,10 +1222,24 @@ function applyCommand(previous, { id, operationId, type, data }, resolveOppositi
       Object.assign(creature, data);
       break;
     }
-    case 'save-scene':
+    case 'save-scene': {
+      const existing = campaign.scenes.find(scene => scene.id === data.id);
       upsert(campaign.scenes, data);
+      if (existing?.[SCENE_TURNS_KEY]) {
+        const retained = new Set(data.participantIds);
+        setTurnOrder(existing, existing[SCENE_TURNS_KEY].order.filter(id => retained.has(id)));
+      }
       if (campaign.activeSceneId === null) campaign.activeSceneId = data.id;
       break;
+    }
+    case 'set-scene-turn-order':
+    case 'mark-scene-turn': {
+      const scene = campaign.scenes.find(item => item.id === data.sceneId);
+      if (!scene) fail('foreign-key', 'Cette scène ne fait pas partie de la campagne.');
+      if (type === 'set-scene-turn-order') setTurnOrder(scene, data.order);
+      else markTurn(scene[SCENE_TURNS_KEY], data.action);
+      break;
+    }
     case 'save-interlude': {
       const interludes = campaign[INTERLUDES_KEY] ??= [];
       if (interludes.some(entry => entry.id === data.id && entry.result)) {
@@ -1552,7 +1632,8 @@ export async function openStudioStore({ name = DATABASE, injectFailure } = {}) {
     try { archive = JSON.parse(text); }
     catch { fail('invalid-backup', 'Ce fichier ne contient pas un document JSON valide.'); }
     if (archive?.format !== FORMAT) fail('invalid-backup', 'Ce fichier n’est pas une sauvegarde privée du Studio.');
-    if (!Number.isInteger(archive.version) || archive.version < LEGACY_BACKUP_VERSION || archive.version > QUEST_BACKUP_VERSION) {
+    if (!Number.isInteger(archive.version) || archive.version < LEGACY_BACKUP_VERSION ||
+        (archive.version > QUEST_BACKUP_VERSION && archive.version !== TURN_ORDER_BACKUP_VERSION)) {
       fail('backup-version', 'La version de cette sauvegarde n’est pas prise en charge.');
     }
     if (!exactKeys(archive, ['format', 'version', 'sha256', 'payload']) ||

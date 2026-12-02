@@ -371,6 +371,21 @@
           <div class="stack">
             <article class="panel">
               <div class="panel-heading"><h2>Participants</h2><button id="open-session-roster" class="secondary" type="button">Répertoire de séance</button></div>
+              <details id="scene-turns" class="scene-turns" hidden>
+                <summary>Ordre des tours <span id="scene-turn-status" role="status"></span></summary>
+                <button id="scene-turn-setup" class="secondary" type="button">Préparer l’ordre</button>
+                <div id="scene-turn-controls" class="actions" hidden>
+                  <button id="scene-turn-start" type="button">Commencer les tours</button>
+                  <button id="scene-turn-next" type="button" hidden>Tour suivant</button>
+                  <button id="scene-turn-previous" class="secondary" type="button" hidden>Tour précédent</button>
+                  <button id="scene-turn-stop" class="secondary" type="button" hidden>Terminer les tours</button>
+                </div>
+                <ol id="scene-turn-list" class="scene-turn-list" aria-label="Ordre des participants"></ol>
+                <form id="scene-turn-add" class="scene-turn-add" hidden>
+                  <div><label for="scene-turn-actor">Participant à ajouter</label><select id="scene-turn-actor" required></select></div>
+                  <button class="secondary" type="submit">Ajouter</button>
+                </form>
+              </details>
               <p id="participants-empty" class="empty">Aucun participant relié à cette scène.</p>
               <ul id="participant-list" class="record-list"></ul>
             </article>

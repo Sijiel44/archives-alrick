@@ -1,4 +1,17 @@
 body:has(#resource-dialog[data-roster][open]) { overflow: hidden; }
+.scene-turns { margin: .8rem 0 1rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .65rem; }
+.scene-turns > summary { cursor: pointer; min-height: 2.25rem; padding-block: .35rem; font-weight: 600; }
+#scene-turn-status:not(:empty) { display: block; color: var(--gold); font-size: .875rem; margin-top: .3rem; overflow-wrap: anywhere; }
+.scene-turns .actions { margin: .45rem 0; }
+.scene-turns button, .scene-turns select { min-height: 2.75rem; font-size: .875rem; }
+.scene-turn-list { margin: .75rem 0; padding-inline-start: 1.5rem; }
+.scene-turn-list > li { padding: .35rem .45rem; border-inline-start: 3px solid transparent; }
+.scene-turn-list > li[aria-current="step"] { border-inline-start-color: var(--gold); background: #3b4138; }
+.scene-turn-row, .scene-turn-buttons { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .35rem .6rem; }
+.scene-turn-row > strong { min-width: 0; overflow-wrap: anywhere; }
+.scene-turn-buttons button { padding-inline: .55rem; }
+.scene-turn-add { display: flex; align-items: end; flex-wrap: wrap; gap: .5rem; }
+.scene-turn-add > div { flex: 1 1 10rem; min-width: 0; }
 #resource-dialog[data-roster] { display: grid; grid-template-rows: auto minmax(0, 1fr); width: min(76rem, calc(100% - 2rem)); height: min(56rem, calc(100dvh - 2rem)); padding: 0; overflow: hidden; }
 .roster-context { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid #9b805d99; background: #23323a; }
 .roster-context .eyebrow { margin-bottom: .35rem; }
