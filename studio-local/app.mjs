@@ -7,7 +7,7 @@ import {
   ADVENTURE_SCENE_KEY, ADVENTURE_SOURCE_KEY, MAX_ADVENTURE_PACKAGE_BYTES, importedAdventure, readAdventurePackage,
   BESTIARY_PROFILE_KEY, BESTIARY_SCHEMA, CREATIONS_KEY, FRESQUE_LINKS_KEY, FRESQUE_MARKERS_KEY, FRESQUE_REFERENCE_KEY,
   LIBRARY_SOURCE_SCHEMAS, MARKER_KINDS, OPPOSITION_MODES, PJ_SOURCE_KEY, PJ_UPDATES_KEY, PLAY_ACTIONS_KEY, PLAY_STATS,
-  SCENE_AMBIANCE_LIMIT, SCENE_AMBIANCES_KEY, SESSION_ARCHIVES_KEY,
+  SCENE_AMBIANCE_LIMIT, SCENE_AMBIANCES_KEY, SCENE_TURNS_KEY, SESSION_ARCHIVES_KEY,
   FRESQUE_LANE_KEY, FRESQUE_LANES_KEY, FRESQUE_LANE_LIMIT,
   INTERLUDES_KEY, INTERLUDE_KINDS,
   IMAGE_ORIGINS, validImageUrl,
@@ -663,6 +663,73 @@ function hitPointsLabel(current, max) {
   return `${current} / ${max} PV${current === 0 ? ' · Hors de combat' : ''}`;
 }
 
+function saveTurnOrder(scene, order, onSaved) {
+  if (campaignMayBeStale || activeScene()?.id !== scene.id) return;
+  return quickCommand('set-scene-turn-order', scene.id, () => ({ sceneId: scene.id, order }), onSaved);
+}
+
+function changeSceneTurn(step) {
+  const scene = activeScene();
+  if (!scene || campaignMayBeStale) return;
+  return quickCommand('mark-scene-turn', scene.id, () => ({ sceneId: scene.id, action: step }), () => {
+    const button = $(`scene-turn-${step}`);
+    if (button.hidden || button.disabled) $(step === 'stop' ? 'scene-turn-start' : 'scene-turn-next').focus();
+  });
+}
+
+function renderSceneTurns(scene, participants) {
+  const tracker = $('scene-turns');
+  const turns = scene[SCENE_TURNS_KEY];
+  const order = turns?.order ?? [];
+  const active = turns?.round > 0;
+  const names = new Map(participants.map(entry => [entry.id, entry.name]));
+  tracker.hidden = participants.length === 0;
+  const key = `${campaign.id}/${scene.id}`;
+  if (tracker.dataset.sceneKey !== key) {
+    tracker.dataset.sceneKey = key;
+    tracker.open = active;
+  }
+  const status = active ? `Manche ${turns.round} · ${names.get(turns.activeId)}` : '';
+  if ($('scene-turn-status').textContent !== status) $('scene-turn-status').textContent = status;
+  $('scene-turn-setup').hidden = Boolean(turns);
+  $('scene-turn-controls').hidden = !turns;
+  $('scene-turn-start').hidden = active;
+  for (const step of ['next', 'previous', 'stop']) $(`scene-turn-${step}`).hidden = !active;
+  $('scene-turn-previous').disabled = !active || (turns.round === 1 && turns.activeId === order[0]);
+  const list = $('scene-turn-list');
+  list.hidden = !turns;
+  list.replaceChildren(...order.map((id, index) => {
+    const item = node('li');
+    item.dataset.actorId = id;
+    if (active && id === turns.activeId) item.setAttribute('aria-current', 'step');
+    const row = node('div', undefined, 'scene-turn-row');
+    const controls = node('div', undefined, 'scene-turn-buttons');
+    for (const [label, step, offset] of [['Monter', 'up', -1], ['Descendre', 'down', 1], ['Retirer', 'remove', 0]]) {
+      const target = index + offset;
+      const button = action(label, () => {
+        const next = [...order];
+        next.splice(index, 1);
+        if (offset) next.splice(target, 0, id);
+        saveTurnOrder(scene, next, () => {
+          const row = list.querySelector(`[data-actor-id="${CSS.escape(id)}"]`);
+          (row?.querySelector(`[data-turn-step="${step}"]:enabled`) ?? row?.querySelector('button:enabled')
+            ?? tracker.querySelector('summary')).focus();
+        });
+      }, 'secondary', step === 'remove' ? `Retirer ${names.get(id)} de l’ordre` : `${label} ${names.get(id)} dans l’ordre`);
+      button.dataset.turnStep = step;
+      button.disabled = target < 0 || target >= order.length;
+      controls.append(button);
+    }
+    row.append(node('strong', names.get(id)), controls);
+    item.append(row);
+    return item;
+  }));
+  const excluded = new Set(order);
+  const options = participants.filter(entry => !excluded.has(entry.id));
+  $('scene-turn-add').hidden = !turns || options.length === 0;
+  $('scene-turn-actor').replaceChildren(...options.map(entry => new Option(entry.name, entry.id)));
+}
+
 function renderPlay() {
   renderCockpitSearch();
   const scene = activeScene();
@@ -687,6 +754,7 @@ function renderPlay() {
     $('current-scene-title').textContent = '';
     $('current-scene-description').textContent = '';
     $('current-private-notes').textContent = '';
+    $('scene-turns').hidden = true;
     $('participant-list').replaceChildren();
     $('play-marker-list').replaceChildren();
     return;
@@ -707,6 +775,7 @@ function renderPlay() {
     return record(title, link.label, [action('Jouer', () => selectScene(link.toId), 'secondary', `Jouer ${title}`)]);
   }));
   const entries = actors().filter((entry) => scene.participantIds.includes(entry.id));
+  renderSceneTurns(scene, entries);
   $('participants-empty').hidden = entries.length > 0;
   $('participant-list').replaceChildren(...entries.map(entry => {
     const card = combatProfile(entry);
@@ -3382,6 +3451,23 @@ for (const [kind, label] of Object.entries(MARKER_KINDS)) {
 $('improvise-scene').addEventListener('click', () => editScene(undefined, { improvised: true }));
 $('quick-search').addEventListener('click', () => $('cockpit-search').focus());
 $('open-session-roster').addEventListener('click', () => openSessionRoster());
+$('scene-turn-setup').addEventListener('click', () => {
+  const scene = activeScene();
+  if (!scene?.participantIds.length) return;
+  saveTurnOrder(scene, scene.participantIds, () => $('scene-turn-start').focus());
+});
+for (const step of ['start', 'next', 'previous', 'stop']) {
+  $(`scene-turn-${step}`).addEventListener('click', () => changeSceneTurn(step));
+}
+$('scene-turn-add').addEventListener('submit', event => {
+  event.preventDefault();
+  const scene = activeScene();
+  const id = $('scene-turn-actor').value;
+  if (!scene?.[SCENE_TURNS_KEY] || !id) return;
+  saveTurnOrder(scene, [...scene[SCENE_TURNS_KEY].order, id], () => {
+    ($('scene-turn-add').hidden ? $('scene-turns').querySelector('summary') : $('scene-turn-actor')).focus();
+  });
+});
 $('roster-return').addEventListener('click', () => {
   rosterReturnFocus = $('current-scene-title');
   $('resource-dialog').close();

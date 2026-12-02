@@ -72,3 +72,6 @@ jobs:
       - name: Quêtes, indices et liens de retour
         timeout-minutes: 3
         run: node --test --test-concurrency=2 studio-local/tests/quetes-data.test.mjs studio-local/tests/quetes.test.mjs
+      - name: Ordre des tours et reprise de scène
+        timeout-minutes: 3
+        run: node --test studio-local/tests/ordre-tours.test.mjs
