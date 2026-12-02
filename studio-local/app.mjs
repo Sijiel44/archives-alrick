@@ -1045,7 +1045,7 @@ function openSessionRoster(actorId) {
     $('resource-context').textContent = campaign.name;
     $('resource-description').textContent = 'Ajoutez des PJ, PNJ ou créatures depuis Préparer ou Créations, ou ajustez les filtres.';
     $('resource-description').hidden = false;
-    for (const id of ['resource-previous', 'resource-art', 'resource-image-link', 'resource-details', 'resource-creation-notes', 'resource-profile',
+    for (const id of ['resource-previous', 'resource-art', 'resource-details', 'resource-creation-notes', 'resource-profile',
       'resource-provenance', 'resource-source-link', 'resource-related', 'resource-usages', 'resource-markdown']) $(id).hidden = true;
     $('resource-actions').replaceChildren();
     renderSessionRoster();
@@ -1119,6 +1119,14 @@ function resourceArt(entry, detail = false) {
     illustration.decode().then(() => {
       art.classList.add('has-image');
       fallback.hidden = true;
+      if (!detail) return;
+      const link = node('a');
+      link.id = 'resource-image-link';
+      link.href = illustration.currentSrc;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      illustration.replaceWith(link);
+      link.append(illustration, node('span', 'Agrandir l’image (nouvel onglet)', 'resource-image-action'));
     }, hideIllustration);
   }, { once: true });
   illustration.addEventListener('error', hideIllustration, { once: true });
@@ -1242,10 +1250,6 @@ function previewResource(entry, remember = true) {
   art.replaceChildren(...(entry.art ? [resourceArt(entry, true)] : []));
   art.hidden = !entry.art;
   art.classList.toggle('resource-map', Boolean(entry.art?.map));
-  const imageLink = $('resource-image-link');
-  imageLink.hidden = !entry.art;
-  if (entry.art) imageLink.href = entry.art.src;
-  else imageLink.removeAttribute('href');
   const scope = entry.campaignId ?? campaign?.id;
   fillReferenceText($('resource-description'), entry.description || '', scope);
   $('resource-description').hidden = !entry.description;

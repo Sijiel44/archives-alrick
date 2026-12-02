@@ -29,6 +29,13 @@ test('Le joueur crée et restaure son personnage indépendamment de la campagne 
   await page.locator('#confirm-player-create').click();
   await page.getByRole('heading', { name: 'Nérée' }).waitFor();
   await assertDecodedPortrait(page.locator('#player-portrait'));
+  const portraitLink = page.getByRole('link', { name: 'Ouvrir le portrait en grand (nouvel onglet)' });
+  const portraitUrl = await portraitLink.getAttribute('href');
+  assert.match(portraitUrl, /^blob:/);
+  const [enlarged] = await Promise.all([page.waitForEvent('popup'), page.locator('#player-portrait').click()]);
+  await enlarged.waitForURL(portraitUrl);
+  await assertDecodedPortrait(enlarged.locator('img'));
+  await enlarged.close();
   await page.locator('#player-resources').getByText(/Niveau 5/).waitFor();
   await page.getByText('Ajuster mes PV et mon mana', { exact: true }).click();
   await page.locator('#player-pv').fill('1');

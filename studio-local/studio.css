@@ -289,8 +289,9 @@ summary { cursor: pointer; font-weight: 650; }
   object-fit: contain;
   border-radius: .25rem;
 }
-#resource-image-link { display: block; width: fit-content; margin: .25rem auto .65rem; padding: .65rem .25rem; font-size: .875rem; text-align: center; }
-#resource-art:not(:has(.has-image)) + #resource-image-link { display: none; }
+#resource-image-link { display: grid; justify-items: center; max-width: 100%; border-radius: .25rem; font-size: .875rem; text-align: center; text-underline-offset: .2em; }
+#resource-image-link img { cursor: zoom-in; }
+.resource-image-action { padding: .65rem .25rem .25rem; }
 .remote-art .catalogue-art-fallback { padding: .75rem; text-align: center; }
 .remote-art.image-unavailable .catalogue-art-fallback { font: 600 .85rem/1.4 system-ui, sans-serif; }
 #resource-source-link { display: inline-block; text-underline-offset: .2em; }

@@ -28,11 +28,14 @@ const itemCategories = { monnaie: 'Monnaie', arme: 'Arme', armure: 'Armure', art
   consommable: 'Consommable', ingredient: 'Ingrédient', outil: 'Outil', munition: 'Munition',
   livre: 'Livre', bijou: 'Bijou', provision: 'Provision', materiau: 'Matériau', quete: 'Objet de quête', autre: 'Autre' };
 const notes = $('personal-notes');
+const playerPortrait = $('player-portrait');
+const portraitOriginal = $('player-portrait-original');
 const tabs = [...document.querySelectorAll('.sheet-nav [role="tab"]')];
 let selectedPanel = tabs.find(tab => tab.hash === location.hash)?.getAttribute('aria-controls') ?? 'player-stats';
 let store;
 let records = [];
 let active;
+let portraitBlobUrl;
 let pending = false;
 let reviewed;
 let imports = [];
@@ -446,14 +449,16 @@ function render(record) {
   $('player-portrait-placeholder').textContent = sheet.name.trim().split(/\s+/u).slice(0, 2)
     .map(word => Array.from(word)[0]).join('').toLocaleUpperCase('fr');
   const portrait = validPortrait(sheet.portrait) ? sheet.portrait : '';
-  if (changed || ($('player-portrait').getAttribute('src') ?? '') !== portrait) {
-    $('player-portrait').hidden = !portrait;
+  if (changed || (playerPortrait.getAttribute('src') ?? '') !== portrait) {
+    clearPortraitLink();
+    portraitOriginal.hidden = !portrait;
+    playerPortrait.hidden = !portrait;
     $('player-portrait-placeholder').hidden = Boolean(portrait);
     $('player-portrait-message').hidden = true;
-    if (portrait) $('player-portrait').src = portrait;
-    else $('player-portrait').removeAttribute('src');
+    if (portrait) playerPortrait.src = portrait;
+    else playerPortrait.removeAttribute('src');
   }
-  $('player-portrait').alt = `Portrait de ${sheet.name}`;
+  playerPortrait.alt = `Portrait de ${sheet.name}`;
   $('player-name').textContent = sheet.name;
   $('player-resources').textContent = `Niveau ${sheet.level} · PV ${sheet.pv} / ${sheet.pvMax} · Mana ${sheet.mana} / ${sheet.manaMax} · ${sheet.xp} XP`;
   if (changed || isPlayerArchived(previous) !== isPlayerArchived(active) || previous.sheet.pv !== sheet.pv || previous.sheet.mana !== sheet.mana) {
@@ -1060,8 +1065,27 @@ $('player-resources-form').addEventListener('submit', event => {
   const { sheet } = active;
   void save({ ...active, sheet: { ...sheet, pv: $('player-pv').valueAsNumber, mana: $('player-mana').valueAsNumber } });
 });
-$('player-portrait').addEventListener('error', () => {
-  $('player-portrait').hidden = true;
+function clearPortraitLink() {
+  portraitOriginal.removeAttribute('href');
+  if (portraitBlobUrl) URL.revokeObjectURL(portraitBlobUrl);
+  portraitBlobUrl = undefined;
+}
+
+playerPortrait.addEventListener('load', () => {
+  const source = playerPortrait.currentSrc;
+  if (playerPortrait.hidden || !source || source !== playerPortrait.src) return;
+  clearPortraitLink();
+  if (source.startsWith('data:')) {
+    const [type, encoded] = source.slice('data:'.length).split(';base64,');
+    const bytes = Uint8Array.from(atob(encoded), character => character.charCodeAt(0));
+    portraitBlobUrl = URL.createObjectURL(new Blob([bytes], { type }));
+  }
+  portraitOriginal.href = portraitBlobUrl ?? source;
+});
+playerPortrait.addEventListener('error', () => {
+  clearPortraitLink();
+  portraitOriginal.hidden = true;
+  playerPortrait.hidden = true;
   $('player-portrait-placeholder').hidden = false;
   $('player-portrait-message').textContent = 'Le portrait par lien est indisponible. Tu peux choisir une image depuis ton appareil.';
   $('player-portrait-message').hidden = false;
