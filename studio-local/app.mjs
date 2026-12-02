@@ -4,6 +4,7 @@ import {
   libraryIllustration, markerCopyProvenance, normalize, referenceSegments, searchTerms,
 } from './bibliotheque.mjs';
 import { observeFichePins, pinnedFicheIds, showFichePin } from './fiches-epinglees.mjs';
+import { bestiaryChoice, bestiaryMetadata, isCreatureReference, publicBestiaryIndex } from './bestiaire-reperes.mjs';
 import {
   ADVENTURE_SCENE_KEY, ADVENTURE_SOURCE_KEY, MAX_ADVENTURE_PACKAGE_BYTES, importedAdventure, readAdventurePackage,
   BESTIARY_PROFILE_KEY, BESTIARY_SCHEMA, CREATIONS_KEY, FRESQUE_LINKS_KEY, FRESQUE_MARKERS_KEY, FRESQUE_REFERENCE_KEY,
@@ -1455,15 +1456,26 @@ function renderCreationDirectory() {
   }));
 }
 
-function prefillWorkshop(entry) {
+let workshopReferenceId;
+
+function prefillWorkshop(entry, selection) {
   navigate('workshop');
   setWorkshopMode(false);
   const form = $('workshop-create');
   form.elements.name.value = entry.name.slice(0, 100);
   form.elements.description.value = entry.description.slice(0, 1500);
   form.elements.kind.value = entry.kind === 'npc' ? 'pnj' : 'creature';
+  workshopReferenceId = entry.kind === 'creature' && !entry.record ? entry.id : undefined;
+  const preset = workshopReferenceId ? bestiaryMetadata(entry.id, entry.bestiaire).profil : null;
+  if (selection || preset) {
+    const selected = bestiaryChoice(selection, preset);
+    form.elements.level.value = selected.niveau;
+    form.elements.archetype.value = selected.archetype;
+    form.elements.role.value = selected.role;
+  }
   form.dispatchEvent(new Event('input', { bubbles: true }));
-  form.elements.name.focus();
+  if (selection && bestiaryRules) generateWorkshopProfile(form);
+  else form.elements.name.focus();
 }
 
 function prefillFaction(entry) {
@@ -1659,7 +1671,11 @@ function renderWorkshop() {
   const profile = workshopDraft?.profile;
   $('workshop-empty').hidden = Boolean(profile);
   $('workshop-sheet').replaceChildren(...(profile ? [buildProfileSheet(profile)] : []));
-  $('workshop-save').disabled = !campaign || !profile || Boolean(workshopDraft?.savedTo);
+  const ready = Boolean(campaign && profile && !workshopDraft?.savedTo);
+  const scene = activeScene();
+  $('workshop-save').disabled = !ready;
+  $('workshop-place').disabled = !ready || !scene || Boolean($('workshop-target')?.value);
+  $('workshop-place').textContent = scene ? `Ajouter à la scène · ${scene.title}` : 'Ajouter à la scène active';
   if (workshopDraft?.savedTo) $('workshop-destination').textContent = `Profil ajouté · ${workshopDraft.savedTo}`;
   else $('workshop-destination').textContent = campaign ? `Destination · ${campaign.name}` : 'Ouvrez une campagne pour y ajouter le profil.';
 }
@@ -1673,6 +1689,7 @@ function setWorkshopMode(importing) {
   const currentMode = $('workshop-mode-import').getAttribute('aria-pressed') === 'true';
   if (busy || currentMode === importing) return;
   workshopRead += 1;
+  workshopReferenceId = undefined;
   workshopDraft = undefined;
   $('workshop-create').hidden = importing;
   $('workshop-import').hidden = !importing;
@@ -1683,11 +1700,11 @@ function setWorkshopMode(importing) {
   renderWorkshop();
 }
 
-function previewWorkshopProfile(profile) {
+function previewWorkshopProfile(profile, focus = true) {
   workshopDraft = { profile, instanceId: crypto.randomUUID() };
   showWorkshopError();
   renderWorkshop();
-  if (view === 'workshop') $('workshop-preview-title').focus();
+  if (focus && view === 'workshop') $('workshop-preview-title').focus();
 }
 
 async function inspectWorkshopFile() {
@@ -1708,6 +1725,24 @@ async function inspectWorkshopFile() {
     input.value = '';
     showWorkshopError(error.message);
   }
+}
+
+function placeWorkshopProfile() {
+  const attempt = workshopDraft;
+  const scene = activeScene();
+  if (!campaign || !scene || busy || !attempt || attempt.savedTo || $('workshop-target')?.value) return;
+  const { profile } = attempt;
+  const { card } = profile;
+  const command = commandFor(attempt, campaign.id, campaign.revision, 'place-bestiary-profile', {
+    id: attempt.instanceId, name: card.name.trim(), description: card.description,
+    source: { id: card.id, version: BESTIARY_SCHEMA }, profile, sceneId: scene.id,
+  });
+  return saveCommand(command, { onSaved: () => {
+    attempt.savedTo = `${campaign.name} · ${scene.title}`;
+    renderWorkshop();
+    setStatus(`${card.name.trim()} · ajouté à la scène`, 'saved');
+    $('workshop-preview-title').focus();
+  } });
 }
 
 function saveWorkshopProfile() {
@@ -3650,27 +3685,45 @@ $('library-layout-cards').addEventListener('click', () => setLibraryLayout('card
 $('library-layout-list').addEventListener('click', () => setLibraryLayout('list', true));
 $('workshop-mode-create').addEventListener('click', () => setWorkshopMode(false));
 $('workshop-mode-import').addEventListener('click', () => setWorkshopMode(true));
-$('workshop-create').addEventListener('input', () => {
+$('workshop-create').addEventListener('input', event => {
   if (busy) return;
+  const form = event.currentTarget;
+  const slider = $('workshop-level-slider');
+  if (event.target === slider) {
+    form.elements.level.value = slider.value;
+    slider.setAttribute('aria-valuetext', `Niveau ${slider.value}`);
+    if (bestiaryRules && form.elements.name.value.trim()) generateWorkshopProfile(form, false);
+    return;
+  }
+  if (form.elements.level.validity.valid) {
+    slider.value = form.elements.level.value;
+    slider.setAttribute('aria-valuetext', `Niveau ${slider.value}`);
+  }
   workshopDraft = undefined;
   showWorkshopError();
   renderWorkshop();
 });
-$('workshop-create').addEventListener('submit', event => {
-  event.preventDefault();
+function generateWorkshopProfile(form, focus = true) {
   if (!bestiaryRules || busy) return;
-  const fields = new FormData(event.currentTarget);
+  const fields = new FormData(form);
   try {
-    previewWorkshopProfile(bestiaryRules.createProfile({
+    const profile = bestiaryRules.createProfile({
       name: fields.get('name').trim(), description: fields.get('description'), level: Number(fields.get('level')),
       archetype: fields.get('archetype'), kind: fields.get('kind'), role: fields.get('role'),
-    }));
+    });
+    if (workshopReferenceId) profile.card.documentaryLink = { id: workshopReferenceId, source: 'Bestiaire des Chroniques' };
+    previewWorkshopProfile(profile, focus);
   } catch (error) {
     showWorkshopError(error.message);
   }
+}
+$('workshop-create').addEventListener('submit', event => {
+  event.preventDefault();
+  generateWorkshopProfile(event.currentTarget);
 });
 $('workshop-file').addEventListener('change', inspectWorkshopFile);
 $('workshop-save').addEventListener('click', saveWorkshopProfile);
+$('workshop-place').addEventListener('click', placeWorkshopProfile);
 $('catalogue-group').addEventListener('change', resetLibrarySearch);
 for (const [id, choices] of [
   ['catalogue-type', Object.entries(LIBRARY_CATEGORIES)],
@@ -4284,6 +4337,23 @@ window.addEventListener('beforeunload', (event) => {
 
 async function followDiscoveryEntry() {
   const entry = location.hash;
+  if (entry === '#profil-bestiaire') {
+    const parameters = new URLSearchParams(location.search);
+    const id = parameters.get('creature');
+    const reference = (await publicBestiaryIndex()).get(id);
+    const local = id && isCreatureReference(id) ? libraryReference(id) : null;
+    const publicCreature = reference ? { ...reference, name: reference.title, kind: 'creature' }
+      : local?.kind === 'creature' ? local : null;
+    if (!publicCreature) {
+      navigate('workshop');
+      showWorkshopError('Cette créature n’est pas disponible dans le Bestiaire public.');
+      return;
+    }
+    const recent = recentCampaign();
+    if (!campaign && recent) await resumeCampaign(recent);
+    prefillWorkshop(publicCreature, Object.fromEntries(parameters));
+    return;
+  }
   const route = /^#(rayon|fiche)\/([a-z0-9-]+)$/i.exec(entry);
   if (route || entry === '#univers' || entry === '#atelier') {
     history.replaceState(history.state, '', location.pathname + location.search);

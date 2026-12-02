@@ -556,6 +556,11 @@ const operations = {
     backupVersion: BESTIARY_BACKUP_VERSION,
   },
   'save-creature': { fields: ['id', 'name', 'description'], valid: validCreatureInfo },
+  'place-bestiary-profile': {
+    fields: ['id', 'name', 'description', 'source', 'profile', 'sceneId'],
+    valid: value => isId(value.sceneId) && operations['save-bestiary-profile'].valid(value),
+    backupVersion: BESTIARY_BACKUP_VERSION,
+  },
   'save-scene': { fields: sceneFields, valid: validScene },
   'set-scene-turn-order': {
     fields: ['sceneId', 'order'],
@@ -1206,12 +1211,18 @@ function applyCommand(previous, { id, operationId, type, data }, resolveOppositi
       break;
     }
     case 'copy-creature':
-    case 'save-bestiary-profile': {
+    case 'save-bestiary-profile':
+    case 'place-bestiary-profile': {
       if (campaign.creatures.some(creature => creature.id === data.id)) {
         fail('conflict', 'Une créature porte déjà cet identifiant dans la campagne.');
       }
-      if (type === 'save-bestiary-profile') {
-        const { profile, ...creature } = data;
+      if (type !== 'copy-creature') {
+        const { profile, sceneId, ...creature } = data;
+        if (type === 'place-bestiary-profile') {
+          const scene = campaign.scenes.find(item => item.id === sceneId);
+          if (!scene) fail('foreign-key', 'Cette scène ne fait pas partie de la campagne.');
+          scene.participantIds.push(creature.id);
+        }
         campaign.creatures.push({ ...creature, [BESTIARY_PROFILE_KEY]: profile });
       } else campaign.creatures.push(data);
       break;
@@ -1387,8 +1398,8 @@ function orderedJSON(value) {
 function commandSignature({ id, type, data, expectedRevision }) {
   const { fields } = operations[type];
   const values = fields.map(key => {
-    if (['copy-creature', 'save-bestiary-profile'].includes(type) && key === 'source') return [data.source.id, data.source.version];
-    if (type === 'save-bestiary-profile' && key === 'profile') return orderedJSON(data.profile);
+    if (['copy-creature', 'save-bestiary-profile', 'place-bestiary-profile'].includes(type) && key === 'source') return [data.source.id, data.source.version];
+    if (['save-bestiary-profile', 'place-bestiary-profile'].includes(type) && key === 'profile') return orderedJSON(data.profile);
     if (['attach-pj-source', 'update-pj-source'].includes(type) && key === 'source') return orderedJSON(data.source);
     if (type === 'save-creation' && key === 'details') return orderedJSON(data.details);
     if (type === 'plan-adventure' && key === 'scenes') return orderedJSON(data.scenes);

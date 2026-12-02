@@ -1,0 +1,44 @@
+.bestiaire-profil {
+  margin: 1.5rem auto;
+  padding: clamp(.85rem, 3vw, 1.35rem);
+  border: 1px solid #8d745b;
+  border-radius: .65rem;
+  background: #1e2c32;
+  color: #f3e7d4;
+  overflow-wrap: anywhere;
+}
+.bestiaire-profil h3 { margin: 0; }
+.bestiaire-profil :is(.bestiaire-origin, .bestiaire-note, .bestiaire-profil-feedback) { font-size: .875rem; color: #d6c9b5; }
+.bestiaire-profil :is(label, select, .bestiaire-level-value) { font-size: .95rem; color: #f3e7d4; }
+.bestiaire-profil .bestiaire-niveau {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  min-width: 0;
+  gap: .2rem .65rem;
+  margin-block: 1rem;
+}
+.bestiaire-niveau .bestiaire-level-value { font-weight: 700; color: #f3c58e; font-variant-numeric: tabular-nums; }
+.bestiaire-profil input[type="range"] {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: 0;
+  accent-color: #e2ad73;
+  cursor: ew-resize;
+}
+.bestiaire-bornes { grid-column: 1 / -1; color: #d8c7af; font-size: .8rem; text-align: right; }
+.bestiaire-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .75rem; }
+.bestiaire-options label { display: grid; min-width: 0; gap: .35rem; }
+.bestiaire-options select { width: 100%; min-height: 2.75rem; }
+.bestiaire-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5rem), 1fr)); gap: .5rem; }
+.bestiaire-stats div { min-width: 0; padding: .5rem .6rem; border-radius: .3rem; background: #2a3a40; }
+.bestiaire-stats dt { font-size: .82rem; color: #e5cfb0; }
+.bestiaire-stats dd { margin: .1rem 0 0; font-size: 1rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.bestiaire-profil summary { cursor: pointer; }
+.bestiaire-profil .bestiaire-transfer { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: .65rem; color: #ffd8a3; }
+.bestiaire-profil-feedback:empty { display: none; }
+.bestiaire-profil :focus-visible { outline: 2px solid #f7cd97; outline-offset: .18rem; }
+.archive-article .bestiaire-profil { width: min(66ch, calc(100% - 2rem)); }
+.bestiaire-atelier-niveau { width: 100%; min-height: 2.75rem; padding: 0; accent-color: #e2ad73; }

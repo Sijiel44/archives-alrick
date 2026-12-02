@@ -156,6 +156,49 @@ test('Les épingles de fiches publiques relient le lecteur au Studio sans inclur
   assert.equal(await resource.getByRole('button', { name: 'Épingler la fiche' }).count(), 0);
 });
 
+test('Un niveau choisi dans la fiche produit le même profil et sa copie dans la scène', { timeout: 45000 }, async t => {
+  const fixture = await browserFixture(t);
+  const { page } = await fixture.open('bestiaire-niveaux', { viewport: { width: 390, height: 844 }, hasTouch: true });
+  const target = await serve(t, '.publication/chroniques');
+  await seedQuestCampaign(page, `${target}/studio/`);
+  await page.goto(`${target}/studio/fiches.html#fiche/ESP-ER-007`);
+  const panel = page.getByRole('region', { name: 'Profil de jeu 5d6' });
+  const level = panel.getByRole('slider', { name: 'Niveau de la rencontre', exact: true });
+  await panel.getByText('Niveau de référence proposé 1', { exact: false }).waitFor();
+  await panel.locator('.bestiaire-stats dd').first().waitFor();
+  const referencePV = Number(await panel.locator('.bestiaire-stats dd').first().textContent());
+  await level.press('End');
+  assert.equal(await level.inputValue(), '25');
+  assert.ok(Number(await panel.locator('.bestiaire-stats dd').first().textContent()) > referencePV);
+  await panel.getByText('Variante hors de la plage habituelle proposée.').waitFor();
+  await level.press('Home');
+  await level.press('ArrowRight');
+  await level.press('ArrowRight');
+  const pv = Number(await panel.locator('.bestiaire-stats dd').first().textContent());
+  await panel.getByRole('link', { name: 'Ouvrir ce profil dans le Studio' }).click();
+  await page.locator('#workshop-sheet').getByRole('heading', { name: 'Huppe des vergers' }).waitFor();
+  assert.equal(await page.locator('#workshop-level').inputValue(), '3');
+  assert.equal(await page.locator('#workshop-level-slider').inputValue(), '3');
+  await page.getByRole('button', { name: 'Ajouter à la scène · Le quai', exact: true }).click();
+  await page.locator('#workshop-destination').getByText(/Le quai/).waitFor();
+  const result = await page.evaluate(async () => {
+    const { openStudioStore, BESTIARY_PROFILE_KEY } = await import('./store.mjs');
+    const store = await openStudioStore();
+    try {
+      const value = JSON.parse(await store.exportBackup('table-enquete')).payload.campaign;
+      const creature = value.creatures.find(item => item.name === 'Huppe des vergers');
+      return {
+        occurrences: value.creatures.filter(item => item.name === creature.name).length,
+        placed: value.scenes.find(scene => scene.id === 'scene-quai').participantIds.includes(creature.id),
+        elsewhere: value.scenes.find(scene => scene.id === 'scene-moulin').participantIds.includes(creature.id),
+        level: creature[BESTIARY_PROFILE_KEY].card.level, pv: creature[BESTIARY_PROFILE_KEY].card.pvMax,
+        source: creature[BESTIARY_PROFILE_KEY].card.documentaryLink.id,
+      };
+    } finally { store.close(); }
+  });
+  assert.deepEqual(result, { occurrences: 1, placed: true, elsewhere: false, level: 3, pv, source: 'ESP-ER-007' });
+});
+
 test('Portail Sites actuel et accueil des Archives : parcours et rendus distincts', { skip: !process.env.SITES_CHECKOUT, timeout: 45000 }, async t => {
   const f = await browserFixture(t), { page } = await f.open('portails');
   const base = await serve(t, path.join(process.env.SITES_CHECKOUT, 'dist'));
