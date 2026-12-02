@@ -1,0 +1,28 @@
+{
+  "id": "ESP-EXEMPLE-001",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Nom de la créature",
+  "description": "Silhouette et comportement reconnaissables en une phrase.",
+  "introduction": "Ce qu’un groupe peut observer lors d’une rencontre.",
+  "provenance": "Source de la fiche et justification des milieux et repères de jeu.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-exemple-001.webp",
+    "alt": "Description du sujet représenté.",
+    "credit": "Crédit de l’illustration publique."
+  },
+  "sections": [
+    { "title": "Habitat", "body": "Milieux où la créature vit et conditions où elle change de comportement." },
+    { "title": "Indices et comportement", "body": "Traces observables, réactions et moyens d’interagir avec elle." },
+    { "title": "Capacités et limites", "body": "Capacités décrites, coûts ou conditions connus et limites." },
+    { "title": "Rencontres et ressources", "body": "Amorces, variantes, et ressources qui peuvent réellement être récupérées." }
+  ],
+  "bestiaire": {
+    "collections": ["naturelle"],
+    "habitats": ["foret"],
+    "failles": [],
+    "profil": { "archetype": "faune", "role": "soutien", "niveau": 2, "min": 1, "max": 3 }
+  }
+}

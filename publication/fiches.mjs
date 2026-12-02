@@ -1,5 +1,7 @@
 import { renderPublicArticle } from './article-renderer.mjs';
 import { showFichePin } from './fiches-epinglees.mjs';
+import { isCreatureReference } from './bestiaire-reperes.mjs';
+import { mountBestiaryProfile } from './bestiaire-consultation.mjs';
 const $ = id => document.getElementById(id);
 const labels = { bestiaire: 'Bestiaire', pnj: 'Personnages', atlas: 'Atlas et lieux', univers: 'Univers', regles: 'Jouer et règles',
   magie: 'Magie', sorts: 'Sorts', capacites: 'Capacités', objets: 'Objets', factions: 'Factions', aventures: 'Aventures', imagerie: 'Imagerie', protocole: 'Protocole de jeu' };
@@ -52,6 +54,10 @@ function route() {
   showFichePin($('reader-pin'), entry.id);
   $('description').textContent = entry.description; $('provenance').textContent = entry.provenance;
   renderIllustration(entry);
+  const bestiary = $('reader-bestiary');
+  bestiary.hidden = entry.category !== 'bestiaire' || !isCreatureReference(entry.id);
+  if (!bestiary.hidden) mountBestiaryProfile(bestiary, entry);
+  else bestiary.replaceChildren();
   $('body').replaceChildren(renderPublicArticle(entry.markdown, source => paths[source]));
   $('related').replaceChildren(...entry.links.filter(link => byId.has(link)).map(id => { const a = document.createElement('a'); a.href = `#fiche/${encodeURIComponent(id)}`; a.textContent = byId.get(id).title; return a; }));
   $('copy').textContent = 'Copier le lien Markdown';

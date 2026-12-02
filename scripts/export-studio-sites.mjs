@@ -4,6 +4,7 @@ import { mkdir, readFile, writeFile, copyFile } from 'node:fs/promises';
 import path from 'node:path';
 import { readStudioAsset, studioAssets } from '../studio-local/serve.mjs';
 import { buildLibraryIndex } from '../studio-local/bibliotheque.mjs';
+import { bestiaryIndexRows } from '../studio-local/bestiaire-reperes.mjs';
 import { contentDocuments, isPublicUniverse } from './publication-scope.mjs';
 
 const destination = path.resolve(process.argv[2] ?? '.publication/chroniques');
@@ -110,6 +111,12 @@ for (const entry of readable.values()) {
   if (entry.image?.includes('/studio-local/')) entry.image = `./${entry.image.split('/studio-local/')[1]}`;
 }
 await writeFile(path.join(output, 'public-documents.json'), JSON.stringify({ entries: [...readable.values()], pathIds }));
+const libraryPath = path.join(destination, 'library-index.json');
+const previousBestiary = path.join(output, 'bestiaire-index.json');
+const bestiaryEntries = existsSync(libraryPath) ? JSON.parse(await readFile(libraryPath, 'utf8')).entries : [...readable.values()];
+const habitatById = new Map(entries.map(entry => [entry.id, entry.details?.find(([label]) => /^habitat|^milieu/i.test(label))?.[1]]));
+const bestiaryRows = bestiaryIndexRows(bestiaryEntries, existsSync(previousBestiary) ? JSON.parse(await readFile(previousBestiary, 'utf8')) : [], habitatById);
+await writeFile(previousBestiary, JSON.stringify(bestiaryRows));
 await writeFile(path.join(output, 'publication.json'), JSON.stringify({ profile: 'chroniques-studio', generatedAt: new Date().toISOString(),
   entries: readable.size, source: 'studio-local allowlist', campaignPrivateData: false }));
 console.log(`CHRONIQUES · Studio exporté · ${readable.size} fiches internes · Univers existant préservé.`);

@@ -8,6 +8,7 @@
   <title>Studio MJ · Les Chroniques d’Entre-Rives</title>
   <link rel="stylesheet" href="./studio.css">
   <link rel="stylesheet" href="./fiches-epinglees.css">
+  <link rel="stylesheet" href="./bestiaire-consultation.css">
   <link rel="stylesheet" href="./echanges-pj.css">
   <link rel="stylesheet" href="./regie-participants.css">
   <link rel="stylesheet" href="./audio.css">
@@ -647,6 +648,8 @@
                 <div><label for="workshop-kind">Type</label><select id="workshop-kind" name="kind"><option value="creature">Créature</option><option value="pnj">PNJ</option></select></div>
                 <div><label for="workshop-level">Niveau</label><input id="workshop-level" name="level" type="number" min="1" max="25" value="1" required></div>
               </div>
+              <label for="workshop-level-slider">Ajuster le niveau en glissant</label>
+              <input id="workshop-level-slider" class="bestiaire-atelier-niveau" type="range" min="1" max="25" step="1" value="1" aria-valuetext="Niveau 1">
               <div class="form-row">
                 <div><label for="workshop-archetype">Archétype</label><select id="workshop-archetype" name="archetype"><option value="faune">Faune</option><option value="predateur">Prédateur</option><option value="gardien">Gardien</option><option value="mystique">Mystique</option><option value="colosse">Colosse</option></select></div>
                 <div><label for="workshop-role">Rôle</label><select id="workshop-role" name="role"><option value="offensif">Offensif</option><option value="defensif">Défensif</option><option value="soutien">Soutien</option></select></div>
@@ -670,7 +673,10 @@
             </figure>
             <div id="workshop-sheet"></div>
             <p id="workshop-destination" class="muted"></p>
-            <button id="workshop-save" type="button" disabled>Ajouter à la campagne</button>
+            <div class="actions">
+              <button id="workshop-save" type="button" disabled>Ajouter à la campagne</button>
+              <button id="workshop-place" type="button" class="secondary" disabled>Ajouter à la scène active</button>
+            </div>
           </section>
         </div>
       </section>

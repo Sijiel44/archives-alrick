@@ -19,6 +19,10 @@ Chaque chat du projet a mandat de publier ses créations publiques. Un boulanger
 
 Pour les Archives, utiliser le [parcours de maintenance de campagne](docs/SEPARATION_SITES_2026-11-17.md). Le workflow Pages sélectionne `public-archives/`. Garder les sources de séance privées, les secrets MJ et les sauvegardes hors des deux publications.
 
+Pour une créature, utiliser le [modèle du Bestiaire](modeles/fiche-bestiaire-publique.json). Renseigner les collections, habitats et expériences de Faille justifiés par la fiche. Décrire aussi son comportement, ses indices et ses capacités. Le bloc `profil` définit un archétype, un rôle, un niveau de référence et une plage habituelle de 1 à 25. Il peut être `null` quand ces repères restent à définir. Le lecteur calcule les valeurs M03, y compris quand le MJ choisit un autre niveau pour sa scène.
+
+Le lot préserve les dossiers déjà en ligne dont les sources se trouvent dans une autre branche. Pour retirer un code géré par ce parcours, déclarer `publish: false` dans son fichier source.
+
 ## Rappel à reprendre dans une mission
 
 « Publie le contenu public de ton domaine dans le site existant des Chroniques à partir du dépôt Sijiel44/archives-alrick. Réutilise la fiche et son identifiant si elle existe. Un lieu rejoint l’Atlas de la Bibliothèque. Termine avec la PR, le contrôle effectué et le lien de lecture. »
