@@ -62,11 +62,24 @@ test('Fiches internes et Studio : bureau, mobile, liens sans GitHub ni Archives'
     await page.setViewportSize({ width, height: 844 });
     await page.goto(`${target}/studio/fiches.html`);
     await page.locator('#cards a').first().waitFor();
-    await page.locator('#search').fill('ESP-ER-001');
+    const illustrated = width === 1365 ? 'ESP-ER-007' : 'gardien-des-salines';
+    await page.locator('#search').fill(illustrated);
     await page.locator('#cards a').first().click();
     await page.locator('#reader:not([hidden])').waitFor();
-    assert.match(await page.locator('#code').textContent(), /ESP-ER-001/);
+    assert.ok((await page.locator('#code').textContent()).startsWith(illustrated));
     assert(await page.locator('#body').textContent());
+    const illustration = page.locator('#illustration');
+    await illustration.waitFor();
+    const image = await illustration.evaluate(async element => {
+      await element.decode();
+      const { width, height } = element.getBoundingClientRect();
+      return { ratio: width / height, naturalRatio: element.naturalWidth / element.naturalHeight,
+        fit: getComputedStyle(element).objectFit, src: element.currentSrc };
+    });
+    assert.equal(image.fit, 'contain');
+    assert.ok(Math.abs(image.ratio - image.naturalRatio) < .015, 'L’illustration garde son format naturel.');
+    const original = page.getByRole('link', { name: /Voir l’image en grand/ });
+    assert.equal(await original.getAttribute('href'), image.src);
     await mkdir('artifacts/separation', { recursive: true });
     await page.screenshot({ path: `artifacts/separation/fiche-${width}.png`, fullPage: true });
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), true,

@@ -1089,7 +1089,7 @@ function campaignEntry(id, campaignId = campaign?.id) {
 }
 
 function resourceArt(entry, detail = false) {
-  const art = node('figure', undefined, 'catalogue-art');
+  const art = node('figure', undefined, detail ? 'catalogue-art resource-illustration' : 'catalogue-art');
   if (entry.art?.map) art.classList.add('map-art');
   const remote = entry.art?.remote;
   if (remote) art.classList.add('remote-art');
@@ -1100,8 +1100,10 @@ function resourceArt(entry, detail = false) {
 
   const illustration = node('img', undefined, 'catalogue-illustration');
   illustration.alt = entry.art.alt;
-  illustration.width = 900;
-  illustration.height = 600;
+  if (!detail) {
+    illustration.width = 900;
+    illustration.height = 600;
+  }
   illustration.loading = detail ? 'eager' : 'lazy';
   illustration.decoding = 'async';
   if (remote) illustration.referrerPolicy = 'no-referrer';

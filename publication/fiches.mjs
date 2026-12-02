@@ -16,6 +16,31 @@ function list() {
   }));
   $('count').textContent = `${matches.length} fiche${matches.length > 1 ? 's' : ''}`;
 }
+function renderIllustration(entry) {
+  const frame = $('illustration-frame');
+  const original = $('illustration-original');
+  const image = document.createElement('img');
+  image.id = 'illustration';
+  image.alt = entry.imageAlt ?? entry.title;
+  image.decoding = 'async';
+  image.referrerPolicy = 'no-referrer';
+  frame.hidden = true;
+  original.removeAttribute('href');
+  $('illustration').replaceWith(image);
+  if (!entry.image) return;
+
+  let source;
+  try { source = new URL(entry.image, document.baseURI); }
+  catch { return; }
+  if (!['http:', 'https:'].includes(source.protocol)) return;
+  image.addEventListener('load', () => {
+    if (!image.isConnected || !image.naturalWidth) return;
+    original.href = source.href;
+    frame.hidden = false;
+  }, { once: true });
+  image.src = source.href;
+}
+
 function route() {
   const id = decodeURIComponent(location.hash.replace(/^#(?:fiche\/)?/, ''));
   const entry = byId.get(id);
@@ -24,8 +49,7 @@ function route() {
   if (!entry) return;
   $('title').textContent = entry.title; $('code').textContent = `${entry.id} · ${entry.status ?? 'référence'}`;
   $('description').textContent = entry.description; $('provenance').textContent = entry.provenance;
-  const image = $('illustration'); image.hidden = true; image.removeAttribute('src');
-  if (entry.image) { image.alt = entry.imageAlt ?? entry.title; image.src = entry.image; image.onload = () => { image.hidden = false; }; image.onerror = () => { image.hidden = true; }; }
+  renderIllustration(entry);
   $('body').replaceChildren(renderPublicArticle(entry.markdown, source => paths[source]));
   $('related').replaceChildren(...entry.links.filter(link => byId.has(link)).map(id => { const a = document.createElement('a'); a.href = `#fiche/${encodeURIComponent(id)}`; a.textContent = byId.get(id).title; return a; }));
   $('copy').textContent = 'Copier le lien Markdown';
