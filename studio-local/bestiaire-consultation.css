@@ -9,7 +9,7 @@
 }
 .bestiaire-profil h3 { margin: 0; }
 .bestiaire-profil :is(.bestiaire-origin, .bestiaire-note, .bestiaire-profil-feedback) { font-size: .875rem; color: #d6c9b5; }
-.bestiaire-profil :is(label, select, output) { font-size: .95rem; color: #f3e7d4; }
+.bestiaire-profil :is(label, select, .bestiaire-level-value) { font-size: .95rem; color: #f3e7d4; }
 .bestiaire-profil .bestiaire-niveau {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -18,7 +18,7 @@
   gap: .2rem .65rem;
   margin-block: 1rem;
 }
-.bestiaire-niveau output { font-weight: 700; color: #f3c58e; font-variant-numeric: tabular-nums; }
+.bestiaire-niveau .bestiaire-level-value { font-weight: 700; color: #f3c58e; font-variant-numeric: tabular-nums; }
 .bestiaire-profil input[type="range"] {
   grid-column: 1 / -1;
   width: 100%;

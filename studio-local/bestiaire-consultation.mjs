@@ -49,8 +49,10 @@ export function mountBestiaryProfile(host, entry, { studio = './', selection } =
   range.max = '25';
   range.step = '1';
   range.value = initial.niveau;
-  const value = element('output', String(initial.niveau));
+  const value = element('span', String(initial.niveau), 'bestiaire-level-value');
+  value.setAttribute('aria-hidden', 'true');
   const bounds = element('span', '1 à 25', 'bestiaire-bornes');
+  bounds.setAttribute('aria-hidden', 'true');
   label.append(value, range, bounds);
   const archetype = select('Archétype', ARCHETYPES, initial.archetype);
   const role = select('Rôle en jeu', ROLES, initial.role);

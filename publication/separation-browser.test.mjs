@@ -163,7 +163,7 @@ test('Un niveau choisi dans la fiche produit le même profil et sa copie dans la
   await seedQuestCampaign(page, `${target}/studio/`);
   await page.goto(`${target}/studio/fiches.html#fiche/ESP-ER-007`);
   const panel = page.getByRole('region', { name: 'Profil de jeu 5d6' });
-  const level = panel.getByRole('slider');
+  const level = panel.getByRole('slider', { name: 'Niveau de la rencontre', exact: true });
   await panel.getByText('Niveau de référence proposé 1', { exact: false }).waitFor();
   await panel.locator('.bestiaire-stats dd').first().waitFor();
   const referencePV = Number(await panel.locator('.bestiaire-stats dd').first().textContent());
