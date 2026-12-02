@@ -7,6 +7,7 @@
   <meta name="referrer" content="no-referrer">
   <title>Studio MJ · Les Chroniques d’Entre-Rives</title>
   <link rel="stylesheet" href="./studio.css">
+  <link rel="stylesheet" href="./fiches-epinglees.css">
   <link rel="stylesheet" href="./echanges-pj.css">
   <link rel="stylesheet" href="./regie-participants.css">
   <link rel="stylesheet" href="./audio.css">
@@ -562,6 +563,8 @@
           </div>
           <div class="actions">
             <button id="library-universe" class="secondary" type="button" data-view="universe">Explorer l’univers</button>
+            <a id="library-pins" href="#rayon/epinglees" data-library-shelf="epinglees">Fiches épinglées</a>
+            <a id="library-pins-public" hidden>Tous les dossiers épinglés</a>
             <button id="library-media" class="secondary" type="button">Sons et vidéos libres</button>
             <button id="library-add-creation" type="button" data-view="creations">Atelier de création</button>
             <button id="library-add-image" type="button" hidden>Ajouter une image par lien</button>
@@ -1399,6 +1402,7 @@
       <h2 id="resource-title" tabindex="-1" autofocus></h2>
       <p id="resource-status" class="badge"></p>
       <p id="resource-context" class="muted"></p>
+      <div id="resource-pin" hidden></div>
       <div id="resource-art" hidden></div>
       <p id="resource-description" class="narrative" hidden></p>
       <dl id="resource-details" class="resource-details" hidden></dl>

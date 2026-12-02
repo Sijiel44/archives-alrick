@@ -1,0 +1,42 @@
+.fiche-pin-control {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+.fiche-pin-control .fiche-pin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: .45rem .8rem;
+  border: 1px solid #a38768;
+  border-radius: .45rem;
+  background: #202e35;
+  color: #f7dfb9;
+  font: 600 .875rem/1.4 system-ui, sans-serif;
+  cursor: pointer;
+}
+.fiche-pin-control .fiche-pin:hover,
+.fiche-pin-control .fiche-pin[aria-pressed="true"] {
+  background: #473a2c;
+  border-color: #ddb487;
+}
+.fiche-pin-control .fiche-pin:focus-visible {
+  outline: 2px solid #ffdfa9;
+  outline-offset: .18rem;
+}
+.fiche-pin > span { font-size: 1.2em; }
+.fiche-pin-status:not(.fiche-pin-error) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.fiche-pin-error { color: #ffcfb2; font-size: .875rem; }

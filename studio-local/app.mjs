@@ -3,6 +3,7 @@ import {
   archiveReference, buildLibraryIndex, creatureReference, filterLibrary, inLibraryShelf, libraryReference,
   libraryIllustration, markerCopyProvenance, normalize, referenceSegments, searchTerms,
 } from './bibliotheque.mjs';
+import { observeFichePins, pinnedFicheIds, showFichePin } from './fiches-epinglees.mjs';
 import {
   ADVENTURE_SCENE_KEY, ADVENTURE_SOURCE_KEY, MAX_ADVENTURE_PACKAGE_BYTES, importedAdventure, readAdventurePackage,
   BESTIARY_PROFILE_KEY, BESTIARY_SCHEMA, CREATIONS_KEY, FRESQUE_LINKS_KEY, FRESQUE_MARKERS_KEY, FRESQUE_REFERENCE_KEY,
@@ -1045,7 +1046,7 @@ function openSessionRoster(actorId) {
     $('resource-context').textContent = campaign.name;
     $('resource-description').textContent = 'Ajoutez des PJ, PNJ ou créatures depuis Préparer ou Créations, ou ajustez les filtres.';
     $('resource-description').hidden = false;
-    for (const id of ['resource-previous', 'resource-art', 'resource-details', 'resource-creation-notes', 'resource-profile',
+    for (const id of ['resource-previous', 'resource-pin', 'resource-art', 'resource-details', 'resource-creation-notes', 'resource-profile',
       'resource-provenance', 'resource-source-link', 'resource-related', 'resource-usages', 'resource-markdown']) $(id).hidden = true;
     $('resource-actions').replaceChildren();
     renderSessionRoster();
@@ -1246,6 +1247,7 @@ function previewResource(entry, remember = true) {
   $('resource-status').textContent = LIBRARY_STATUSES[entry.status];
   $('resource-status').dataset.status = entry.status;
   $('resource-context').textContent = libraryEntryContext(entry);
+  showFichePin($('resource-pin'), canPinReference(entry) ? entry.id : undefined);
   const art = $('resource-art');
   art.replaceChildren(...(entry.art ? [resourceArt(entry, true)] : []));
   art.hidden = !entry.art;
@@ -1736,7 +1738,7 @@ function setLibraryLayout(layout, persist = false) {
 }
 
 function openLibraryShelf(shelf = '', origin = '') {
-  if (shelf && shelf !== 'tout' && !Object.hasOwn(LIBRARY_SHELVES, shelf)) return;
+  if (shelf && !['tout', 'epinglees'].includes(shelf) && !Object.hasOwn(LIBRARY_SHELVES, shelf)) return;
   libraryShelf = shelf;
   libraryPage = 0;
   for (const id of ['search', 'group', 'type', 'origin', 'status', 'level']) $(`catalogue-${id}`).value = '';
@@ -1761,17 +1763,26 @@ function refreshShelfGroups(entries) {
   $('catalogue-level-field').hidden = Boolean(libraryShelf && !['campagne', 'tout'].includes(libraryShelf));
 }
 
+function canPinReference(entry) {
+  return !entry.record && ['archives', 'demo'].includes(entry.origin);
+}
+
 function renderLibrary() {
   const query = $('catalogue-search').value.trim();
   const shelf = LIBRARY_SHELVES[libraryShelf];
+  const showingPins = libraryShelf === 'epinglees';
   const browsing = Boolean(libraryShelf || query);
   $('view-library').setAttribute('aria-labelledby', libraryShelf ? 'library-shelf-title' : 'library-title');
   $('library-overview').hidden = Boolean(libraryShelf);
   $('library-shelf-header').hidden = !libraryShelf;
   $('library-universe').hidden = Boolean(libraryShelf);
-  $('library-shelf-title').textContent = shelf?.name ?? 'Toutes les fiches';
-  $('library-shelf-description').textContent = shelf?.detail ?? 'Références des Archives, démonstrations et fiches du MJ.';
-  $('catalogue-search-label').textContent = shelf ? 'Chercher dans ce rayon' : 'Chercher dans toute la bibliothèque';
+  $('library-shelf-title').textContent = showingPins ? 'Fiches épinglées' : shelf?.name ?? 'Toutes les fiches';
+  $('library-shelf-description').textContent = showingPins ? 'Vos références de jeu conservées sur cet appareil.' : shelf?.detail ?? 'Références des Archives, démonstrations et fiches du MJ.';
+  $('catalogue-search-label').textContent = showingPins ? 'Chercher dans vos fiches épinglées'
+    : shelf ? 'Chercher dans ce rayon' : 'Chercher dans toute la bibliothèque';
+  $('library-pins').hidden = showingPins;
+  const allPins = $('library-pins-public');
+  allPins.hidden = !showingPins || !allPins.hasAttribute('href');
   $('atlas-quick-links').hidden = libraryShelf !== 'atlas';
   $('bestiary-quick-link').hidden = libraryShelf !== 'bestiaire';
   $('library-directory').hidden = browsing;
@@ -1786,6 +1797,7 @@ function renderLibrary() {
   $('library-import-adventure').hidden = libraryShelf !== 'aventures';
   $('library-import-adventure').disabled = !campaign;
   const suggested = CREATION_TYPES[shelfCreationKind[libraryShelf]];
+  $('library-add-creation').hidden = showingPins;
   $('library-add-creation').textContent = libraryShelf === 'atlas' ? 'Créer un lieu'
     : suggested ? `Créer · ${suggested.label}` : 'Atelier de création';
   $('library-add-creation').disabled = Boolean(suggested && !campaign);
@@ -1794,7 +1806,8 @@ function renderLibrary() {
     renderLibraryShelves();
     return;
   }
-  const scoped = libraryEntries.filter(entry => inLibraryShelf(entry, libraryShelf));
+  const pins = showingPins ? pinnedFicheIds() : null;
+  const scoped = libraryEntries.filter(entry => pins ? canPinReference(entry) && pins.has(entry.id) : inLibraryShelf(entry, libraryShelf));
   refreshShelfGroups(scoped);
   const filters = {
     kind: $('catalogue-type').value, origin: $('catalogue-origin').value, level: $('catalogue-level').value,
@@ -1814,6 +1827,9 @@ function renderLibrary() {
     ? (campaign ? `Les nouveaux liens d’images sont enregistrés dans ${campaign.name}.` : 'Ouvrez une campagne pour ajouter une image par lien.')
     : (campaign ? `Destination des copies · ${campaign.name}` : 'Ouvrez une campagne pour y copier une fiche ou créer un repère.');
   $('catalogue-count').textContent = `${entries.length} fiche${entries.length === 1 ? '' : 's'}${pageLabel}`;
+  $('catalogue-empty').textContent = showingPins && !scoped.length
+    ? 'Ouvrez une référence de la bibliothèque et choisissez « Épingler la fiche » pour la retrouver ici.'
+    : 'Aucune fiche ne correspond à cette recherche.';
   $('catalogue-empty').hidden = entries.length > 0;
   const copies = new Map();
   for (const creature of campaign?.creatures ?? []) {
@@ -3518,7 +3534,12 @@ $('roster-more').addEventListener('click', () => {
 $('roster-refresh').addEventListener('click', refreshSessionRoster);
 $('resource-dialog').addEventListener('close', () => {
   const dialog = $('resource-dialog');
-  if (!dialog.hasAttribute('data-roster')) return;
+  if (!dialog.hasAttribute('data-roster')) {
+    if (view === 'library' && libraryShelf === 'epinglees' && document.activeElement === document.body) {
+      $('catalogue-count').focus({ preventScroll: true });
+    }
+    return;
+  }
   if (sessionRoster) sessionRoster.active = false;
   delete dialog.dataset.roster;
   $('session-roster-context').hidden = $('session-roster').hidden = true;
@@ -3624,6 +3645,7 @@ function resetLibrarySearch() {
 }
 
 $('catalogue-search').addEventListener('input', resetLibrarySearch);
+observeFichePins(() => { if (view === 'library' && libraryShelf === 'epinglees') renderLibrary(); });
 $('library-layout-cards').addEventListener('click', () => setLibraryLayout('cards', true));
 $('library-layout-list').addEventListener('click', () => setLibraryLayout('list', true));
 $('workshop-mode-create').addEventListener('click', () => setWorkshopMode(false));

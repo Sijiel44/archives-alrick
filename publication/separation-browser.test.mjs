@@ -120,6 +120,42 @@ test('Fiches internes et Studio : bureau, mobile, liens sans GitHub ni Archives'
   assert.deepEqual(errors, []);
 });
 
+test('Les épingles de fiches publiques relient le lecteur au Studio sans inclure de fiches privées', { timeout: 45000 }, async t => {
+  const fixture = await browserFixture(t);
+  const { context, page } = await fixture.open('fiches-epinglees', { viewport: { width: 390, height: 844 } });
+  const target = await serve(t, '.publication/chroniques');
+  const studio = await context.newPage();
+  await page.goto(`${target}/studio/fiches.html#fiche/ESP-ER-007`);
+  const readerPin = page.getByRole('button', { name: 'Épingler la fiche', pressed: false });
+  await readerPin.waitFor();
+  await studio.goto(`${target}/studio/#rayon/epinglees`);
+  await studio.getByRole('heading', { name: 'Fiches épinglées' }).waitFor();
+  await studio.locator('#catalogue-empty').waitFor();
+
+  await readerPin.press('Enter');
+  const openHuppe = studio.getByRole('button', { name: 'Voir la fiche de Huppe des vergers', exact: true });
+  await openHuppe.waitFor();
+  await page.reload();
+  await page.getByRole('button', { name: 'Épingler la fiche', pressed: true }).waitFor();
+  await openHuppe.click();
+  const resource = studio.locator('#resource-dialog');
+  await resource.getByRole('button', { name: 'Épingler la fiche', pressed: true }).click();
+  await readerPin.waitFor();
+  await resource.getByRole('button', { name: 'Fermer la fiche' }).click();
+  await studio.locator('#catalogue-empty').waitFor();
+  assert.equal(await openHuppe.count(), 0);
+
+  await studio.goto(`${target}/studio/`);
+  await studio.locator('#campaign-name').fill('Table privée de recette');
+  await studio.locator('#create-campaign-submit').click();
+  await studio.locator('#add-character').click();
+  await studio.locator('#character-name').fill('PJ privé de recette');
+  await studio.getByRole('button', { name: 'Enregistrer le PJ' }).click();
+  await studio.getByRole('button', { name: 'Voir la fiche de PJ privé de recette', exact: true }).click();
+  await resource.getByRole('heading', { name: 'PJ privé de recette' }).waitFor();
+  assert.equal(await resource.getByRole('button', { name: 'Épingler la fiche' }).count(), 0);
+});
+
 test('Portail Sites actuel et accueil des Archives : parcours et rendus distincts', { skip: !process.env.SITES_CHECKOUT, timeout: 45000 }, async t => {
   const f = await browserFixture(t), { page } = await f.open('portails');
   const base = await serve(t, path.join(process.env.SITES_CHECKOUT, 'dist'));
@@ -129,7 +165,8 @@ test('Portail Sites actuel et accueil des Archives : parcours et rendus distinct
     await page.setViewportSize({ width, height: 900 });
     await page.goto(base);
     await page.locator('#save-status').getByText('Univers et ressources').waitFor();
-    assert.equal(await page.locator('a[href*="github.com"],a[href*="sijiel44.github.io"]').count(), 0);
+    // Le parcours Patrimoine permet de rejoindre volontairement les Archives de campagne.
+    assert.equal(await page.locator('a[href*="github.com"], a[href*="sijiel44.github.io"]:not(#view-heritage a)').count(), 0);
     await page.screenshot({ path: `artifacts/separation/chroniques-${width}.png` });
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
     await page.locator('#path-prepare').click();
