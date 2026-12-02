@@ -341,6 +341,14 @@
               <div class="scene-picker"><label for="jump-scene">Changer de scène</label><select id="jump-scene"></select></div>
             </div>
             <p id="current-scene-description" class="narrative"></p>
+            <section id="play-adventure" class="private-note" aria-labelledby="play-adventure-title" hidden>
+              <h3 id="play-adventure-title">Fiches liées à la scène</h3>
+              <ul id="play-adventure-references" class="adventure-references scene-references"></ul>
+            </section>
+            <section id="play-scene-clues" class="private-note" aria-labelledby="play-scene-clues-title" hidden>
+              <h3 id="play-scene-clues-title">Indices de cette scène</h3>
+              <ul id="play-scene-clue-list" class="record-list"></ul>
+            </section>
             <div id="play-branches" hidden>
               <h3>Embranchements possibles</h3>
               <ul id="play-branch-list" class="record-list"></ul>
@@ -350,11 +358,6 @@
               <h3>Notes de la scène</h3>
               <p id="current-private-notes" class="narrative"></p>
             </div>
-            <section id="play-adventure" class="private-note" aria-labelledby="play-adventure-title" hidden>
-              <p class="badge">Privé MJ</p>
-              <h3 id="play-adventure-title">Fiches de préparation</h3>
-              <ul id="play-adventure-references" class="adventure-references"></ul>
-            </section>
             <button id="edit-current-scene" class="secondary" type="button">Modifier la scène ou ses notes</button>
             <div class="private-note" aria-labelledby="play-markers-title">
               <div class="panel-heading">

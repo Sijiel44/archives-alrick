@@ -218,6 +218,7 @@ summary { cursor: pointer; font-weight: 650; }
 .pj-stat-pair > div { display: flex; flex-direction: column; justify-content: flex-end; }
 #pj-free-budget { margin-bottom: .7rem; }
 .adventure-references { padding-inline-start: 1.15rem; margin: .45rem 0; overflow-wrap: anywhere; }
+.scene-references a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 #adventure-plan-rows { display: grid; gap: .65rem; margin-block: .7rem; }
 #adventure-import-preview { overflow-wrap: anywhere; }
 #adventure-import-preview > * + *, #adventure-import-preparation > * + * { margin-top: .65rem; }

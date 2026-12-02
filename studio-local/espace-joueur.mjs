@@ -477,6 +477,7 @@ function render(record) {
   const selectedMastery = changed ? '' : $('roll-mastery').value;
   $('roll-mastery').replaceChildren(new Option('Aucune', ''), ...masteries.map(([key, rank]) => new Option(`${masteryName(key)} · ${rank}`, key)));
   $('roll-mastery').value = masteries.some(([key]) => key === selectedMastery) ? selectedMastery : '';
+  renderRollModifiers();
   renderInventory();
   renderAbilities();
   renderGrimoire();
@@ -503,6 +504,7 @@ function updatePlayerAccess() {
   }
   for (const button of $('player-notes-form').querySelectorAll('button')) button.disabled = archived || pending;
   notes.readOnly = archived;
+  $('player-session-resources').disabled = archived || pending;
   $('player-edit-portrait').disabled = $('player-free-roll').disabled = archived || pending;
   syncRollButton();
 }
@@ -1046,6 +1048,13 @@ $('player-notes-form').addEventListener('submit', event => {
   event.preventDefault();
   void save({ ...active, notes: notes.value });
 });
+$('player-session-resources').addEventListener('click', () => {
+  if (!active || pending || isPlayerArchived(active)) return;
+  selectPanel('player-stats');
+  history.replaceState(null, '', '#player-stats');
+  $('player-resource-settings').open = true;
+  $('player-pv').focus();
+});
 $('player-resources-form').addEventListener('submit', event => {
   event.preventDefault();
   const { sheet } = active;
@@ -1129,13 +1138,26 @@ $('player-free-roll').addEventListener('click', () => {
   const dice = studioDice();
   showRoll(dice, `Jet libre · ${dice.join(' + ')} = ${dice.reduce((sum, die) => sum + die, 0)}`, 'free', 'Jet libre 5d6');
 });
+function rollModifiers() {
+  const stat = $('roll-stat').value;
+  return { stat, rawStat: active.sheet.stats[stat], masteryRank: active.sheet.masteries[$('roll-mastery').value] ?? 0 };
+}
+
+function renderRollModifiers() {
+  if (!active) return;
+  const { rawStat, masteryRank } = rollModifiers();
+  const statBonus = effectiveStat(rawStat);
+  const masteryBonus = effectiveMastery(masteryRank);
+  $('player-roll-modifiers').textContent = `Bonus au jet +${statBonus + masteryBonus} · Caractéristique +${statBonus} · Maîtrise +${masteryBonus}`;
+}
+
+for (const id of ['roll-stat', 'roll-mastery']) $(id).addEventListener('change', renderRollModifiers);
 $('player-roll-form').addEventListener('submit', event => {
   event.preventDefault();
   if (pending) return;
-  const stat = $('roll-stat').value;
   const dice = studioDice();
-  const result = resolvePlayAction({ mode: 'roll', roll: { dice, stat, rawStat: active.sheet.stats[stat],
-    masteryRank: active.sheet.masteries[$('roll-mastery').value] ?? 0, threshold: $('roll-threshold').valueAsNumber, situation: 0, source: 'studio' } });
+  const result = resolvePlayAction({ mode: 'roll', roll: { dice, ...rollModifiers(),
+    threshold: $('roll-threshold').valueAsNumber, situation: 0, source: 'studio' } });
   showRoll(dice, `${result.title} · ${dice.join(' + ')} · ${result.balance} · ${result.bonuses}`, 'action', $('roll-intent').value.trim() || 'Action 5d6');
 });
 $('player-keep-roll').addEventListener('click', async () => {

@@ -26,6 +26,8 @@ Le Studio existe aussi en version statique sur [GitHub Pages](https://sijiel44.g
 
 Dans une campagne ouverte, **Quêtes et indices** permet de préparer des indices et objectifs, de les relier à plusieurs scènes et de consigner les décisions. Les fiches proposent **Utilisé dans** et leur raccourci Markdown. La projection exige un texte joueur séparé, un aperçu et une sélection explicite. Le suivi et son historique voyagent dans les sauvegardes **v21**. Voir le [guide complet](QUETES-INDICES.md).
 
+Dans **Jouer**, **Fiches liées à la scène** rassemble les références des notes, des repères, de l’aventure et du suivi de quête. **Indices de cette scène** ouvre l’aperçu du texte joueur depuis la scène courante. Relire et sélectionner le texte avant de le présenter.
+
 ## Créer et jouer son personnage
 
 Ouvrir **Espace joueur** depuis [l’accueil de découverte](http://127.0.0.1:4380/accueil). Le parcours de vie crée un PJ de niveau 5. La création libre vérifie le budget M02 pour un niveau choisi de 1 à 25. Après l’aperçu, enregistrer le personnage pour retrouver sa fiche dans ce navigateur.
@@ -37,6 +39,7 @@ Ouvrir **Espace joueur** depuis [l’accueil de découverte](http://127.0.0.1:43
 - La fiche se parcourt dans **Fiche**, **Dés**, **Inventaire**, **Capacités**, **Grimoire**, **Notes** et **Sauvegarde**. Les flèches gauche et droite parcourent les onglets au clavier. Les liens directs vers un panneau restent utilisables. **Préparer une action** rejoint les dés.
 - Dans **Inventaire**, rechercher un nom, une catégorie ou une description, puis filtrer les objets portés. **Détails** permet de corriger le nom, la quantité, la catégorie et la description, de marquer l’objet comme porté ou de le retirer après confirmation. Le marquage décrit l’équipement choisi. Les effets se règlent avec le MJ.
 - Dans **Dés**, annoncer éventuellement l’action, choisir les valeurs et lancer les 5d6. **Consigner ce jet** conserve le résultat et ses modificateurs. L’historique garde les 50 derniers jets consignés. Un enregistrement interrompu peut être réessayé avec le même résultat.
+- Depuis l’en-tête de la fiche, **Ajuster PV et mana** ouvre directement les champs de ressources. Dans **Dés**, le détail des bonus suit la caractéristique et la maîtrise sélectionnées avant le lancer.
 - **Capacités** propose une recherche par nom, domaine ou description. Chaque fiche se déplie avec sa source, ses limites et l’indication de validation MJ. **Notes** conserve le carnet personnel.
 - **Sauvegarder mon personnage** télécharge la fiche et les notes affichées, y compris le texte en cours après un conflit de sauvegarde. **Importer une fiche** vérifie la sauvegarde et affiche son aperçu. La confirmation ajoute une nouvelle copie. Les exports PJ M02 de l’Atelier historique sont également acceptés.
 - **Exporter la fiche M02 pour le MJ** télécharge le profil de jeu, le portrait, les capacités et l’inventaire. L’histoire personnelle, les repères d’apprentissage et les notes restent dans la sauvegarde joueur. Le MJ relit et ajoute la fiche dans sa campagne avec **Importer une fiche PJ**.
@@ -168,6 +171,8 @@ En cas de conflit entre deux onglets, le premier enregistrement validé est cons
 ## Consulter les participants pendant la séance
 
 Dans **Jouer**, ouvrir **Répertoire de séance**, ou **Ouvrir la fiche** sur un participant. Rechercher un nom ou un métier, filtrer par **PJ**, **PNJ** ou **Créature**, puis choisir **Cette scène** ou **Toute la campagne**. Les créations descriptives PNJ et créatures apparaissent aussi dans la campagne ; les consulter ne les rattache pas à la scène et ne leur attribue pas de profil mécanique.
+
+Depuis la liste **Participants**, **Préparer un jet 5d6** ouvre l’arbitrage avec le nom et les valeurs du participant doté d’un profil.
 
 Sur ordinateur, le répertoire reste à côté de la fiche. Sur téléphone, **Choisir une fiche** et **Lire la fiche** alternent les deux vues. **Fiche précédente** et **Fiche suivante** suivent les résultats filtrés. Au clavier, les flèches, Début et Fin déplacent le focus dans la liste, Entrée ouvre la fiche et Échap ferme le dialogue. **Retour à la scène** rend le focus au titre de la scène courante. Les filtres et le dernier choix restent disponibles tant que la campagne et la scène restent les mêmes dans cet onglet.
 

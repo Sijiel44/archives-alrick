@@ -21,7 +21,7 @@ import { createSceneVideoUI } from './video-ui.mjs';
 import { sceneImageIllustration } from './scene-images.mjs';
 import { createSceneImageUI } from './scene-images-ui.mjs';
 import { createQuestUI } from './quetes-ui.mjs';
-import { questSteps } from './quetes.mjs';
+import { QUEST_STATES, questState, questSteps } from './quetes.mjs';
 import { resourceUsages } from './utilisations.mjs';
 import { createMediaCatalogueUI } from './medias-ui.mjs';
 import { BACKUP_HISTORY_KEY, readBackupHistory, recordBackupReceipt, backupCopyStatus } from './suivi-sauvegardes.mjs';
@@ -587,7 +587,7 @@ function renderFresque() {
       ...ambianceControls(scene));
     card.append(ambiances);
 
-    const references = sceneAdventureReferences(scene);
+    const references = sceneReferenceItems(scenePreparationEntries(scene));
     if (references.length) {
       const details = node('details');
       const list = node('ul', undefined, 'adventure-references');
@@ -681,9 +681,7 @@ function renderPlay() {
   $('play-empty').hidden = Boolean(scene);
   $('play-content').hidden = !scene;
   $('play-ambiances').replaceChildren(...(scene ? ambianceControls(scene, true) : []));
-  const references = sceneAdventureReferences(scene);
-  $('play-adventure').hidden = !references.length;
-  $('play-adventure-references').replaceChildren(...references);
+  renderSceneReferences(scene);
   renderPlayActions(scene);
   if (!scene) {
     $('current-scene-title').textContent = '';
@@ -714,7 +712,11 @@ function renderPlay() {
     const card = combatProfile(entry);
     const detail = card ? `${profileCaption(card)} · ${hitPointsLabel(currentHitPoints(campaign, entry), card.pvMax)}`
       : entry.kind === 'PJ' ? `PJ · niveau ${entry.level}` : 'Créature · variante de campagne';
-    return record(entry.name, detail, [action('Ouvrir la fiche', () => openActor(entry), 'secondary', `Ouvrir la fiche de ${entry.name}`)]);
+    const actions = [action('Ouvrir la fiche', () => openActor(entry), 'secondary', `Ouvrir la fiche de ${entry.name}`)];
+    if (card && playRules) {
+      actions.push(action('Préparer un jet 5d6', () => editPlayAction({ attacker: entry }), 'secondary', `Préparer un jet 5d6 pour ${entry.name}`));
+    }
+    return record(entry.name, detail, actions);
   }));
 }
 
@@ -1090,12 +1092,39 @@ function scenePreparationEntries(scene) {
   return [source.adventureId, ...source.referenceIds].map(id => campaignReference(id)).filter(Boolean);
 }
 
-function sceneAdventureReferences(scene) {
-  return scenePreparationEntries(scene).map(entry => {
+function sceneReferenceItems(entries) {
+  return Array.from(entries, entry => {
     const item = node('li');
     item.append(referenceLink(entry));
     return item;
   });
+}
+
+function renderSceneReferences(scene) {
+  const steps = scene ? questSteps(campaign).filter(step => step.sceneIds.includes(scene.id)) : [];
+  const entries = scene ? sceneReferenceEntries(scene) : [];
+  for (const step of steps) {
+    for (const { id, scope } of step.references) {
+      entries.push(scope === 'campaign' ? campaignEntry(id) : libraryReference(id));
+    }
+  }
+  const references = new Map(entries.filter(Boolean).map(entry => [`${entry.campaignId ?? ''}/${entry.id}`, entry]));
+  $('play-adventure').hidden = references.size === 0;
+  $('play-adventure-references').replaceChildren(...sceneReferenceItems(references.values()));
+
+  const clues = steps.filter(step => step.kind === 'clue');
+  $('play-scene-clues').hidden = clues.length === 0;
+  $('play-scene-clue-list').replaceChildren(...clues.map(step => {
+    const entry = campaignEntry(step.id);
+    const actions = [];
+    if (entry) actions.push(action('Ouvrir l’indice', () => previewResource(entry), 'secondary', `Ouvrir l’indice ${step.title}`));
+    const hasPlayerText = Boolean(step.playerText.trim());
+    if (hasPlayerText) {
+      actions.push(action('Préparer pour les joueurs', event => prepareQuestShare(step, event.currentTarget), 'secondary', `Préparer pour les joueurs · ${step.title}`));
+    }
+    const state = QUEST_STATES.clue[questState(step)];
+    return record(step.title, hasPlayerText ? state : `${state} · Texte joueur à préparer`, actions);
+  }));
 }
 
 function libraryEntryLabel(entry) {
@@ -3923,7 +3952,7 @@ function preparePlayerShare(id) {
     playerSheetPresentation(createPlayerProjection(character, character[PJ_SOURCE_KEY], hp, fields)));
 }
 
-function sceneIllustrations(scene) {
+function sceneReferenceEntries(scene) {
   const readLinks = text => referenceSegments(text, key => campaignReference(key)).map(part => part.entry).filter(Boolean);
   const references = [
     ...scenePreparationEntries(scene),
@@ -3934,7 +3963,11 @@ function sceneIllustrations(scene) {
   for (const marker of campaign[FRESQUE_MARKERS_KEY] ?? []) {
     if (marker.sceneId === scene.id) references.push(archiveReference(marker[FRESQUE_REFERENCE_KEY]), ...readLinks(marker.description));
   }
-  return references.filter(Boolean).flatMap(entry => [entry, ...(entry.links ?? []).map(id => campaignReference(id))])
+  return references;
+}
+
+function sceneIllustrations(scene) {
+  return sceneReferenceEntries(scene).filter(Boolean).flatMap(entry => [entry, ...(entry.links ?? []).map(id => campaignReference(id))])
     .map(libraryIllustration).filter(Boolean);
 }
 
