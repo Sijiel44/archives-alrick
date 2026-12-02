@@ -24,7 +24,7 @@ for (const file of htmlFiles) {
 let checked = 0
 const failures = []
 const exists = async file => { try { return (await stat(file)).isFile() } catch { return false } }
-const studioRoutes = new Set(['reprendre', 'bibliotheque', 'campagne', 'home', 'rayon/aventures', 'rayon/tout', 'rayon/atlas'])
+const studioRoutes = new Set(['reprendre', 'bibliotheque', 'campagne', 'home', 'rayon/aventures', 'rayon/tout', 'rayon/atlas', 'rayon/epinglees'])
 async function check(ref, fromFile, checkAnchor = true) {
   if (/^(data:|mailto:|tel:|javascript:)/.test(ref)) return
   const relative = path.relative(root, fromFile).split(path.sep).join('/')

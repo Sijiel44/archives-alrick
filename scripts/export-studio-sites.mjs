@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile, copyFile } from 'node:fs/promises';
 import path from 'node:path';
 import { readStudioAsset, studioAssets } from '../studio-local/serve.mjs';
@@ -9,6 +10,7 @@ const destination = path.resolve(process.argv[2] ?? '.publication/chroniques');
 // Export additif dans le Site existant : ne jamais écraser son Univers ni ses médias.
 const output = path.join(destination, 'studio');
 await mkdir(output, { recursive: true });
+const hasCommonLibrary = existsSync(path.join(destination, 'bibliotheque.html'));
 const basePolicy = "default-src 'none'; script-src 'self'; base-uri 'none'";
 const policy = (html, value) => html.replace('<meta charset="utf-8">', `<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${value}">`);
 const documents = await contentDocuments();
@@ -73,6 +75,7 @@ for (const [route, asset] of studioAssets) {
         .replace('Lire la source des Archives', 'Lire la fiche dans les Chroniques')
         .replace('les territoires, les peuples et les savoirs des Archives', 'les territoires, les peuples et les savoirs des Chroniques')
         .replace('Les autres modules sont consultables dans les Archives.', 'Les autres modules se lisent dans la bibliothèque des Chroniques.');
+      if (hasCommonLibrary) html = html.replace('id="library-pins-public" hidden', 'id="library-pins-public" href="../bibliotheque.html?epinglees=1#recherche" hidden');
       html = policy(html, `${basePolicy}; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https: blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; form-action 'none'`);
     } else if (route === '/joueur') {
       html = policy(html.replace('src="/joueur.js"', 'src="./joueur.js"').replace('src="/video-player.js"', 'src="./video-player.js"'),

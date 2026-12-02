@@ -65,6 +65,8 @@ export const studioAssets = new Map([
   ["/studio.css", ["studio.css", "text/css"]],
   ["/app.mjs", ["app.mjs", "text/javascript"]],
   ["/bibliotheque.mjs", ["bibliotheque.mjs", "text/javascript"]],
+  ["/fiches-epinglees.mjs", ["fiches-epinglees.mjs", "text/javascript"]],
+  ["/fiches-epinglees.css", ["fiches-epinglees.css", "text/css"]],
   ["/creations.mjs", ["creations.mjs", "text/javascript"]],
   ["/catalogue-archives.json", ["catalogue-archives.json", "application/json"]],
   ["/catalogue-organisations.json", ["catalogue-organisations.json", "application/json"]],

@@ -1,4 +1,5 @@
 import { renderPublicArticle } from './article-renderer.mjs';
+import { showFichePin } from './fiches-epinglees.mjs';
 const $ = id => document.getElementById(id);
 const labels = { bestiaire: 'Bestiaire', pnj: 'Personnages', atlas: 'Atlas et lieux', univers: 'Univers', regles: 'Jouer et règles',
   magie: 'Magie', sorts: 'Sorts', capacites: 'Capacités', objets: 'Objets', factions: 'Factions', aventures: 'Aventures', imagerie: 'Imagerie', protocole: 'Protocole de jeu' };
@@ -48,6 +49,7 @@ function route() {
   $('error').textContent = id && !entry ? 'Cette référence n’est pas disponible dans les fiches publiques. Retrouvez une autre fiche dans la bibliothèque.' : '';
   if (!entry) return;
   $('title').textContent = entry.title; $('code').textContent = `${entry.id} · ${entry.status ?? 'référence'}`;
+  showFichePin($('reader-pin'), entry.id);
   $('description').textContent = entry.description; $('provenance').textContent = entry.provenance;
   renderIllustration(entry);
   $('body').replaceChildren(renderPublicArticle(entry.markdown, source => paths[source]));
