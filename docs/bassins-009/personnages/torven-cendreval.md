@@ -1,0 +1,31 @@
+---
+publish: false
+portee: univers_partage
+etat_editorial: en_cours
+periode: "Chroniques, environ cinq siècles après l’Odyssée"
+---
+# Torven Cendreval — Dieu de la médecine et des médecins
+
+Référence de travail : REV-05. Espace sur demande, Interuniversité, Orinor et Montagnes de l'Aube. Création contemporaine ou enrichissement, non fait joué sauf source explicite.
+
+## Identité et continuité
+Même personne que REV-05, conserver le code historique et son adresse ; adaptation contemporaine distincte de la fiche de campagne. Décision explicite du créateur : Torven est devenu dieu de la médecine et des médecins, dispose d'Autorités et d'Ancrages importants, reste membre des Revenants, moins actif en mission mais soutien majeur, dirige la division Médecine de l'Interuniversité des royaumes d'Orinor et des Montagnes de l'Aube aux côtés de Níðor. Son statut divin aux Chroniques est établi. Date, circonstances exactes et modalités de son ascension restent ouvertes pour L'Odyssée. Aucun nouveau siège des Dix-Huit, rang d'étoiles ou Cercle précis déduit.
+## Histoire
+Médecin des Revenants, autorité professionnelle en secours, formation et préparation sanitaire ; directeur médical historique de l'hôpital public de l'Espace sur demande (REV-05, CB34–43). Il participe à l'ingénierie médicale avec Orin et Brégan, présente les instruments, défend les soins proportionnés, la dignité et la médecine qui continue malgré une panne. Au cours des cinq siècles, sa pratique, son enseignement et l'œuvre hospitalière nourrissent l'ascension par l'Œuvre et le Domaine : trajectoire contemporaine proposée, non nouvelle scène. Il conserve les savoirs de médecin et développe une magie personnelle du soin ; son apprentissage auprès d'Orin est une orientation ancienne, étapes non jouées. Pas de changement rétroactif de REV-05.
+## Apparence
+Reprendre le portrait historique approuvé référencé par REV-05 : médecin aux cheveux bruns et barbe courte, tenue bleu sombre, sacoche et instruments, comme base artistique et non preuve d'espèce ou d'âge. Pour les Chroniques, allure mature, sobre, mains attentives, manteau de médecin orné de fins motifs cuivre et ivoire, parfois tenue ordinaire. Son aura divine n'est pas une lumière permanente imposée. Il peut apparaître comme professeur, médecin de garde ou compagnon des Revenants.
+## Personnalité et vie
+Pragmatique, exigeant, protecteur, humour sec, patient avec ceux qui souffrent. Il aime les discussions de cas, les repas avec ses compagnons et les jardins de repos ; il apprécie que des élèves contredisent ses conclusions de façon argumentée. Son défaut demeure la difficulté à déléguer quand quelqu'un a besoin d'aide. Il organise une relève, accepte des temps de repos et ne s'imagine pas seul indispensable. Il se méfie des promesses de miracle qui affaiblissent la médecine. Il peut consacrer une journée à un étudiant sans prestige plutôt qu'à une cérémonie.
+## Autorités (expressions proposées, à formaliser)
+Compréhension clinique : discernement des atteintes et limites de l'observation, jamais vérité omnisciente ; Art de guérir : soutien exceptionnel aux soins et à la restauration, sans guérison ou résurrection garantie ; Secours : assistance aux professionnels et aux personnes en détresse ; Convalescence : soutien de la récupération et de l'autonomie, sans imposer une forme corporelle ; Transmission médicale : éclairage et enseignement des connaissances, sans diplôme ni compétence instantanés ; Médecine collective : coordination des institutions, sans contrôle des volontés ni autorité politique automatique. Domaine divin propre, non exclusif, complémentaire d'Amarë (MON-005). Les effets, ressources, opposition, limites, miracles et coûts relèvent de Magie/MATH, aucun niveau ou bonus fixé.
+## Ancrages
+Ancrage majeur : l'hôpital public de l'Espace sur demande, œuvre historique portée avec les soignants. Autres Ancrages proposés : université de médecine associée, division médicale de l'Interuniversité, tradition de secours des Revenants, réseau de soins et transmission volontaire des médecins. Ancrages institutionnels et spirituels importants, pas propriété des personnes ni captation automatique de leur foi, ni nombre ou rang chiffrés.
+## Responsabilités et relations
+Responsable de la division Médecine, en collaboration avec Níðor (Archétype autonome, MON-005 ; fonction universitaire exacte de Níðor non retrouvée), Alice et les établissements partenaires selon leurs rôles ; autonomie des universités. Figure fondatrice de l'hôpital et soutien de sa direction contemporaine, sans imposer qu'il assume chaque permanence administrative. Toujours Revenant, soutien en formation, secours, conseil, accueil hospitalier et préparation de la relève ; missions occasionnelles choisies, pas intervention divine garantie. Orin : compagnon, mentor possible dans l'histoire et propriétaire de l'Espace ; Brégan : ingénierie ; Amarë : accompagnement du vivant ; Osaryn : fins et passage ; Dhoréa : ressources végétales ; Cernara : faune ; Elystran : recherche appliquée. Relations nouvelles proposées, pas de rencontre jouée inventée. Suite médicale volontaire, distinction entre dieux, étudiants, médecins et fidèles ; aucun champion ou serment imposé.
+## Accueil et culte
+Le soin est indépendant des croyances et des ressources personnelles dans l'orientation du service public ; financement détaillé à documenter. Prières libres dans des espaces dédiés, jamais condition d'accès ou d'admission aux études. Le recours spatial est indépendant du parc, sur autorisation des établissements.
+## Jeu
+Un PJ peut rencontrer Torven lors d'un cours, d'un colloque, d'une consultation ou d'une mission de recherche, devenir élève ou partenaire, sans accès privé automatique. Il peut refuser une demande, orienter vers un collègue ou proposer une formation. Voies de spécialisation en médecine et secours à développer avec MATH/Magie ; pas de niveau garanti par durée. Voix contemporaine proposée : « Apprenez à soigner les gens. Le jour où vous n'aurez plus besoin de m'appeler, j'aurai fait mon travail. »
+
+## Illustration à produire
+Adapter le portrait approuvé de REV-05 : médecin brun barbu en bleu sombre, sacoche et instruments, professeur et dieu du soin, sobre et chaleureux. Style fantasy arcanotechnique, aucun visuel original joint.
