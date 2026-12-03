@@ -1,0 +1,15 @@
+# Ansevoile — une ville de métiers et de plaisance
+
+Population de travail conservée : 10 000 habitants, incluse dans les 400 000 des Côtes lumineuses (#193), hors couronne de Bellécume. Répartition proposée : Nefs des Horizons 2 200 ; Maisons des Voiliers 3 500 ; Quais de l'Anse 2 500 ; Jardins des Apprentis 1 800. Total 10 000. Ces quartiers décrivent des fonctions et non une carte métrique. Les Nefs abritent le chantier existant, les Jardins l'Académie et les Quais les services ; ne pas créer de doublons de ces établissements.
+
+## Commander un yacht
+Usage et budget qualitatif → rendez-vous au Salon des Maquettes → choix du modèle et des options → revue avec architectes, futurs équipages et artisans → contrat → construction → essais indépendants → réception avec réserves éventuelles → entretien et formation des utilisateurs. Aucun modèle n'est déclaré déjà construit en un nombre donné. Les dimensions et voyageurs sont objectifs de conception, pas homologation ; aucune valeur mécanique ou prix de monnaie. Les grands yachts ne peuvent pas entrer automatiquement dans toutes les criques. Les cinq gammes ne sont ni des niveaux ni des catégories de pouvoir. Les familles peuvent utiliser les services collectifs, locations et sorties accompagnées sans posséder un navire.
+
+## Salon d'observation
+Opale des Courants et Étoile de Bellécume sont des voiliers de surface à salon sec muni de baies sous la ligne de flottaison, pas des sous-marins. Cristal naval étudié avec Magie, contrôle indépendant de la coque, des vitrages et des équipements ; solution alternative si le salon est fermé. La demeure de Thalassar (#194) est une œuvre divine exceptionnelle et n'est pas un brevet industriel. Aucune promesse d'observer des espèces, de descendre aux abysses ou de traverser des Couronnes. Les itinéraires de #195 sont des possibilités, non des routes établies.
+
+## Transmission et économie
+Académie des Horizons et Maison des Navigations (existantes #192) : apprentissage, histoire et mémoire ; aucune direction actuelle de Thaléa présumée. Maison Selrac et Proues Claires indépendantes, réseau Petites Voiles maintenu, Chantiers des Horizons concentrés sur les grands projets. Maison des Cuivres, Voilerie et Cristaux fournissent selon contrat. Échanges possibles avec Bréval (textiles, aliments, vaisselle, dispositifs de confort), Marévelle (verrerie et arts) et Valbrume (savoir-faire maritime), sans traité ni volume inventé. Bureau des Essais indépendant des ventes ; santé et secours civils en coopération avec Bellécume ; le capitaine conserve la responsabilité nautique.
+
+## Culture
+Régate des Premières Voiles : apprentissage et loisir ; Salon des Voiles et des Horizons (#192) : événement de filière et exposition. La Maison des Retours offre accueil et prière libre, sans condition de croyance. Les habitants vivent aussi hors des ateliers : écoles, marchés, jardins, restaurants et fêtes. Thalassar reste autonome ; sa charge officielle de protecteur d'Orinor n'est pas décidée.
