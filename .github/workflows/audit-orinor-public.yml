@@ -1,0 +1,22 @@
+name: Vérifier le catalogue public d’Orinor
+on:
+  push:
+    branches: [codex/audit-catalogue-orinor]
+    paths:
+      - 'publication/auditer-orinor-public.mjs'
+      - '.github/workflows/audit-orinor-public.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .node-version
+      - run: node publication/auditer-orinor-public.mjs
