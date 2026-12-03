@@ -1,0 +1,275 @@
+{
+  "version": "0.1",
+  "status": "hypothese",
+  "currency": {
+    "unit": "UM",
+    "subunits": 100,
+    "officialName": null,
+    "historicalConversion": null
+  },
+  "time": {
+    "accountingMonths": 12,
+    "accountingWeeks": 52,
+    "weeklyHours": 36,
+    "paidLeaveWeeks": 4
+  },
+  "wages": [
+    [
+      "Apprenti adulte à temps plein",
+      1200,
+      1450
+    ],
+    [
+      "Employé débutant",
+      1200,
+      1600
+    ],
+    [
+      "Qualifié",
+      1600,
+      2300
+    ],
+    [
+      "Spécialiste",
+      2300,
+      3600
+    ],
+    [
+      "Maître / encadrant",
+      3500,
+      5500
+    ],
+    [
+      "Haute responsabilité",
+      5000,
+      9000
+    ]
+  ],
+  "categories": [
+    "Logement",
+    "Alimentation",
+    "Eau, énergie et recharge domestique",
+    "Transport",
+    "Santé, hygiène et vêtements",
+    "Loisirs courants",
+    "Entretien / remplacement",
+    "Imprévus courants"
+  ],
+  "households": [
+    {
+      "id": "modeste",
+      "name": "Adulte seul, ville régionale",
+      "income": 1200,
+      "expenses": [
+        430,
+        230,
+        70,
+        65,
+        70,
+        60,
+        45,
+        50
+      ],
+      "total": 1020,
+      "remaining": 180
+    },
+    {
+      "id": "capital",
+      "name": "Adulte qualifié, Orélys",
+      "income": 1600,
+      "expenses": [
+        650,
+        270,
+        90,
+        70,
+        90,
+        100,
+        60,
+        90
+      ],
+      "total": 1420,
+      "remaining": 180
+    },
+    {
+      "id": "famille",
+      "name": "Deux adultes et deux enfants",
+      "income": 3000,
+      "expenses": [
+        800,
+        680,
+        160,
+        150,
+        230,
+        180,
+        120,
+        180
+      ],
+      "total": 2500,
+      "remaining": 500
+    },
+    {
+      "id": "aise",
+      "name": "Foyer aisé, quatre personnes",
+      "income": 6500,
+      "expenses": [
+        1400,
+        950,
+        220,
+        350,
+        350,
+        600,
+        250,
+        300
+      ],
+      "total": 4420,
+      "remaining": 2080
+    }
+  ],
+  "basket": [
+    [
+      "Pain",
+      18,
+      2
+    ],
+    [
+      "Céréales et farine, kg",
+      6,
+      3
+    ],
+    [
+      "Lait ou équivalent, L",
+      10,
+      2
+    ],
+    [
+      "Œufs, douzaine",
+      2,
+      5
+    ],
+    [
+      "Fromage, kg",
+      1.5,
+      12
+    ],
+    [
+      "Fruits et légumes, kg",
+      20,
+      2.5
+    ],
+    [
+      "Protéines diverses, kg",
+      6,
+      10
+    ],
+    [
+      "Huile, assaisonnements et compléments",
+      1,
+      18
+    ]
+  ],
+  "vacation": {
+    "lodging": 350,
+    "travel": 160,
+    "meals": 288,
+    "activities": 80,
+    "extras": 72
+  },
+  "vehicle": {
+    "price": 10000,
+    "downPayment": 2000,
+    "months": 48,
+    "operatingMonthly": 65
+  },
+  "jobs": [
+    [
+      "Agriculture et élevage",
+      "Ouvrier agricole",
+      1200,
+      1700
+    ],
+    [
+      "Alimentation",
+      "Boulanger qualifié",
+      1600,
+      2200
+    ],
+    [
+      "Artisanat",
+      "Couturier qualifié",
+      1600,
+      2300
+    ],
+    [
+      "Construction",
+      "Maçon qualifié",
+      1700,
+      2400
+    ],
+    [
+      "Industrie",
+      "Mécanicien de maintenance",
+      1800,
+      2800
+    ],
+    [
+      "Transport",
+      "Conducteur de monorail",
+      1900,
+      2800
+    ],
+    [
+      "Magie",
+      "Runiste spécialisé",
+      2400,
+      4000
+    ],
+    [
+      "Santé",
+      "Soignant qualifié",
+      1800,
+      2800
+    ],
+    [
+      "Santé",
+      "Médecin expérimenté",
+      3500,
+      6500
+    ],
+    [
+      "Enseignement",
+      "Enseignant",
+      1800,
+      3000
+    ],
+    [
+      "Tourisme",
+      "Employé hôtelier",
+      1200,
+      1800
+    ],
+    [
+      "Commerce",
+      "Comptable",
+      1800,
+      3000
+    ],
+    [
+      "Administration",
+      "Agent administratif",
+      1400,
+      2300
+    ],
+    [
+      "Protection",
+      "Garde professionnel",
+      1700,
+      2800
+    ],
+    [
+      "Ingénierie",
+      "Ingénieur confirmé",
+      3000,
+      5000
+    ]
+  ]
+}
