@@ -1,0 +1,2 @@
+# Recette
+44 fiches et 4 documents, 48 fichiers, 47 liens d'index contrôlés. Mandat éditorial permanent reconnu ; maintien en prépublication, publish:false. Aucun nouveau code permanent, prix, profil mécanique, image originale, npm test local, recette Sites, fusion ou publication. Vérifier catalogue, noms, accès et correspondances de codes avant publication ; CI du lot à constater.
