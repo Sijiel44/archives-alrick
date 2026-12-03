@@ -93,6 +93,7 @@ let rosterReturnFocus;
 let campaignMayBeStale = false;
 let workshopDraft;
 let workshopRead = 0;
+let workshopStorageError;
 
 function node(tag, content, className) {
   const element = document.createElement(tag);
@@ -1677,6 +1678,7 @@ function renderWorkshop() {
   $('workshop-place').disabled = !ready || !scene || Boolean($('workshop-target')?.value);
   $('workshop-place').textContent = scene ? `Ajouter à la scène · ${scene.title}` : 'Ajouter à la scène active';
   if (workshopDraft?.savedTo) $('workshop-destination').textContent = `Profil ajouté · ${workshopDraft.savedTo}`;
+  else if (workshopStorageError) $('workshop-destination').textContent = 'Le profil reste consultable. La sauvegarde demande l’accès au stockage local.';
   else $('workshop-destination').textContent = campaign ? `Destination · ${campaign.name}` : 'Ouvrez une campagne pour y ajouter le profil.';
 }
 
@@ -4398,8 +4400,15 @@ async function init() {
       lastCampaignId = localStorage.getItem('entre-rives:derniere-campagne');
       setLibraryLayout(localStorage.getItem('entre-rives:affichage-bibliotheque'));
     } catch { /* préférences facultatives */ }
-    store = await openStudioStore();
-    await loadCampaignInventory();
+    try {
+      store = await openStudioStore();
+      await loadCampaignInventory();
+    } catch (error) {
+      if (location.hash !== '#profil-bestiaire' || (error.code !== 'storage' && !(error instanceof DOMException))) throw error;
+      store?.close();
+      store = undefined;
+      workshopStorageError = error;
+    }
     const [playEngine, bestiaryEngine, oppositionEngine, pjEngine, exchangeEngine] = await Promise.allSettled([
       import('./protocole.mjs'), import('./atelier-bestiaire.mjs'), import('./opposition.mjs'), import('./pj-m02.mjs'), import('./echanges-pj.mjs'),
     ]);
@@ -4412,7 +4421,7 @@ async function init() {
     $('workshop-unavailable').hidden = Boolean(bestiaryRules);
     $('workshop-generate').disabled = !bestiaryRules;
     $('workshop-file').disabled = !bestiaryRules;
-    if ('BroadcastChannel' in window) {
+    if (store && 'BroadcastChannel' in window) {
       notifications = new BroadcastChannel('entre-rives:notifications-studio');
       notifications.addEventListener('message', (event) => {
         if (event.data !== 'saved') return;
@@ -4426,9 +4435,12 @@ async function init() {
       });
     }
     render();
-    $('create-campaign-submit').disabled = false;
-    $('backup-file').disabled = false;
-    setStatus('Stockage local prêt');
+    $('create-campaign-submit').disabled = !store;
+    $('backup-file').disabled = !store;
+    if (workshopStorageError) {
+      showError(workshopStorageError);
+      setStatus('Aperçu 5d6 · stockage local indisponible', 'error');
+    } else setStatus('Stockage local prêt');
     await followDiscoveryEntry();
   } catch (error) {
     showError(error);
