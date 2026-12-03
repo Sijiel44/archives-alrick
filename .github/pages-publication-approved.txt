@@ -1,3 +1,8 @@
+# CB45 — 2 décembre 2026 : mise à jour et publication demandées dans la mission du créateur.
+# Lot relu : 4 dossiers journal/décisions/sources/reprise provisoire, 7 lieux, 7 PNJ, Dalen/Sariel enrichis.
+# Les extraits de conversation sont tronqués ; ne pas annoncer une reprise exacte ni des projets bâtis.
+# npm test local réussi ; publier public-archives uniquement après CI verte et contrôler l’URL publique.
+# Aucun brut, paquet privé, secret MJ ni sauvegarde dans ce lot. Chroniques publie séparément ses adaptations historiques.
 # SEPARATION-ORIN-CHRONIQUES — 17 novembre 2026
 # Décision explicite du créateur : Pages réservé à L’Odyssée d’Orin ; jeu et univers sur le Site Chroniques.
 # Cette décision remplace les anciens périmètres de portail réunifié ci-dessous.

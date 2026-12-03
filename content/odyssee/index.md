@@ -15,7 +15,11 @@ Orin, voyageur connu sous le nom d'**Alrick**, a traversé les royaumes, rencont
 > [!warning] Avertissement de campagne
 > Les pages du dossier personnel peuvent révéler des identités, des relations, des événements récents ou des enquêtes en cours. Ouvrez-les seulement si vous souhaitez connaître la continuité d'Orin.
 
-## La dernière aventure : CB44
+## Les derniers passages accessibles : CB45
+
+La vallée des Saules, le domaine d’Orin et une étude des transports prolongent le récit dans les chapitres CDLIV–CDLVI. Le [[jdr-alrick/cb45-journal-canon|journal CB45]] distingue scènes vérifiées et passages manquants ; le [[jdr-alrick/cb46-passage-et-reprise|dossier de passage 4.6]] prépare la suite sans inventer la fin de séance. Les [[jdr-alrick/cb45-fiches-et-sources|fiches liées]] donnent les personnes, les lieux et leur état réel.
+
+## L’étape précédente : CB44
 
 La campagne brute 4.4 poursuit l'Odyssée jusqu'au **chapitre CCCLXXIII** : création d'îles, nouvelles amitiés, activités communes et grands projets d'un monde vivant. Les **faits joués et le point de reprise** sont conservés dans [[jdr-alrick/cb44-bilan-et-reprise|le bilan CB44]]. Une première [[chroniques/cb44-la-bicoque-le-canard-et-les-caves|chronique historisée]] rend accessibles les scènes familiales d'ouverture sans remplacer leur texte source.
 

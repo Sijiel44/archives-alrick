@@ -1,0 +1,55 @@
+{
+  "id": "GEO-CB45-TAVERNE-GARRIK",
+  "category": "atlas",
+  "name": "La taverne de Garrik et Maëlys",
+  "description": "Un lieu historique de rencontre entre l’île principale du domaine et les habitants de Valbrume.",
+  "introduction": "La taverne de Garrik et Maëlys accueillait les visiteurs sur l’île publique de l’Espace sur demande à l’époque de l’Odyssée. Les Chroniques se déroulent cinq siècles plus tard : ni le maintien de l’établissement, ni ses hôtes actuels, ni son raccord ne sont fixés par ce souvenir historique.",
+  "sections": [
+    {
+      "title": "Une table entre deux lieux",
+      "body": "L’établissement de plage de l’île publique et la taverne de Valbrume étaient reliés par un raccord, qui permettait aussi de mutualiser les équipes. Des voyageurs pouvaient franchir ce passage pour rejoindre les terrasses et la salle du domaine. Ces deux établissements conservent leur implantation propre. Cette liaison précise ne démontre pas l’existence d’un réseau général de raccords publics entre toutes les villes du royaume."
+    },
+    {
+      "title": "L’accueil de Garrik et Maëlys",
+      "body": "Garrik et sa compagne Maëlys tenaient ensemble l’accueil du lieu. Ils connaissaient Orin et pouvaient recevoir un groupe de visiteurs aux expériences très différentes. La préparation des plats, l’installation à une grande table et l’attention aux personnes donnaient à la taverne son caractère de rencontre. Aucun nom d’enseigne distinct, titre officiel ou biographie complète des deux hôtes n’est fixé ici."
+    },
+    {
+      "title": "Manger et prendre le temps",
+      "body": "Bière, viandes mijotées, légumes rôtis, pain, fromages et spécialités de Valbrume composent le repas décrit dans la référence historique. Ces éléments donnent une couleur d’hospitalité, sans imposer une carte permanente ou une tradition commune à toutes les tavernes. Familles, voyages et produits régionaux pouvaient occuper la conversation. Le lieu permettait une pause au cours d’une journée de travail et de découvertes."
+    },
+    {
+      "title": "Une clientèle élargie",
+      "body": "Le raccord avait modifié la clientèle sans effacer, selon Maëlys, le caractère de lieu de rencontre. Les marchands de Valbrume appartenaient aux histoires que l’on y racontait. La taverne montrait ainsi comment un accès nouveau peut modifier la portée d’un établissement. Ce constat historique ne fixe ni fréquentation chiffrée, ni revenus, ni effet identique pour toutes les communautés qui disposent d’un passage."
+    },
+    {
+      "title": "Dans le domaine et ses parcours",
+      "body": "Le train permettait une halte à la taverne après la visite de l’île universitaire, avant le retour au palais. L’île publique où se trouvait l’établissement de plage demeurait distincte de l’île de la Maison et du Palais personnel d’Orin. La présence du raccord n’ouvrait pas les résidences privées ni les zones réservées de l’hôpital voisin. Horaires, plan exact et droits d’accès ne sont pas fixés ici."
+    },
+    {
+      "title": "Garder l’époque visible",
+      "body": "Garrik est orthographié Garrick dans une formulation du joueur ; le nom Garrik est retenu dans le récit historique utilisé pour ce dossier. Cette variante ne crée pas un second tenancier. Au présent des Chroniques, la continuité de la taverne et du passage doit être établie séparément. Un établissement portant un souvenir ancien ne reçoit pas automatiquement les mêmes personnes, la même carte ou les mêmes fonctions cinq cents ans plus tard."
+    },
+    {
+      "title": "Une piste pour votre table",
+      "body": "Pour une aventure proposée, imaginez un lieu de rencontre dont l’accès transforme le voisinage : une meilleure desserte peut apporter de nouvelles clientèles, des échanges et des attentes différentes. Définissez d’abord les hôtes et l’époque de votre campagne. Les personnages peuvent aider à préserver l’accueil tout en découvrant des besoins nouveaux. Cette amorce n’affirme aucune succession ni transformation déjà survenue dans la taverne historique."
+    }
+  ],
+  "links": [
+    "GEO-CB45-ATELIER-ORIGINES",
+    "GEO-CB45-ILE-UNIVERSITAIRE",
+    "LORE-TRANSPORTS-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance d’un marché fluvial, avec péniches, marchandises et échanges entre habitants.",
+    "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
+  },
+  "provenance": "Adaptation historique. CB44 P011325, précision du joueur sur l’île publique, la taverne de plage, le raccord et la mutualisation des équipes ; CB45, déclaration du joueur précédant CDLV, puis CDLV I et IV, message df6776d2-fd0d-4850-8c09-6101aed6c4be, passage accessible partiellement. La formulation « île principale » de CDLV ne fusionne pas les îles précédemment distinguées. Aucune continuité de cinq siècles présumée. Illustration : dist/media/PROVENANCE.md, lot 09, ambiance d’échanges fluviaux sans représentation de la taverne ou portrait des hôtes.",
+  "geographie": {
+    "territoire": "espace-sur-demande",
+    "nomTerritoire": "Espace sur demande",
+    "type": "locality"
+  },
+  "portee": "univers_partage",
+  "publish": true
+}

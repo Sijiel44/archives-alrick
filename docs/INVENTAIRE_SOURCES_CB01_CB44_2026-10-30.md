@@ -1,5 +1,7 @@
 # Campagnes brutes reçues — inventaire et ordre de réconciliation
 
+> **Complément du 2 décembre 2026 :** les sources locales ont été revérifiées pour CB45. Le [nouvel audit](MISE_A_JOUR_CB45_SOURCES_2026-12-02.md) donne noms effectivement disponibles, empreintes, méthode et lacunes. Les procédures d’import public ci-dessous sont historiques ; les consignes actuelles gardent bruts et paquets privés hors des commits. Le dernier arrêt CB44 est dépassé par les passages accessibles de CB45, dont la fin reste à compléter.
+
 **Audit de présence initial : 30 octobre 2026.** Quinze fichiers Word **distincts**, CB1, CB2, CB3.1–CB3.9 et CB4.1–CB4.4, ont été reçus dans la conversation. Le contrôle local confirme que chacun est lisible au format DOCX. Extraction structurelle de **352 724 paragraphes et ~15,75 millions de caractères** au total (textes de messages et narration, valeurs indicatives). **Ce scan de présence n'est pas une validation factuelle de chaque paragraphe** : l'indexation fine et le rapprochement des contradictions demandent un passage thématique ou par chapitre.
 
 | Brut | Nom de la pièce reçue | SHA-256 initial (14 premiers hex.) | Statut d'import GitHub |

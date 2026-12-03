@@ -1,0 +1,55 @@
+{
+  "id": "GEO-CB45-PONT-SAULES",
+  "category": "atlas",
+  "name": "Le pont ancien des Saules",
+  "description": "Un ouvrage historique restauré en préservant ses arches et la mémoire de ses usages.",
+  "introduction": "Le pont ancien des Saules appartient au paysage de l’Odyssée, cinq siècles avant le présent des Chroniques. Sa restauration par Orin est attestée ; les suites de son exploitation et son état cinq cents ans plus tard restent à établir. Il offre une référence patrimoniale, sans garantir un passage contemporain.",
+  "sections": [
+    {
+      "title": "Un passage quotidien",
+      "body": "Le pont avait porté les récoltes, les animaux, les charrettes et les déplacements ordinaires de la vallée. L’augmentation des chargements s’accompagnait de déformations et de réparations répétées. Son intérêt ne tenait donc pas seulement au trafic commercial : il reliait les activités et les vies des habitants. Cette accumulation d’usages expliquait à la fois son importance et la nécessité de ne plus lui demander toutes les fonctions."
+    },
+    {
+      "title": "La restauration accomplie",
+      "body": "Dans l’état historique connu, Orin restaure réellement les fondations, les assemblages et les parties usées après un travail préparatoire sur une maquette. Les parapets, le revêtement et les passages piétons sont améliorés. Les arches anciennes demeurent reconnaissables. Cette intervention est distincte de la seule conception d’un nouveau pont : la restauration a bien été appliquée à l’ouvrage de la vallée, au-delà de sa représentation."
+    },
+    {
+      "title": "Surveiller pour entretenir",
+      "body": "Des éléments de mesure des contraintes, de surveillance et de signalement des anomalies accompagnent la consolidation. Leur conception reprend des principes travaillés avec Brégan. Elle vise un ouvrage compréhensible et entretenable par des équipes, sans dépendance permanente à l’intervention d’Orin. Cela ne lui attribue ni résistance infinie, ni protection contre tout accident. Formation, consignes et contrôle régulier conservent un rôle dans sa durée."
+    },
+    {
+      "title": "Une mémoire dans la pierre",
+      "body": "Les surfaces du pont accueillent des scènes discrètes évoquant bâtisseurs, paysans, familles, marchands, charretiers et grandes crues. Le bois transporté autrefois dans la vallée fait partie de cette mémoire. L’ornement cherche à rendre visibles les personnes qui ont fait vivre le passage. Il ne fournit pas une chronique exhaustive ni une datation de chaque génération : la pierre porte un hommage aux usages du lieu."
+    },
+    {
+      "title": "L’usage après les travaux",
+      "body": "La vocation retenue privilégiait déplacements quotidiens, piétons, petits véhicules et transports locaux compatibles. Les flux lourds devaient trouver une réponse distincte dans le projet d’un second ouvrage. Après restauration, une inspection complète et de nouvelles limites de charge étaient encore demandées avant la réouverture. Aucun poids admissible, règlement définitif ou date de remise en service n’est fixé par cet état historique."
+    },
+    {
+      "title": "Cinq siècles de questions",
+      "body": "Le présent des Chroniques ne se déduit pas de la réussite de la restauration ancienne. L’ouvrage a pu connaître d’autres travaux et d’autres usages, dont le dossier ne fixe pas le résultat. Avant d’en faire un passage de votre époque, définissez son état, ses accès et ses responsables à partir du monde joué. Les gravures historiques fournissent une matière de mémoire, sans imposer leur conservation intacte."
+    },
+    {
+      "title": "Une piste pour votre table",
+      "body": "Une aventure proposée peut commencer par la comparaison entre des images du patrimoine et les besoins actuels d’un passage. Les personnages peuvent aider à écouter les usagers, comprendre les limites d’un ouvrage ou proposer une desserte différente. Le diagnostic, les difficultés et les décisions restent ouverts. Cette amorce n’annonce ni effondrement du pont ni anomalie magique déjà survenue dans les Chroniques."
+    }
+  ],
+  "links": [
+    "GEO-CB45-VALLEE-SAULES",
+    "GEO-CB45-SECOND-PONT",
+    "LORE-TRANSPORTS-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance d’un marché fluvial, avec péniches, marchandises et échanges entre habitants.",
+    "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
+  },
+  "provenance": "Adaptation historique, sans scène dialoguée. CB45, CDLIV I, III–V et VII, message 9757c366-6688-4576-9c09-c3a2b1ae494c, accessible partiellement : restauration explicitement appliquée au réel, inspection et limites de charge encore demandées. L’état contemporain n’est pas renseigné. Illustration : dist/media/PROVENANCE.md, lot 09 ; marché fluvial d’ambiance, sans portrait du pont.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "locality"
+  },
+  "portee": "univers_partage",
+  "publish": true
+}

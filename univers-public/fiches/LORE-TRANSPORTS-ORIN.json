@@ -1,0 +1,60 @@
+{
+  "id": "LORE-TRANSPORTS-ORIN",
+  "category": "univers",
+  "name": "Les transports dans la pensée d’Orin",
+  "description": "Une approche historique des routes, du rail et de la rivière, fondée sur les besoins des habitants.",
+  "introduction": "Cinq siècles avant le présent des Chroniques, Orin envisageait les transports comme un moyen de rapprocher les vies autant que les marchés. Ces principes historiques restent utilisables pour penser un territoire. Ils ne constituent pas l’inventaire des infrastructures aujourd’hui réalisées.",
+  "sections": [
+    {
+      "title": "Commencer par les besoins",
+      "body": "Le premier regard porte sur les familles, les soins, l’éducation, l’approvisionnement et les métiers. Une vallée produisant peu de marchandises peut avoir un besoin essentiel de liaison. L’utilité d’un chemin se mesure aussi à la possibilité de rejoindre un proche, de recevoir un médecin ou de poursuivre des études. Les populations concernées doivent pouvoir préciser ce qu’elles souhaitent préserver autant que ce qu’elles espèrent améliorer."
+    },
+    {
+      "title": "Distinguer les connaissances",
+      "body": "La méthode sépare les circulations documentées, les itinéraires plausibles déduits du relief et les hypothèses à vérifier. Une rivière visible sur une carte peut être trop peu profonde selon la saison ; un passage apparemment direct peut traverser un sol fragile ou un lieu important pour ses habitants. Une représentation magique rend les questions lisibles, mais la confrontation aux usages et au terrain conserve sa place."
+    },
+    {
+      "title": "Articuler plusieurs réseaux",
+      "body": "Routes locales, liaisons régionales, rail lourd, navigation et correspondances répondent à des besoins différents. Dans l’étude des Saules, un vieux pont à vocation quotidienne et un second ouvrage lourd furent pensés comme complémentaires. Le second pont et le pôle voisin demeuraient des projets dans cet état historique. De même, la fabrication ferroviaire lancée sous licence dans les Montagnes de l’Aube ne prouvait pas l’existence d’une industrie équivalente en Orinor."
+    },
+    {
+      "title": "Prévoir les ruptures",
+      "body": "Une liaison rapide en temps ordinaire peut isoler un village pendant une crue. L’étude doit donc considérer chemins alternatifs, hivers difficiles, fermeture temporaire d’un port et panne d’un dispositif magique. La fiabilité concerne les secours et les biens essentiels autant que les flux marchands. Les transports collectifs, les petits franchissements et les services itinérants peuvent répondre à une difficulté sans imposer partout un ouvrage monumental."
+    },
+    {
+      "title": "Faire une place à la magie",
+      "body": "Les possibilités divines d’Orin élargissaient les solutions étudiées : tunnels, franchissements, ascenseurs et raccords spatiaux pouvaient entrer dans la comparaison. Leur apparition parmi les hypothèses n’annonçait pas leur construction. La distinction décisive porte sur une création ponctuelle puis autonome, ou sur un fonctionnement réclamant une présence constante. Formation, entretien, pièces et responsabilités demeurent nécessaires lorsque le premier coût de réalisation devient faible."
+    },
+    {
+      "title": "Des projets à éprouver",
+      "body": "Le chariot autopropulsé et le bateau à quille variable appartenaient à la recherche représentée dans l’atelier. Freinage indépendant, panne loin d’un réparateur, stabilité et tirant d’eau étaient encore des questions d’essai. Les raccords publics pour les familles et les soins furent également envisagés, sans ouverture de service attestée dans cet état. Cinq siècles d’histoire ne suffisent pas, à eux seuls, à établir leur achèvement."
+    },
+    {
+      "title": "Une piste pour votre table",
+      "body": "Pour une aventure proposée, demandez à un groupe de comparer trois réponses à un besoin local : améliorer une voie, organiser un service ou créer un passage magique. Chaque réponse doit rencontrer les usages, l’entretien et le choix des habitants. Le lieu, les personnes et l’issue appartiennent alors à votre table. Cette situation reprend une méthode historique sans attribuer un nouveau chantier à Orin."
+    }
+  ],
+  "links": [
+    "GEO-CB45-VALLEE-SAULES",
+    "GEO-CB45-PONT-SAULES",
+    "GEO-CB45-SECOND-PONT",
+    "GEO-CB45-POLE-SAULES",
+    "GEO-CB45-ATELIER-ORIGINES",
+    "GEO-CB45-ILE-UNIVERSITAIRE",
+    "PER-CB39-DALEN-MIR",
+    "PER-CB39-SARIEL-VARN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance d’un marché fluvial, avec péniches, marchandises et échanges entre habitants.",
+    "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
+  },
+  "provenance": "Adaptation historique pour l’univers partagé, sans transcription de scène. CB45, CDLIV I, VI–IX (9757c366-6688-4576-9c09-c3a2b1ae494c) ; CDLV V–IX (df6776d2-fd0d-4850-8c09-6101aed6c4be) ; CDLVI I–XII (ee572d05-669a-4131-a4b8-bb2428546d80) et déclarations du joueur précédant CDLV et CDLVI. Passages narratifs accessibles partiellement. L’état des réalisations au présent des Chroniques, cinq siècles plus tard, reste à établir. Illustration : dist/media/PROVENANCE.md, lot 09.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  },
+  "portee": "univers_partage",
+  "publish": true
+}

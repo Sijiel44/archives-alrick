@@ -1,0 +1,47 @@
+{
+  "id": "PER-CB45-MAELLE-VERNOIS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Maëlle Vernois",
+  "description": "Figure historique attentive à l’eau, aux accès et aux usages locaux dans les choix de transport.",
+  "introduction": "Maëlle Vernois appartient à l’époque historique d’Orin. Cinq cents ans séparent cette référence des Chroniques contemporaines : ses méthodes peuvent inspirer une autre table, sans en faire une responsable actuelle ni supposer la permanence de ses projets.",
+  "sections": [
+    {
+      "title": "Regarder la vallée entière",
+      "body": "Maëlle relie les ouvrages aux activités qui les entourent. Elle évoque les faibles profondeurs saisonnières en amont, les moulins, l’entretien des berges et la circulation quotidienne. Ses propos sur le fluvial sont un état des connaissances rapporté au cours d’un échange, pas une garantie de navigabilité. Elle demande de comparer débits, profondeurs, ouvrages existants, éventuelles écluses et effets écologiques avant de choisir une solution."
+    },
+    {
+      "title": "Un pont rendu à ses usages",
+      "body": "La restauration du vieux pont des Saules est attestée. Maëlle remarque la préservation de ses arches et demande de fixer de nouvelles limites de charge, tandis que Dorrik Basse-Pierre souhaite une inspection complète. La remise en état ne suffit donc pas à prouver une réouverture déjà accomplie. Pour le second pont étudié, elle défend le fonctionnement du moulin et les accès d’entretien des berges. Dans le projet de gare, elle veut limiter les croisements entre voyageurs et convois lourds. Ni le second ouvrage ni cette gare ne sont déclarés construits par sa seule participation aux plans."
+    },
+    {
+      "title": "Desservir les personnes",
+      "body": "Son attention dépasse les flux de marchandises. Un trajet bon marché peut dégrader des terres utiles ; une route entretenue peut rester inaccessible à des enfants, des personnes âgées ou des habitants peu mobiles. Elle s’intéresse aux formations, aux ateliers pédagogiques et aux métiers nécessaires à l’entretien. Les éventuels chariots autopropulsés doivent être pensés avec les routes existantes. Les futurs passages publics, évoqués pour les soins, restent une proposition à examiner et non un service ouvert."
+    },
+    {
+      "title": "Relations et transmission",
+      "body": "Maëlle travaille avec Dalen Mir, Dorrik, Hector Marvaux et Bellan dans un échange où les savoirs techniques rencontrent l’usage des habitants. Aucun titre de maire, d’ingénieure en chef ou de directrice n’est donné dans les sources disponibles. Une table peut reprendre cette manière de consulter : faire décrire un chemin à ceux qui le parcourent, confronter les saisons et recueillir des besoins différents. Elle peut créer une interlocutrice contemporaine autonome, avec ses propres compétences. Aucun enseignement institutionnel transmis de génération en génération par Maëlle n’est établi ; l’héritage proposé ici est une façon de poser les questions."
+    },
+    {
+      "title": "Illustration et lecture historique",
+      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+    }
+  ],
+  "links": [
+    "GEO-CB45-VALLEE-SAULES",
+    "GEO-CB45-PONT-SAULES",
+    "GEO-CB45-SECOND-PONT",
+    "GEO-CB45-POLE-SAULES",
+    "GEO-CB45-ILE-UNIVERSITAIRE",
+    "PER-CB45-DORRIK-BASSE-PIERRE",
+    "PER-CB45-HECTOR-MARVAUX",
+    "PER-CB45-BELLAN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
+    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+  },
+  "provenance": "Adaptation historique de CB45, CDLIV I–IX, CDLV I–IX et CDLVI I–IV, VI, VIII, XII. Fonction exacte non établie ; extraits de séance incomplets. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+}

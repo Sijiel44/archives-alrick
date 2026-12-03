@@ -1,0 +1,46 @@
+{
+  "id": "PER-CB45-BELLAN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Bellan",
+  "description": "Propriétaire historique de pâturages, figure de la consultation des usages et des emprises dans la vallée des Saules.",
+  "introduction": "Monsieur Bellan est un propriétaire de pâturages documenté à l’époque d’Orin. Son prénom n’est pas donné. Le dossier est historique : cinq cents ans plus tard, ni sa survie, ni une famille héritière, ni la continuité de son domaine ne sont établies pour les Chroniques.",
+  "sections": [
+    {
+      "title": "La terre comme usage",
+      "body": "Bellan défend la productivité des pâturages quand des voies nouvelles sont envisagées. Son intérêt pour le transport fluvial vient aussi de la possibilité de réduire l’emprise d’une route sur ces terres. Cela ne suffit pas à rendre la rivière navigable ni à rejeter tout transport terrestre. Son apport est de replacer des activités existantes dans une discussion qui pourrait autrement ne regarder que les lignes d’un plan."
+    },
+    {
+      "title": "Comparer avant de céder",
+      "body": "Il découvre le train intérieur et demande combien de terres une voie de ce type demanderait. Dans le travail sur le second pont, il identifie un pâturage particulièrement utile et signale des terres moins productives plus à l’est. Le tracé étudié s’allonge mais réduit ses effets agricoles. Cette comparaison n’est ni une cession signée, ni une servitude acceptée, ni une indemnité versée. Le second pont reste au stade documenté de conception ; aucune histoire ultérieure du terrain n’est ajoutée."
+    },
+    {
+      "title": "Faire venir les savoirs sur place",
+      "body": "Lors de la visite de l’île universitaire, Bellan demande si des spécialistes étudient aussi les terres agricoles. Il souhaite une observation des pâturages avant que les routes soient redessinées. Maëlle Vernois évoque alors sa participation à de futures études environnementales. Aucune mission exécutée ou désignation officielle n’en résulte dans les passages disponibles. Le repas chez Garrik et Maëlys lui fournit aussi un exemple de la manière dont un lieu bien desservi peut recevoir des visiteurs lointains."
+    },
+    {
+      "title": "Un rôle à réinventer pour une table",
+      "body": "Bellan coopère avec Maëlle, Dorrik Basse-Pierre, Hector Marvaux et Dalen Mir tout en défendant un intérêt local. Il n’est pas réduit à un obstacle automatique au progrès et n’est pas devenu un allié politique par une seule discussion. Une table contemporaine peut créer un propriétaire qui sait reconnaître un terrain fragile ou un usage saisonnier mal connu des planificateurs. Le groupe peut rechercher plusieurs variantes et entendre d’autres habitants ; rien n’oblige à céder ou à refuser d’avance. Cette piste transmet une manière de consulter, sans inventer un héritage foncier, une dynastie Bellan ou une institution née de lui."
+    },
+    {
+      "title": "Illustration et lecture historique",
+      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+    }
+  ],
+  "links": [
+    "GEO-CB45-VALLEE-SAULES",
+    "GEO-CB45-SECOND-PONT",
+    "GEO-CB45-ILE-UNIVERSITAIRE",
+    "GEO-CB45-TAVERNE-GARRIK",
+    "PER-CB45-MAELLE-VERNOIS",
+    "PER-CB45-DORRIK-BASSE-PIERRE",
+    "PER-CB45-HECTOR-MARVAUX"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
+    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+  },
+  "provenance": "Adaptation historique de CB45, CDLIV I et V–VI, CDLV I, III–V. Identité conservée sous Bellan, seul nom disponible ; portée foncière et engagements non chiffrés. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+}

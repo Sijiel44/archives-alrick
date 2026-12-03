@@ -1,0 +1,56 @@
+{
+  "id": "GEO-CB45-SECOND-PONT",
+  "category": "atlas",
+  "name": "Le second pont projeté des Saules",
+  "description": "Un projet historique de franchissement lourd, pensé pour la route, le rail et le passage de l’eau.",
+  "introduction": "Cinq siècles avant le présent des Chroniques, un second franchissement fut conçu pour la vallée des Saules. Ce dossier décrit un projet historique élaboré en simulation. Il n’établit ni sa construction à l’époque d’Orin ni son existence dans le paysage contemporain.",
+  "sections": [
+    {
+      "title": "Deux ouvrages pour deux fonctions",
+      "body": "Le pont ancien devait conserver une vocation de proximité après sa restauration. Le nouvel ouvrage répondait aux convois importants et à un futur passage ferroviaire. Cette séparation permettait de préserver le patrimoine sans lui imposer les charges d’un réseau nouveau. Elle ne signifiait pas qu’une voie ferrée traversait déjà la vallée : le rail faisait partie des contraintes et des possibilités de conception."
+    },
+    {
+      "title": "Choisir un passage",
+      "body": "Les variantes de tracé tenaient compte des maisons, des terres agricoles, des pâturages, du moulin, des zones inondables et des accès aux deux bourgs. Pentes et courbes devaient convenir au futur rail. La recherche d’une ligne utile ne se limitait donc pas au plus court chemin. Les propositions pouvaient changer lorsque l’expérience d’un usager révélait une difficulté invisible dans le premier dessin."
+    },
+    {
+      "title": "Préserver les terres utiles",
+      "body": "Bellan avait signalé un secteur moins productif à l’est de ses meilleurs pâturages. Ce déplacement allongeait le tracé, tout en réduisant les impacts agricoles représentés. Les accès pour les véhicules ruraux et l’entretien des berges entraient aussi dans les ajustements. Le travail concerté produisait une variante plus satisfaisante ; il ne réglait pas les droits fonciers, les indemnisations ou l’ensemble des conséquences locales."
+    },
+    {
+      "title": "L’ouvrage conçu",
+      "body": "La conception séparait zones routières et ferroviaires et prévoyait charges lourdes, crues, accès techniques et surveillance des contraintes. Les mécanismes devaient pouvoir être compris, inspectés et entretenus par les équipes du royaume. Dimensions, charge maximale et calendrier n’étaient pas fixés dans cet état. La représentation permettait d’éprouver les idées et de les comparer, sans constituer une réception technique du terrain réel."
+    },
+    {
+      "title": "Laisser sa place à la rivière",
+      "body": "Le passage de l’eau était préservé afin de ne pas fermer une possibilité future de transport fluvial. Cette attention ne prouvait pas la navigabilité de la rivière. Profondeurs, courants, saisonnalité et ouvrages hydrauliques demeuraient des questions distinctes. Le second pont et le pôle de gare voisin faisaient ainsi partie d’une réflexion sur des réseaux complémentaires, dont chaque mode devait encore montrer son utilité."
+    },
+    {
+      "title": "Un projet sans achèvement présumé",
+      "body": "La restauration réelle du pont ancien est clairement attestée ; le second ouvrage reste, dans cette référence, conçu sur la représentation de la vallée. Le début de l’étape suivante conserve la mention de ses plans. Aucune durée écoulée ne permet de transformer ce projet en chantier accompli. Au présent des Chroniques, son devenir doit être établi avant de le placer sur une carte ou d’y faire passer un convoi."
+    },
+    {
+      "title": "Une piste pour votre table",
+      "body": "Une aventure proposée peut partir d’un ancien projet dont plusieurs variantes doivent être comparées aux usages de l’époque jouée. Qui gagnerait un accès ? Quelles terres faut-il préserver ? Comment entretenir un ouvrage ? La table choisit d’abord si ces plans ont eu une suite dans sa version du monde. Aucun chantier abandonné, conflit foncier ou pont actuel n’est imposé par cette piste."
+    }
+  ],
+  "links": [
+    "GEO-CB45-PONT-SAULES",
+    "GEO-CB45-VALLEE-SAULES",
+    "GEO-CB45-POLE-SAULES",
+    "LORE-TRANSPORTS-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance d’un marché fluvial, avec péniches, marchandises et échanges entre habitants.",
+    "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
+  },
+  "provenance": "Adaptation historique. CB45, CDLIV VI–VIII (9757c366-6688-4576-9c09-c3a2b1ae494c), puis CDLV I et V–VI (df6776d2-fd0d-4850-8c09-6101aed6c4be), passages accessibles partiellement. Le statut retenu est celui de la conception simulée ; aucune construction réelle du second pont n’est attestée dans ces passages. Illustration : dist/media/PROVENANCE.md, lot 09, ambiance fluviale sans représentation du projet.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "locality"
+  },
+  "portee": "univers_partage",
+  "publish": true
+}

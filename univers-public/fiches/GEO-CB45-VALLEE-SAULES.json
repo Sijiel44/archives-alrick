@@ -1,0 +1,57 @@
+{
+  "id": "GEO-CB45-VALLEE-SAULES",
+  "category": "atlas",
+  "name": "La vallée des Saules à l’époque d’Orin",
+  "description": "Une vallée agricole historique où rivière, terres et traversées appellent une lecture commune.",
+  "introduction": "À l’époque de l’Odyssée, cinq siècles avant le présent des Chroniques, la vallée des Saules réunissait bourgs, cultures, moulins et chemins autour d’une rivière. Cette présentation conserve son visage historique. Son état actuel et la destination de ses anciens projets restent ouverts.",
+  "sections": [
+    {
+      "title": "Un paysage de travail",
+      "body": "La vallée connue dans cet état comprend deux bourgs, des collines, des pâturages, des vergers et des exploitations agricoles. Les moulins et les chemins relient ces activités à la rivière. Les noms des deux bourgs, les distances et les limites des parcelles ne sont pas fixés ici. Cette géographie décrit des relations d’usage ; elle ne place pas la vallée dans une région administrative précise d’Orinor."
+    },
+    {
+      "title": "Produire et transformer",
+      "body": "Les activités signalées comprennent céréales, vergers et élevage, ainsi que transformation alimentaire et travail du bois. Des fabricants d’équipements agricoles et de transport sont mentionnés dans les environs. Ces ressources donnent un sens possible à une meilleure desserte, sans fixer les quantités produites ou la taille d’un marché. L’idée de transformer davantage sur place devait encore être confrontée aux volumes et aux besoins."
+    },
+    {
+      "title": "Une rivière aux saisons changeantes",
+      "body": "Les témoignages historiques évoquent des secteurs amont peu profonds à la saison sèche, et des difficultés en aval liées aux courants, aux berges et aux anciens ouvrages hydrauliques. Le bois avait circulé par radeaux saisonniers. Cette mémoire fluviale ouvre des possibilités, mais ne garantit pas une navigation régulière. Profondeurs, débits, obstacles, effets écologiques et conditions d’entretien demandaient encore une étude commune."
+    },
+    {
+      "title": "Partager les traversées",
+      "body": "Le pont ancien portait des déplacements quotidiens et des chargements croissants. Sa restauration réelle est attestée dans l’état historique ; inspection et limites de charge devaient accompagner sa nouvelle vocation locale. Un second pont destiné aux flux lourds et au rail fut conçu à part. Gare et entrepôts formaient un programme voisin. Leur représentation dans l’atelier n’établit ni chantier réalisé ni exploitation ouverte."
+    },
+    {
+      "title": "Les terres ont des usages",
+      "body": "Les pâturages de Bellan, les accès agricoles, les maisons, le moulin et l’entretien des berges ont orienté la recherche des tracés. Un déplacement vers des terres moins productives pouvait réduire certaines pertes, au prix d’un détour. La participation des usagers montre comment une proposition évolue ; elle ne vaut pas cession foncière. Consultations, dédommagements et emprises réelles restaient à organiser."
+    },
+    {
+      "title": "Une mémoire pour le présent",
+      "body": "Les Chroniques se déroulent cinq cents ans après ce paysage de référence. Aucun ouvrage nouveau, établissement ferroviaire ou service fluvial ne doit être tenu pour présent par simple prolongement des intentions anciennes. Même la persistance des formes agricoles demande une connaissance de l’époque jouée. Le dossier offre un point de départ historique pour interroger ce qui a changé, plutôt qu’une carte contemporaine achevée."
+    },
+    {
+      "title": "Une piste pour votre table",
+      "body": "Une aventure proposée peut confronter une mémoire de transport saisonnier à des besoins nouveaux : rejoindre un marché, conserver un accès aux pâturages ou raccourcir le trajet des secours. Commencez par définir l’état contemporain de la vallée avec votre table, puis laissez les habitants défendre leurs usages. Aucun conflit, propriétaire actuel ou achèvement d’ouvrage n’est imposé par cette amorce."
+    }
+  ],
+  "links": [
+    "GEO-CB45-PONT-SAULES",
+    "GEO-CB45-SECOND-PONT",
+    "GEO-CB45-POLE-SAULES",
+    "LORE-TRANSPORTS-ORIN",
+    "PER-CB39-DALEN-MIR"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance d’un marché fluvial, avec péniches, marchandises et échanges entre habitants.",
+    "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
+  },
+  "provenance": "Adaptation historique. CB45, CDLIV I, III et VI–IX, message 9757c366-6688-4576-9c09-c3a2b1ae494c ; CDLV V–VI, message df6776d2-fd0d-4850-8c09-6101aed6c4be, passages accessibles partiellement. Paysage, activités relatées et conception sont distingués des réalisations. Aucun rattachement à une région actuelle ni identité avec un autre lieu nommé Saules n’est établi. Illustration : dist/media/PROVENANCE.md, lot 09.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "locality"
+  },
+  "portee": "univers_partage",
+  "publish": true
+}
