@@ -1,0 +1,46 @@
+{
+  "id": "IMP-09",
+  "category": "personnages",
+  "name": "Níðor — Veilleur et directeur fondateur",
+  "description": "Archétype draconique et membre libre de la Maison, directeur fondateur du Centre interuniversitaire de Recherche et d’Expérimentation.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Identité et liberté",
+      "body": "Níðor est un Archétype draconique, ancien gardien des distinctions et chercheur des passages. Le Compendium lui attribue déjà IMP-09. Son adhésion libre à la Maison est antérieure à CB45 ; elle ne fait de lui ni un Revenant ni un suivant soumis à Orin. La réparation d’un dispositif ancien l’a délivré d’un maintien permanent précis, sans abolir ses responsabilités draconiques."
+    },
+    {
+      "title": "Une direction réellement acceptée",
+      "body": "Níðor accepte la direction fondatrice du Centre interuniversitaire de Recherche et d’Expérimentation. Cette fonction concerne le centre et sa coopération entre établissements ; elle ne le nomme pas automatiquement recteur de toutes les universités, directeur de l’École des Arts magiques ou Grand Bibliothécaire. Il accepte pour l’intérêt des travaux et sa liberté d’action, pas pour représenter à lui seul les dragons."
+    },
+    {
+      "title": "Les conditions du mandat",
+      "body": "Il demande une équipe permanente scientifique, administrative et technique, un budget réel, l’évaluation des projets selon leur sérieux et leurs risques, et le pouvoir de suspendre une expérience dangereuse, y compris celle du fondateur. Les décisions importantes doivent pouvoir être documentées et réexaminées. Il conserve ses autres activités, délègue et veut que le centre fonctionne en son absence."
+    },
+    {
+      "title": "Bureau, moyens et premières tâches",
+      "body": "Orin crée pour lui un bureau lumineux et fleuri, des salles de travail et de réunion, des accès pratiques et une réserve de lancement considérable. Aucun montant n’est donné. Níðor prévoit comptes vérifiables, réserves distinctes et contrôle pluriel des dépenses importantes. Ces orientations ne prouvent pas que tous les comptables sont déjà recrutés ou toutes les procédures achevées."
+    },
+    {
+      "title": "Réseau et méthode scientifique",
+      "body": "Alice travaille à l’articulation éducative ; Amelia aux accès et à la coordination ; Vaerdrak peut aider depuis les Montagnes de l’Aube ; Veylan, Brégan, Freya, Thalassar, Tairin et Maëtra apportent ou proposent des contributions distinctes. Les mortels, techniciens et étudiants doivent être représentés. Le rang divin ne prouve pas la vérité d’une hypothèse. À la fin de la fondation, l’équipe reste à recruter et les grands programmes à engager."
+    },
+    {
+      "title": "Pour le rencontrer en jeu — propositions",
+      "body": "Un groupe peut lui présenter une mesure contradictoire, demander l’accès à un laboratoire ou discuter d’un protocole. Ce sont des amorces nouvelles. Níðor examine les preuves, les risques et les responsabilités ; il ne fournit pas une réponse omnisciente. Son bureau fleuri et son humour sobre permettent de le jouer autrement qu’en gardien perpétuellement sombre."
+    }
+  ],
+  "links": [
+    "GEO-CB45-RECHERCHE",
+    "GEO-CB45-BIBLIOTHEQUE",
+    "GEO-CB45-ECOLE-MAGIE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

@@ -1,0 +1,37 @@
+{
+  "id": "PER-CB45-ARMAND-VELIERS",
+  "category": "personnages",
+  "name": "Armand Veliers",
+  "description": "Dirigeant d’une manufacture de vêtements de travail",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Fonction",
+      "body": "Léonie présente Armand comme dirigeant d’une manufacture de vêtements de travail. Il représente une production différente du petit atelier de Maïra, sans être réduit à un adversaire industriel. Aucun monopole, nombre d’employés ou contrat royal n’est établi."
+    },
+    {
+      "title": "Formation et reconnaissance",
+      "body": "Il prend part aux échanges sur les compétences professionnelles et les structures capables de former. Il rappelle la situation des manufactures employant des maîtres qualifiés sans appartenir nécessairement aux cadres traditionnels. La discussion ouvre une réflexion ; elle ne délivre pas automatiquement une équivalence ou un agrément."
+    },
+    {
+      "title": "Relations et choix",
+      "body": "Ses échanges avec Léonie, Maïra, les artisans et Orin relient industrie et transmission. Il n’est pas nommé à la tête d’une institution nouvelle. La place de son entreprise dans les réformes reste à préciser par ses décisions et les procédures du royaume."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "Une tenue de sécurité mal conçue, un apprentissage partagé ou une commande publique permettent de confronter qualité, prix et conditions de travail. Le conflit éventuel et les solutions ne sont pas des événements déjà joués."
+    }
+  ],
+  "links": [
+    "PER-CB45-LEONIE-BRESSAC",
+    "GEO-CB45-CHAMBRE-METIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

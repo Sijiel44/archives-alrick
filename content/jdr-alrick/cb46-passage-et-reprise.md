@@ -1,67 +1,61 @@
 ---
 publish: true
-title: "CB46 — Passage et reprise de la scène"
-description: "Cadre de reprise après les passages accessibles de CB45 ; fin de séance à compléter avant un raccord exact."
+title: "CB46 — Reprise exacte après CB45"
+description: "Dernière scène complète, interlocuteurs, états acquis et questions ouvertes avant la réponse d’Orin à Hector."
 spoilers: true
 unlisted: true
 visibilite: "publique_avec_avertissement"
 canon_statut: "faits_joues"
 etat_editorial: "en_cours"
 portee: "jdr_alrick"
-ancre_documentaire: "CB45, chapitres CDLIV à CDLVI, extraits accessibles"
-source_brute: "Conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; messages et sections identifiés dans le journal"
-derniere_revision_documentaire: "2026-12-02"
+source_brute: "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; M238 (9757c366-6688-4576-9c09-c3a2b1ae494c); M240 (df6776d2-fd0d-4850-8c09-6101aed6c4be); M242 (ee572d05-669a-4131-a4b8-bb2428546d80); M244 (3f576bd4-2e28-419a-aa68-af90fb055a83)"
+ancre_documentaire: "CB45 ; messages 238, 240, 242, 244"
+derniere_revision_documentaire: "2026-12-03"
 public_cible: ["lecteurs", "mj"]
-usage_en_jeu: ["continuite", "reference"]
+usage_en_jeu: ["reference", "continuite"]
+periode: "L’Odyssée d’Orin, cinq siècles avant les Chroniques"
 ---
 
-# Passage de CB45 à CB46
+# CB46 — Reprise exacte après CB45
 
-**La fin intégrale de CB45 reste à récupérer.** Les passages accessibles conduisent à l’Atelier des Origines, en soirée, devant la carte tridimensionnelle d’Orinor. Ils s’arrêtent pendant la question d’Hector sur des raccords publics. Le dossier prépare la continuité sans prétendre connaître ce qui suit la coupure.
+**Point exact : fin de CDLVI XII**, dans l’Atelier des Origines du Palais divin, en soirée, devant la carte tridimensionnelle d’Orinor. La fin complète est récupérée. Les messages suivants demandent seulement la maintenance des archives ; ils n’ajoutent pas de scène.
 
-## Dernière scène accessible
+## La conversation laissée ouverte
 
-**Lieu :** atelier personnel d’Orin dans le Palais divin, lui-même situé dans l’Espace sur demande. La Maison divine est la communauté ; ces trois noms ne sont pas interchangeables.
+Hector Marvaux demande si des personnes ordinaires pourraient utiliser quelques raccords publics pour rejoindre leurs proches ou un hôpital spécialisé. Maëlle évoque l’intérêt médical ; Sariel les accès, la sécurité, les responsabilités et la gestion ; Renald l’autonomie du fonctionnement sans maintien personnel permanent d’Orin.
 
-**Contexte :** après le travail sur les ponts, un trajet en train intérieur, l’île universitaire et le repas chez Garrik et Maëlys. Les échanges portent désormais sur le rôle social des transports.
+Hector termine : « Mais après ce que j’ai vu aujourd’hui, j’avoue que j’ai un peu de mal à savoir ce qui ne l’est pas. » Vaëra rit, reconnaît une difficulté familière et indique que la question intéressera Alrick. La carte continue de briller. **Orin n’a pas encore répondu.** Ne pas accepter, créer ou réglementer les passages à sa place.
 
-**Interlocuteurs explicitement actifs :** Hector Marvaux pose la question ; Maëlle Vernois et Sariel Varn réagissent ; Renald Vess intervient à distance depuis les ateliers. Dalen Mir est au travail sur les axes. Vaëra participe à la discussion. Névane suit par communication ou représentation magique. Elyan a rejoint la réflexion en CDLVI X. Dorrik et Bellan sont dans le groupe de visite, sans déduire leur position ou leur prise de parole au-delà du texte. Ne pas ajouter tous les PNJ demandés à la réunion par défaut.
+## Personnes et positions
 
-**Question d’Hector :** des gens ordinaires pourraient-ils employer quelques passages publics pour retrouver leur famille ou rejoindre un hôpital spécialisé ?
+Orin et Vaëra sont dans l’atelier avec le groupe de visite. Dalen, Maëlle, Hector et Dorrik participent explicitement aux échanges ; Bellan appartient au groupe, sans parole finale inventée. Elyan est venu saluer Orin et a parlé des routes. Névane intervient par communication ou représentation magique. Renald est relié depuis les ateliers : ses apparitions ne signifient pas présence physique ici. Ne pas ajouter toute la Chambre ou tous les invités de la Rotonde à cette scène.
 
-**Conditions déjà soulevées :** accès, sécurité, responsabilités, gestion et fonctionnement sans entretien personnel permanent d’Orin.
+## Ce qui vient de se passer
 
-**Limite :** le texte d’Hector est coupé en pleine phrase ; aucune dernière réplique complète de la séance ni réponse ultérieure d’Orin n’est disponible.
+L’ancien pont a été restauré, **le nouveau a été réellement créé**. Les inspections et règles d’exploitation restent à préparer. Gare, entrepôts, routes de connexion et emprises demeurent des projets. Le groupe a voyagé en train dans le domaine, visité une île universitaire et mangé à la taverne de Garrik et Maëlys avant de revenir à la carte. L’étude nationale reste préalable : technique, environnement, politique, social et culture avant finances.
 
-## Raccord exact à établir
+## Mémoire du début de CB45
 
-1. Récupérer la fin de N3 et les éventuels messages suivant CDLVI, ainsi que les débuts de CB45 absents entre CCCLXXIII et CDLIV.
-2. Vérifier la dernière parole complète, le lieu, les participants, les accords effectivement pris et les créations éventuellement appliquées après les simulations.
-3. Remplacer ce point provisoire par cet arrêt réel, sans rejouer les scènes déjà accomplies.
-4. Le joueur répond librement ; ne pas décider des sentiments, paroles ou gestes d’Orin.
+La conversation initiale avec Elyan n’est plus manquante et ne doit pas être rejouée en CB46. Selena et les fées existent ; bibliothèque, école et île de recherche ont été créées ; Níðor dirige le centre sous conditions ; Brégan est entré dans la suite divine. Les modalités de Championne d’Alice, le recrutement de Séraïne, les équipes scientifiques et la Forge des Mille Flammes restent à suivre selon leurs états précis. Le départ du yacht, la traversée et le retour à Orinor ont été joués.
 
-Si le créateur choisit explicitement de reprendre au dernier passage accessible, amorcer **à la question des passages publics**, en résumant les conditions déjà évoquées. Ne pas prétendre citer la fin tronquée, accepter un réseau ni le matérialiser avant son choix. Cette option de raccord n’est pas une scène jouée ni l’attestation de la fin de CB45.
+## Questions ouvertes pour les prochaines conversations
 
-## Questions ouvertes à garder en conversation
+- Quel premier usage de raccords publics Orin souhaite-t-il réellement étudier ? Avec quelles limites d’accès, de capacité, de sécurité et d’entretien ?
+- Comment contrôler et ouvrir les deux ponts, puis préparer les connexions et les études de rivière sans oublier terres, moulins, poissons et usages locaux ?
+- Quels essais de chargement, règles de responsabilité et spécifications les groupes de la Rotonde proposeront-ils ? Le coordinateur national reste à désigner par les autorités.
+- Que donneront la démarche auprès d’Ossian et le dispositif volontaire de transmission ? Sa rencontre et son consentement sont encore attendus.
+- Quelles équipes Níðor recrute-t-il, quels programmes démarre-t-il et comment relie-t-il le réseau éducatif aux besoins du personnel et des enfants ?
+- Séraïne acceptera-t-elle le poste après visite ? Quelles conditions Alice choisira-t-elle pour son lien de Championne ?
+- Comment Eshma, Saëran et Ilyth souhaitent-ils faire évoluer leurs rapprochements, sans les inscrire membres par défaut ?
+- Quelles nouvelles Maëtra obtiendra-t-elle de Tairin ? L’absence signalée en M227 ne prouve ni danger ni intrigue déjà résolue.
+- Quand le Conseil examinera-t-il le lien de Brégan ? Qui apportera quelles contributions à la Forge commune ?
 
-- Quels usages et publics Orin souhaite-t-il étudier en premier pour les raccords ?
-- Qui pourrait les exploiter et les maintenir, avec quelles limites réelles ?
-- Comment associer habitants et métiers aux tracés sans présumer leur accord ?
-- Quelles données de saison, d’eau, de charge et de fréquentation manquent pour comparer les trois réseaux ?
-- Quelle différence entre la fabrication sous licence déclarée dans les Montagnes et une future filière locale en Orinor ?
-- Qui examine la réouverture du pont ancien, et selon quelles charges ?
-- Où le second pont et les gares pourraient-ils s’inscrire après étude des emprises et des terres ?
-- Quels éléments des standards de transport ont effectivement été fixés dans les passages manquants ?
-- Quelle scène établit Mirelda Sornac, les autres PNJ non retrouvés et la Rotonde des Routes Communes ?
+## Invitation de reprise — consigne de jeu, non scène ajoutée
 
-Ce sont des questions de continuité, pas des obligations nouvelles acceptées par Orin ou par les PNJ.
+Rappeler en quelques phrases la question d’Hector et laisser le joueur répondre librement. Reprendre sans ellipse, urgence imposée ni résultat de recherche inventé. Les dialogues antérieurs complets se trouvent dans le brut CB45 ; ne pas les remplacer par une nouvelle version censée avoir déjà eu lieu.
 
-## Mémoire immédiate pour le MJ
+[[jdr-alrick/cb45-index-integral|Index intégral]] · [[jdr-alrick/cb45-journal-canon|Journal]] · [[jdr-alrick/cb45-decisions-et-projets|État des projets]].
 
-L’ancien pont est restauré ; le nouveau pont et les gares sont représentés, sans réalisation établie. Le réseau intérieur est utilisé ; les lignes publiques extérieures ne sont pas présumées ouvertes. Une quille relevable ne résout pas à elle seule le tirant d’eau d’un navire chargé. L’étude scientifique préalable et les bénéfices sociaux priment sur un simple calcul de rentabilité. La puissance d’Orin élargit les solutions envisageables, avec des questions d’entretien, d’accès et de choix des habitants.
+## Sources
 
-La reprise CB44 auprès d’Elyan reste le dernier arrêt du **brut CB44** ; les extraits CB45 la dépassent, mais le raccord intermédiaire n’est pas documenté. Ne pas inventer une réponse à Elyan ou les étapes du voyage vers Orinor.
-
-## Références
-
-[[jdr-alrick/cb45-journal-canon|Journal et identifiants des messages]] · [[jdr-alrick/cb45-decisions-et-projets|État des projets]] · [[jdr-alrick/cb45-fiches-et-sources|Fiches et couverture des sources]]
+Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. M238 (9757c366-6688-4576-9c09-c3a2b1ae494c); M240 (df6776d2-fd0d-4850-8c09-6101aed6c4be); M242 (ee572d05-669a-4131-a4b8-bb2428546d80); M244 (3f576bd4-2e28-419a-aa68-af90fb055a83). Les numéros M désignent les messages de la transcription, pas des pages ni des paragraphes du brut.

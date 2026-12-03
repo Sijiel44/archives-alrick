@@ -1,0 +1,34 @@
+{
+  "id": "PER-CB45-ADELE-VAURENNE",
+  "category": "personnages",
+  "name": "Adèle Vaurenne — Productrice d’Orignac",
+  "description": "Maîtresse Adèle Vaurenne est productrice et représentante de plusieurs exploitations familiales du secteur.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Identité et rôle attestés",
+      "body": "Maîtresse Adèle Vaurenne est productrice et représentante de plusieurs exploitations familiales du secteur. Elle reçoit la tournée dans son domaine d’Orignac et propose de montrer aussi bien les réussites que les problèmes. Elle invite les visiteurs à marcher et observer concrètement."
+    },
+    {
+      "title": "Apports et état du travail",
+      "body": "Les échanges relient agriculture, transformation, qualité, débouchés et reconnaissance d’origine. Une marque collective est proposée, avec la nécessité de ne pas enfermer les nouveaux producteurs ou les innovations. Les essais et les propositions ne constituent pas un label déjà instauré ni une conversion achevée des exploitations."
+    },
+    {
+      "title": "Relations et autonomie",
+      "body": "Cette fiche concerne la personne de l’époque de l’Odyssée. Sa participation aux échanges ne lui attribue ni adhésion religieuse, ni appartenance aux Revenants, ni droit de décision sur les autres personnes. Aucun portrait exact, chiffre de compétence ou état cinq siècles plus tard n’est déduit."
+    },
+    {
+      "title": "En jeu — proposition",
+      "body": "Une rencontre autour de son métier ou de la question laissée ouverte permet de confronter besoins, moyens et décisions. Cette amorce est nouvelle : la table choisit les interlocuteurs, les obstacles et les résultats, en conservant les choix du personnage."
+    }
+  ],
+  "links": [],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

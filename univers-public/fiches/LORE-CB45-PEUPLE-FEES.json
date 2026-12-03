@@ -1,0 +1,42 @@
+{
+  "id": "LORE-CB45-PEUPLE-FEES",
+  "category": "univers",
+  "name": "Les fées nées dans le domaine d’Orin",
+  "description": "Un peuple nouveau dans la séance, composé de personnes libres aux histoires différentes.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Une naissance attestée",
+      "body": "Après Selena, plusieurs présences choisissent de prendre forme dans l’Espace sur demande. Certaines sont sans vie antérieure identifiable ; d’autres possèdent des souvenirs ou fragments d’une autre existence. Leur naissance n’est pas assimilée en bloc au rappel à la vie pratiqué pour les Rappelés."
+    },
+    {
+      "title": "Libertés individuelles",
+      "body": "Orin et Selena accueillent celles qui le souhaitent. Maëtra rappelle que cette naissance ne constitue pas une obligation collective de servir la Maison. Résider, travailler, nouer un lien d’âme et rejoindre une communauté sont des choix distincts. Les fées ne sont pas toutes liées à Orin ou à une armure."
+    },
+    {
+      "title": "Un habitat réellement créé",
+      "body": "Des petites maisons apparaissent dans et autour de la racine d’Yggdrasil, à proximité de la bibliothèque et des espaces d’apprentissage. Il existe de la place pour grandir et modifier les demeures. Ce village ne préjuge ni la taille future du peuple, ni ses institutions, ni toutes les formes de sa reproduction."
+    },
+    {
+      "title": "Lecture, écriture et travail",
+      "body": "Les nouvelles ailes de la bibliothèque proposent volumes et espaces adaptés ; les lectrices peuvent aussi produire leurs textes. Orin envisage des aides volontaires et une contrepartie à leur travail. Une proposition d’activité ne vaut pas embauche automatique de tout le peuple. Les compétences de Selena ou Yriss ne deviennent pas des traits obligatoires d’espèce."
+    },
+    {
+      "title": "Dans les Chroniques",
+      "body": "Ce dossier conserve l’origine historique racontée cinq siècles auparavant. La population actuelle, les coutumes ultérieures et les formes politiques restent à établir. Les autres créatures féeriques du bestiaire gardent leur identité. Une aventure peut explorer des échanges entre tailles ou des droits de création sans rejouer la naissance du peuple."
+    }
+  ],
+  "links": [
+    "PER-CB45-SELENA",
+    "PER-CB45-YRISS",
+    "GEO-CB45-BIBLIOTHEQUE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

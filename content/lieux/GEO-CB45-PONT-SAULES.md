@@ -8,7 +8,7 @@ categorie: "lieu"
 canon_statut: "faits_joues"
 ancre_documentaire: "CB45, CDLIV"
 source_brute: "CB45 CDLIV I, III–V et VII, message 9757c366-6688-4576-9c09-c3a2b1ae494c ; parole du joueur précédant ce chapitre"
-derniere_revision_documentaire: "2026-12-02"
+derniere_revision_documentaire: "2026-12-03"
 visibilite: "publique_avec_avertissement"
 description: "Le pont historique est réellement restauré ; ses nouvelles limites de charge et sa réouverture doivent encore être vérifiées."
 tags: [lieu, pont, saules, patrimoine, cb45]

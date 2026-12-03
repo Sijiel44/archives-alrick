@@ -1,44 +1,49 @@
 ---
 publish: true
 title: "Léonie Bressac"
-code: "PER-CB45-LEONIE-BRESSAC"
-categorie: "personnage"
-canon_statut: "faits_joues"
-etat_editorial: "en_cours"
-ancre_documentaire: "CB45, CDLIV IX"
-source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; extraits accessibles des messages narratifs, chaque extrait limité à 20 000 caractères et tronqué en fin"
-derniere_revision_documentaire: "2026-12-02"
-visibilite: "publique_avec_avertissement"
+description: "Présidente de la Chambre locale des métiers et du commerce, interlocutrice des petites entreprises et des savoir-faire."
 spoilers: true
 unlisted: true
+visibilite: "publique_avec_avertissement"
+canon_statut: "faits_joues"
+etat_editorial: "en_cours"
 portee: "jdr_alrick"
+source_brute: "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; M227 (75272383-e3c9-474e-a718-db12fb056a39); M229 (b3097820-b7e1-49a2-9794-027ba70dbf62); M231 (dea60972-fb0b-45ac-81a1-57f53c8f05b1); M233 (e827fbe9-f0c5-40d8-9e53-c7155f202392); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c)"
+ancre_documentaire: "CB45 ; messages 227, 229, 231, 233, 238"
+derniere_revision_documentaire: "2026-12-03"
 public_cible: ["lecteurs", "mj"]
-usage_en_jeu: ["reference", "rencontre", "continuite"]
-periode: "Époque de L’Odyssée d’Orin, séance CB45"
-description: "Participante à la réflexion économique sur la vallée des Saules, qui évoque transformation alimentaire, bois et emplois locaux."
-tags: [cb45, orinor, transports]
+usage_en_jeu: ["reference", "continuite"]
+periode: "L’Odyssée d’Orin, cinq siècles avant les Chroniques"
+code: "PER-CB45-LEONIE-BRESSAC"
+categorie: "personnage"
 ---
 
 # Léonie Bressac
 
-Léonie Bressac rejoint la séance de travail consacrée à la vallée des Saules dans l’Atelier des Origines. Elle contribue à la question posée par Orin : quelles activités une future gare devrait-elle réellement desservir ? **Son métier, son mandat et l’organisme qu’elle pourrait représenter ne sont pas précisés dans le passage accessible.**
+## Une fonction précisément présentée
 
-## Intervention attestée
+Léonie se présente comme présidente de la Chambre locale des métiers et du commerce. Elle accueille Orin dans une petite ville commerçante d’Orignac et introduit artisans, commerçants et dirigeants de manufacture. La copie intégrale corrige l’ancien état qui la laissait sans profession identifiée.
 
-Après les mentions d’agriculture, de céréales, de vergers et d’élevage par Maëlle et Hector, Léonie ajoute l’existence de plusieurs ateliers de transformation alimentaire et d’une petite activité de travail du bois. Ces éléments sont **des informations qu’elle rapporte en séance** ; ils ne donnent ni liste d’entreprises, ni quantité produite, ni emploi chiffré.
+## Économie et institutions
 
-Orin évoque l’amélioration de l’accès aux marchés et la transformation locale de matières premières. Léonie y voit la possibilité de davantage d’emplois sur place. Il s’agit d’un bénéfice espéré, **pas d’entreprises créées ou de postes déjà ouverts**. Dalen rappelle que les volumes devront justifier les installations.
+Elle met en relation financement, concurrence, transmission, guildes et indépendants. Elle questionne le projet bancaire et aide à rendre lisibles les différentes formes d’activité. Les propositions d’Orin ne deviennent pas des lois adoptées parce qu’elles sont discutées dans sa Chambre.
 
-## Relations et suites ouvertes
+## Préservation des métiers
 
-Elle participe au même échange qu’Orin, [[PER-CB45-MAELLE-VERNOIS|Maëlle Vernois]], [[PER-CB45-HECTOR-MARVAUX|Hector Marvaux]], [[PER-CB45-GASPARD-TERNOIS|Gaspard Ternois]] et [[PER-CB39-DALEN-MIR|Dalen Mir]]. Leur présence commune établit une discussion, sans contrat, alliance politique ou lien familial.
+Elle reconnaît le cas d’Ossian Vardec et organise les démarches possibles avec Martin, Théobald et Brégan. La mission doit respecter l’accord du maître et les conditions de transmission. La Chambre ne s’approprie pas automatiquement les techniques documentées.
 
-Pour la reprise, on peut lui demander quels ateliers et métiers il faudrait consulter avant de dimensionner un pôle logistique. Cette question reste à jouer ; elle ne suppose pas qu’elle dirige ces ateliers ou possède déjà un inventaire complet. Sa présence n’est pas attestée par les extraits ultérieurs de la visite universitaire et du repas : **ne pas l’ajouter automatiquement à tous les déplacements du groupe**.
+## La vallée des Saules
 
-## Limites d’identité
+Léonie rejoint le travail de la vallée et cite transformation alimentaire, bois et possibilités d’emplois. Il s’agit d’informations locales et de perspectives, pas d’un recensement complet ni d’emplois déjà créés. Son titre ne la rend pas responsable de tous les travaux publics.
 
-Aucune apparence, capacité magique, résidence personnelle, affiliation à la Maison divine ou fonction de dirigeante n’est créée. Cette fiche décrit une personne de l’époque d’Orin ; elle n’en fait pas une habitante contemporaine des Chroniques cinq siècles plus tard.
+## En jeu — propositions
 
-## Source
+Une médiation sur un apprentissage, un financement ou une méthode à sauvegarder peut la faire intervenir. Elle peut réunir les interlocuteurs et demander des preuves. Ces scènes nouvelles ne préjugent pas de l’accord des artisans.
 
-CB45, message `9757c366-6688-4576-9c09-c3a2b1ae494c`, chapitre CDLIV, section IX, « Quelle richesse produit cette vallée ? ». L’extrait accessible s’arrête après ce premier échange économique ; les chapitres antérieurs et la suite absente ne sont pas reconstitués.
+## Fiches liées
+
+[[GEO-CB45-CHAMBRE-METIERS]] · [[PER-CB45-OSSIAN-VARDEC]] · [[PER-CB45-MARTIN-COUDREL]]
+
+## Sources
+
+Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. M227 (75272383-e3c9-474e-a718-db12fb056a39); M229 (b3097820-b7e1-49a2-9794-027ba70dbf62); M231 (dea60972-fb0b-45ac-81a1-57f53c8f05b1); M233 (e827fbe9-f0c5-40d8-9e53-c7155f202392); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c). Les numéros M désignent les messages de la transcription, pas des pages ni des paragraphes du brut.

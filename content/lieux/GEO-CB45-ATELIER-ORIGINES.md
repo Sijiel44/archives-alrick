@@ -8,7 +8,7 @@ categorie: "lieu"
 canon_statut: "faits_joues"
 ancre_documentaire: "CB42 et CB45"
 source_brute: "CB42 P14899–15148 ; CB45 CDLIV II–IX, message 9757c366-6688-4576-9c09-c3a2b1ae494c ; CDLV V–VII, message df6776d2-fd0d-4850-8c09-6101aed6c4be ; CDLVI IX–XII, message ee572d05-669a-4131-a4b8-bb2428546d80"
-derniere_revision_documentaire: "2026-12-02"
+derniere_revision_documentaire: "2026-12-03"
 visibilite: "publique_avec_avertissement"
 description: "L'atelier personnel d'Orin accueille des expériences et des représentations de travail dont les inconnues restent visibles."
 tags: [lieu, atelier, palais-divin, ingenierie, cb45]
@@ -45,11 +45,11 @@ Les échanges portent sur les dimensions techniques, environnementales, politiqu
 
 Dalen Mir examine usages et exploitation ; Dorrik Basse-Pierre, conception et sécurité ; Maëlle Vernois, rivière, accès et effets locaux ; Hector et Bellan apportent leur expérience de la vallée. Sariel, Vaëra et les interlocuteurs joints à distance participent aux échanges. Elyan rejoint la réflexion en CDLVI. Leur présence ne vaut pas mandat officiel pour toutes les études proposées.
 
-Les appareils ne donnent pas à Orin une connaissance exhaustive de ce qui n'a pas été observé. La lecture actuelle est tronquée dans les derniers développements de CDLIV–CDLVI. La dernière question accessible, celle d'Hector sur des passages publics destinés aux gens ordinaires, reste ouverte ; aucun réseau de passages publics n'est ainsi créé.
+Les appareils ne donnent pas à Orin une connaissance exhaustive de ce qui n'a pas été observé. Les fins de CDLIV–CDLVI sont désormais récupérées intégralement : le second pont est réellement créé en CDLIV XI, tandis que gare et entrepôts restent projetés. La question complète d'Hector sur des passages publics reste ouverte à la fin de CDLVI ; aucun réseau de passages publics n'est ainsi créé.
 
 ## Sources et liens
 
 - **CB42 P14899–15148** : scènes du Grand atelier des Origines et discussions agricoles de Corvelis, reprises dans le Volume 2. Les simulations du même ensemble de scènes sont également synthétisées par l'Atlas V02 et le bilan CB42.
 - **CB45, CDLIV II–IX** et **CDLV V–VII** : visite de l'atelier, vallée, ponts et carte du royaume ; messages `9757c366-6688-4576-9c09-c3a2b1ae494c` et `df6776d2-fd0d-4850-8c09-6101aed6c4be`.
-- **CB45, CDLVI IX–XII**, message `ee572d05-669a-4131-a4b8-bb2428546d80` : grille d'étude, présence d'Elyan et question d'Hector, dont la fin est tronquée.
+- **CB45, CDLVI IX–XII**, message `ee572d05-669a-4131-a4b8-bb2428546d80` : grille d'étude, présence d'Elyan, question complète d'Hector et réaction de Vaëra ; aucune réponse d'Orin.
 - [[GEO-CB43-PALAIS-DIVIN|Le Palais divin]] · [[A42-01|L'île de la Maison]] · [[O42-02|Les îles et leurs accès]] · [[GEO-CB45-VALLEE-SAULES|La vallée représentée]].

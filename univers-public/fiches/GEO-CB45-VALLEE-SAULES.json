@@ -19,7 +19,7 @@
     },
     {
       "title": "Partager les traversées",
-      "body": "Le pont ancien portait des déplacements quotidiens et des chargements croissants. Sa restauration réelle est attestée dans l’état historique ; inspection et limites de charge devaient accompagner sa nouvelle vocation locale. Un second pont destiné aux flux lourds et au rail fut conçu à part. Gare et entrepôts formaient un programme voisin. Leur représentation dans l’atelier n’établit ni chantier réalisé ni exploitation ouverte."
+      "body": "Le pont ancien fut réellement restauré et modernisé, puis un second pont lourd fut effectivement créé après une conception collective. Les inspections, limites de charge et conditions d’exploitation restaient à préparer. Les réservations du nouveau pont envisageaient le rail ; aucune ligne régionale n’était encore en service. Gare, entrepôts et routes de connexion demeuraient des projets avec terrains à confirmer."
     },
     {
       "title": "Les terres ont des usages",
@@ -39,14 +39,15 @@
     "GEO-CB45-SECOND-PONT",
     "GEO-CB45-POLE-SAULES",
     "LORE-TRANSPORTS-ORIN",
-    "PER-CB39-DALEN-MIR"
+    "PER-CB39-DALEN-MIR",
+    "ORI-REG-001"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",
     "alt": "Peinture d’ambiance d’un marché fluvial, avec péniches, marchandises et échanges entre habitants.",
     "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
   },
-  "provenance": "Adaptation historique. CB45, CDLIV I, III et VI–IX, message 9757c366-6688-4576-9c09-c3a2b1ae494c ; CDLV V–VI, message df6776d2-fd0d-4850-8c09-6101aed6c4be, passages accessibles partiellement. Paysage, activités relatées et conception sont distingués des réalisations. Aucun rattachement à une région actuelle ni identité avec un autre lieu nommé Saules n’est établi. Illustration : dist/media/PROVENANCE.md, lot 09.",
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Texte complet récupéré, références M001–M244 dans l’index des Archives. Adaptation historique ; aucun état contemporain inféré. Visuel existant : dist/media/PROVENANCE.md, lot 09.",
   "geographie": {
     "territoire": "orinor",
     "nomTerritoire": "Saint Royaume d’Orinor",

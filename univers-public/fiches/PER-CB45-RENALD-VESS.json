@@ -1,43 +1,46 @@
 {
   "id": "PER-CB45-RENALD-VESS",
-  "portee": "univers_partage",
-  "publish": true,
   "category": "personnages",
   "name": "Renald Vess",
-  "description": "Interlocuteur technique historique qui distingue la démonstration, la sûreté et le fonctionnement durable.",
-  "introduction": "Renald Vess appartient à l’époque d’Orin, cinq cents ans avant les Chroniques contemporaines. Son apport documenté se fait par communication à distance depuis les ateliers. Ce dossier ne lui attribue ni présence physique dans l’Atelier des Origines, ni titre de direction, ni héritier actuel.",
+  "description": "Maître artisan, représentant d’ateliers mécaniques et de manufactures, interlocuteur de l’ingénierie et de la formation.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
   "sections": [
     {
-      "title": "Préparer les compétences",
-      "body": "Pour une filière ferroviaire envisagée en Orinor, Renald demande de former aux systèmes de guidage, aux freins, à l’assistance et à la sécurité. Dalen Mir distingue construction des voies, entretien des véhicules et exploitation. La discussion montre la nécessité de compétences différentes ; elle ne nomme Renald à la tête d’aucune de ces activités et n’établit pas qu’une industrie complète est déjà en service."
+      "title": "Identité établie",
+      "body": "Sariel présente Maître Renald Vess au Conseil comme représentant d’un regroupement d’ateliers mécaniques et de manufactures. Il apporte un ancien projet local d’ateliers et d’école professionnelle développé depuis près de dix ans. La source intégrale permet désormais d’établir cette fonction, absente de la précédente copie partielle."
     },
     {
-      "title": "Le contrôle en cas de défaillance",
-      "body": "Devant le projet de chariot autopropulsé, il demande de pouvoir immobiliser le véhicule si son entraînement se comporte mal. Sa remarque rejoint le freinage indépendant proposé par Dorrik Basse-Pierre et la question d’Hector Marvaux sur une panne loin d’un atelier. Le véhicule reste un projet représenté. Renald ne reçoit ni brevet, ni livraison, ni essai réussi attribué à son nom par cet échange."
+      "title": "Des plans anciens aux usages quotidiens",
+      "body": "Renald défend la participation des habitants aux travaux, les concours d’inventions et la formation. Au grand relais, il compare avec Mirelda, Dalen et Rodol les équipements de manutention et les contraintes des chargements. Les plans adaptés et le prototype de support à préparer ne sont pas un réseau déjà déployé."
     },
     {
-      "title": "La quille et le navire entier",
-      "body": "Renald distingue l’appendice relevable du tirant d’eau total d’un bateau chargé. Modifier la profondeur de la quille ne supprime pas la quantité d’eau déplacée par la coque et la cargaison. Il faut donc examiner architecture, masses, stabilisation et conditions des parcours. Les configurations discutées demandent des essais réels pour être départagées. Aucun navire variable homologué ou chantier de série n’est attesté dans ces passages."
+      "title": "Coopération technique",
+      "body": "Brégan le reconnaît comme ingénieur dans la discussion et lui demande des essais de rupture sur les supports. Renald propose des documents techniques communs et des procédures d’essai et de certification. Il ne devient ni inventeur exclusif des standards ni coordinateur national par la seule force de cette proposition."
     },
     {
-      "title": "L’autonomie comme question de métier",
-      "body": "Face aux solutions extraordinaires d’Orin, Renald oppose deux conditions de fonctionnement : une création qui devient autonome et un dispositif qui exige un maintien permanent de son créateur. Il demande aussi de penser les pièces de remplacement. Ce critère réapparaît pour les passages publics proposés afin de faciliter familles et soins ; leur faisabilité reste ouverte. Une autre table peut utiliser cette méthode pour concevoir son propre technicien, vérifier une installation et décider des secours en cas de panne. Cette figure serait une création contemporaine autonome, sans apprentissage auprès de Renald supposé. Sa profession exacte, ses capacités magiques et son apparence restent non définies par les sources consultées."
+      "title": "Présence puis communication",
+      "body": "Il participe physiquement à plusieurs rencontres de la tournée. Plus tard, il est contacté depuis les ateliers et intervient à distance dans l’Atelier des Origines. Il faut conserver cette succession, sans le situer physiquement dans toutes les scènes."
     },
     {
-      "title": "Illustration et lecture historique",
-      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+      "title": "Sécurité et maintenance",
+      "body": "Rail, freins indépendants du chariot, guidage, pièces de remplacement et fonctionnement sans présence permanente d’Orin nourrissent ses observations. Il rappelle qu’une quille relevable ne supprime pas le tirant d’eau de la coque chargée. Les véhicules évoqués restent des projets tant que leurs essais ne sont pas établis."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "Un groupe peut lui présenter une panne, un plan difficile à entretenir ou une formation à organiser. Il demande des mesures et des essais. Ces missions restent proposées ; aucune statistique magique ou appartenance à la Maison ne lui est attribuée."
     }
   ],
   "links": [
-    "GEO-CB45-ATELIER-ORIGINES",
-    "GEO-CB45-POLE-SAULES",
-    "PER-CB45-DORRIK-BASSE-PIERRE",
-    "PER-CB45-HECTOR-MARVAUX"
+    "GEO-CB45-RELAIS-MARCHANDS",
+    "GEO-CB45-ROTONDE",
+    "PER-CB45-MIRELDA-SORNAC"
   ],
   "art": {
     "src": "./media/cultures/serments-de-pierre.webp",
-    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
-    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
   },
-  "provenance": "Adaptation historique de CB45, CDLV VII–IX et CDLVI V, VII–VIII, XI–XII. Participation à distance conservée ; métier et employeur exacts non établis. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
 }

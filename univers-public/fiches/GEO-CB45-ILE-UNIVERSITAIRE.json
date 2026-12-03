@@ -6,6 +6,10 @@
   "introduction": "L’île universitaire faisait partie de l’Espace sur demande à l’époque de l’Odyssée, cinq siècles avant le présent des Chroniques. Son enseignement et ses installations sont décrits ici dans cet état historique. Leurs formes contemporaines, leurs accès et leurs capacités d’accueil restent à établir.",
   "sections": [
     {
+      "title": "Deux îles distinctes dans l’histoire",
+      "body": "Les fondations précédant cette visite comprenaient l’Île des Arts magiques, avec l’école et les Mille Racines, puis une île distincte de recherche et d’expérimentation. Níðor avait accepté la direction fondatrice du centre interuniversitaire. Le récit de la visite finale ne précise pas suffisamment sa destination pour fusionner automatiquement cette étape avec une seule des deux îles. Les bâtiments existaient ; les recrutements et les programmes complets restaient à développer."
+    },
+    {
       "title": "Un paysage d’apprentissage",
       "body": "Des bâtiments d’enseignement entouraient des jardins. Bibliothèques, ateliers et laboratoires occupaient des espaces distincts, avec des ailes réservées aux expériences délicates. Des étudiants circulaient avec livres, instruments, maquettes et pièces mécaniques. L’ensemble faisait place à l’étude comme au travail pratique. Ce visage historique ne fixe ni une architecture officielle unique pour toutes les universités ni le nombre des établissements présents sur l’île."
     },
@@ -38,14 +42,18 @@
     "GEO-CB45-ATELIER-ORIGINES",
     "GEO-CB45-TAVERNE-GARRIK",
     "LORE-TRANSPORTS-ORIN",
-    "PER-CB39-DALEN-MIR"
+    "PER-CB39-DALEN-MIR",
+    "GEO-CB45-BIBLIOTHEQUE",
+    "GEO-CB45-ECOLE-MAGIE",
+    "GEO-CB45-RECHERCHE",
+    "IMP-09"
   ],
   "art": {
     "src": "./media/cultures/memoires-vivantes.webp",
     "alt": "Peinture d’ambiance d’une bibliothèque où plusieurs personnes confrontent textes et témoignages.",
     "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
   },
-  "provenance": "Adaptation historique. CB45, CDLV II–III, message df6776d2-fd0d-4850-8c09-6101aed6c4be, passage accessible partiellement : île visitée, installations et interdisciplinarité ; échanges techniques et étude des pâturages seulement envisagés. Aucun état contemporain inféré. Illustration : dist/media/PROVENANCE.md, lot 09, bibliothèque d’ambiance sans représentation exacte de l’île.",
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Texte complet récupéré, références M001–M244 dans l’index des Archives. Adaptation historique ; aucun état contemporain inféré. Visuel existant : dist/media/PROVENANCE.md, lot 09.",
   "geographie": {
     "territoire": "espace-sur-demande",
     "nomTerritoire": "Espace sur demande",

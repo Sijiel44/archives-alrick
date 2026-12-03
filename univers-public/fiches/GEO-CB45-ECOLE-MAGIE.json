@@ -1,0 +1,47 @@
+{
+  "id": "GEO-CB45-ECOLE-MAGIE",
+  "category": "atlas",
+  "name": "L’École des Arts magiques",
+  "description": "Château d’enseignement créé auprès de la Grande Bibliothèque, avec programmes et équipes encore à développer.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Une école distincte",
+      "body": "Le château et ses espaces sont réellement créés près d’un grand lac et de falaises au bord de la mer du domaine. Il accueille salles de cours, ateliers, amphithéâtre, espaces de spectacle, salle de bal et logements. Il partage l’île avec les Mille Racines ; il n’est pas le centre de recherche de l’île voisine."
+    },
+    {
+      "title": "Ce que l’on veut transmettre",
+      "body": "Orin développe une conception de la magie utile à la vie quotidienne, aux arts, aux métiers, à la recherche, aux soins et aux constructions. L’ingénierie magique doit rendre des usages compréhensibles et transmissibles. Les cours doivent aussi apprendre les dangers, les limites et la responsabilité de ne pas blesser."
+    },
+    {
+      "title": "Cercles et apprentissage",
+      "body": "La séance distingue le langage des Cercles de l’ensemble de la magie. Orin affirme et démontre l’accessibilité du premier Cercle ; les progrès suivants demandent apprentissage et pratique. Ses jugements sur les progrès possibles ne fixent ni réussite garantie, ni durée uniforme, ni statistiques nouvelles pour chaque élève."
+    },
+    {
+      "title": "Personnes et fonctions",
+      "body": "Alice contribue à la conception et à l’organisation des échanges. Elyan propose quelques cours, en refusant une direction imposée et un engagement quotidien. Drakon s’intéresse aux programmes ; Veylan propose des méthodes. Ces interventions ne constituent pas un corps professoral entièrement recruté ou un calendrier de diplômes déjà adopté."
+    },
+    {
+      "title": "Accueil et réseau",
+      "body": "Les logements, les commodités et les accès ferroviaires sont créés. Les admissions, les emplois, les programmes et la coopération avec le quartier des Familles et les autres universités restent à construire. Les fées peuvent apprendre sans que toutes soient inscrites d’office. Les travaux de recherche risqués relèvent d’espaces et de procédures distincts."
+    }
+  ],
+  "links": [
+    "GEO-CB45-BIBLIOTHEQUE",
+    "GEO-CB45-RECHERCHE",
+    "IMP-09"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true,
+  "geographie": {
+    "territoire": "espace-sur-demande",
+    "nomTerritoire": "Espace sur demande",
+    "type": "locality"
+  }
+}

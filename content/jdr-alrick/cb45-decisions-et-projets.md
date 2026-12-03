@@ -1,58 +1,60 @@
 ---
 publish: true
-title: "CB45 — Décisions et état des projets"
-description: "Ce qui est construit, déclaré, simulé ou encore à étudier à la fin des passages accessibles."
+title: "CB45 — Créations, décisions et projets"
+description: "État réel à la fin de la séance complète, y compris pont créé, fondations universitaires et engagements divins."
 spoilers: true
 unlisted: true
 visibilite: "publique_avec_avertissement"
 canon_statut: "faits_joues"
 etat_editorial: "en_cours"
 portee: "jdr_alrick"
-ancre_documentaire: "CB45, chapitres CDLIV à CDLVI, extraits accessibles"
-source_brute: "Conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; messages et sections identifiés dans le journal"
-derniere_revision_documentaire: "2026-12-02"
+source_brute: "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; M077 (f74af00a-7d42-4f4a-ab76-5ade4c53738b); M079 (18f01730-730c-4f75-be5c-739ca4df4aa5); M083 (3b5996df-5e39-4a4e-8524-ed42446fbc0c); M091 (53cb0238-8d3a-4fc3-967b-349880f92766); M093 (6d7239a6-9e40-442b-89d5-b0bfd01a8f14); M119 (e99ed66a-0ea8-58cf-b962-9eb85634174e); M125 (3d08bc7a-4245-53da-a2bc-11c0fc696b6e); M155 (18da163e-26d7-458a-91d9-9edad1aed726); M221 (42d64391-df27-4eb8-b398-47da9cf9d655); M223 (11dd917f-20f4-4ed1-bb77-0f91d31778a7); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c); M240 (df6776d2-fd0d-4850-8c09-6101aed6c4be); M242 (ee572d05-669a-4131-a4b8-bb2428546d80)"
+ancre_documentaire: "CB45 ; messages 77, 79, 83, 91, 93, 119, 125, 155, 221, 223, 238, 240, 242"
+derniere_revision_documentaire: "2026-12-03"
 public_cible: ["lecteurs", "mj"]
-usage_en_jeu: ["continuite", "reference"]
+usage_en_jeu: ["reference", "continuite"]
+periode: "L’Odyssée d’Orin, cinq siècles avant les Chroniques"
 ---
 
-# Décisions et état des projets en CB45
+# CB45 — Créations, décisions et projets
 
-Le train intérieur fonctionne et l’ancien pont des Saules est restauré. Le reste du programme de transports demeure une étude avec plusieurs niveaux de maturité. Une réalisation dans l’Espace sur demande ne prouve pas sa réalisation en Orinor ou cinq siècles plus tard.
+À la fin de CB45, plusieurs îles et le nouveau pont sont réellement créés. Les équipes, conventions, infrastructures associées et services ne sont pas tous achevés. Un ouvrage présent n’implique pas son exploitation certifiée.
 
-| Dossier | État attesté | Ce qui reste ouvert |
-| --- | --- | --- |
-| Pont ancien des Saules | Restauration effectivement appliquée ; vocation quotidienne retenue | Inspection, limites de charge et conditions de réouverture |
-| Second pont | Conception en simulation pour charges lourdes et rail possible | Emplacement définitif, étude et réalisation matérielle |
-| Gare et entrepôts de la vallée | Agencement représenté, accès voyageurs et marchandises discutés | Volumes, emprises, dimensionnement, approbations, construction |
-| Terres rurales | Préservation et dédommagements corrects demandés par Orin | Parcelles, concertation, accords et paiements |
-| Réseau ferroviaire intérieur | Visites et trajets réellement joués | Développements précis à suivre séparément |
-| Industrie des Montagnes de l’Aube | Fabrication sous licence déclarée par Orin en CB45 | Usines, contrats, cadences et lignes publiques non établis ici |
-| Industrie ferroviaire d’Orinor | Développement souhaité | Capacités locales, formation, ateliers et maintenance à étudier |
-| Réseau national route–rail–fleuve | Carte et scénarios préalables | Relevés techniques, environnement, politique, social, culture puis finances |
-| Navigation de la vallée | Contraintes et usages passés rapportés | Débits, étiages, courants, berges, ouvrages et parcours navigables |
-| Ports et interfaces | Études portuaires demandées | Aucun port construit ni site définitivement choisi ici |
-| Bateau à quille variable | Configurations simulées à partir des recherches d’Orin | Coque, charge, stabilité et essais réels ; aucun nouveau bateau exploité |
-| Chariot autopropulsé | Projet évoqué | Prototype et essais non établis dans ces passages |
-| Standards de transport | Continuité d’un travail antérieur évoquée | Contenu de CDLV X inaccessible après son amorce ; aucune dimension déduite |
-| Raccords publics | Question d’Hector et conditions soulevées | Réponse d’Orin, autonomie, accès, sécurité et responsabilités |
-| Île universitaire | Visite et équipements montrés en CDLV III | Ne pas généraliser à tous les établissements projetés ou à leur exploitation complète |
-| Rotonde des Routes Communes | Nom demandé dans la mission documentaire | Aucune scène vérifiée accessible : création et fonction non attribuées à Orin |
+| Dossier | État attesté | Limites et suite | Repères |
+| --- | --- | --- | --- |
+| Selena et premières fées | Naissance et choix de liens joués | Ne pas confondre peuple, lien d’âme, Maison et Rappelés | M077–079 |
+| Armure aux Mille Fées | Objet créé, applications contrôlées testées | Pas d’invulnérabilité ni de caractéristiques universelles | M077, M129–133 |
+| École des Arts magiques | Château, salles, ateliers et logements créés | Recrutements, cours, admissions et programmes à développer | M079–083, M103 |
+| Mille Racines | Bibliothèque créée, premières collections et catalogue intégrés | Fonds sollicités distincts des dépôts reçus ; permissions et sauvegardes à organiser | M079, M085–087 |
+| Mille Tailles et Échelles folles | Aile, accès adaptés et consultation redimensionnable créés | Les livres réservés restent réservés ; pas de droit universel automatique | M105–107 |
+| Grand Bibliothécaire | Candidature de Séraïne et visite acceptée | Aucune acceptation du poste ni direction attribuée à Alice | M085–089, M103 |
+| Centre interuniversitaire | Île, laboratoires, gare et logements créés | Équipe et grands programmes encore à lancer | M083–095 |
+| Níðor | Direction fondatrice acceptée sous conditions | Pas de rectorat universel ni abandon de ses responsabilités propres | M091–095 |
+| Alice | Engagement de principe comme Championne, conditions discutées ; cottage et accès créés | Pas de cérémonie finale établie ; logement indépendant du lien religieux | M081–083 |
+| Brégan | Maison déjà rejointe en CB44 ; entrée dans la suite divine jouée en CB45 | Autorité intacte ; pas d’absorption collective de ses fidèles | M119–123 |
+| Table et crayon | Table adaptable achevée et testée ; charnière matérialisée par le crayon | Ne pas généraliser l’essai à des créations sans limites | M119 |
+| Île des Bâtisseurs | Logements, services, thermes et bâtiments d’ateliers créés | Forge des Mille Flammes : bâtiment présent, contributions et foyer commun à terminer | M125, M147 |
+| Lévi | Créature vivante créée ; rencontre et départ avec Thalassar joués | Explorations des années futures : anticipation narrative | M155 III–VIII / IX |
+| Programme d’Orinor | Présenté et discuté au Conseil | Pas de vote, chantier ou financement global déduit de l’exposé | M173–177 |
+| Normes de chargement | Plans adaptés ; prototype envisagé et préparation des matériaux | Aucune norme continentale adoptée, ni essai complet certifié | M217–221 |
+| Rotonde des Routes Communes | Édifice créé et première rencontre tenue | Traités, marché commun, normes et responsabilités encore négociés | M223–225 |
+| Ossian Vardec | Démarches confiées à Brégan et à la Chambre | Rencontre, consentement et transmission non encore joués | M231–233 |
+| Ancien pont | Restauré et modernisé | Inspection avant réouverture ; règles de charge à fixer | M238 IV, XII–XIII |
+| Second pont | Réellement matérialisé après conception collective | Contrôles, conditions d’exploitation, raccordements à préparer | M238 XI–XIII |
+| Gare, entrepôts et routes d’accès | Plans seulement ; terrains à confirmer | Construction et exploitation non acquises | M238 XI |
+| Trains | Réseau intérieur utilisé ; fabrication sous licence déclarée dans les Montagnes | Filière d’Orinor et lignes extérieures à développer | M239–240 |
+| Chariot, quille variable et quais | Projets, configurations et pistes d’interface discutés | Pas de nouvelle flotte ni de prototype fonctionnel démontré ici | M240 VIII–XIV |
+| Étude nationale | Carte, méthode et critères sociaux développés | Données de terrain et décisions de financement à venir | M240–242 |
+| Passages publics | Question complète d’Hector, conditions soulevées | Réponse d’Orin et décision d’ouverture encore absentes | M242 XII |
 
-## Principes retenus dans la discussion
+## Engagements divins à ne pas confondre
 
-- Prendre ensemble la circulation quotidienne, les charges lourdes et la voie d’eau, sans sacrifier l’une aux autres.
-- Évaluer les liens familiaux, les secours, l’enseignement, les soins et l’accessibilité aussi bien que les marchandises.
-- Écouter habitants, usagers et métiers ; protéger les terres et traiter correctement les dédommagements.
-- Employer les moyens divins d’Orin dans les hypothèses techniques ; décrire les conditions de fonctionnement après son intervention.
-- Conserver la carte comme outil d’étude, sans confondre flux naturels, tracés souhaitables, ouvrages autorisés et ouvrages bâtis.
-- Examiner technique, environnement, politique, social et culture avant la partie financière, comme le demande le joueur.
+Brégan est entré dans la suite divine en CB45. Eshma a exprimé un intérêt pour une place durable dans la Maison en CB44 ; Saëran et Ilyth pour une suite personnelle, avec engagement final différé. Aucune scène retrouvée de CB45 ne clôt nommément ces trois candidatures. Les divinités anonymes invitées par Brégan ne leur sont pas identifiées par supposition. Le Conseil des Dix-Huit n’a pas encore statué sur le lien nouveau de Brégan.
 
-Ces principes sont des orientations de séance. Ils ne promulguent pas une loi nationale et ne signent ni contrat ni adhésion des participants.
+## Règle de reprise
 
-## Prochains travaux proposés
-
-Recueillir des données de terrain et les usages saisonniers ; examiner les métiers et capacités industrielles ; comparer scénarios ; documenter les effets sur les habitants, terres, eaux et cultures ; préparer les études portuaires ; préciser l’entretien et les responsabilités. Ce programme reste à réaliser, même lorsqu’une personne intervient favorablement dans la discussion.
+Partir des états précis ci-dessus. Les équipes peuvent travailler pendant l’absence d’Orin, mais ne pas annoncer spontanément leurs résultats comme déjà obtenus. Les projets à soumettre aux autorités ne deviennent pas des lois ; les invitations ne deviennent pas des adhésions.
 
 ## Sources
 
-[[jdr-alrick/cb45-journal-canon|Journal CB45]], N1 CDLIV I–IX, N2 CDLV I–IX, N3 CDLVI I–XII ; messages utilisateur J1–J3. La synthèse ne couvre pas les fins tronquées.
+Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. M077 (f74af00a-7d42-4f4a-ab76-5ade4c53738b); M079 (18f01730-730c-4f75-be5c-739ca4df4aa5); M083 (3b5996df-5e39-4a4e-8524-ed42446fbc0c); M091 (53cb0238-8d3a-4fc3-967b-349880f92766); M093 (6d7239a6-9e40-442b-89d5-b0bfd01a8f14); M119 (e99ed66a-0ea8-58cf-b962-9eb85634174e); M125 (3d08bc7a-4245-53da-a2bc-11c0fc696b6e); M155 (18da163e-26d7-458a-91d9-9edad1aed726); M221 (42d64391-df27-4eb8-b398-47da9cf9d655); M223 (11dd917f-20f4-4ed1-bb77-0f91d31778a7); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c); M240 (df6776d2-fd0d-4850-8c09-6101aed6c4be); M242 (ee572d05-669a-4131-a4b8-bb2428546d80). Les numéros M désignent les messages de la transcription, pas des pages ni des paragraphes du brut.

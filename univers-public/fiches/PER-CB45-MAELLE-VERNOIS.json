@@ -1,47 +1,42 @@
 {
   "id": "PER-CB45-MAELLE-VERNOIS",
-  "portee": "univers_partage",
-  "publish": true,
   "category": "personnages",
   "name": "Maëlle Vernois",
-  "description": "Figure historique attentive à l’eau, aux accès et aux usages locaux dans les choix de transport.",
-  "introduction": "Maëlle Vernois appartient à l’époque historique d’Orin. Cinq cents ans séparent cette référence des Chroniques contemporaines : ses méthodes peuvent inspirer une autre table, sans en faire une responsable actuelle ni supposer la permanence de ses projets.",
+  "description": "Responsable des ouvrages publics du secteur des Saules, attentive aux écoulements, aux usages et aux inspections.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
   "sections": [
     {
-      "title": "Regarder la vallée entière",
-      "body": "Maëlle relie les ouvrages aux activités qui les entourent. Elle évoque les faibles profondeurs saisonnières en amont, les moulins, l’entretien des berges et la circulation quotidienne. Ses propos sur le fluvial sont un état des connaissances rapporté au cours d’un échange, pas une garantie de navigabilité. Elle demande de comparer débits, profondeurs, ouvrages existants, éventuelles écluses et effets écologiques avant de choisir une solution."
+      "title": "Une responsabilité locale attestée",
+      "body": "Maëlle accueille Orin en se présentant comme responsable des ouvrages publics du secteur. Elle connaît l’entretien du vieux pont, l’augmentation des charges, les crues et les déplacements des habitants. Elle n’est pas nommée maire ou responsable nationale par cette scène."
     },
     {
-      "title": "Un pont rendu à ses usages",
-      "body": "La restauration du vieux pont des Saules est attestée. Maëlle remarque la préservation de ses arches et demande de fixer de nouvelles limites de charge, tandis que Dorrik Basse-Pierre souhaite une inspection complète. La remise en état ne suffit donc pas à prouver une réouverture déjà accomplie. Pour le second pont étudié, elle défend le fonctionnement du moulin et les accès d’entretien des berges. Dans le projet de gare, elle veut limiter les croisements entre voyageurs et convois lourds. Ni le second ouvrage ni cette gare ne sont déclarés construits par sa seule participation aux plans."
+      "title": "Un problème à plusieurs dimensions",
+      "body": "Elle met en relation les contraintes du moulin, des écoulements, des maisons et des terres agricoles. Elle reconnaît les questions de Bellan sur les compensations et veut éviter de découvrir les impacts après les travaux. Ses interventions ne sont pas un accord foncier signé pour tous les propriétaires."
     },
     {
-      "title": "Desservir les personnes",
-      "body": "Son attention dépasse les flux de marchandises. Un trajet bon marché peut dégrader des terres utiles ; une route entretenue peut rester inaccessible à des enfants, des personnes âgées ou des habitants peu mobiles. Elle s’intéresse aux formations, aux ateliers pédagogiques et aux métiers nécessaires à l’entretien. Les éventuels chariots autopropulsés doivent être pensés avec les routes existantes. Les futurs passages publics, évoqués pour les soins, restent une proposition à examiner et non un service ouvert."
+      "title": "Après la création des deux ouvrages",
+      "body": "L’ancien pont est restauré et le nouveau pont est réellement créé. Maëlle rappelle la nécessité de vérifier dispositifs, raccordements et conditions d’exploitation. Elle prépare les mesures de sécurité et de circulation ; le récit ne certifie pas une ouverture sans restriction."
     },
     {
-      "title": "Relations et transmission",
-      "body": "Maëlle travaille avec Dalen Mir, Dorrik, Hector Marvaux et Bellan dans un échange où les savoirs techniques rencontrent l’usage des habitants. Aucun titre de maire, d’ingénieure en chef ou de directrice n’est donné dans les sources disponibles. Une table peut reprendre cette manière de consulter : faire décrire un chemin à ceux qui le parcourent, confronter les saisons et recueillir des besoins différents. Elle peut créer une interlocutrice contemporaine autonome, avec ses propres compétences. Aucun enseignement institutionnel transmis de génération en génération par Maëlle n’est établi ; l’héritage proposé ici est une façon de poser les questions."
+      "title": "Eau et services",
+      "body": "Elle contribue aux discussions sur la navigation, l’accès aux services, les personnes à mobilité réduite et la résilience du réseau. Le fleuve demeure un milieu vivant aux usages multiples ; sa navigabilité régulière reste à étudier."
     },
     {
-      "title": "Illustration et lecture historique",
-      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+      "title": "En jeu — propositions",
+      "body": "Une inspection, un scénario de crue ou une concertation sur des accès peut constituer une suite. Les résultats doivent être joués ou sourcés. Maëlle ne devient pas une autorité infaillible sur tous les risques techniques ou écologiques."
     }
   ],
   "links": [
-    "GEO-CB45-VALLEE-SAULES",
     "GEO-CB45-PONT-SAULES",
     "GEO-CB45-SECOND-PONT",
-    "GEO-CB45-POLE-SAULES",
-    "GEO-CB45-ILE-UNIVERSITAIRE",
-    "PER-CB45-DORRIK-BASSE-PIERRE",
-    "PER-CB45-HECTOR-MARVAUX",
-    "PER-CB45-BELLAN"
+    "GEO-CB45-VALLEE-SAULES"
   ],
   "art": {
-    "src": "./media/cultures/balances-des-fleuves.webp",
-    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
-    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
   },
-  "provenance": "Adaptation historique de CB45, CDLIV I–IX, CDLV I–IX et CDLVI I–IV, VI, VIII, XII. Fonction exacte non établie ; extraits de séance incomplets. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
 }

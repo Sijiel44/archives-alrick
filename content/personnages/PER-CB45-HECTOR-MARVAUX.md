@@ -6,8 +6,8 @@ categorie: "personnage"
 canon_statut: "faits_joues"
 etat_editorial: "en_cours"
 ancre_documentaire: "CB45, CDLIV I–II et IV–IX ; CDLV I–IV et VIII ; CDLVI II–III, V et XII"
-source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; extraits accessibles des messages narratifs, chaque extrait limité à 20 000 caractères et tronqué en fin"
-derniere_revision_documentaire: "2026-12-02"
+source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; transcription intégrale récupérée le 3 décembre 2026, 244 messages ; voir l’index intégral CB45"
+derniere_revision_documentaire: "2026-12-03"
 visibilite: "publique_avec_avertissement"
 spoilers: true
 unlisted: true
@@ -45,7 +45,7 @@ Quand Orin insiste sur la valeur sociale des transports, Hector pense aux person
 
 À la fin accessible du chapitre CDLVI, Hector demande si quelques raccords publics pourraient servir aux gens ordinaires, notamment pour visiter une famille éloignée ou rejoindre un hôpital spécialisé. [[PER-CB45-MAELLE-VERNOIS|Maëlle]] reconnaît l’intérêt médical, [[PER-CB39-SARIEL-VARN|Sariel]] évoque accès, sécurité et responsabilités, et [[PER-CB45-RENALD-VESS|Renald]] demande une autonomie de fonctionnement sans maintien personnel par Orin.
 
-**La dernière phrase d’Hector est coupée dans la source accessible. Aucune réponse d’Orin, ouverture de passage public ou décision d’exploitation n’est établie.** Pour la reprise, conserver la proposition et laisser le joueur répondre librement ; ne pas compléter la réplique tronquée comme si elle avait été retrouvée.
+**La dernière réplique complète est récupérée : Hector avoue ne plus savoir ce qui est impossible après ce qu’il a vu. Vaëra rit et reconnaît une question qui intéressera Alrick. Orin n’a pas encore répondu.** Aucun passage public ouvert ni règlement d’exploitation n’est acquis.
 
 ## Relations et limites
 
@@ -55,4 +55,9 @@ Il échange avec Maëlle, [[PER-CB45-DORRIK-BASSE-PIERRE|Dorrik]], [[PER-CB45-BE
 
 - CB45, message `9757c366-6688-4576-9c09-c3a2b1ae494c`, chapitre CDLIV, I–II et IV–IX : témoignages, démonstration, accès agricoles et économie locale.
 - CB45, message `df6776d2-fd0d-4850-8c09-6101aed6c4be`, chapitre CDLV, I–IV et VIII : voyage, repas et questions sur le chariot.
-- CB45, message `ee572d05-669a-4131-a4b8-bb2428546d80`, chapitre CDLVI, II–III, V et XII : services sociaux et question sur les passages publics. Extrait tronqué au milieu de la dernière intervention.
+- CB45, message `ee572d05-669a-4131-a4b8-bb2428546d80`, chapitre CDLVI, II–III, V et XII : services sociaux et question sur les passages publics. Texte complet récupéré ; dernière intervention et réaction de Vaëra disponibles.
+
+
+## Contrôle par la source intégrale
+
+La transcription complète de CB45 (244 messages) remplace les limites de la première copie. Voir [[jdr-alrick/cb45-index-integral|index intégral]]. Le second pont est réellement créé en CDLIV XI ; les gares, entrepôts, raccordements et inspections restent à suivre.

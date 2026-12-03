@@ -1,0 +1,37 @@
+{
+  "id": "PER-CB45-MAIRA-DELSENNE",
+  "category": "personnages",
+  "name": "Maïra Delsenne",
+  "description": "Responsable d’un petit atelier textile",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Atelier et présence",
+      "body": "Maïra tient un petit atelier de confection textile. Elle intervient dans la discussion de la Chambre locale et s’inquiète de la place des petites entreprises face aux manufactures. Le texte la présente comme une jeune couturière ; il ne donne ni âge chiffré, ni effectif ni localisation précise de son atelier."
+    },
+    {
+      "title": "Apprendre sans fermer les portes",
+      "body": "Elle questionne les recommandations obligatoires imposées par certaines guildes avant même l’examen d’une compétence. Elle revient aussi sur la nécessité qu’un maître accepte d’être dépassé. Ces objections concernent les conditions d’accès et de transmission ; elles ne suffisent pas à condamner toutes les guildes."
+    },
+    {
+      "title": "Propriété et liberté",
+      "body": "Maïra pose la question de la propriété des savoirs lorsque l’on veut les conserver et les diffuser. Documentation, apprentissage et publication doivent respecter les personnes concernées. Aucun don général de ses propres techniques ni adhésion à un programme n’est acquis par sa participation."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "Un recrutement d’apprenti, un procédé documenté sans accord ou une commande trop grande pour un atelier peut ouvrir une intrigue. Les choix de Maïra, du maître et des élèves restent ouverts."
+    }
+  ],
+  "links": [
+    "PER-CB45-LEONIE-BRESSAC",
+    "GEO-CB45-CHAMBRE-METIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

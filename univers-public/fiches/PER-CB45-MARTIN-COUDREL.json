@@ -1,0 +1,37 @@
+{
+  "id": "PER-CB45-MARTIN-COUDREL",
+  "category": "personnages",
+  "name": "Martin Coudrel",
+  "description": "Maître cordonnier et interlocuteur de la transmission",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Maître cordonnier assez âgé, Martin a les mains marquées par le travail du cuir. Il participe aux rencontres de la Chambre des métiers et présente un savoir-faire ancré dans l’usage réel des objets. Sa paire de bottes accompagne les échanges ; aucune dynastie familiale ou entreprise chiffrée ne lui est attribuée."
+    },
+    {
+      "title": "Ce qu’il défend",
+      "body": "Martin interroge les effets des aides trop généreuses et des investissements, puis la place des petites activités face aux grandes entreprises. Il s’intéresse au compagnonnage et à la possibilité de transmettre un geste que les livres ne suffisent pas à apprendre. Il ne s’oppose pas par principe à la modernisation."
+    },
+    {
+      "title": "Le cas d’Ossian",
+      "body": "Il signale le risque de disparition du savoir d’Ossian Vardec. La rencontre de ce maître et la transmission effective ne sont pas encore jouées. Martin apporte une alerte et des relations ; il ne devient pas responsable de tout l’enseignement professionnel."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "Une paire de bottes qu’on peut réparer, un apprenti qui choisit une autre voie ou une commande mal adaptée permettent d’aborder son métier. L’amorce peut déboucher sur enquête, entraide ou débat, sans faire de l’artisan un obstacle automatique au progrès."
+    }
+  ],
+  "links": [
+    "PER-CB45-LEONIE-BRESSAC",
+    "GEO-CB45-CHAMBRE-METIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

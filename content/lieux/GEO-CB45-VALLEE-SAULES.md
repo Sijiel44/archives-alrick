@@ -8,7 +8,7 @@ categorie: "lieu"
 canon_statut: "faits_joues"
 ancre_documentaire: "CB45, CDLIV et CDLV"
 source_brute: "CB45 CDLIV I, III et VI–IX, message 9757c366-6688-4576-9c09-c3a2b1ae494c ; CDLV V–VI, message df6776d2-fd0d-4850-8c09-6101aed6c4be"
-derniere_revision_documentaire: "2026-12-02"
+derniere_revision_documentaire: "2026-12-03"
 visibilite: "publique_avec_avertissement"
 description: "Une vallée habitée où la restauration du pont ancien ouvre l'étude conjointe des routes, du rail et de la rivière."
 tags: [lieu, vallee-des-saules, orinor, cb45, transports]
@@ -39,13 +39,13 @@ Maëlle, Dalen et le jeune ingénieur Dorrik Basse-Pierre confrontent les propos
 
 La simulation fait évoluer plusieurs tracés. Le détour proposé réduit certains impacts agricoles, mais aucune étude achevée ni indemnisation versée n'est attestée. Le moulin, les maisons proches des routes, les accès aux bourgs et les zones inondables demeurent des contraintes à traiter avec leurs usagers.
 
-## État à la fin des passages accessibles
+## État à la fin de CB45
 
 | Élément | État vérifié |
 | --- | --- |
 | Vallée et anciens usages | Lieux et témoignages présentés en scène |
 | Ancien pont | Restauration réellement appliquée ; inspection et réouverture à suivre |
-| Second pont lourd | Conception représentée et éprouvée en simulation |
+| Second pont lourd | Ouvrage réellement créé en CDLIV XI ; inspections et exploitation à préparer |
 | Gare et entrepôts | Pôle proposé sur la maquette ; aucune exploitation ouverte |
 | Transport fluvial | Faisabilité ouverte, pas de réseau aménagé |
 
@@ -59,6 +59,11 @@ La prochaine étape peut être l'inspection du pont restauré ou une campagne de
 
 - **CB45, CDLIV I, III, VI–IX** : rivière, paysage, activités, participation locale et tracés ; chapitre accessible partiellement, message `9757c366-6688-4576-9c09-c3a2b1ae494c`.
 - **CB45, CDLV V–VI** : carte nationale et distinction entre données, déductions et hypothèses ; message `df6776d2-fd0d-4850-8c09-6101aed6c4be`.
-- [[GEO-CB45-PONT-SAULES|Le pont ancien restauré]] · [[GEO-CB45-SECOND-PONT|Le second pont à l'étude]] · [[GEO-CB45-POLE-SAULES|Le pôle de transport projeté]] · [[GEO-CB45-ATELIER-ORIGINES|L'Atelier des Origines]].
+- [[GEO-CB45-PONT-SAULES|Le pont ancien restauré]] · [[GEO-CB45-SECOND-PONT|Le second pont créé]] · [[GEO-CB45-POLE-SAULES|Le pôle de transport projeté]] · [[GEO-CB45-ATELIER-ORIGINES|L'Atelier des Origines]].
 
 Cette fiche décrit la vallée à l'époque de l'Odyssée. Elle n'établit pas l'état de ses ouvrages cinq cents ans plus tard.
+
+
+## Contrôle par la source intégrale
+
+La transcription complète de CB45 (244 messages) remplace les limites de la première copie. Voir [[jdr-alrick/cb45-index-integral|index intégral]]. Le second pont est réellement créé en CDLIV XI ; les gares, entrepôts, raccordements et inspections restent à suivre.

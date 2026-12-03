@@ -1,0 +1,37 @@
+{
+  "id": "PER-CB45-ELOISE-MARVANT",
+  "category": "personnages",
+  "name": "Éloïse Marvant",
+  "description": "Commerçante en produits alimentaires et marchandises régionales",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Métier",
+      "body": "Éloïse commercialise des produits alimentaires et des marchandises régionales. Léonie la présente avec Martin et Gaspard pendant la rencontre des petites entreprises. Ce rôle ne fait d’elle ni la dirigeante du marché national ni une propriétaire de toutes les productions évoquées."
+    },
+    {
+      "title": "Questions économiques",
+      "body": "Elle interroge les investissements personnels d’Orin dans les entreprises et s’intéresse aux possibilités d’écouler les stocks et fins de collection. Les périodes de prix réduits, le financement et les conditions de concurrence sont discutés ; aucune loi nouvelle n’est présumée promulguée par cet échange."
+    },
+    {
+      "title": "Relations et limites",
+      "body": "Ses interlocuteurs sont la Chambre locale, les artisans présents et les responsables du royaume. Les détails de sa boutique, ses contrats, sa famille et ses capacités magiques ne sont pas établis. Sa compétence commerciale n’est pas une preuve d’accord sur chaque réforme."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "Comparer deux circuits de distribution, résoudre un stockage difficile ou choisir les règles d’une vente saisonnière peut la faire intervenir. La table définit les marchandises et les enjeux ; aucune de ces missions n’a déjà eu lieu dans l’Odyssée."
+    }
+  ],
+  "links": [
+    "PER-CB45-LEONIE-BRESSAC",
+    "GEO-CB45-CHAMBRE-METIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

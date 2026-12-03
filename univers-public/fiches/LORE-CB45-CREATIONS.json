@@ -1,0 +1,45 @@
+{
+  "id": "LORE-CB45-CREATIONS",
+  "category": "univers",
+  "name": "Les créations d’Orin et leurs limites",
+  "description": "Bibliothèque, écoles, fées, ateliers et ouvrages : des créations historiques avec des suites encore ouvertes.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Créer un lieu et faire vivre une institution",
+      "body": "À l’époque de l’Odyssée, Orin créa des espaces documentaires, pédagogiques et scientifiques. Les bâtiments pouvaient apparaître rapidement ; les équipes, programmes, usages et règles demandaient des choix et du temps. La fondation d’une bibliothèque ne suffisait pas à donner accès à tous les savoirs réservés, ni celle d’un laboratoire à garantir une recherche sans risque."
+    },
+    {
+      "title": "Les fées et la volonté",
+      "body": "Selena et plusieurs présences prirent une forme féerique dans le domaine. Leurs liens, demeures et apprentissages furent choisis individuellement. Cette naissance ne résume pas toutes les créatures féeriques de l’univers et ne rend pas chaque personne membre obligé de la Maison."
+    },
+    {
+      "title": "Lévi et Thalassar",
+      "body": "Lévi fut créé comme un Léviathan vivant aux lumières d’aurore. Sa rencontre avec Thalassar et leur départ ensemble appartiennent à l’état historique. Il conserva sa volonté ; le lien d’amitié ne fut pas un moyen de surveillance. Le récit imagine ensuite leurs découvertes futures : ces anticipations ne prouvent pas leur accomplissement à une époque précise ni la présence actuelle de la créature."
+    },
+    {
+      "title": "Fabriquer ensemble",
+      "body": "Une table adaptable, un crayon de création et de nombreux espaces artisanaux servirent au rapprochement avec Brégan. Les essais décrits n’établissent pas une technique universelle et sans limite. La Forge des Mille Flammes possédait un bâtiment, tandis que ses contributions et son foyer commun attendaient encore le travail collectif."
+    },
+    {
+      "title": "Les ouvrages et les services",
+      "body": "Dans les Saules, deux interventions matérielles sont attestées : restauration du pont ancien et création du nouveau. Les inspections, gares, entrepôts et connexions demeuraient distincts. Cinq siècles plus tard, il faut établir l’entretien, les transformations et les usages contemporains plutôt que les déduire de la fondation."
+    }
+  ],
+  "links": [
+    "GEO-CB45-BIBLIOTHEQUE",
+    "GEO-CB45-ECOLE-MAGIE",
+    "GEO-CB45-RECHERCHE",
+    "GEO-CB45-SECOND-PONT",
+    "LORE-CB45-PEUPLE-FEES",
+    "LORE-D18-06"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

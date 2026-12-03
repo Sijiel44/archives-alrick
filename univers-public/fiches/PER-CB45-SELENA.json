@@ -1,0 +1,42 @@
+{
+  "id": "PER-CB45-SELENA",
+  "category": "personnages",
+  "name": "Selena — La première fée",
+  "description": "Première fée de la naissance racontée en CB45, partenaire libre d’Orin et de l’Armure aux Mille Fées.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Naissance et apparence",
+      "body": "Selena répond à une invitation à habiter une épaulière, puis choisit une forme vivante. Petite silhouette lumineuse, elle possède deux jeux d’ailes translucides, des cheveux rappelant la lumière lunaire et une magie fine. « Première fée » décrit la naissance de ce peuple dans le domaine ; cela n’efface pas les autres créatures déjà appelées fées ailleurs dans l’univers."
+    },
+    {
+      "title": "Une personne et un lien choisi",
+      "body": "Elle choisit son nom avec Orin et établit un lien d’âme distinct de ceux de Halstor, Harald et Irindra. L’épaulière puis l’armure sont un refuge, jamais une prison. Sa proximité ne la transforme pas en objet, en énergie consommable ou en représentante obligée de toutes les fées."
+    },
+    {
+      "title": "L’armure de Selena",
+      "body": "L’Armure aux Mille Fées est créée et testée dans un contexte contrôlé. Elle associe protections, fonctions offensives et réponses magiques ; Selena y participe par sa propre affinité. Ces essais n’établissent ni invulnérabilité, ni statistiques universelles, ni capacité commune à chaque fée. Le bâton de Brégan reste sans nom arrêté."
+    },
+    {
+      "title": "Habiter et apprendre",
+      "body": "Selena demande un endroit où les fées pourront vivre, apprendre et inventer. Un village est construit auprès de la racine vivante accueillant la bibliothèque. Elle rencontre Amelia, découvre la lecture et propose le nom des Mille Racines. Les installations aux petites tailles, puis les livres adaptables, rendent leur participation concrète."
+    },
+    {
+      "title": "Relations et jeu — propositions",
+      "body": "Curieuse, affectueuse et capable de plaisanter, elle échange avec Orin, Amelia, Yriss, Kelm et les puissances présentes. Une rencontre proposée peut partir d’un livre trop grand, d’une question d’écriture ou d’un choix de logement. Elle peut accepter, discuter ou refuser. Aucun destin de reine, serment collectif ou commandement des fées n’est ajouté."
+    }
+  ],
+  "links": [
+    "PER-CB45-YRISS",
+    "LORE-CB45-PEUPLE-FEES",
+    "GEO-CB45-BIBLIOTHEQUE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

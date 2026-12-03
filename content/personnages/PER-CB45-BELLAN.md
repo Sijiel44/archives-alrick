@@ -6,8 +6,8 @@ categorie: "personnage"
 canon_statut: "faits_joues"
 etat_editorial: "en_cours"
 ancre_documentaire: "CB45, CDLIV I et V–VI ; CDLV I, III–V"
-source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; extraits accessibles des messages narratifs, chaque extrait limité à 20 000 caractères et tronqué en fin"
-derniere_revision_documentaire: "2026-12-02"
+source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; transcription intégrale récupérée le 3 décembre 2026, 244 messages ; voir l’index intégral CB45"
+derniere_revision_documentaire: "2026-12-03"
 visibilite: "publique_avec_avertissement"
 spoilers: true
 unlisted: true
@@ -46,4 +46,4 @@ Une conversation de reprise peut lui demander quels usages saisonniers et quelle
 - CB45, message `9757c366-6688-4576-9c09-c3a2b1ae494c`, chapitre CDLIV, I et V–VI : pâturages, question d’emprise et ajustement du tracé.
 - CB45, message `df6776d2-fd0d-4850-8c09-6101aed6c4be`, chapitre CDLV, I, III–V : visites, demande d’étude des terres et repas.
 
-Ces extraits sont tronqués en fin ; les engagements absents ne sont pas reconstitués.
+La transcription complète est désormais récupérée. Bellan voit les deux ouvrages réels et reconnaît avoir été écouté ; cela ne vaut ni cession de terrain ni acceptation de toutes les propositions. Aucun engagement foncier absent du texte n’est reconstitué.

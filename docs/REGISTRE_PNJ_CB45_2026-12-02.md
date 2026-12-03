@@ -1,3 +1,5 @@
+> Audit historique du 2 décembre, fondé sur une copie partielle. **État remplacé le 3 décembre** par [la réconciliation intégrale](RECONCILIATION_CB45_INTEGRALE_2026-12-03.md). Les lacunes ci-dessous décrivent cette ancienne copie et ne sont plus des blocages CB45.
+
 # Personnages attestés et identités à vérifier pour CB45
 
 État documentaire du 2 décembre 2026, destiné à la maintenance des Archives. Les fiches ci-dessous décrivent **l’époque de L’Odyssée d’Orin**, pas la population des Chroniques cinq cents ans plus tard. Une présence, une parole ou une visite ne vaut ni recrutement, ni fonction publique nouvelle, ni appartenance à la Maison divine ou aux Revenants.

@@ -1,68 +1,102 @@
 ---
 publish: true
-title: "CB45 — Fiches et couverture des sources"
-description: "Dossiers de personnages et de lieux, corpus consulté et compléments nécessaires."
+title: "CB45 — Fiches et sources intégralement récupérées"
+description: "Registre des personnages, lieux et sources après récupération depuis le premier message."
 spoilers: true
 unlisted: true
 visibilite: "publique_avec_avertissement"
 canon_statut: "faits_joues"
 etat_editorial: "en_cours"
 portee: "jdr_alrick"
-ancre_documentaire: "CB45 et corpus CB1 à CB44"
-source_brute: "Sources primaires locales et conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; voir tableau de couverture"
-derniere_revision_documentaire: "2026-12-02"
+ancre_documentaire: "CB45 M001–M244"
+source_brute: "Campagne_Brut_4.5.docx ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927"
+derniere_revision_documentaire: "2026-12-03"
 ---
 
 # Fiches et sources de CB45
 
-Ce dossier relie les personnes et lieux attestés dans les passages accessibles de CB45. Les sources antérieures maintiennent l’identité des personnages déjà connus et l’état des installations, sans combler les scènes absentes.
+La récupération complète du 3 décembre remplace les lacunes de la copie antérieure. Le brut privé contient 244 messages et 120 occurrences de titres de chapitres, avec répétitions et reprises conservées. L’[[jdr-alrick/cb45-index-integral|index intégral]] donne les repères natifs.
 
-## Personnes développées en séance
+## Registre des fiches
 
-- [[personnages/PER-CB39-DALEN-MIR|Dalen Mir]] — infrastructures et administration territoriale ; continuité CB39 et étude multimodale CB45.
-- [[personnages/PER-CB39-SARIEL-VARN|Sariel Varn]] — représentation du Conseil d’Orinor et garanties de fonctionnement.
-- [[personnages/PER-CB45-RENALD-VESS|Renald Vess]] — interventions techniques à distance, sécurité et maintenance.
-- [[personnages/PER-CB45-LEONIE-BRESSAC|Léonie Bressac]] — informations sur les activités de la vallée.
-- [[personnages/PER-CB45-GASPARD-TERNOIS|Gaspard Ternois]] — examen des possibilités industrielles.
-- [[personnages/PER-CB45-MAELLE-VERNOIS|Maëlle Vernois]] — interlocutrice sur les contraintes de la vallée et les usages.
-- [[personnages/PER-CB45-HECTOR-MARVAUX|Hector Marvaux]] — charretier, mémoire des usages et question des raccords publics.
-- [[personnages/PER-CB45-DORRIK-BASSE-PIERRE|Dorrik Basse-Pierre]] — jeune ingénieur et contrôle des ouvrages.
-- [[personnages/PER-CB45-BELLAN|Monsieur Bellan]] — propriétaire de pâturages ; préservation des terres.
+- [[lieux/GEO-CB45-ATELIER-ORIGINES|L'Atelier des Origines]] — `GEO-CB45-ATELIER-ORIGINES`.
+- [[lieux/GEO-CB45-BIBLIOTHEQUE|La Bibliothèque des Mille Racines]] — `GEO-CB45-BIBLIOTHEQUE`.
+- [[lieux/GEO-CB45-CHAMBRE-METIERS|La Chambre locale des métiers et du commerce]] — `GEO-CB45-CHAMBRE-METIERS`.
+- [[lieux/GEO-CB45-ECOLE-MAGIE|L’École des Arts magiques]] — `GEO-CB45-ECOLE-MAGIE`.
+- [[lieux/GEO-CB45-ILE-UNIVERSITAIRE|L'île universitaire visitée en CB45]] — `GEO-CB45-ILE-UNIVERSITAIRE`.
+- [[lieux/GEO-CB45-POLE-SAULES|La gare et les entrepôts projetés des Saules]] — `GEO-CB45-POLE-SAULES`.
+- [[lieux/GEO-CB45-PONT-SAULES|Le pont ancien des Saules]] — `GEO-CB45-PONT-SAULES`.
+- [[lieux/GEO-CB45-RECHERCHE|L’Île de la Recherche et de l’Expérimentation]] — `GEO-CB45-RECHERCHE`.
+- [[lieux/GEO-CB45-RELAIS-MARCHANDS|Le grand relais des Marchands]] — `GEO-CB45-RELAIS-MARCHANDS`.
+- [[lieux/GEO-CB45-ROTONDE|La Rotonde des Routes Communes]] — `GEO-CB45-ROTONDE`.
+- [[lieux/GEO-CB45-SECOND-PONT|Le second pont de la vallée des Saules]] — `GEO-CB45-SECOND-PONT`.
+- [[lieux/GEO-CB45-TAVERNE-GARRIK|La taverne de Garrik et Maëlys et son raccord de Valbrume]] — `GEO-CB45-TAVERNE-GARRIK`.
+- [[lieux/GEO-CB45-VALLEE-SAULES|La vallée des Saules]] — `GEO-CB45-VALLEE-SAULES`.
+- [[personnages/IMP-09|Níðor — Veilleur et directeur fondateur]] — `IMP-09`.
+- [[maison/LORE-CB45-PEUPLE-FEES|Les fées nées dans le domaine d’Orin]] — `LORE-CB45-PEUPLE-FEES`.
+- [[lieux/ORI-REG-001|Orignac — Région visitée par Orin]] — `ORI-REG-001`.
+- [[personnages/PER-CB45-ARMAND-VELIERS|Armand Veliers]] — `PER-CB45-ARMAND-VELIERS`.
+- [[personnages/PER-CB45-BELLAN|Bellan]] — `PER-CB45-BELLAN`.
+- [[personnages/PER-CB45-DORRIK-BASSE-PIERRE|Dorrik Basse-Pierre]] — `PER-CB45-DORRIK-BASSE-PIERRE`.
+- [[personnages/PER-CB45-ELOISE-MARVANT|Éloïse Marvant]] — `PER-CB45-ELOISE-MARVANT`.
+- [[personnages/PER-CB45-GASPARD-TERNOIS|Gaspard Ternois]] — `PER-CB45-GASPARD-TERNOIS`.
+- [[personnages/PER-CB45-HECTOR-MARVAUX|Hector Marvaux]] — `PER-CB45-HECTOR-MARVAUX`.
+- [[personnages/PER-CB45-LEONIE-BRESSAC|Léonie Bressac]] — `PER-CB45-LEONIE-BRESSAC`.
+- [[personnages/PER-CB45-MAELLE-VERNOIS|Maëlle Vernois]] — `PER-CB45-MAELLE-VERNOIS`.
+- [[personnages/PER-CB45-MAIRA-DELSENNE|Maïra Delsenne]] — `PER-CB45-MAIRA-DELSENNE`.
+- [[personnages/PER-CB45-MARTIN-COUDREL|Martin Coudrel]] — `PER-CB45-MARTIN-COUDREL`.
+- [[personnages/PER-CB45-MIRELDA-SORNAC|Mirelda Sornac]] — `PER-CB45-MIRELDA-SORNAC`.
+- [[personnages/PER-CB45-OSSIAN-VARDEC|Ossian Vardec]] — `PER-CB45-OSSIAN-VARDEC`.
+- [[personnages/PER-CB45-RENALD-VESS|Renald Vess]] — `PER-CB45-RENALD-VESS`.
+- [[personnages/PER-CB45-SELENA|Selena — La première fée]] — `PER-CB45-SELENA`.
+- [[personnages/PER-CB45-SERAINE-VELLOR|Séraïne Vellor — Archiviste pressentie]] — `PER-CB45-SERAINE-VELLOR`.
+- [[personnages/PER-CB45-THEOBALD-FERRAIN|Théobald Ferrain]] — `PER-CB45-THEOBALD-FERRAIN`.
+- [[personnages/PER-CB45-YRISS|Yriss — La partenaire de Kelm]] — `PER-CB45-YRISS`.
 
-Névane intervient à distance ; Vaëra et Halstor accompagnent les échanges ; Elyan rejoint la réflexion. Leurs identités antérieures ne sont pas recréées. Garrik et Maëlys accueillent les visiteurs ; leur activité est décrite dans la fiche de taverne.
+## Identifiants et personnes déjà connues
 
-## Lieux et programmes
+Níðor conserve **IMP-09**, code du Compendium ; Brégan conserve **IMP-14** et sa fiche de développement **PER-CB44-BREGAN-BATISSEURS**. Alice garde **IMP-01** ; Elyan reste FAM-08 dans le Compendium et sa fiche web existante. Dalen, Sariel, Névane, Vaëra, les Revenants, Garrik et Maëlys ne sont pas recréés.
 
-- [[lieux/GEO-CB45-VALLEE-SAULES|Vallée des Saules]] — eau, terres, activités et besoins locaux.
-- [[lieux/GEO-CB45-PONT-SAULES|Ancien pont des Saules]] — restauration réelle, contrôle avant réouverture.
-- [[lieux/GEO-CB45-SECOND-PONT|Second pont]] — conception historique en simulation.
-- [[lieux/GEO-CB45-POLE-SAULES|Gare et pôle logistique projetés]] — voyageurs, marchandises et usages locaux.
-- [[lieux/GEO-CB45-ATELIER-ORIGINES|Atelier des Origines]] — lieu des représentations et discussions.
-- [[lieux/GEO-CB45-ILE-UNIVERSITAIRE|Île universitaire visitée]] — enseignement et recherches montrés, sans généralisation aux autres projets.
-- [[lieux/GEO-CB45-TAVERNE-GARRIK|Taverne de Garrik et Maëlys]] — hospitalité et raccord avec Valbrume.
+Orignac conserve **ORI-REG-001**, identifiant régional déjà publié dans les Chroniques. La petite ville de la Chambre ne reçoit pas arbitrairement ce nom. La vallée des Saules n’est pas identifiée à la Vallée des Sept-Saules par ressemblance du toponyme.
 
-La vallée des Saules de la séance n’est pas automatiquement identifiée à la Vallée des Sept-Saules de l’Atlas contemporain. Le mot partagé ne suffit pas à établir la géographie.
+## Ce que les nouvelles sources changent
 
-## Couverture réelle des documents
+Le second pont est réellement créé. Les fonctions de Léonie, Maëlle, Renald et Gaspard sont identifiées. Les scènes de Mirelda, Martin, Éloïse, Maïra, Armand, Théobald et le témoignage sur Ossian sont retrouvés. La Rotonde est bâtie et sa première rencontre a lieu. Les normes, les gares, les raccordements et les traités restent à développer.
 
-| Corpus disponible | Usage dans cette mise à jour | Limite |
-| --- | --- | --- |
-| Bruts individuels CB1, CB2, CB3.1–3.9, CB4.1–4.4 | Présence et intégrité relevées ; recherches ciblées des noms et sujets | Ce travail ne constitue pas une relecture exhaustive de tous les événements |
-| Index directeur v2.3, Bible v1.6, Atlas v1.7, Compendium v1.6, Codex v1.6, Maison v1.7, Continuité v1.6 | Identités, définitions et renvois anciens | Synthèses après CB42, actualisées par les bruts ultérieurs |
-| Bilan CB42 et reprise v1.0 | Contrôle de l’ancien point de reprise | Ne remplace pas les fins CB43, CB44 et CB45 |
-| Campagne brute regroupée Volume 2 v1.5 | Source dérivée et renvois thématiques | Ce n’est pas le Volume 1 demandé |
-| Kit de démarrage Quartz ZIP | Inventaire du kit lisible | Aucun complément intégral de CB45 |
-| Conversation CB45 | Trois consignes et trois récits partiels CDLIV–CDLVI | Fins coupées ; aucune pièce jointe retournée |
-| Volume 1 regroupé et bilan autonome après CB43 | Non retrouvés dans les pièces accessibles | Leur contenu n’est pas affirmé ni remplacé par invention |
+La bibliothèque, l’école et le centre scientifique sont des fondations matérielles jouées. Les fonctions sont distinctes : Níðor accepte la direction du centre ; Séraïne ne fait qu’accepter une visite ; Alice discute encore les modalités de Championne. Brégan entre dans la suite divine en conservant son Autorité. Eshma, Saëran et Ilyth conservent leurs questions ouvertes de CB44.
 
-Les sources brutes et les extractions de travail restent hors du dépôt public. Les références par paragraphes suivent leur fichier et leur méthode d’extraction ; elles ne sont pas une pagination Word. Les messages de CB45 utilisent leurs identifiants et sections, sans numérotation inventée.
+## Corpus et limites restantes
 
-## Compléments qui conditionnent les fiches demandées
+Les bruts individuels antérieurs, six volumes, index v2.3, bilan CB42 et Volume 2 v1.5 sont présents localement. Le Volume 1 regroupé et un bilan autonome après CB43 n’ont pas été retrouvés sous les noms demandés. Cette absence ne coupe plus la conversation CB45, récupérée directement dans son fil d’origine. Les synthèses anciennes restent des états historiques, non la preuve de l’état final CB45.
 
-Les passages accessibles n’établissent pas Mirelda Sornac, Martin Coudrel, Éloïse Marvant, Maïra Delsenne, Armand Veliers, Théobald Ferrain ou Ossian Vardec. Leurs noms restent dans le registre documentaire, sans rôle, parenté ou rencontre fabriqués. Mirelda Chêneclair ne remplit pas la fiche de Sornac ; Dorrik Valeclef ne remplit pas celle de Basse-Pierre.
+Le texte complet, les identifiants, les empreintes et les fichiers de contrôle restent locaux. Les Archives publient la synthèse et les fiches, les Chroniques le lore historique réutilisable. Les scènes ne sont pas transférées en blocs bruts sur le Site.
 
-L’Orignac déjà développé dans les Chroniques conserve ses identifiants et ses sources d’univers. Le Grand relais des Marchands, la Chambre des métiers et la Rotonde des Routes Communes demandent les passages qui établissent leur emplacement, leurs usages et leur état. Leur mention dans la commande documentaire ne prouve pas leur réalisation pendant la campagne.
+[[jdr-alrick/cb45-journal-canon|Journal]] · [[jdr-alrick/cb45-decisions-et-projets|État des créations]] · [[jdr-alrick/cb46-passage-et-reprise|Reprise exacte]].
 
-## Lecture et reprise
+- [[personnages/PER-CB45-ELIANE-CAVES|Éliane — Coordination des dégustations]] — source retrouvée, identité distinguée des homonymes.
 
-[[jdr-alrick/cb45-journal-canon|Journal détaillé]] · [[jdr-alrick/cb45-decisions-et-projets|Décisions et projets]] · [[jdr-alrick/cb46-passage-et-reprise|Passage 4.6]]
+- [[personnages/PER-CB45-DORIAN-CAVES|Dorian — Conservation des bouteilles]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-LYSANDRE-CAVES|Lysandre — Accords et service]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-MARA-SORN|Mara Sorn — Travail des routes]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-EDRAN-VOSS|Edran Voss — Carrier et père de Liora]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-LIORA-DESSINS|Liora — Les dessins apportés au roi]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-LISSANE-ROVEL|Lissane Rovel — Voix des assemblées locales]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-ADELE-VAURENNE|Adèle Vaurenne — Productrice d’Orignac]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-BASTIEN-ROVEL|Bastien Rovel — Fromager]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-DORIAN-MERVAL|Dorian Merval — Maître meunier]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-GAREN-VOLS|Garen Vols — Contremaître du moulin]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-CELIANE-DORVAL|Céliane Dorval — Greniers et entrepôts]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-SOLENE-ARVAUX|Solène Arvaux — Boulangère]] — source retrouvée, identité distinguée des homonymes.
+
+- [[personnages/PER-CB45-RODOL-VEYRAN|Rodol Veyran — Contremaître du relais]] — source retrouvée, identité distinguée des homonymes.

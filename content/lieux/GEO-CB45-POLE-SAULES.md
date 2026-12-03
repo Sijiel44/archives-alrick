@@ -8,7 +8,7 @@ categorie: "lieu"
 canon_statut: "projet_en_cours"
 ancre_documentaire: "CB45, CDLIV"
 source_brute: "CB45 CDLIV VIII–IX, message 9757c366-6688-4576-9c09-c3a2b1ae494c ; parole du joueur précédant CDLIV"
-derniere_revision_documentaire: "2026-12-02"
+derniere_revision_documentaire: "2026-12-03"
 visibilite: "publique_avec_avertissement"
 description: "Un pôle de voyageurs, de fret et de services conçu dans l'atelier, dont les besoins réels et l'emprise restent à établir."
 tags: [lieu, projet, gare, entrepots, saules, cb45]
@@ -19,7 +19,7 @@ usage_en_jeu: [reference, continuite]
 periode: "L'Odyssée d'Orin, séance CB45"
 ---
 
-Autour du second pont envisagé, Orin représente une gare et ses dépendances. Le projet doit servir le transport de marchandises, mais aussi les déplacements des habitants, l'accès aux bourgs et la vie quotidienne. Les bâtiments apparaissent dans la simulation de la vallée ; aucune gare des Saules en service n'est montrée dans les passages accessibles.
+Autour du second pont conçu puis réellement créé, Orin représente une gare et ses dépendances. Le projet doit servir le transport de marchandises, mais aussi les déplacements des habitants, l'accès aux bourgs et la vie quotidienne. Les bâtiments apparaissent dans la simulation de la vallée ; aucune gare des Saules en service n'est montrée dans les passages accessibles.
 
 ## Des usages à faire cohabiter
 
@@ -55,4 +55,4 @@ L'étude doit préserver autant que possible les terres rurales, consulter les p
 
 - **CB45, CDLIV VIII–IX**, message `9757c366-6688-4576-9c09-c3a2b1ae494c`, chapitre accessible partiellement : bâtiments représentés, organisation des circulations et activités locales.
 - **Parole du joueur précédant CDLIV** : gare, entrepôts, services, valorisation locale et souci des dédommagements et des terres rurales.
-- [[GEO-CB45-VALLEE-SAULES|La vallée des Saules]] · [[GEO-CB45-SECOND-PONT|Le second pont à l'étude]] · [[GEO-CB45-ATELIER-ORIGINES|L'Atelier des Origines]].
+- [[GEO-CB45-VALLEE-SAULES|La vallée des Saules]] · [[GEO-CB45-SECOND-PONT|Le second pont créé]] · [[GEO-CB45-ATELIER-ORIGINES|L'Atelier des Origines]].
