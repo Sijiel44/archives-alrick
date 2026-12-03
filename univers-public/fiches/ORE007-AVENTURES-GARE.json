@@ -1,0 +1,31 @@
+{
+  "id": "ORE007-AVENTURES-GARE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Un matin à la Grande Gare",
+  "description": "Les PJ accompagnent un voyageur avec des bagages et choisissent parmi rail, navette et correspondance verticale ; ils rencontrent les agents et peuvent…",
+  "introduction": "District d'Orélys — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Les PJ accompagnent un voyageur avec des bagages et choisissent parmi rail, navette et correspondance verticale ; ils rencontrent les agents et peuvent suggérer un meilleur affichage.\n\nAmorce non jouée, choix ouverts, aucune récompense chiffrée."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

@@ -8,16 +8,23 @@ for (const geo of geography.values()) territories.set(geo.territoire,geo.nomTerr
 const places = new Map(orinorEntries.map(entry => [entry.id, entry]));
 const terroirs = new Set(['ATL-VAU-001','ATL-BRE-001','ATL-SOL-001','ATL-ELS-001','ATL-SSA-001','ATL-ARV-001']);
 const kingdom = new Set(['ATL-ORI-001','ATL-ORG-001', ...terroirs, ...places.keys()]);
+const orinorRegion = region => region === 'ORI-CIT-000' ? 'capital' : region;
 
 export function inTerritory(entry, filters) {
   if (!filters.territoire) return true;
+  const region = filters.territoire === 'orinor' ? orinorRegion(filters.region) : filters.region;
   const geo = geography.get(entry.id);
-  if (geo) return filters.territoire === geo.territoire && (!filters.region || filters.region === geo.region || filters.region === entry.id) && (!filters.kind || filters.kind === geo.type) && !filters.status;
+  if (geo) {
+    const dossierRegion = geo.territoire === 'orinor' ? orinorRegion(geo.region) : geo.region;
+    return filters.territoire === geo.territoire &&
+      (!region || region === dossierRegion || filters.region === entry.id) &&
+      (!filters.kind || filters.kind === geo.type) && !filters.status;
+  }
   if (filters.territoire !== 'orinor') return false;
   if (!kingdom.has(entry.id)) return false;
   const place = places.get(entry.id);
-  if (filters.region === 'capital' && entry.id !== 'ORI-CIT-000') return false;
-  if (filters.region && filters.region !== 'capital' && ![place?.id, place?.regionId].includes(filters.region)) return false;
+  if (region === 'capital' && entry.id !== 'ORI-CIT-000') return false;
+  if (region && region !== 'capital' && ![place?.id, place?.regionId].includes(region)) return false;
   if (filters.kind && (terroirs.has(entry.id) ? 'terroir' : place?.kind) !== filters.kind) return false;
   if (filters.status && place) {
     const retained = place.approvedName || place.approvedRole || place.hasConfirmedFoundation;
@@ -51,7 +58,7 @@ export function setupTerritories(onChange) {
       if (key === 'region') {
         const regions = territory === 'orinor' ? orinorRegions.map(r=>[r.id,r.name]) : [];
         for (const f of fichesPubliques) if (f.geographie?.territoire === territory && f.geographie.type === 'region') regions.push([f.id,f.name]);
-        if (territory === 'orinor') regions.push(['capital','Capitale historique']);
+        if (territory === 'orinor') regions.push(['capital','Orélys et sa couronne']);
         const previous = control.value;
         control.replaceChildren(new Option('Toutes les régions',''), ...regions.map(([id,title])=>new Option(title,id)));
         if (regions.some(([id]) => id === previous)) control.value = previous;
@@ -60,13 +67,14 @@ export function setupTerritories(onChange) {
     }
   }
   select('territoire','Territoire',[['','Tous les territoires'],...territories]);
-  select('region','Région',[['','Toutes les régions'], ...orinorRegions.map(item => [item.id,item.name]),['capital','Capitale historique']]);
+  select('region','Région',[['','Toutes les régions'], ...orinorRegions.map(item => [item.id,item.name]),['capital','Orélys et sa couronne']]);
   select('kind','Type de fiche',[['','Tous les types'],['region','Régions'],['city','Cités'],['locality','Localités'],['terroir','Terroirs'],['lore','Vie et aventures'],['guide','Guide de voyage']]);
   select('status','Filtre du lien historique',[['','Tous'],['retained','Nom ou rôle retenu'],['proposed','Nom proposé']]);
   function read(params) {
     for (const [key, control] of controls) {
       if (key === 'region') updateVisibility();
-      const value = params.get(key);
+      const rawValue = params.get(key);
+      const value = key === 'region' && params.get('territoire') === 'orinor' ? orinorRegion(rawValue) : rawValue;
       control.value = [...control.options].some(o => o.value === value) ? value : '';
     }
     updateVisibility();

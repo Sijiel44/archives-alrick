@@ -1,0 +1,35 @@
+{
+  "id": "ORE007-ATLAS-SOLVIANE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Solviane",
+  "description": "1200 habitants proposés, déduits des 52 000 autres habitants de la couronne et non des cinq communes chiffrées.",
+  "introduction": "Couronne de Sorélia — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Cadre et population",
+      "body": "1200 habitants proposés, déduits des 52 000 autres habitants de la couronne et non des cinq communes chiffrées. Village de vergers, herbes aromatiques, ruchers et ateliers alimentaires ; jardins de famille, petite école et halte de transport terrestre. Partenaire de Sorélle et Nerola sans exclusivité."
+    },
+    {
+      "title": "Vie et rencontres",
+      "body": "Habitants, artisans, voyageurs et services ordinaires ; pas de nouvelle frontière ni distance fixée."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

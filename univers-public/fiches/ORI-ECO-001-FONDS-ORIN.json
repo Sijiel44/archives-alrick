@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-001-FONDS-ORIN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le Fonds des Filières et de la Transmission",
+  "description": "Instrument proposé de réinvestissement des revenus privés d'Orin : redevances, contributions de reconnaissance et dividendes qu'il décide d'affecter.",
+  "introduction": "Instrument proposé de réinvestissement des revenus privés d'Orin : redevances, contributions de reconnaissance et dividendes qu'il décide d'affecter.",
+  "sections": [
+    {
+      "title": "Fonctionnement et conditions",
+      "body": "Les agences de la banque assurent collecte et gestion sous mandat ; le fonds distingue ses recettes, subventions, placements et prêts et ne compte pas les mêmes sommes comme recettes publiques. Priorités : accès aux équipements du premier Cercle, ateliers, apprentissage, recherche, entretien des infrastructures et développement rural. Soutien sur critères publiés, contrôle indépendant des projets et absence de foi obligatoire. Les bénéfices bancaires réinvestis directement dans l'économie suivent un circuit distinct. Aucune propriété de la Couronne sur les fonds d'Orin, ni privilège de marchés publics ; pas de montant ou rendement garanti."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). Décision du créateur ; ECON-CB37-BANQUE-TRESOR et projet de licences CB38. Nom et instrument proposés.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

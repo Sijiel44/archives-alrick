@@ -1,0 +1,36 @@
+{
+  "id": "ORE008-PARC-ATELIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Ateliers d'Élysaréa",
+  "description": "Service interne d'entretien des manèges, accessoires, décors et enchantements, responsable technique Olan Mervec.",
+  "introduction": "Élysaréa — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Portrait et fonctionnement",
+      "body": "Service interne d'entretien des manèges, accessoires, décors et enchantements, responsable technique Olan Mervec. Contrôles avant ouverture, registre d'incidents, équipe d'arrêt et réparation ; partenaires des Bassins et Marches sous contrats. Aucun partage automatique de plans privés ou essais sur visiteurs."
+    },
+    {
+      "title": "En jeu",
+      "body": "Visite, activité, emploi ou collaboration avec les équipes. Prix, capacité, calendrier et performances à préciser ; les zones internes ne sont pas des entreprises distinctes."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE008-PNJ-OLAN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

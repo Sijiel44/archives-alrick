@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-002-DEMOGRAPHIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La population et les besoins économiques",
+  "description": "Hypothèse existante : Orignac 360 000, Côtes 400 000, Hautes Terres 220 000, Bassins 340 000, Marches 280 000, district Orélys 600 000, total 2 200 000…",
+  "introduction": "Données de cadrage, non recensement économique.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Hypothèse existante : Orignac 360 000, Côtes 400 000, Hautes Terres 220 000, Bassins 340 000, Marches 280 000, district Orélys 600 000, total 2 200 000 si district exclu des estimations régionales. Aucun emploi ou production estimé automatiquement par la population. Étudier âge, morphologies, taille des foyers, emploi, travail non rémunéré et mobilité ; distinguer habitants, travailleurs et touristes. Scénario de travail ultérieur : choisir une proportion active, un taux d'emploi et des équivalents temps plein avec définitions explicites ; aucun taux adopté ici. Préparer le panier de consommation et les besoins de services avant d'établir les salaires."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-002 (PR 240). Hypothèses démographiques des lots régionaux antérieurs et ORÉLYS-010 ; calcul vérifié.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

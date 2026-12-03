@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-003-3E833E10AE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Maëron Valis",
+  "description": "Intendant du Palais des Cinq Horizons — titulaire contemporain proposé.",
+  "introduction": "Référence : ORE003-PNJ-MAERON. Orélys — Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Intendant du Palais des Cinq Horizons — titulaire contemporain proposé.*",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Organise personnel, réceptions, entretien et séparation des espaces officiels et privés. Aime les jardins et les préparatifs discrets ; doit protéger les temps de repos des équipes. Ne parle pas au nom d'Orin sans mandat."
+    },
+    {
+      "title": "À la table",
+      "body": "Échange sur un projet, audience selon compétence ou rencontre hors travail. Voix, priorités et limites propres ; aucune ascendance, foi, Cercle, résultat électoral historique ni lien personnel avec Orin inventé."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-003",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

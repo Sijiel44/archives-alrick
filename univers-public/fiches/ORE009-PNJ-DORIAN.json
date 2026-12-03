@@ -1,0 +1,35 @@
+{
+  "id": "ORE009-PNJ-DORIAN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Dorian Velran",
+  "description": "Il privilégie la préparation et les contrats clairs.",
+  "introduction": "Compagnie de la Couronne d'Argent — district d'Orélys.\n\nResponsable d'escorte",
+  "sections": [
+    {
+      "title": "Personnalité et relations",
+      "body": "Il privilégie la préparation et les contrats clairs. Sa réputation l'intéresse, mais il refuse de confondre nom de compagnie et mandat royal."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent demander un service, partager un projet ou rencontrer la personne dans sa vie quotidienne. Espèce, niveau, Cercle et profil 5d6 non imposés."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

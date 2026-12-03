@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-003-2D704A6050",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Tavian Meral",
+  "description": "Ministre des Infrastructures et de l'Ingénierie — titulaire contemporain proposé.",
+  "introduction": "Référence : ORE003-PNJ-TAVIAN. Orélys — Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Ministre des Infrastructures et de l'Ingénierie — titulaire contemporain proposé.*",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Ingénieur devenu responsable public, apprécie les ouvrages durables, les essais indépendants et les réparations. Tend à s'attarder sur les détails techniques ; travaille avec Solène Marval sans lui retirer ses compétences."
+    },
+    {
+      "title": "À la table",
+      "body": "Échange sur un projet, audience selon compétence ou rencontre hors travail. Voix, priorités et limites propres ; aucune ascendance, foi, Cercle, résultat électoral historique ni lien personnel avec Orin inventé."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-003",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

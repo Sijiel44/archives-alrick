@@ -1,0 +1,35 @@
+{
+  "id": "ORE010-COMMUNICATIONS-CORRESPONDANT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "objets",
+  "name": "Auréline — Le Correspondant",
+  "description": "Ateliers et bureaux — district d'Orélys.",
+  "introduction": "Ateliers et bureaux — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "Prototype de terminal de correspondance point à point : texte court saisi ou transcrit avec accord, réception sur support apparié et confirmation distincte. Pas d'enregistrement secret ni de contact à distance sans liaison configurée. Prix, portée et recharge à éprouver par Institut."
+    },
+    {
+      "title": "Conditions",
+      "body": "Fonctions contemporaines de conception ; architecture, alimentation, portée, confidentialité et coût restent à valider avec Magie et ingénierie. Aucun nouveau passage spatial."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Des lecteurs consultent des livres et des tablettes dans une bibliothèque haute",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

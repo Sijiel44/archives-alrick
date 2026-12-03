@@ -1,0 +1,31 @@
+{
+  "id": "ORI-ECO-003-FISCALITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Passer des revenus disponibles au budget public",
+  "description": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "Les salaires proposés sont disponibles, les prix sont des prix finaux de consommation de travail. Aucune retenue directe ni TVA définitive ne leur est associée. Le prochain lot devra construire un pont explicite brut → retenues → disponible, et prix hors taxe → taxe → prix final. Ne pas ajouter une TVA à tous les paniers déjà exprimés en prix finaux. Une modification du taux change la répartition ou le prix final selon hypothèse ; tester effets et aides. Le coût employeur comprend salaire brut et charges éventuelles, distinct du disponible. Les contributions volontaires et redevances privées d'Orin ne sont ni taxes ni recettes publiques. Le budget de chaque Couronne demeure indépendant."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-FISCALITE",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242). ÉCONOMIE-001 fiscalité, CB35 cadre fiscal et CB36 finances ; préparation ÉCONOMIE-004.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ORE010-VEHICULES-COURRIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "objets",
+  "name": "Nacelle — Courrier d'Azur",
+  "description": "Triporteur de livraison avec caisse fermée, compartiments et signalisation.",
+  "introduction": "Maison des Nacelles — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Modèle et usage",
+      "body": "Triporteur de livraison avec caisse fermée, compartiments et signalisation. Peut être utilisé par les Courriers d'Azur ou entreprises selon contrats ; distinct du triporteur Valterre et pas de marché réservé."
+    },
+    {
+      "title": "Service et entretien",
+      "body": "Vente, location ou commande selon distribution. Prix, masse, capacité, vitesse, autonomie, énergie et effets 5d6 restent à établir. Enchantements assistent la mécanique ; freinage, contrôle et arrêt de secours indépendants."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

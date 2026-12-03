@@ -1,0 +1,39 @@
+{
+  "id": "ORI-ECO-003-SALAIRES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La grille de rémunération par qualification",
+  "description": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Hypothèses de départ",
+      "body": "Les montants représentent le revenu disponible mensuel de référence d'un salarié à temps plein, après éventuelles retenues directes ; ni salaire brut ni cotisation officielle ne sont établis. Ils sont à rapprocher du coût employeur lors du budget public. Le plancher proposé est 1 200 UM disponibles. Le niveau de personnage et le Cercle ne déterminent pas automatiquement la rémunération."
+    },
+    {
+      "title": "Valeurs de référence",
+      "body": "Apprenti adulte à temps plein — Bas UM/mois 1 200 · Haut UM/mois 1 450.\nEmployé débutant — Bas UM/mois 1 200 · Haut UM/mois 1 600.\nQualifié — Bas UM/mois 1 600 · Haut UM/mois 2 300.\nSpécialiste — Bas UM/mois 2 300 · Haut UM/mois 3 600.\nMaître / encadrant — Bas UM/mois 3 500 · Haut UM/mois 5 500.\nHaute responsabilité — Bas UM/mois 5 000 · Haut UM/mois 9 000."
+    },
+    {
+      "title": "Bilan et limites",
+      "body": "À 36 h hebdomadaires dans ce modèle, 1 200 UM / 156 h rémunérées = 7,69 UM/h disponibles en moyenne. Primes, pénibilité, responsabilité, temps partiel et saisonnalité sont traités séparément. Les bénéfices et dividendes d'entrepreneurs ne sont pas des salaires."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-002-METIERS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242). ÉCONOMIE-002 métiers ; CB36 comptes de charge et rémunération attachée à la fonction. Valeurs contemporaines proposées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ORI-ECO-003-MONNAIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "L'unité de compte commune et les moyens de paiement",
+  "description": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "La monnaie commune des Deux Couronnes est conservée. Aucun nom ni rapport cuivre/argent/or n'a été retrouvé dans les extraits consultés. Pour calibrer, utiliser UM, unité de compte provisoire, divisée par convention de simulation en 100 centièmes. Proposer pièces et billets sécurisés, comptes bancaires et ordres de paiement compatibles, sans supposer un paiement magique universel ni changer la monnaie des anciens inventaires. Conversion vers anciennes monnaies et prix de campagne : non déterminée ; aucun remplacement automatique. Les périodes mensuelles sont des unités comptables (12 mois et 52 semaines dans le modèle de calcul), non un calendrier fictif arrêté."
+    },
+    {
+      "title": "Continuité",
+      "body": "CB39 p.166–170, monnaie commune, standards et trésors distincts ; ÉCONOMIE-001."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-MONNAIE",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

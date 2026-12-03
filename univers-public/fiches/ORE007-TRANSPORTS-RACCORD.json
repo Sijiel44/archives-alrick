@@ -1,0 +1,36 @@
+{
+  "id": "ORE007-TRANSPORTS-RACCORD",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Pavillon du Passage royal",
+  "description": "Projet d'infrastructure contemporaine : accueil, contrôle des autorisations et correspondance possible avec les espaces publics de l'Espace sur demande…",
+  "introduction": "Couronne Haute, accès civique distinct du Palais — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Organisation",
+      "body": "Projet d'infrastructure contemporaine : accueil, contrôle des autorisations et correspondance possible avec les espaces publics de l'Espace sur demande, uniquement si Orin et les responsables des destinations l'autorisent. Le raccord universitaire de Clairseuil, le raccord touristique des Bassins et les dispositifs médicaux sont distincts. Le domaine comporte des îles à usages distincts, la Maison divine est une communauté et le Palais est privé (CB44, fiche historique relue). Aucune porte directe vers le Palais, l'île de Brégan, la bibliothèque privée ou l'Interuniversité présumée. Le projet de terminal public est développé, son ouverture, destination exacte et fonctionnement restent à valider avec le créateur. MON-PASS-01 : un raccord aménagé n'est pas une Faille. Accueil par agents, procédure de retour et fermeture prévues ; aucun passage actif ajouté par cette fiche."
+    },
+    {
+      "title": "Exploitation et jeu",
+      "body": "Accès selon service ou autorisation, personnel formé, entretien et solution de repli. Capacité, tarifs et performances non chiffrés."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "MON-PASS-01"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

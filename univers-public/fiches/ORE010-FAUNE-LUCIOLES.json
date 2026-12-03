@@ -1,0 +1,31 @@
+{
+  "id": "ORE010-FAUNE-LUCIOLES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "bestiaire",
+  "name": "Les Lucioles de Marée — observations de la baie",
+  "description": "Extension proposée du concept CÔTES-003.B : organismes planctoniques lumineux, apparition variable selon conditions ; aucune identité de lueur avec les…",
+  "introduction": "Baie aux Reflets d'Opale — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Extension proposée du concept CÔTES-003.B : organismes planctoniques lumineux, apparition variable selon conditions ; aucune identité de lueur avec les illusions urbaines et pas d'explication exclusive des reflets opalins. Pas de collecte ni nouveau taxon.\n\nConcept documentaire ou observation locale à transmettre au Bestiaire ; aucun profil de combat, code ESP, rareté chiffrée ou pouvoir validé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

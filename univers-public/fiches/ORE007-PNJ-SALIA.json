@@ -1,0 +1,35 @@
+{
+  "id": "ORE007-PNJ-SALIA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Salia Verren",
+  "description": "Elle écoute les objectifs des personnes et adapte les activités, aime la menuiserie et les promenades.",
+  "introduction": "Maison des Gestes Retrouvés — district d'Orélys.\n\nRééducatrice",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Elle écoute les objectifs des personnes et adapte les activités, aime la menuiserie et les promenades. Refuse de promettre un résultat identique à tous ; dialogue avec les artisans."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent demander un service, proposer un projet ou rencontrer la personne hors fonction. Aucun Cercle, parenté historique ou niveau imposé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

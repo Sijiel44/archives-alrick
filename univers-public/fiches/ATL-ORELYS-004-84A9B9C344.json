@@ -1,0 +1,30 @@
+{
+  "id": "ATL-ORELYS-004-84A9B9C344",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Neris Calvan",
+  "description": "Responsable de la Caisse des Métiers",
+  "introduction": "Référence : ORE004-PNJ-NERIS. Orélys — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Responsable de la Caisse des Métiers*",
+  "sections": [
+    {
+      "title": "Personnalité et rencontre",
+      "body": "Coopérateur patient, attentif aux petites activités, parfois trop sollicité. Connaît les artisans des Faubourgs ; propose de clarifier un budget et les conditions d'un prêt.\n\nCréation contemporaine ; aucune richesse chiffrée, parenté supplémentaire, foi ou lien historique avec Orin supposés."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-004",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

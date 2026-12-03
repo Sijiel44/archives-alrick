@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-003-CREDIT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "L'accessibilité des véhicules et des achats durables",
+  "description": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "Le financement est une option, pas une condition de la prospérité. Exemple Familia : prix 10 000 UM, apport 2 000, principal 8 000 sur 48 mois. Hors intérêts et frais, amortissement du principal 166,67 UM/mois. Coût de fonctionnement hypothétique 65 UM/mois. Coût mensuel additionnel 231,67, marge du foyer à 500 ramenée à 268,33 si aucun poste transport existant n'est réduit. L'apport demande une épargne préalable ; ne pas confondre exemple sans intérêts et offre réelle de la Banque d'Orin. Taux, garanties, durée, coût total et impayés à traiter dans ÉCONOMIE-005. Les ménages modestes privilégient transports publics, cycles, location ou seconde main selon choix."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242). ÉCONOMIE-001 Banque ; ORÉLYS-010 Familia ; simulation.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ORE008-LORE-NYMEA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La Maison des Récits et des Songes",
+  "description": "Lieu culturel et cultuel associé à Nyméa, récits, œuvres et veillées choisies, sans lecture des rêves ni manipulation mentale.",
+  "introduction": "Terrasses des Arts — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Lieu culturel et cultuel associé à Nyméa, récits, œuvres et veillées choisies, sans lecture des rêves ni manipulation mentale. Les artistes gardent leurs droits. Une visite de la puissance relève de sa liberté ; aucun domicile, Ancrage ou nouvelle Autorité établi."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

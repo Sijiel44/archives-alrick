@@ -1,0 +1,31 @@
+{
+  "id": "ORI-ECO-001-ORIGNAC",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Orignac — filières des terroirs",
+  "description": "Priorité : consommation et échanges intérieurs, chaînes de valeur régionales, qualifications, entretien et financement.",
+  "introduction": "Vignes, vergers, cultures, fromages, huiles, transformation alimentaire et gastronomie. Relier les producteurs aux Halles d'Orélys, aux hôtels, restaurants, marchés et établissements de formation. Marques et appellations locales conservées. Développer stockage, logistique, ateliers coopératifs, contrats et financement des petites propriétés ; surveiller dépendance au tourisme et saisonnalité.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Priorité : consommation et échanges intérieurs, chaînes de valeur régionales, qualifications, entretien et financement. Les volumes, coûts, salaires, production et parts de marché seront mesurés dans un lot économique ultérieur."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Coteaux de vignes en terrasses et village en pierre blonde",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). Atlas et lots régionaux précédents ; décision du créateur 2026-12-02. Orientations économiques contemporaines.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-REG-001"
+  }
+}

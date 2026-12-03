@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-006-C94A4619E7",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Ena Virelune",
+  "description": "Elle tient à la diversité des parcelles et à l'entretien du moulin, aime expliquer les différences de goût. Elle peut se montrer exigeante avec les délais.",
+  "introduction": "Référence : ORE006-PNJ-ENA. Véloria — district d'Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.\n\n*Oléicultrice*",
+  "sections": [
+    {
+      "title": "Portrait et relations",
+      "body": "Elle tient à la diversité des parcelles et à l'entretien du moulin, aime expliquer les différences de goût. Elle peut se montrer exigeante avec les délais."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Le personnage peut accueillir, former, négocier ou conseiller dans le cadre de son métier. Voix, choix et limites propres ; aucune parenté historique, foi, richesse ou compétence 5d6 fixée."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-006",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

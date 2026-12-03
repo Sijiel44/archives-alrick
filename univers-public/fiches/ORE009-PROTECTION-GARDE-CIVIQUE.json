@@ -1,0 +1,36 @@
+{
+  "id": "ORE009-PROTECTION-GARDE-CIVIQUE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "La Garde civique d'Orélys",
+  "description": "Service territorial de sécurité publique, accueil, prévention, médiation et intervention selon droit et contrôle judiciaire.",
+  "introduction": "Quartiers et communes — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Rôle",
+      "body": "Service territorial de sécurité publique, accueil, prévention, médiation et intervention selon droit et contrôle judiciaire. Responsable proposé Méral Vossen ; coordination avec les Vigies et les services communaux, pas de milice privée ni surveillance mentale. Règles de procédure à formaliser."
+    },
+    {
+      "title": "En jeu",
+      "body": "Rencontre, candidature ou collaboration selon règles et mandat. Aucun effectif, grade chiffré, profil de combat ou équipement réglementaire fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE009-PNJ-MERAL"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Une audience civique entourée d’habitants et de bâtisseurs",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

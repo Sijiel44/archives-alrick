@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-003-79EA269149",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Darian Alvès",
+  "description": "Ministre des Arts, du Patrimoine et de l'Hospitalité — titulaire contemporain proposé.",
+  "introduction": "Référence : ORE003-PNJ-DARIAN. Orélys — Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Ministre des Arts, du Patrimoine et de l'Hospitalité — titulaire contemporain proposé.*",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Ancien administrateur de théâtre, aime les fêtes de quartier et les collections publiques. Il rêve de commandes monumentales mais doit composer avec les budgets. Collabore avec les artistes #223."
+    },
+    {
+      "title": "À la table",
+      "body": "Échange sur un projet, audience selon compétence ou rencontre hors travail. Voix, priorités et limites propres ; aucune ascendance, foi, Cercle, résultat électoral historique ni lien personnel avec Orin inventé."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-003",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-003-LOGEMENT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Se loger dans les six territoires",
+  "description": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "Hypothèses mensuelles hors eau/énergie : chambre ou colocation 200–350 UM ; petit logement rural ou régional 350–500 ; appartement simple Orélys 550–750 ; logement familial régional 650–950 ; logement familial Orélys 850–1 300 ; villa de prestige 2 500 et plus. Les conditions dépendent de l'état, de l'accès et de la taille, sans imposer un prix régional uniforme. Achat indicatif : petit logement régional 45 000–80 000, logement familial 85 000–160 000, villa 250 000 et plus ; aucun marché de biens disponible garanti. Les baux, dépôts, frais, assurance, entretien et crédit feront l'objet d'ÉCONOMIE-005. Les exemples de budgets sont des locataires, aucun remboursement de prêt n'y est caché."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242). ORÉLYS-006 propriétés et ÉCONOMIE-002 habitat. Fourchettes de travail.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

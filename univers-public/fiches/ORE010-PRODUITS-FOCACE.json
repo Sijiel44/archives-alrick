@@ -1,0 +1,32 @@
+{
+  "id": "ORE010-PRODUITS-FOCACE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "objets",
+  "name": "Le Pain des Embruns",
+  "description": "Orélys et couronne — district d'Orélys.",
+  "introduction": "Orélys et couronne — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Création",
+      "body": "Boulangerie des Trois Terrasses ORE004-ETABLISSEMENTS-BOULANGERIE. Pain plat à l'huile de Virelune et herbes, sel selon provenance ; produit quotidien de la capitale, pas une nouvelle boulangerie.\n\nPrix, ingrédients précis, disponibilité et caractéristiques à définir. Aucun effet médical, de mana ou 5d6."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ATL-ORELYS-004-19D854767C"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Coteaux de vignes en terrasses et village en pierre blonde",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

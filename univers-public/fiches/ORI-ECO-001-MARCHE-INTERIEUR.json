@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-001-MARCHE-INTERIEUR",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le marché intérieur et les chaînes de valeur",
+  "description": "Priorité à la demande des ménages, entreprises, administrations et visiteurs du royaume.",
+  "introduction": "Priorité à la demande des ménages, entreprises, administrations et visiteurs du royaume.",
+  "sections": [
+    {
+      "title": "Fonctionnement et conditions",
+      "body": "Exemple : produits agricoles d'Orignac transformés localement, transportés par les réseaux Veirak, conservés par appareils Foyers Clairs, vendus aux Halles et restaurants d'Orélys ; retour des recettes aux producteurs et services. Exemple industriel : recherche à Clairseuil ou Skalor, prototype avec artisans, fabrication dans les Bassins, vente et réparation dans les communes. Distinguer biens essentiels, biens durables, artisanat, luxe et services. Les importations des Montagnes complètent les ressources et favorisent la spécialisation, sans présumer que tous les biens circulent sans contraintes. Les exportations internationales attendent l'inventaire des capacités, besoins internes, coûts, stocks et normes. Pas de balance commerciale ou PIB inventés."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). Décision du créateur ; réseaux et marques des lots précédents.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

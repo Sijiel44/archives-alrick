@@ -1,0 +1,32 @@
+{
+  "id": "ORE009-COMMERCES-CAFE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Café des Pages",
+  "description": "Vieille Cité — district d'Orélys.",
+  "introduction": "Vieille Cité — district d'Orélys.\n\nCafé-lecture, jeux, pâtisseries et petite bibliothèque de prêt ; géré par Liora Mavès. Les élèves et artisans peuvent y organiser des lectures. Distinct des Archives et du Conservatoire.",
+  "sections": [
+    {
+      "title": "À la table",
+      "body": "Rencontre, achat, réparation ou emploi selon disponibilité. Pas de tarif chiffré ni monopole."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE009-PNJ-LIORA"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

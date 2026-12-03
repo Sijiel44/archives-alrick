@@ -1,0 +1,25 @@
+{
+  "id": "ATL-ORELYS-005-C9A6CD8E27",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Tessa Moriel",
+  "description": "Directrice du Théâtre des Quais",
+  "introduction": "Référence : ORE005-PNJ-TESSA. Orélys — Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Directrice du Théâtre des Quais*\n\nConteuse et metteuse en scène, aime les récits du port, accueille des artistes de passage. Elle a du mal à réduire ses programmes ; aucun lien avec Tessa Varnel.\n\nPersonnage contemporain original ; les PJ peuvent le rencontrer dans son milieu, participer à un projet ou discuter de ses choix. Aucune parenté, fonction historique, rang ou Cercle chiffré présumé.",
+  "sections": [],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-005",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

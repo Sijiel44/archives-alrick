@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-001-MONNAIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La monnaie commune d'Orinor et des Montagnes de l'Aube",
+  "description": "Une seule unité monétaire dans les deux royaumes, à valeur et authentification communes.",
+  "introduction": "Une seule unité monétaire dans les deux royaumes, à valeur et authentification communes.",
+  "sections": [
+    {
+      "title": "Fonctionnement et conditions",
+      "body": "Plusieurs ateliers monétaires autorisés peuvent produire pièces et autres supports de paiement selon les mêmes standards. Proposition : Conseil monétaire des Deux Couronnes, mandat partagé sur émission, qualité, réserves et stabilité, comptes publics, décisions motivées et indépendance opérationnelle face aux budgets nationaux. Les banques commerciales assurent dépôts, paiements et crédit sans pouvoir émettre arbitrairement la monnaie officielle. Pas de financement automatique d'un déficit par création monétaire. Toute adhésion ou sortie est négociée et juridiquement possible. Nom, subdivisions, matérialité, régime de réserve et modalités de vote non fixés : ne pas créer une nouvelle devise concurrente ni des taux de change internes."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). CB39 p.166–168 : Oren, Sariel, Torgarl et Dalen ; décision du créateur 2026-12-02.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

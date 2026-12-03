@@ -1,0 +1,36 @@
+{
+  "id": "ORE009-ACADEMIES-UNIVERSITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Université royale d'Orélys",
+  "description": "Droit, économie, histoire, sciences politiques et administration.",
+  "introduction": "Terrasses du Conseil et Terrasses des Arts — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Fonction et enseignement",
+      "body": "Droit, économie, histoire, sciences politiques et administration. Facultés autonomes, bibliothèque, salles de débat et résidences étudiantes. Rectrice Lyséa Amandel. Partenariats avec Clairseuil et l'Interuniversité dirigée par Níðor ; pas de nouvelle direction des îles ni de duplication de la division médecine de Torven. Stages aux administrations et entreprises sur accord, aucune foi requise."
+    },
+    {
+      "title": "En jeu",
+      "body": "Études, apprentissage, recherche ou projet selon qualifications et disponibilité. Diplômes, durées, frais et mécanique 5d6 ouverts."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE009-PNJ-LYSEA"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Des lecteurs consultent des livres et des tablettes dans une bibliothèque haute",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

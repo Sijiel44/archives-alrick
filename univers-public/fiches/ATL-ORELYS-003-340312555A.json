@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-003-340312555A",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Adren Solvane",
+  "description": "Ministre de la Justice et des Droits civiques — titulaire contemporain proposé.",
+  "introduction": "Référence : ORE003-PNJ-ADREN. Orélys — Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Ministre de la Justice et des Droits civiques — titulaire contemporain proposé.*",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Juriste attaché à l'accès aux recours, écoute les communes et les magistrats ; doit résister à la tentation d'accélérer les réformes sans consultation. Ne juge pas lui-même les affaires."
+    },
+    {
+      "title": "À la table",
+      "body": "Échange sur un projet, audience selon compétence ou rencontre hors travail. Voix, priorités et limites propres ; aucune ascendance, foi, Cercle, résultat électoral historique ni lien personnel avec Orin inventé."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-003",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ORE007-SANTE-READAPTATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Maison des Gestes Retrouvés",
+  "description": "Rééducation et adaptation de la vie quotidienne : ateliers, jardins, appareillage personnalisé et suivi avec les soignants.",
+  "introduction": "Jardins de l'Union — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Organisation et rôle",
+      "body": "Rééducation et adaptation de la vie quotidienne : ateliers, jardins, appareillage personnalisé et suivi avec les soignants. Responsable Salia Verren. Coopération avec artisans, Elystran et la suite de Torven sur accord ; distincte de la Maison des Gestes Libres de Pontelier. Aucun retour de capacité garanti et aucun changement d'identité imposé."
+    },
+    {
+      "title": "Usage en jeu",
+      "body": "Rencontres professionnelles, stages, secours et services selon besoin. Aucun tarif, capacité, délai, effet de soin 5d6 ou droit d'accès divin fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE007-PNJ-SALIA"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Des lecteurs consultent des livres et des tablettes dans une bibliothèque haute",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

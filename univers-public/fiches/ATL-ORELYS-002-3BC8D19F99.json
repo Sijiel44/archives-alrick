@@ -1,0 +1,39 @@
+{
+  "id": "ATL-ORELYS-002-3BC8D19F99",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Ascensions d'Orélys",
+  "description": "Réseau de funiculaires sur rails, ascenseurs publics et plateformes guidées assistés par enchantements. Cabines adaptées aux différents peuples, arrêts reliés aux marchés et institutions, modes de secours, inspection et opérateurs. Les voyageurs n'ont pas besoin de…",
+  "introduction": "Référence de travail : ORE002-INFRASTRUCTURES-VERTICAL. Trois niveaux de la cité — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.",
+  "sections": [
+    {
+      "title": "Fonctionnement",
+      "body": "Réseau de funiculaires sur rails, ascenseurs publics et plateformes guidées assistés par enchantements. Cabines adaptées aux différents peuples, arrêts reliés aux marchés et institutions, modes de secours, inspection et opérateurs. Les voyageurs n'ont pas besoin de maîtriser la magie ; pas de vol libre."
+    },
+    {
+      "title": "Continuité et jeu",
+      "body": "Service contemporain, coût, capacité, horaires et tracés à définir. Les PJ peuvent obtenir un contrat, participer à une étude ou utiliser un service selon conditions. Ingénierie hybride, limites et maintenance documentées."
+    },
+    {
+      "title": "Des accès entre les terrasses",
+      "body": "Les funiculaires des Escaliers des Marées, les ascenseurs de la Couronne Haute et les liaisons de quartier relient les trois niveaux de la capitale. L’Office des Arts et Infrastructures coordonne l’accompagnement des passagers, les cheminements piétons de repli et les inspections des cabines adaptées aux différentes morphologies."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000",
+    "ATL-ORELYS-001-1E384EC106"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-002. Complément du lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "locality",
+    "region": "ORI-CIT-000"
+  }
+}

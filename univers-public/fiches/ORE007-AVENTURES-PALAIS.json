@@ -1,0 +1,31 @@
+{
+  "id": "ORE007-AVENTURES-PALAIS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Les œuvres des cinq terres",
+  "description": "L'intendance prépare une exposition de créations prêtées ; les PJ rencontrent les artistes, vérifient les accords et organisent l'accueil, sans présumer…",
+  "introduction": "District d'Orélys — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "L'intendance prépare une exposition de créations prêtées ; les PJ rencontrent les artistes, vérifient les accords et organisent l'accueil, sans présumer une invitation privée d'Orin.\n\nAmorce non jouée, choix ouverts, aucune récompense chiffrée."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

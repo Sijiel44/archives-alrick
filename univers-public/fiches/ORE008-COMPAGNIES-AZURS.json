@@ -1,0 +1,38 @@
+{
+  "id": "ORE008-COMPAGNIES-AZURS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Les Cartographes des Deux Azurs",
+  "description": "Chercheur Eron Talvis, guide Lysa Néril, instrumentiste adulte Célor Anven.",
+  "introduction": "Ilvarane — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Identité et activités",
+      "body": "Chercheur Eron Talvis, guide Lysa Néril, instrumentiste adulte Célor Anven. Exploration et cartographie côtière et terrestre, coopération avec Observatoire des Deux Azurs et Clairseuil sur accord. Aucun pouvoir de prédire les Failles ou droit de franchir une Porte."
+    },
+    {
+      "title": "En jeu",
+      "body": "Les PJ peuvent solliciter, rejoindre sur accord ou concurrencer la compagnie. Membres nommés à approfondir ; pas de rang, effectifs complets ou profil chiffré."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE009-PNJ-ERON",
+    "ORE009-PNJ-LYSA",
+    "ORE009-PNJ-CELOR"
+  ],
+  "art": {
+    "src": "./media/couronnes/conseil-des-passages.webp",
+    "alt": "Des représentants de plusieurs peuples discutent dans un paysage de vallées",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

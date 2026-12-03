@@ -1,0 +1,36 @@
+{
+  "id": "ORE007-SERVICES-INCENDIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Le Corps des Vigies et des Secours",
+  "description": "Service civil d'incendie, sauvetage et prévention, casernes de proximité, véhicules équipés, réserves d'eau et dispositifs d'alerte entretenus.",
+  "introduction": "District capital — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Fonction",
+      "body": "Service civil d'incendie, sauvetage et prévention, casernes de proximité, véhicules équipés, réserves d'eau et dispositifs d'alerte entretenus. Responsable Kaïs Veldan. Coopération avec ambulances et Office, exercices et inspection ; distinct de l'armée et des Revenants. Aucun pouvoir de contrôle de tous les feux."
+    },
+    {
+      "title": "En jeu",
+      "body": "Service contemporain, missions de métier, projets de quartier et rencontres. Effectifs, tarifs, performances, horaires et financement à définir."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE007-PNJ-KAIS"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Une audience civique entourée d’habitants et de bâtisseurs",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

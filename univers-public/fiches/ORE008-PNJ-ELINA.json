@@ -1,0 +1,35 @@
+{
+  "id": "ORE008-PNJ-ELINA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Elina Rosven",
+  "description": "Attentive aux signes de fatigue, préfère les observations répétées aux assurances des entraîneurs.",
+  "introduction": "Véloria — district d'Orélys.\n\nVétérinaire",
+  "sections": [
+    {
+      "title": "Personnalité et relations",
+      "body": "Attentive aux signes de fatigue, préfère les observations répétées aux assurances des entraîneurs. Aime les promenades à pied ; peut demander aux PJ de l'aider à aménager un lieu de repos."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent participer à un projet, suivre un apprentissage, visiter ou discuter avec la personne. Profil 5d6, espèce et éventuelle foi non imposés."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

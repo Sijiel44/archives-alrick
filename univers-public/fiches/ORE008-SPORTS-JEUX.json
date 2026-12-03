@@ -1,0 +1,35 @@
+{
+  "id": "ORE008-SPORTS-JEUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Les Jeux des Cinq Terres",
+  "description": "Stade et établissements partenaires — district d'Orélys.",
+  "introduction": "Stade et établissements partenaires — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Activités",
+      "body": "Rencontre sportive interrégionale de course, natation, escrime, jeux collectifs et démonstrations arcanotechniques distinctes. Catégories équitables selon disciplines, règles et qualifications à formaliser ; participation et magie déclarées. Distinct des jeux universitaires de la campagne et des fêtes des Autorités. Dates non arrêtées."
+    },
+    {
+      "title": "En jeu",
+      "body": "Pratique de loisir, entraînement ou compétition selon règles ; aucune statistique 5d6, récompense, date ou tarif fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ORE010-MARITIME-FLOTTE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "La Flotte de service d'Orinor",
+  "description": "Ensemble contemporain de missions nationales : secours, surveillance des voies navigables, assistance aux navires et défense sous autorités civiles.",
+  "introduction": "Darse des Veilles — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Fonction",
+      "body": "Ensemble contemporain de missions nationales : secours, surveillance des voies navigables, assistance aux navires et défense sous autorités civiles. Veille maritime existante, ministère de la Défense, port et secours coordonnent leurs responsabilités. Catégories de bâtiments décrites par les fiches suivantes, pas d'effectifs, doctrine ou navires de guerre détaillés ni d'intervention divine garantie."
+    },
+    {
+      "title": "En jeu",
+      "body": "Travail, voyage ou collaboration selon mandat. Aucun tonnage, trajet, prix ou calendrier fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Charpentiers de marine au travail près des quais d’un port",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

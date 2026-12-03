@@ -1,0 +1,30 @@
+{
+  "id": "ATL-ORELYS-004-608DF8EA0C",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Evan Vélorian",
+  "description": "Horloger et mécanicien",
+  "introduction": "Référence : ORE004-PNJ-EVAN. Orélys — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Horloger et mécanicien*",
+  "sections": [
+    {
+      "title": "Personnalité et rencontre",
+      "body": "Aime les objets réparables et les mécanismes miniatures, bavard sur les ressorts. Travaille avec les artisans Arvellan sans lien de parenté présumé ; propose une démonstration.\n\nCréation contemporaine ; aucune richesse chiffrée, parenté supplémentaire, foi ou lien historique avec Orin supposés."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-004",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-002-GAMMES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les cinq gammes de consommation",
+  "description": "Essentiel : pain, logement simple, vêtements, énergie de base, transport courant.",
+  "introduction": "Classification économique transversale, distincte des raretés et niveaux du 5d6.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "1. Essentiel : pain, logement simple, vêtements, énergie de base, transport courant. 2. Courant : biens usuels, repas, outils domestiques et loisirs simples. 3. Confort : amélioration de qualité, appareils assistés et voyages. 4. Professionnel : outils, véhicules utilitaires, formation et maintenance. 5. Prestige : sur-mesure, pièces d'art, palaces, grandes séries limitées ou collections. Un produit professionnel n'est pas forcément plus cher qu'un luxe et un objet magique peut être courant. Cette grille ne remplace pas les catégories locales courant/intermédiaire/prestige ; elle permet de préparer les paniers et prix. Toute correspondance produit doit être validée selon modèle et disponibilité."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-002 (PR 240). #190 APPELLATIONS ; #208 FILIERE ;",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

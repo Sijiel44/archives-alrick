@@ -1,0 +1,33 @@
+{
+  "id": "ORE009-DEMEURES-SONGES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Villa des Songes clairs",
+  "description": "Demeure terrestre proposée à Nyméa, DIV-15, au milieu de jardins et de salons d'écriture.",
+  "introduction": "Ilvarane — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Demeure terrestre proposée à Nyméa, DIV-15, au milieu de jardins et de salons d'écriture. Pavillon de contes ouvert lors d'événements, jardin de lecture et espaces privés séparés. Lieu de création et repos, distinct de la Maison des Récits et des Songes ORE008-LORE-NYMEA. La mise à disposition personnelle dépend de son choix ; aucune acceptation, donation historique, résidence permanente, Ancrage ou accès spatial présumé. Les rêves ne constituent pas une preuve et ne sont jamais imposés.\n\nProposition de résidence contemporaine, pas de fait joué ni d'accès public aux appartements privés."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "DIV-15",
+    "ORE008-LORE-NYMEA"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

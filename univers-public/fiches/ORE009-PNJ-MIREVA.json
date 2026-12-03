@@ -1,0 +1,37 @@
+{
+  "id": "ORE009-PNJ-MIREVA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Mireva Lornis",
+  "description": "Elle aime les mosaïques, les bâtiments accessibles et les projets d'étudiants.",
+  "introduction": "Académie des Arts — district d'Orélys.\n\nDirectrice et architecte",
+  "sections": [
+    {
+      "title": "Personnalité et relations",
+      "body": "Elle aime les mosaïques, les bâtiments accessibles et les projets d'étudiants. Elle peut trop corriger les esquisses ; coopère avec Ilyana Lior et Cassian Elor."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent demander un service, partager un projet ou rencontrer la personne dans sa vie quotidienne. Espèce, niveau, Cercle et profil 5d6 non imposés."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ATL-ORELYS-002-899B8F92B3",
+    "ATL-ORELYS-006-5AA0A33B1A"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

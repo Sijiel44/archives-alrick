@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-001-CONTRIBUTION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La Contribution de Reconnaissance",
+  "description": "Nom proposé pour une pratique contemporaine : nombreux fabricants de produits magiques, même sans brevet d'Orin, consacrent une très faible part de leurs…",
+  "introduction": "Nom proposé pour une pratique contemporaine : nombreux fabricants de produits magiques, même sans brevet d'Orin, consacrent une très faible part de leurs bénéfices à remercier la divinité pour les savoirs, Cercles et fondations d'ingénierie dont ils bénéficient.",
+  "sections": [
+    {
+      "title": "Fonctionnement et conditions",
+      "body": "Versement habituellement automatisé par mandat bancaire volontaire, périodique et révocable ; aucun droit d'activer ou fabriquer un objet ordinaire conditionné au paiement. Les produits non magiques ne sont pas concernés par défaut. Distinguer contribution sur bénéfice (après coûts, selon base comptable définie) et redevance contractuelle de licence (base déterminée par contrat). Pas de double prélèvement obligatoire ; aucun jugement religieux sur ceux qui ne contribuent pas. Aucun taux officiel, obligation universelle ou avantage magique associé. La banque collecte pour le compte d'Orin sur des comptes séparés, retrace les sommes et les réinvestit dans des filières désignées par lui, selon mandat, sans confondre ces fonds avec ses bénéfices propres ou le Trésor."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). Décision du créateur 2026-12-02 ; nom et garanties de volontariat/traçabilité proposés.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

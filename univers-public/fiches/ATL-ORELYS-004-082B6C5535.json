@@ -1,0 +1,30 @@
+{
+  "id": "ATL-ORELYS-004-082B6C5535",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Lysa Terravel",
+  "description": "Responsable de la Chambre des Cinq Terres",
+  "introduction": "Référence : ORE004-PNJ-LYSA. Orélys — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Responsable de la Chambre des Cinq Terres*",
+  "sections": [
+    {
+      "title": "Personnalité et rencontre",
+      "body": "Médiatrice de commerce, adore découvrir les terroirs et encourage les petites maisons. Elle peut se disperser ; présente les PJ aux producteurs sur accord.\n\nCréation contemporaine ; aucune richesse chiffrée, parenté supplémentaire, foi ou lien historique avec Orin supposés."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-004",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

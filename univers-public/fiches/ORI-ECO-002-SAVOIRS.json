@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-002-SAVOIRS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Magie, recherche, enseignement et édition",
+  "description": "Clairseuil, Lanterive, Aubeseuil, Orélys : enseignement, recherche, livres, instruments et arts illusoires.",
+  "introduction": "La connaissance est une filière économique à part entière, avec des biens publics et des services marchands.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Clairseuil, Lanterive, Aubeseuil, Orélys : enseignement, recherche, livres, instruments et arts illusoires. Velsarine, Auréline, Orvalis et Lumerie proposent des objets de gammes différentes, dont certains spécialisés. La formation universellement accessible au Cercle I n'est pas une maîtrise universelle des Cercles avancés. Les chercheurs, artisans et utilisateurs coopèrent selon contrats ; l'Interuniversité de Níðor conserve son autonomie. Métiers : enseignant, copiste, éditeur, runiste, instrumentiste, technicien. Mesurer diplômés, formation continue, prototypes, licences et disponibilité des outils ; aucune science magique vendue automatiquement."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-002 (PR 240). #221 index ; ÉCONOMIE-001 décisions créateur et licences.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

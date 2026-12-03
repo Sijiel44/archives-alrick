@@ -1,0 +1,36 @@
+{
+  "id": "ORE008-FAMILLES-CORBEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "La famille Corbel",
+  "description": "Viana Corbel, directrice d'Élysaréa, son conjoint Lucien, décorateur de théâtre, et leur fille adulte Naïra, apprentie paysagiste.",
+  "introduction": "Santélia — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Portrait familial",
+      "body": "Viana Corbel, directrice d'Élysaréa, son conjoint Lucien, décorateur de théâtre, et leur fille adulte Naïra, apprentie paysagiste. Lucien préfère les spectacles intimes, Viana les grands ensembles ; Naïra défend les jardins accessibles et la protection de la côte. Le parc n'est pas automatiquement propriété familiale."
+    },
+    {
+      "title": "À la table",
+      "body": "Repas, travail, désaccords et projets ordinaires ; chaque membre garde ses choix. Parentés limitées aux relations indiquées, aucune ascendance historique ajoutée."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE008-PNJ-VIANA"
+  ],
+  "art": {
+    "src": "./media/couronnes/conseil-des-passages.webp",
+    "alt": "Des représentants de plusieurs peuples discutent dans un paysage de vallées",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

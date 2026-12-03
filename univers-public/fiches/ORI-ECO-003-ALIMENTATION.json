@@ -1,0 +1,39 @@
+{
+  "id": "ORI-ECO-003-ALIMENTATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les prix du marché et le panier alimentaire",
+  "description": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Hypothèses de départ",
+      "body": "Prix de consommation finaux de travail, sans taux fiscal fixé : pain 2 UM, lait ou équivalent 2 UM/L, œufs 5 UM/douzaine, céréales 3 UM/kg, fromage courant 12 UM/kg, fruits/légumes 2,50 UM/kg en moyenne, poisson courant 10–18 UM/kg, repas simple 8–12 UM, restaurant intermédiaire 18–30 UM, grande table 60–120 UM par personne hors extras. Les prix varient avec récolte, origine et saison."
+    },
+    {
+      "title": "Valeurs de référence",
+      "body": "Pain — Quantité 18 · Prix unitaire 2 · Total 36.\nCéréales et farine, kg — Quantité 6 · Prix unitaire 3 · Total 18.\nLait ou équivalent, L — Quantité 10 · Prix unitaire 2 · Total 20.\nŒufs, douzaine — Quantité 2 · Prix unitaire 5 · Total 10.\nFromage, kg — Quantité 1,5 · Prix unitaire 12 · Total 18.\nFruits et légumes, kg — Quantité 20 · Prix unitaire 2,5 · Total 50.\nProtéines diverses, kg — Quantité 6 · Prix unitaire 10 · Total 60.\nHuile, assaisonnements et compléments — Quantité 1 · Prix unitaire 18 · Total 18."
+    },
+    {
+      "title": "Bilan et limites",
+      "body": "Panier mensuel illustratif pour adulte seul, non prescription nutritionnelle ni ration exhaustive :\n\nTotal 230 UM. Adapter aux besoins des espèces, des familles et des saisons ; ne pas déduire une suffisance nutritionnelle de ce panier financier."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-002-ALIMENTATION",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242). ÉCONOMIE-002 alimentation/gastronomie, produits régionaux. Prix proposés.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}
