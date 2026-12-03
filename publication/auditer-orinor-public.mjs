@@ -651,3 +651,22 @@ const pnjAtlas = variants.filter(entry => entry.category === 'atlas' && /(?:^|-)
 console.log('PNJ_ATLAS_ORINOR=' + JSON.stringify(pnjAtlas.map(({ id, title }) => ({ id, title }))));
 const ids = [...entries.keys()];
 for (let i = 0; i < ids.length; i += 100) console.log('CODES_PUBLICS=' + JSON.stringify(ids.slice(i, i + 100)));
+if (!fixture) {
+  const url = `${site}/univers-public.mjs`;
+  const moduleResponse = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(30_000) });
+  assert.equal(moduleResponse.status, 200, 'Lecteur public des fiches');
+  const source = await moduleResponse.text();
+  const json = source.match(/^\s*export const fichesPubliques\s*=\s*([\s\S]+?);\s*$/);
+  const rows = json ? JSON.parse(json[1]) : [];
+  const byId = new Map(rows.map(row => [row.id, row]));
+  for (const id of ["ATL-ORELYS-002-47A9EC7E53","ATL-ORELYS-002-0A8B5F8DA2","ATL-ORELYS-002-D4860DBB31","ATL-ORELYS-002-533BB30F65","ATL-ORELYS-002-FFA52C5CA2","ATL-ORELYS-002-355CB3B3D1","ATL-ORELYS-002-899B8F92B3","ATL-ORELYS-002-EC8B24EE65","ATL-ORELYS-003-C69AAFBF77","ATL-ORELYS-003-7BB8951A72","ATL-ORELYS-003-F81E3192C0","ATL-ORELYS-003-340312555A","ATL-ORELYS-003-C25D322EE9","ATL-ORELYS-003-B595F311F1","ATL-ORELYS-003-B0CB202F17","ATL-ORELYS-003-6CF4D79BA1","ATL-ORELYS-003-067496C11D","ATL-ORELYS-003-2D704A6050","ATL-ORELYS-003-01CB42FF03","ATL-ORELYS-003-79EA269149","ATL-ORELYS-003-7FDDAA5D40","ATL-ORELYS-003-2C4A99005C","ATL-ORELYS-003-3E833E10AE","ATL-ORELYS-004-BDEA186DA2","ATL-ORELYS-004-84A9B9C344","ATL-ORELYS-004-361CB4DE53","ATL-ORELYS-004-082B6C5535","ATL-ORELYS-004-37DA90342D","ATL-ORELYS-004-3911B5CD25","ATL-ORELYS-004-63A961C0C9","ATL-ORELYS-004-608DF8EA0C","ATL-ORELYS-004-34E8518DF0","ATL-ORELYS-004-0C4A5A850C","ATL-ORELYS-004-F347815FCE","ATL-ORELYS-004-36A8373A56","ATL-ORELYS-004-C95F84BD1E","ATL-ORELYS-004-83EE61D27F","ATL-ORELYS-004-1147208660","ATL-ORELYS-005-3F1253D2E5","ATL-ORELYS-005-C27F8CBA45","ATL-ORELYS-005-D7AC95C303","ATL-ORELYS-005-D5CF60A55C","ATL-ORELYS-005-74854A6817","ATL-ORELYS-005-6BACA1DC3D","ATL-ORELYS-005-C9A6CD8E27","ATL-ORELYS-005-8078893268","ATL-ORELYS-006-73D08E36CC","ATL-ORELYS-006-22D6AD2639","ATL-ORELYS-006-5AA0A33B1A","ATL-ORELYS-006-04A15CC05B","ATL-ORELYS-006-104AA4944D","ATL-ORELYS-006-EB2FEDAD5A","ATL-ORELYS-006-8C15CB5ADA","ATL-ORELYS-006-E9A612DC8A","ATL-ORELYS-006-D6ABE6975E","ATL-ORELYS-006-0C99D69A33","ATL-ORELYS-006-C94A4619E7","ATL-ORELYS-006-5B9CC5C34E","ATL-ORELYS-006-4ED3F071CD","ATL-ORELYS-002-9280BD2944","ATL-ORELYS-002-3BC8D19F99","ATL-ORELYS-001-17FE97651A","ATL-ORELYS-001-454944955C","ATL-ORELYS-003-4EBF57E7B6","ATL-COTES-001-F49BFC318F","ATL-ORELYS-001-949EB15E01","ATL-ORELYS-004-BE6C7195E1","ATL-ORELYS-005-E5D3120D08","ATL-ORELYS-001-7C1567AA76"]) {
+    const info = entries.get(id);
+    const row = byId.get(id);
+    console.log('LECTURE_ORINOR=' + JSON.stringify({ id, name: row?.name, category: info?.category, type: row?.type, owner: info?.sourceCollection, geographie: row?.geographie }));
+  }
+  const media = ["./media/atlas/orignac-vignes.webp","./media/atlas/aubegrise-marches.webp","./media/cultures/balances-des-fleuves.webp","./media/cultures/chantiers-de-valbrume.webp","./media/cultures/serments-de-pierre.webp","./media/cultures/memoires-vivantes.webp","./media/couronnes/conseil-des-passages.webp","./media/couronnes/assemblee-des-droits.webp"];
+  for (const path of media) {
+    const response = await fetch(new URL(path, `${site}/`), { method: 'HEAD', signal: AbortSignal.timeout(20_000) });
+    console.log('MEDIA_ORINOR=' + JSON.stringify({ path, status: response.status, type: response.headers.get('content-type') }));
+  }
+}
