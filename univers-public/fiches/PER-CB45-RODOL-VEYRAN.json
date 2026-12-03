@@ -1,0 +1,34 @@
+{
+  "id": "PER-CB45-RODOL-VEYRAN",
+  "category": "personnages",
+  "name": "Rodol Veyran — Contremaître du relais",
+  "description": "Rodol est le contremaître humain trapu rencontré au quai du grand relais des Marchands, auprès de Mirelda et Renald.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Identité et rôle attestés",
+      "body": "Rodol est le contremaître humain trapu rencontré au quai du grand relais des Marchands, auprès de Mirelda et Renald. Il explique l’incompatibilité entre une charrette habituelle et de nouveaux tonneaux. Son emploi n’est pas celui de Garen Vols au moulin."
+    },
+    {
+      "title": "Apports et état du travail",
+      "body": "Il défend la place des véhicules et des utilisateurs dans les plans de manutention. Des berceaux sur une base commune sont envisagés ; les matériaux du relais peuvent servir à un premier assemblage. Les tonneaux restent sur leurs cales à la fin du passage : le prototype n’est pas déjà certifié et la livraison n’est pas annoncée partie."
+    },
+    {
+      "title": "Relations et autonomie",
+      "body": "Cette fiche concerne la personne de l’époque de l’Odyssée. Sa participation aux échanges ne lui attribue ni adhésion religieuse, ni appartenance aux Revenants, ni droit de décision sur les autres personnes. Aucun portrait exact, chiffre de compétence ou état cinq siècles plus tard n’est déduit."
+    },
+    {
+      "title": "En jeu — proposition",
+      "body": "Une rencontre autour de son métier ou de la question laissée ouverte permet de confronter besoins, moyens et décisions. Cette amorce est nouvelle : la table choisit les interlocuteurs, les obstacles et les résultats, en conservant les choix du personnage."
+    }
+  ],
+  "links": [],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

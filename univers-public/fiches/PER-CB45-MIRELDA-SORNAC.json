@@ -1,0 +1,37 @@
+{
+  "id": "PER-CB45-MIRELDA-SORNAC",
+  "category": "personnages",
+  "name": "Mirelda Sornac",
+  "description": "Directrice du grand relais des Marchands",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Une responsable de terrain",
+      "body": "Mirelda dirige le grand relais des Marchands d’Orignac. Veste de travail, registres et notes l’accompagnent. Sa connaissance des cargaisons, de la manutention et des contraintes quotidiennes donne une base concrète aux discussions. Elle est distincte de Mirelda Chêneclair, tonnelière des sources antérieures."
+    },
+    {
+      "title": "Travaux et relations",
+      "body": "Elle présente les problèmes de stockage, de coordination des transporteurs et de chargement à Orin, Dalen et Renald. Elle défend l’autonomie de son établissement face à une organisation centrale qui voudrait régler chaque départ. Les douze tonneaux et la comparaison avec Valbrume déclenchent la réflexion sur les supports compatibles."
+    },
+    {
+      "title": "État des décisions",
+      "body": "Son relais devient un terrain d’étude et de futurs essais. Les plans, la compatibilité progressive et la coopération sont discutés ; cela n’atteste pas la transformation complète de tous les entrepôts. Sa présence au travail ne vaut ni appartenance à la Maison divine ni direction nationale des transports."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "Une cargaison mal identifiée, un quai encombré ou une incompatibilité de supports peut ouvrir une rencontre. Mirelda demande des solutions utilisables par les travailleurs. L’incident et son résultat restent à choisir par la table."
+    }
+  ],
+  "links": [
+    "PER-CB45-LEONIE-BRESSAC",
+    "GEO-CB45-CHAMBRE-METIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

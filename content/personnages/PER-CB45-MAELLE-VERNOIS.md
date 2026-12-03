@@ -1,54 +1,49 @@
 ---
 publish: true
 title: "Maëlle Vernois"
-code: "PER-CB45-MAELLE-VERNOIS"
-categorie: "personnage"
-canon_statut: "faits_joues"
-etat_editorial: "en_cours"
-ancre_documentaire: "CB45, CDLIV I–IX ; CDLV I–IX ; CDLVI I–IV, VI, VIII et XII"
-source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; extraits accessibles des messages narratifs, chaque extrait limité à 20 000 caractères et tronqué en fin"
-derniere_revision_documentaire: "2026-12-02"
-visibilite: "publique_avec_avertissement"
+description: "Responsable des ouvrages publics du secteur des Saules, attentive aux écoulements, aux usages et aux inspections."
 spoilers: true
 unlisted: true
+visibilite: "publique_avec_avertissement"
+canon_statut: "faits_joues"
+etat_editorial: "en_cours"
 portee: "jdr_alrick"
+source_brute: "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; M235 (2e0ed5e1-d9ac-4590-9f5a-2ef847793e0a); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c); M240 (df6776d2-fd0d-4850-8c09-6101aed6c4be); M242 (ee572d05-669a-4131-a4b8-bb2428546d80)"
+ancre_documentaire: "CB45 ; messages 235, 238, 240, 242"
+derniere_revision_documentaire: "2026-12-03"
 public_cible: ["lecteurs", "mj"]
-usage_en_jeu: ["reference", "rencontre", "continuite"]
-periode: "Époque de L’Odyssée d’Orin, séance CB45"
-description: "Interlocutrice de la vallée des Saules attentive à l’eau, aux usages du pont, aux accès et aux effets locaux des transports."
-tags: [cb45, orinor, transports]
+usage_en_jeu: ["reference", "continuite"]
+periode: "L’Odyssée d’Orin, cinq siècles avant les Chroniques"
+code: "PER-CB45-MAELLE-VERNOIS"
+categorie: "personnage"
 ---
 
 # Maëlle Vernois
 
-Maëlle Vernois participe aux échanges sur le pont des Saules, puis aux visites et au travail de l’Atelier des Origines. Elle relie les possibilités techniques aux contraintes de la vallée : niveaux de l’eau, moulins, entretien des berges, circulation des habitants et terres utiles. **Sa fonction administrative exacte n’est pas donnée dans les passages accessibles.**
+## Une responsabilité locale attestée
 
-## Ce qu’elle dit et observe
+Maëlle accueille Orin en se présentant comme responsable des ouvrages publics du secteur. Elle connaît l’entretien du vieux pont, l’augmentation des charges, les crues et les déplacements des habitants. Elle n’est pas nommée maire ou responsable nationale par cette scène.
 
-Interrogée sur le fluvial, elle rapporte que certaines possibilités ont été examinées, sans véritable étude de réseau. Elle évoque des secteurs amont peu profonds en saison sèche et reconnaît que cette option n’a pas été sérieusement réévaluée depuis longtemps. Il s’agit de son état des connaissances en scène, **pas d’un relevé hydrologique complet**. Elle demande d’étudier débits, profondeurs, ouvrages existants, éventuelles écluses et conséquences écologiques.
+## Un problème à plusieurs dimensions
 
-Dans la simulation, elle reconnaît l’arche où les réparations étaient devenues fréquentes. Elle souhaite préserver l’identité du vieux pont et, après sa restauration réelle, demande de nouvelles limites de charge. Avec [[PER-CB45-DORRIK-BASSE-PIERRE|Dorrik]], qui souhaite une inspection, elle distingue l’ouvrage restauré de son ouverture à la circulation.
+Elle met en relation les contraintes du moulin, des écoulements, des maisons et des terres agricoles. Elle reconnaît les questions de Bellan sur les compensations et veut éviter de découvrir les impacts après les travaux. Ses interventions ne sont pas un accord foncier signé pour tous les propriétaires.
 
-Pour le second pont, elle signale le risque de modifier les écoulements près du moulin, demande un accès d’entretien des berges et remarque le passage laissé à la rivière. Sur le plan de gare, elle demande que les voyageurs croisent le moins possible les convois lourds. Le second ouvrage, les accès et la gare restent dans le travail de conception visible ; son intervention ne prouve pas leur réalisation sur le terrain.
+## Après la création des deux ouvrages
 
-## Visite et étude des transports
+L’ancien pont est restauré et le nouveau pont est réellement créé. Maëlle rappelle la nécessité de vérifier dispositifs, raccordements et conditions d’exploitation. Elle prépare les mesures de sécurité et de circulation ; le récit ne certifie pas une ouverture sans restriction.
 
-Elle prend le train intérieur, visite l’île universitaire et partage le repas chez Garrik et Maëlys avec les visiteurs. Elle s’intéresse aux ateliers pédagogiques et aux métiers nécessaires à l’entretien d’un futur réseau. Aucune inscription, embauche ou convention universitaire ne résulte de ces échanges.
+## Eau et services
 
-Devant la carte d’Orinor, elle rappelle qu’un tracé peu coûteux peut dégrader des terres utiles ou des milieux fragiles. Elle souhaite adapter les éventuels chariots autopropulsés aux routes existantes, plutôt que supposer la reconstruction générale du réseau. Elle rappelle également les courants des cours d’eau examinés pour les bateaux à quille variable.
+Elle contribue aux discussions sur la navigation, l’accès aux services, les personnes à mobilité réduite et la résilience du réseau. Le fleuve demeure un milieu vivant aux usages multiples ; sa navigabilité régulière reste à étudier.
 
-## Accès des habitants et suites ouvertes
+## En jeu — propositions
 
-Dans CDLVI, Maëlle souligne qu’une route entretenue peut rester inaccessible à des personnes âgées, à des enfants ou à des habitants ayant des difficultés de déplacement. Elle associe la fiabilité des ouvrages à l’accès des secours. Lorsque [[PER-CB45-HECTOR-MARVAUX|Hector]] propose des passages publics pour les familles et les soins, elle en reconnaît l’intérêt médical : **elle n’annonce pas leur création**.
+Une inspection, un scénario de crue ou une concertation sur des accès peut constituer une suite. Les résultats doivent être joués ou sourcés. Maëlle ne devient pas une autorité infaillible sur tous les risques techniques ou écologiques.
 
-Ses contributions sont complémentaires de celles de [[PER-CB39-DALEN-MIR|Dalen]], Dorrik, Hector et [[PER-CB45-BELLAN|Bellan]]. Elles n’établissent ni lien familial entre eux, ni fonction souveraine, ni adhésion à la Maison divine.
+## Fiches liées
 
-Pour la reprise, lui demander quelles observations locales doivent être vérifiées ou comment recueillir les besoins des personnes peu mobiles conserve son rôle de séance. La désigner maire, ingénieure en chef ou directrice de projet demanderait une source supplémentaire.
+[[GEO-CB45-PONT-SAULES]] · [[GEO-CB45-SECOND-PONT]] · [[GEO-CB45-VALLEE-SAULES]]
 
 ## Sources
 
-- CB45, message `9757c366-6688-4576-9c09-c3a2b1ae494c`, chapitre CDLIV, I–IX : fluvial, pont, berges, gare et activités de la vallée.
-- CB45, message `df6776d2-fd0d-4850-8c09-6101aed6c4be`, chapitre CDLV, I–IX : visites, formation, tracés et véhicules envisagés.
-- CB45, message `ee572d05-669a-4131-a4b8-bb2428546d80`, chapitre CDLVI, I–IV, VI, VIII et XII : accessibilité, fiabilité, besoins et proposition de passages publics.
-
-Les extraits sont limités à 20 000 caractères par message et tronqués ; aucun titre ou engagement situé hors des passages lus n’est ajouté.
+Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. M235 (2e0ed5e1-d9ac-4590-9f5a-2ef847793e0a); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c); M240 (df6776d2-fd0d-4850-8c09-6101aed6c4be); M242 (ee572d05-669a-4131-a4b8-bb2428546d80). Les numéros M désignent les messages de la transcription, pas des pages ni des paragraphes du brut.

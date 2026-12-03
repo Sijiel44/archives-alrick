@@ -1,53 +1,53 @@
 ---
 publish: true
+title: "Le second pont de la vallée des Saules"
+description: "Pont lourd réellement créé en fin de CDLIV ; réservations ferroviaires présentes, exploitation et raccordements encore à préparer."
 spoilers: true
 unlisted: true
-title: "Le second pont de la vallée des Saules"
+visibilite: "publique_avec_avertissement"
+canon_statut: "faits_joues"
+etat_editorial: "en_cours"
+portee: "jdr_alrick"
+source_brute: "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; M235 (2e0ed5e1-d9ac-4590-9f5a-2ef847793e0a); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c); M240 (df6776d2-fd0d-4850-8c09-6101aed6c4be)"
+ancre_documentaire: "CB45 ; messages 235, 238, 240"
+derniere_revision_documentaire: "2026-12-03"
+public_cible: ["lecteurs", "mj"]
+usage_en_jeu: ["reference", "continuite"]
+periode: "L’Odyssée d’Orin, cinq siècles avant les Chroniques"
 code: "GEO-CB45-SECOND-PONT"
 categorie: "lieu"
-canon_statut: "projet_en_cours"
-ancre_documentaire: "CB45, CDLIV et CDLV"
-source_brute: "CB45 CDLIV VI–VIII, message 9757c366-6688-4576-9c09-c3a2b1ae494c ; CDLV I et V–VI, message df6776d2-fd0d-4850-8c09-6101aed6c4be"
-derniere_revision_documentaire: "2026-12-02"
-visibilite: "publique_avec_avertissement"
-description: "Un franchissement lourd conçu en simulation pour compléter le pont ancien et réserver une place au rail comme à la rivière."
-tags: [lieu, projet, pont, saules, cb45]
-etat_editorial: en_cours
-portee: "jdr_alrick"
-public_cible: [lecteurs, joueurs, mj]
-usage_en_jeu: [reference, continuite]
-periode: "L'Odyssée d'Orin, séance CB45"
 ---
 
-Le second pont répond à une fonction différente de celle du vieux pont des Saules : supporter les convois importants et permettre un futur passage ferroviaire. Sa conception est élaborée collectivement dans l'Atelier des Origines, sur la représentation de la vallée. Sa construction sur le terrain n'est pas attestée dans les passages accessibles.
+# Le second pont de la vallée des Saules
 
-> [!info] Ouvrage conçu dans la maquette
-> La séance montre des variantes de tracé, des essais de charge et de crue, puis une conception plus satisfaisante. Elle décrit explicitement la réalisation réelle de la restauration du pont ancien, mais aucun transfert équivalent n'est raconté pour ce second ouvrage.
+## État réel corrigé
 
-## Un tracé qui change avec les objections
+La conception commence dans la représentation de la vallée, mais la section XI du chapitre CDLIV raconte ensuite la matérialisation du pont dans le monde réel. Les fondations, structures porteuses, éléments métalliques et dispositifs d’ingénierie magique prennent forme. Le retour dans la vallée confirme la présence de deux ponts. L’ancienne description limitée à une simulation est donc dépassée.
 
-Les premières variantes tiennent compte des pâturages de Bellan, des maisons, des terres agricoles, du moulin, des zones inondables et de l'accès aux deux bourgs. Dorrik signale les pentes incompatibles avec le rail ; Dalen fait modifier les courbes trop serrées et examine les futurs raccordements. Maëlle protège les écoulements, l'accès au moulin et l'entretien des berges.
+## Des fonctions complémentaires
 
-Bellan propose de déplacer le passage vers des terres moins productives. Le tracé s'allonge, mais préserve davantage de pâturages. Hector demande un accès direct pour les véhicules agricoles. Ces contributions produisent une meilleure solution de travail, pas un accord foncier définitif ni la disparition de tous les impacts.
+L’ancien pont conserve la vie quotidienne et sa mémoire. Le nouveau accueille les charges lourdes et réserve un passage à de futures voies ferrées. Aucun réseau ferroviaire régional n’est encore en service. Les dégagements de la rivière permettent d’examiner une navigation future, sans prouver sa faisabilité sur tout le parcours.
 
-## La conception représentée
+## Une conception collective
 
-Le projet sépare les zones routières et ferroviaires. Les piles, la structure et les fondations sont pensées pour les charges lourdes et les crues, avec accès techniques, surveillance des contraintes et protections contre certains accidents. Orin recherche une ingénierie que les équipes du royaume pourront comprendre et entretenir.
+Dorrik examine pentes, fondations et contraintes ; Dalen les raccordements et la complémentarité des réseaux ; Maëlle les écoulements, le moulin et les usages ; Hector les accès agricoles ; Bellan les pâturages. Les ajustements réduisent l’emprise sur les meilleures terres, sans résoudre toutes les questions foncières.
 
-Les arches doivent conserver un passage utile à la rivière afin de ne pas bloquer une éventuelle desserte fluviale. La navigabilité de celle-ci reste une question d'étude. Ni gabarit définitif, ni dimensions, ni charge maximale, ni coût de chantier ne sont fixés par la scène disponible.
+## Ce qui reste à vérifier
 
-## Place dans le système de transport
+Maëlle demande encore le contrôle des dispositifs, raccordements et conditions d’exploitation. Dorrik échange sur les inspections à organiser. La scène ne donne ni charge certifiée, ni dimensions universelles, ni autorisation d’ouverture sans restriction. La puissance de création ne remplace pas cette vérification.
 
-L'ancien pont doit garder la circulation locale compatible ; le nouveau recevrait les flux plus lourds. Une gare, des entrepôts et des accès aux bourgs sont proposés à proximité. Cette complémentarité évite de demander au patrimoine ancien de répondre seul à tous les futurs usages.
+## Gare et emprises
 
-Le projet local alimente ensuite une étude nationale. En CDLV, Orin précise que la carte du royaume ouvre une analyse préalable. Les tracés supposés et les infrastructures souhaitées ne deviennent donc pas des décisions de construction par leur apparition dans l'atelier.
+Les routes de connexion doivent suivre les procédures normales. La gare et les entrepôts restent des projets, avec terrains à confirmer. Compensation des pertes de revenus, usages des parcelles et participation des habitants restent des dossiers à traiter ; aucune indemnité versée n’est inventée.
 
-## Questions avant réalisation
+## Une histoire, pas un état contemporain garanti
 
-Le terrain doit encore confirmer les fondations, les écoulements et les contraintes d'emprise. Les communautés et propriétaires doivent être consultés ; les conditions d'indemnisation, les accès pendant les travaux, les responsables, l'entretien et le calendrier restent à définir. La puissance de création d'Orin peut modifier les moyens techniques disponibles ; elle n'arrête pas à elle seule ces choix.
+L’ouvrage est une réalisation de l’époque de l’Odyssée. Sa création ne permet pas d’affirmer son maintien, ses transformations ou les réseaux qui l’empruntent cinq siècles plus tard. La vallée historique n’est pas fusionnée avec un autre lieu partageant le nom des Saules.
 
-## Sources et liens
+## Fiches liées
 
-- **CB45, CDLIV VI–VIII**, message `9757c366-6688-4576-9c09-c3a2b1ae494c`, chapitre accessible partiellement : variantes, conception du second pont et pôle voisin.
-- **CB45, CDLV I, V–VI**, message `df6776d2-fd0d-4850-8c09-6101aed6c4be` : plans conservés, étude générale et niveau de preuve des flux.
-- [[GEO-CB45-PONT-SAULES|Le pont ancien réellement restauré]] · [[GEO-CB45-VALLEE-SAULES|La vallée et ses usages]] · [[GEO-CB45-POLE-SAULES|Gare et entrepôts projetés]] · [[GEO-CB45-ATELIER-ORIGINES|L'Atelier des Origines]].
+[[GEO-CB45-PONT-SAULES]] · [[GEO-CB45-POLE-SAULES]] · [[GEO-CB45-VALLEE-SAULES]]
+
+## Sources
+
+Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. M235 (2e0ed5e1-d9ac-4590-9f5a-2ef847793e0a); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c); M240 (df6776d2-fd0d-4850-8c09-6101aed6c4be). Les numéros M désignent les messages de la transcription, pas des pages ni des paragraphes du brut.

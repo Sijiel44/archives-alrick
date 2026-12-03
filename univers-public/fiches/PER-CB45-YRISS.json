@@ -1,0 +1,37 @@
+{
+  "id": "PER-CB45-YRISS",
+  "category": "personnages",
+  "name": "Yriss — La partenaire de Kelm",
+  "description": "Fée liée librement à Kelm, attentive aux relations entre courants magiques.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Une rencontre singulière",
+      "body": "Yriss se présente parmi les premières fées du domaine. Ses deux paires d’ailes ont des reflets bleu-vert et des lignes dorées. Kelm propose son nom et elle l’accepte. Leur rapprochement et leur lien sont joués ; Yriss n’est pas une autre forme de Selena."
+    },
+    {
+      "title": "Affinité et complémentarité",
+      "body": "La narration lui attribue une perception fine des courants magiques et de leurs variations. Kelm apporte l’expérience de terrain ; leur coordination et les apprentissages possibles restent à développer. Cette affinité ne donne pas à Kelm une maîtrise instantanée de nouveaux Cercles et ne transforme pas Yriss en détecteur infaillible."
+    },
+    {
+      "title": "Vie et relations",
+      "body": "Elle rencontre Amelia et les compagnons, partage les repas, observe les jeux et découvre les lieux. Sa vivacité et ses réponses malicieuses la distinguent d’un simple auxiliaire de combat. Elle conserve sa volonté et ses besoins propres, indépendamment de l’appartenance de Kelm aux Revenants."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "Un exercice de perception, une lecture commune ou une décision sur les limites d’une mission peuvent faire intervenir les deux partenaires. Ces scènes sont proposées. Aucun contrat, pouvoir chiffré, obligation de servir la Maison ou transfert automatique de compétences n’en découle."
+    }
+  ],
+  "links": [
+    "PER-CB45-SELENA",
+    "LORE-CB45-PEUPLE-FEES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

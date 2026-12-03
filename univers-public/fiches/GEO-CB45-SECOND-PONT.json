@@ -1,56 +1,52 @@
 {
   "id": "GEO-CB45-SECOND-PONT",
   "category": "atlas",
-  "name": "Le second pont projeté des Saules",
-  "description": "Un projet historique de franchissement lourd, pensé pour la route, le rail et le passage de l’eau.",
-  "introduction": "Cinq siècles avant le présent des Chroniques, un second franchissement fut conçu pour la vallée des Saules. Ce dossier décrit un projet historique élaboré en simulation. Il n’établit ni sa construction à l’époque d’Orin ni son existence dans le paysage contemporain.",
+  "name": "Le second pont de la vallée des Saules",
+  "description": "Pont lourd réellement créé en fin de CDLIV ; réservations ferroviaires présentes, exploitation et raccordements encore à préparer.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
   "sections": [
     {
-      "title": "Deux ouvrages pour deux fonctions",
-      "body": "Le pont ancien devait conserver une vocation de proximité après sa restauration. Le nouvel ouvrage répondait aux convois importants et à un futur passage ferroviaire. Cette séparation permettait de préserver le patrimoine sans lui imposer les charges d’un réseau nouveau. Elle ne signifiait pas qu’une voie ferrée traversait déjà la vallée : le rail faisait partie des contraintes et des possibilités de conception."
+      "title": "État réel corrigé",
+      "body": "La conception commence dans la représentation de la vallée, mais la section XI du chapitre CDLIV raconte ensuite la matérialisation du pont dans le monde réel. Les fondations, structures porteuses, éléments métalliques et dispositifs d’ingénierie magique prennent forme. Le retour dans la vallée confirme la présence de deux ponts. L’ancienne description limitée à une simulation est donc dépassée."
     },
     {
-      "title": "Choisir un passage",
-      "body": "Les variantes de tracé tenaient compte des maisons, des terres agricoles, des pâturages, du moulin, des zones inondables et des accès aux deux bourgs. Pentes et courbes devaient convenir au futur rail. La recherche d’une ligne utile ne se limitait donc pas au plus court chemin. Les propositions pouvaient changer lorsque l’expérience d’un usager révélait une difficulté invisible dans le premier dessin."
+      "title": "Des fonctions complémentaires",
+      "body": "L’ancien pont conserve la vie quotidienne et sa mémoire. Le nouveau accueille les charges lourdes et réserve un passage à de futures voies ferrées. Aucun réseau ferroviaire régional n’est encore en service. Les dégagements de la rivière permettent d’examiner une navigation future, sans prouver sa faisabilité sur tout le parcours."
     },
     {
-      "title": "Préserver les terres utiles",
-      "body": "Bellan avait signalé un secteur moins productif à l’est de ses meilleurs pâturages. Ce déplacement allongeait le tracé, tout en réduisant les impacts agricoles représentés. Les accès pour les véhicules ruraux et l’entretien des berges entraient aussi dans les ajustements. Le travail concerté produisait une variante plus satisfaisante ; il ne réglait pas les droits fonciers, les indemnisations ou l’ensemble des conséquences locales."
+      "title": "Une conception collective",
+      "body": "Dorrik examine pentes, fondations et contraintes ; Dalen les raccordements et la complémentarité des réseaux ; Maëlle les écoulements, le moulin et les usages ; Hector les accès agricoles ; Bellan les pâturages. Les ajustements réduisent l’emprise sur les meilleures terres, sans résoudre toutes les questions foncières."
     },
     {
-      "title": "L’ouvrage conçu",
-      "body": "La conception séparait zones routières et ferroviaires et prévoyait charges lourdes, crues, accès techniques et surveillance des contraintes. Les mécanismes devaient pouvoir être compris, inspectés et entretenus par les équipes du royaume. Dimensions, charge maximale et calendrier n’étaient pas fixés dans cet état. La représentation permettait d’éprouver les idées et de les comparer, sans constituer une réception technique du terrain réel."
+      "title": "Ce qui reste à vérifier",
+      "body": "Maëlle demande encore le contrôle des dispositifs, raccordements et conditions d’exploitation. Dorrik échange sur les inspections à organiser. La scène ne donne ni charge certifiée, ni dimensions universelles, ni autorisation d’ouverture sans restriction. La puissance de création ne remplace pas cette vérification."
     },
     {
-      "title": "Laisser sa place à la rivière",
-      "body": "Le passage de l’eau était préservé afin de ne pas fermer une possibilité future de transport fluvial. Cette attention ne prouvait pas la navigabilité de la rivière. Profondeurs, courants, saisonnalité et ouvrages hydrauliques demeuraient des questions distinctes. Le second pont et le pôle de gare voisin faisaient ainsi partie d’une réflexion sur des réseaux complémentaires, dont chaque mode devait encore montrer son utilité."
+      "title": "Gare et emprises",
+      "body": "Les routes de connexion doivent suivre les procédures normales. La gare et les entrepôts restent des projets, avec terrains à confirmer. Compensation des pertes de revenus, usages des parcelles et participation des habitants restent des dossiers à traiter ; aucune indemnité versée n’est inventée."
     },
     {
-      "title": "Un projet sans achèvement présumé",
-      "body": "La restauration réelle du pont ancien est clairement attestée ; le second ouvrage reste, dans cette référence, conçu sur la représentation de la vallée. Le début de l’étape suivante conserve la mention de ses plans. Aucune durée écoulée ne permet de transformer ce projet en chantier accompli. Au présent des Chroniques, son devenir doit être établi avant de le placer sur une carte ou d’y faire passer un convoi."
-    },
-    {
-      "title": "Une piste pour votre table",
-      "body": "Une aventure proposée peut partir d’un ancien projet dont plusieurs variantes doivent être comparées aux usages de l’époque jouée. Qui gagnerait un accès ? Quelles terres faut-il préserver ? Comment entretenir un ouvrage ? La table choisit d’abord si ces plans ont eu une suite dans sa version du monde. Aucun chantier abandonné, conflit foncier ou pont actuel n’est imposé par cette piste."
+      "title": "Une histoire, pas un état contemporain garanti",
+      "body": "L’ouvrage est une réalisation de l’époque de l’Odyssée. Sa création ne permet pas d’affirmer son maintien, ses transformations ou les réseaux qui l’empruntent cinq siècles plus tard. La vallée historique n’est pas fusionnée avec un autre lieu partageant le nom des Saules."
     }
   ],
   "links": [
     "GEO-CB45-PONT-SAULES",
-    "GEO-CB45-VALLEE-SAULES",
     "GEO-CB45-POLE-SAULES",
-    "LORE-TRANSPORTS-ORIN"
+    "GEO-CB45-VALLEE-SAULES"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",
-    "alt": "Peinture d’ambiance d’un marché fluvial, avec péniches, marchandises et échanges entre habitants.",
-    "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
   },
-  "provenance": "Adaptation historique. CB45, CDLIV VI–VIII (9757c366-6688-4576-9c09-c3a2b1ae494c), puis CDLV I et V–VI (df6776d2-fd0d-4850-8c09-6101aed6c4be), passages accessibles partiellement. Le statut retenu est celui de la conception simulée ; aucune construction réelle du second pont n’est attestée dans ces passages. Illustration : dist/media/PROVENANCE.md, lot 09, ambiance fluviale sans représentation du projet.",
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true,
   "geographie": {
     "territoire": "orinor",
-    "nomTerritoire": "Saint Royaume d’Orinor",
+    "nomTerritoire": "Orinor",
+    "region": "ORI-REG-001",
     "type": "locality"
-  },
-  "portee": "univers_partage",
-  "publish": true
+  }
 }

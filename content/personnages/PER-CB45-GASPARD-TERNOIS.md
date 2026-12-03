@@ -1,44 +1,45 @@
 ---
 publish: true
 title: "Gaspard Ternois"
-code: "PER-CB45-GASPARD-TERNOIS"
-categorie: "personnage"
-canon_statut: "faits_joues"
-etat_editorial: "en_cours"
-ancre_documentaire: "CB45, CDLIV IX"
-source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; extraits accessibles des messages narratifs, chaque extrait limité à 20 000 caractères et tronqué en fin"
-derniere_revision_documentaire: "2026-12-02"
-visibilite: "publique_avec_avertissement"
+description: "Fabricant de charrettes et de petits équipements agricoles, attentif aux pièces compatibles et aux coûts d’adaptation."
 spoilers: true
 unlisted: true
+visibilite: "publique_avec_avertissement"
+canon_statut: "faits_joues"
+etat_editorial: "en_cours"
 portee: "jdr_alrick"
+source_brute: "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927 ; M227 (75272383-e3c9-474e-a718-db12fb056a39); M229 (b3097820-b7e1-49a2-9794-027ba70dbf62); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c)"
+ancre_documentaire: "CB45 ; messages 227, 229, 238"
+derniere_revision_documentaire: "2026-12-03"
 public_cible: ["lecteurs", "mj"]
-usage_en_jeu: ["reference", "rencontre", "continuite"]
-periode: "Époque de L’Odyssée d’Orin, séance CB45"
-description: "Participant invité à examiner les possibilités industrielles autour de la vallée des Saules."
-tags: [cb45, orinor, transports]
+usage_en_jeu: ["reference", "continuite"]
+periode: "L’Odyssée d’Orin, cinq siècles avant les Chroniques"
+code: "PER-CB45-GASPARD-TERNOIS"
+categorie: "personnage"
 ---
 
 # Gaspard Ternois
 
-Gaspard Ternois est invité à examiner les possibilités industrielles pendant la conception d’un futur pôle de transport dans la vallée des Saules. Son intervention porte sur les activités déjà présentes dans les environs, avant de décider ce qui devrait circuler par une future gare. **L’invitation ne précise pas son titre professionnel, son entreprise ni un mandat de direction.**
+## Métier
 
-## Ce que le passage établit
+Léonie présente Gaspard comme fabricant de charrettes et de petits équipements agricoles. Il représente un métier directement concerné par l’organisation des transports et de la maintenance. Aucun titre de directeur de Chambre, constructeur ferroviaire ou détenteur d’une licence n’est ajouté.
 
-À la suite des propos de Maëlle, Hector et Léonie sur l’agriculture, l’alimentation et le bois, Gaspard signale plusieurs fabricants d’équipements agricoles et de transport dans les environs. Il apporte cette information à la carte des activités examinée par le groupe.
+## Réparer loin de l’atelier
 
-Le passage n’identifie pas les fabricants, ne donne aucun volume de production et ne conclut pas qu’ils sont capables de construire des trains. L’idée générale de valoriser la production locale et la transformation appartient à la discussion ; **aucune commande, licence, usine ou embauche accordée à Gaspard n’est racontée**.
+Il explique que les fabricants possèdent leurs dimensions et méthodes : une roue cassée loin de son atelier peut immobiliser un véhicule pendant plusieurs jours. La compatibilité doit faciliter la réparation sans effacer les savoir-faire. Les propositions restent à éprouver techniquement et économiquement.
 
-## Relations et continuité
+## Place dans les réformes
 
-Gaspard échange dans la même séance qu’Orin, [[PER-CB45-LEONIE-BRESSAC|Léonie Bressac]], [[PER-CB45-MAELLE-VERNOIS|Maëlle Vernois]], [[PER-CB45-HECTOR-MARVAUX|Hector Marvaux]] et [[PER-CB39-DALEN-MIR|Dalen Mir]]. Cette contribution ne suffit pas à créer une Chambre des métiers dirigée par lui, une entreprise commune ou une appartenance à la Maison divine.
+Il participe aux échanges sur les aides, la concurrence et l’écoulement des stocks. À la vallée, il signale les fabricants d’équipements voisins. Leur existence ne démontre pas leur capacité à fabriquer immédiatement des trains, ni une commande publique déjà attribuée.
 
-Pour la reprise, lui demander quels fabricants consulter et quelles capacités vérifier constitue une suite cohérente, **encore non jouée**. Il ne faut pas annoncer un diagnostic industriel achevé ni le transporter automatiquement au repas et aux discussions ultérieures où sa présence n’est pas explicitée dans les extraits disponibles.
+## Relations et jeu — propositions
 
-## Limites de la fiche
+Gaspard dialogue avec Léonie, Martin, Éloïse, Maïra et les responsables du royaume. Une pièce de rechange introuvable ou un équipement ancien à adapter peut ouvrir une scène proposée. La qualité de ses produits, ses contrats et sa vie familiale restent à documenter.
 
-Aucune apparence, parenté, compétence chiffrée ou histoire personnelle n’est ajoutée à cette intervention brève. La fiche reste en cours pour permettre de compléter son identité à partir de la source réelle, sans choisir une profession vraisemblable à sa place. Elle concerne l’époque historique de l’Odyssée et n’établit aucune présence cinq cents ans plus tard.
+## Fiches liées
 
-## Source
+[[PER-CB45-LEONIE-BRESSAC]] · [[GEO-CB45-CHAMBRE-METIERS]] · [[jdr-alrick/cb45-decisions-et-projets|État des transports]]
 
-CB45, message `9757c366-6688-4576-9c09-c3a2b1ae494c`, chapitre CDLIV, section IX, « Quelle richesse produit cette vallée ? ». L’extrait de 20 000 caractères est tronqué après les premières hypothèses économiques ; les éventuels développements absents ne sont pas attribués au personnage.
+## Sources
+
+Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. M227 (75272383-e3c9-474e-a718-db12fb056a39); M229 (b3097820-b7e1-49a2-9794-027ba70dbf62); M238 (9757c366-6688-4576-9c09-c3a2b1ae494c). Les numéros M désignent les messages de la transcription, pas des pages ni des paragraphes du brut.

@@ -8,7 +8,7 @@ categorie: "lieu"
 canon_statut: "faits_joues"
 ancre_documentaire: "CB41, CB44 et CB45"
 source_brute: "CB41 P00640–00748, P01174–01218 et P01390–01474 ; CB44 P11325 ; CB45 CDLV IV, message df6776d2-fd0d-4850-8c09-6101aed6c4be"
-derniere_revision_documentaire: "2026-12-02"
+derniere_revision_documentaire: "2026-12-03"
 visibilite: "publique_avec_avertissement"
 description: "Un lieu d'hospitalité et de sociabilité relié à Valbrume, où les visiteurs de la vallée partagent un repas après le train et l'université."
 tags: [lieu, taverne, garrik, maelys, valbrume, cb45]

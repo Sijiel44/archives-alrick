@@ -1,0 +1,56 @@
+{
+  "id": "GEO-CB45-BIBLIOTHEQUE",
+  "category": "atlas",
+  "name": "La Bibliothèque des Mille Racines",
+  "description": "Bibliothèque vivante dans une racine d’Yggdrasil, avec collections référencées et consultation adaptée aux lecteurs.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Lieu et noms",
+      "body": "Créée en CB45 sur l’Île des Arts magiques et des Savoirs, la Grande Bibliothèque prend place dans une racine vivante d’Yggdrasil qui participe à son développement. Selena propose le nom des Mille Racines, ensuite employé par Orin. « Bibliothèque des Mondes » et « Bibliothèque aux Mille Tailles » sont aussi des titres de chapitres, sans preuve de trois institutions distinctes."
+    },
+    {
+      "title": "Architecture et vie",
+      "body": "Galeries de lecture, salles de travail, jardins, lumière et mobilier confortable composent un lieu d’étude et de rencontre. La gare relie l’île au domaine et à l’île de recherche. Le village des fées possède ses espaces propres à proximité. La bibliothèque, l’école de magie et le centre interuniversitaire ont des fonctions distinctes."
+    },
+    {
+      "title": "Collections effectivement apportées",
+      "body": "Orin remplace une ancienne copie par les fonds autorisés de Veylan, copie les collections de Torngard et celle de son sac laissée par Elyan, puis intègre les apports consentis des visiteurs. Thalassar confie des ouvrages liés à la mer et bénéficie d’un espace adapté. Les bibliothèques d’origine gardent leurs originaux, sauf décision contraire explicite."
+    },
+    {
+      "title": "Ce qui reste à collecter",
+      "body": "Le projet peut accueillir des fonds de Maëtra, de Skalor, d’Orinor, du Sud et d’autres puissances selon leur accord. Une invitation ou une intention de copier n’atteste pas le dépôt intégral de chaque bibliothèque. Les conditions de confidentialité, d’accès et de restitution doivent accompagner les copies et leurs sauvegardes."
+    },
+    {
+      "title": "Un classement qui conserve la provenance",
+      "body": "L’ingénierie magique relie références, catalogues et fonds d’origine ; elle conserve les raisons utiles des classifications anciennes. Notes, travaux universitaires, thèses et lectures croisées peuvent enrichir les notices. Retrouver un titre n’équivaut pas à obtenir l’autorisation de le consulter, et le catalogue ne déclare pas vrai tout ce qu’un livre affirme."
+    },
+    {
+      "title": "Les Mille Tailles et les Échelles folles",
+      "body": "Une aile adaptée aux fées et une présentation des ouvrages selon la taille du lecteur sont réellement créées. L’adaptation est étendue aux ouvrages dont la consultation est autorisée. Des espaces pour écrire et partager, puis le Salon des Échelles folles avec ses formes ludiques et ses toboggans, associent apprentissage et plaisir. L’accès adapté ne déclassifie aucun fonds réservé."
+    },
+    {
+      "title": "Une direction encore ouverte",
+      "body": "Alice conseille un Grand Bibliothécaire et un conseil documentaire représentant plusieurs fonds. Elle propose Maître Séraïne Vellor, archiviste de Skalor. Séraïne accepte une visite, sans accepter le poste. Les recrutements, le colloque et les conventions restent à organiser ; ni Alice ni Níðor ne deviennent automatiquement responsables de toutes les collections."
+    }
+  ],
+  "links": [
+    "GEO-CB45-ECOLE-MAGIE",
+    "GEO-CB45-RECHERCHE",
+    "PER-CB45-SERAINE-VELLOR",
+    "PER-CB45-SELENA"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true,
+  "geographie": {
+    "territoire": "espace-sur-demande",
+    "nomTerritoire": "Espace sur demande",
+    "type": "locality"
+  }
+}

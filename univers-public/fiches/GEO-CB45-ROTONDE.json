@@ -1,0 +1,47 @@
+{
+  "id": "GEO-CB45-ROTONDE",
+  "category": "atlas",
+  "name": "La Rotonde des Routes Communes",
+  "description": "Salle de coopération réellement créée dans le domaine ; les accords internationaux restent à négocier.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Une salle créée, pas un traité",
+      "body": "Orin crée une grande rotonde dans l’Espace sur demande pour réunir spécialistes, artisans, délégations commerciales et puissances. La première rencontre y a réellement lieu. L’édifice, les cartes, les espaces de travail et l’accueil existent ; le marché commun projeté n’est pas pour autant fondé par un traité ratifié."
+    },
+    {
+      "title": "Du tonneau aux interfaces",
+      "body": "Les travaux partent du relais d’Orignac et des solutions de Valbrume. Ils distinguent le contenant adapté au produit du support compatible avec les véhicules et équipements de levage. Les familles de charges, résistances, verrous et coûts d’adaptation demandent des essais réels ; aucune dimension numérique universelle n’est arrêtée."
+    },
+    {
+      "title": "Des responsabilités acceptées",
+      "body": "Brégan coordonne la réflexion technique avec les artisans volontaires. Névane se propose pour cartographie et compatibilité logistique. Maëtra accompagne les principes juridiques sans remplacer les législateurs. Torgarl et Freya mettent des spécialistes en relation. Renald contribue à l’ingénierie et aux procédures d’essai."
+    },
+    {
+      "title": "Les principes discutés",
+      "body": "Compatibilité, réciprocité et accessibilité doivent permettre à plusieurs systèmes de coopérer sans exclure les petits marchands. L’entretien et la possibilité de fabriquer ou réparer localement comptent. Les délégations doivent rester libres de participer et de discuter les coûts ; aucun monopole continental n’est institué."
+    },
+    {
+      "title": "Continuer sans Orin",
+      "body": "La salle reste disponible après son retour à la tournée d’Orinor. Les groupes peuvent poursuivre le travail sans le fondateur. Les accords, essais, dispositifs de responsabilité et modalités d’adhésion restent à produire. Sa présence historique ne garantit pas des réunions ou bâtiments identiques cinq siècles plus tard."
+    }
+  ],
+  "links": [
+    "GEO-CB45-RELAIS-MARCHANDS",
+    "LORE-TRANSPORTS-ORIN",
+    "LORE-D18-06"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true,
+  "geographie": {
+    "territoire": "espace-sur-demande",
+    "nomTerritoire": "Espace sur demande",
+    "type": "locality"
+  }
+}

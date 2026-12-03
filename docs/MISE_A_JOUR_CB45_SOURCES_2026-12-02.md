@@ -1,3 +1,5 @@
+> Audit historique du 2 décembre, fondé sur une copie partielle. **État remplacé le 3 décembre** par [la réconciliation intégrale](RECONCILIATION_CB45_INTEGRALE_2026-12-03.md). Les lacunes ci-dessous décrivent cette ancienne copie et ne sont plus des blocages CB45.
+
 # Sources et périmètre de la mise à jour CB45
 
 État documentaire du 2 décembre 2026. Base GitHub vérifiée : `44de81fd8df853edf2856faa02809f8e81a4d398`. Les règles de main (AGENTS, CONTRIBUTING, contrat et séparation du 17 novembre) sont appliquées. Le checkout d’octobre, ses modifications et leur état de préparation n’ont pas été repris comme base ni modifiés.

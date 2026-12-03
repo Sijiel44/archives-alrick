@@ -1,0 +1,48 @@
+{
+  "id": "GEO-CB45-CHAMBRE-METIERS",
+  "category": "atlas",
+  "name": "La Chambre locale des métiers et du commerce",
+  "description": "Institution présidée par Léonie Bressac, ouverte aux artisans, commerçants et petites entreprises.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Un lieu existant",
+      "body": "La Chambre reçoit Orin dans une maison des corporations d’une petite ville commerçante d’Orignac, dont le nom n’est pas donné. Façade de pierre, grandes fenêtres, salles de réunion et cour intérieure composent une architecture modeste. L’institution et le bâtiment ne sont pas créés par cette visite."
+    },
+    {
+      "title": "Représentation",
+      "body": "Léonie Bressac en est la présidente. Elle réunit Martin Coudrel, Éloïse Marvant, Gaspard Ternois, Maïra Delsenne, Armand Veliers et Théobald Ferrain. Ces personnes représentent des situations différentes : petit atelier, commerce, manufacture et guilde ne sont pas interchangeables."
+    },
+    {
+      "title": "Dossiers discutés",
+      "body": "Financement, place des petites entreprises, concurrence, formation professionnelle, compagnonnage et accès aux métiers structurent les échanges. Orin distingue investissements personnels et finances publiques. Les débats ne valent pas adoption automatique de tous les règlements envisagés."
+    },
+    {
+      "title": "Préserver les savoir-faire",
+      "body": "Le cas d’Ossian Vardec ouvre une démarche avec Brégan et les interlocuteurs locaux. La rencontre du maître, son accord et la transmission effective restent attendus. Un dispositif volontaire de mise en relation est proposé, sans obligation de céder chaque technique à une archive."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "La cour peut accueillir une médiation entre maîtres, indépendants et fabricants. Une reconnaissance de compétence ou un savoir sans successeur fournit une amorce. Le mandat précis de la Chambre et les décisions des personnes doivent être établis pour chaque intrigue."
+    }
+  ],
+  "links": [
+    "PER-CB45-LEONIE-BRESSAC",
+    "PER-CB45-OSSIAN-VARDEC",
+    "ORI-REG-001"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true,
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Orinor",
+    "region": "ORI-REG-001",
+    "type": "locality"
+  }
+}

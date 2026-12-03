@@ -1,0 +1,48 @@
+{
+  "id": "GEO-CB45-RECHERCHE",
+  "category": "atlas",
+  "name": "L’Île de la Recherche et de l’Expérimentation",
+  "description": "Île scientifique du domaine et siège du centre interuniversitaire dirigé par Níðor.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Une création réellement accomplie",
+      "body": "Orin crée une nouvelle île, des instituts, laboratoires, coupoles et espaces d’expérimentation, puis des logements et services. Une gare et une liaison directe la relient à l’Île des Arts magiques. Les invités découvrent les installations le lendemain. L’existence des bâtiments est acquise ; celle d’une institution entièrement recrutée ne l’est pas."
+    },
+    {
+      "title": "Le centre interuniversitaire",
+      "body": "Le Centre interuniversitaire de Recherche et d’Expérimentation doit réunir chercheurs, artisans, techniciens, enseignants et étudiants de plusieurs institutions. Il accueille aussi des interlocuteurs divins, sans leur accorder une vérité scientifique par rang. Bibliothèque, école et centre gardent leurs responsabilités respectives."
+    },
+    {
+      "title": "Direction, équipes et budgets",
+      "body": "Níðor accepte la direction fondatrice, avec délégation, moyens réels, droit de suspendre des expériences insuffisamment maîtrisées et évaluation indépendante des décisions importantes. Son bureau, ses accès et une réserve de lancement sont créés. L’organisation des comptes, les recrutements et les programmes restent des tâches de fondation."
+    },
+    {
+      "title": "Domaines à développer",
+      "body": "Méthodes scientifiques et transmission avec Veylan, matériaux et ingénierie avec Brégan, pistes d’océanographie avec Thalassar, recherches atmosphériques avec Tairin et coopération avec les établissements du Sud sont discutés. Les propositions ne prouvent pas que chacun de ces programmes est déjà ouvert et doté."
+    },
+    {
+      "title": "Une communauté habitable",
+      "body": "Les besoins du personnel, l’entretien, les logements et l’éducation des enfants font partie des premières priorités. Les enfants ne sont pas promis au métier de leurs parents et l’école ne doit pas être réservée aux seules familles d’employés. Les laboratoires sensibles demandent des protections ; les limites exactes se définissent selon les travaux."
+    }
+  ],
+  "links": [
+    "IMP-09",
+    "GEO-CB45-BIBLIOTHEQUE",
+    "GEO-CB45-ECOLE-MAGIE",
+    "GEO-CB45-ILE-UNIVERSITAIRE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true,
+  "geographie": {
+    "territoire": "espace-sur-demande",
+    "nomTerritoire": "Espace sur demande",
+    "type": "locality"
+  }
+}

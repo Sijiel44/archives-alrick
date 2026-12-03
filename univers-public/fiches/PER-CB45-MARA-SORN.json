@@ -1,0 +1,34 @@
+{
+  "id": "PER-CB45-MARA-SORN",
+  "category": "personnages",
+  "name": "Mara Sorn — Travail des routes",
+  "description": "Mara travaille sur les routes du district depuis près de vingt ans selon sa présentation.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Identité et rôle attestés",
+      "body": "Mara travaille sur les routes du district depuis près de vingt ans selon sa présentation. Elle vient avec des travailleurs des transports, des carrières et de l’entretien des voies. Ce nom est distinct de Mara Vifacier et des autres Mara de l’univers."
+    },
+    {
+      "title": "Apports et état du travail",
+      "body": "Elle décrit le renvoi des responsabilités d’entretien entre services et propose l’aide des ouvriers pour vérifier quels travaux ont réellement été exécutés. Elle échange avec Dalen et garde l’intention de rappeler ses promesses au souverain. La mobilisation et le témoignage ne prouvent pas qu’elle reçoit un poste de direction ou que tous les problèmes sont déjà réglés."
+    },
+    {
+      "title": "Relations et autonomie",
+      "body": "Cette fiche concerne la personne de l’époque de l’Odyssée. Sa participation aux échanges ne lui attribue ni adhésion religieuse, ni appartenance aux Revenants, ni droit de décision sur les autres personnes. Aucun portrait exact, chiffre de compétence ou état cinq siècles plus tard n’est déduit."
+    },
+    {
+      "title": "En jeu — proposition",
+      "body": "Une rencontre autour de son métier ou de la question laissée ouverte permet de confronter besoins, moyens et décisions. Cette amorce est nouvelle : la table choisit les interlocuteurs, les obstacles et les résultats, en conservant les choix du personnage."
+    }
+  ],
+  "links": [],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

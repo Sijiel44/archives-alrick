@@ -1,45 +1,42 @@
 {
   "id": "PER-CB45-LEONIE-BRESSAC",
-  "portee": "univers_partage",
-  "publish": true,
   "category": "personnages",
   "name": "Léonie Bressac",
-  "description": "Interlocutrice historique de l’économie locale, attentive à la transformation des productions près de leur lieu d’origine.",
-  "introduction": "Léonie Bressac est documentée à l’époque de l’Odyssée d’Orin. Cinq cents ans plus tard, ce dossier constitue une référence historique pour les Chroniques, sans en faire une entrepreneuse contemporaine, une fondatrice de dynastie ou une responsable d’institution.",
+  "description": "Présidente de la Chambre locale des métiers et du commerce, interlocutrice des petites entreprises et des savoir-faire.",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
   "sections": [
     {
-      "title": "Une contribution limitée mais utile",
-      "body": "Léonie participe à l’examen des activités de la vallée des Saules. Elle mentionne plusieurs ateliers de transformation alimentaire et une petite activité de travail du bois. Ces informations rapportées complètent les évocations d’agriculture, de céréales, de vergers et d’élevage. Elles ne fournissent ni liste complète d’entreprises, ni quantité produite, ni effectif salarié."
+      "title": "Une fonction précisément présentée",
+      "body": "Léonie se présente comme présidente de la Chambre locale des métiers et du commerce. Elle accueille Orin dans une petite ville commerçante d’Orignac et introduit artisans, commerçants et dirigeants de manufacture. La copie intégrale corrige l’ancien état qui la laissait sans profession identifiée."
     },
     {
-      "title": "Transformer avant d’expédier",
-      "body": "La possibilité de transformer localement davantage de matières premières lui paraît susceptible de créer des emplois sur place. Ce bénéfice reste espéré : aucun nouvel atelier, emploi ou marché conclu n’est établi par cette discussion. Le futur pôle de gare doit encore être proportionné aux volumes réels. Son intérêt historique tient à la place des activités locales dans un plan de transport, pas à une réussite industrielle attribuée après coup."
+      "title": "Économie et institutions",
+      "body": "Elle met en relation financement, concurrence, transmission, guildes et indépendants. Elle questionne le projet bancaire et aide à rendre lisibles les différentes formes d’activité. Les propositions d’Orin ne deviennent pas des lois adoptées parce qu’elles sont discutées dans sa Chambre."
     },
     {
-      "title": "Relations et limites",
-      "body": "Elle échange dans le même cadre qu’Orin, Maëlle Vernois, Hector Marvaux, Gaspard Ternois et Dalen Mir. La source disponible ne précise pas son métier, son employeur ou un mandat commercial. Elle ne permet pas de la placer automatiquement dans toutes les visites ultérieures du groupe. Aucune apparence, parenté ou affiliation divine n’est déduite."
+      "title": "Préservation des métiers",
+      "body": "Elle reconnaît le cas d’Ossian Vardec et organise les démarches possibles avec Martin, Théobald et Brégan. La mission doit respecter l’accord du maître et les conditions de transmission. La Chambre ne s’approprie pas automatiquement les techniques documentées."
     },
     {
-      "title": "Une piste pour les tables contemporaines",
-      "body": "Une table peut créer sa propre interlocutrice autour d’une question semblable : quels métiers et ateliers faut-il entendre avant de choisir un grand entrepôt ? Les joueurs peuvent comparer des usages et laisser les producteurs définir leurs besoins. Ce prolongement est une possibilité de jeu, sans rencontre déjà jouée ni entreprise actuelle héritée de Léonie. Une biographie plus ample demanderait une source personnelle supplémentaire ; le dossier conserve donc une identité sobre plutôt que lui inventer une carrière."
+      "title": "La vallée des Saules",
+      "body": "Léonie rejoint le travail de la vallée et cite transformation alimentaire, bois et possibilités d’emplois. Il s’agit d’informations locales et de perspectives, pas d’un recensement complet ni d’emplois déjà créés. Son titre ne la rend pas responsable de tous les travaux publics."
     },
     {
-      "title": "Illustration et lecture historique",
-      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+      "title": "En jeu — propositions",
+      "body": "Une médiation sur un apprentissage, un financement ou une méthode à sauvegarder peut la faire intervenir. Elle peut réunir les interlocuteurs et demander des preuves. Ces scènes nouvelles ne préjugent pas de l’accord des artisans."
     }
   ],
   "links": [
-    "GEO-CB45-VALLEE-SAULES",
-    "GEO-CB45-POLE-SAULES",
-    "GEO-CB45-ATELIER-ORIGINES",
-    "PER-CB45-MAELLE-VERNOIS",
-    "PER-CB45-HECTOR-MARVAUX",
-    "PER-CB45-GASPARD-TERNOIS"
+    "GEO-CB45-CHAMBRE-METIERS",
+    "PER-CB45-OSSIAN-VARDEC",
+    "PER-CB45-MARTIN-COUDREL"
   ],
   "art": {
-    "src": "./media/cultures/balances-des-fleuves.webp",
-    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
-    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
   },
-  "provenance": "Adaptation de l’intervention historique de CB45, CDLIV IX. Le passage accessible est bref et ne donne pas de biographie professionnelle ; aucun développement absent n’est ajouté. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
 }

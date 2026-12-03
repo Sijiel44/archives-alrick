@@ -1,0 +1,37 @@
+{
+  "id": "PER-CB45-OSSIAN-VARDEC",
+  "category": "personnages",
+  "name": "Ossian Vardec",
+  "description": "Maître artisan dont le savoir-faire doit encore être rencontré",
+  "introduction": "Ce dossier conserve un état historique de l’époque de l’Odyssée d’Orin, cinq siècles avant le présent des Chroniques. Les personnes, fonctions, bâtiments et projets décrits ne sont pas présumés inchangés dans l’époque contemporaine.",
+  "sections": [
+    {
+      "title": "Une personne évoquée, pas encore rencontrée",
+      "body": "Ossian est présenté par les témoignages de Martin et des membres de la Chambre. Son atelier isolé et ses assemblages de bois soumis à de fortes contraintes sont évoqués. Son savoir est considéré comme menacé de disparition. Le récit ne montre pas Orin le rencontrant directement."
+    },
+    {
+      "title": "Démarches effectivement confiées",
+      "body": "Orin demande à Brégan de recommander un artisan de confiance ; la Chambre locale, Martin et Théobald peuvent faciliter le contact. Il s’agit d’organiser une rencontre, comprendre les besoins et proposer des personnes réellement intéressées par l’apprentissage. Le maître conserve le choix d’accepter."
+    },
+    {
+      "title": "Transmission à construire",
+      "body": "Dessins, mesures et observations peuvent accompagner un apprentissage, sans remplacer le geste ni imposer la diffusion d’un secret professionnel. Aucun atelier-école déjà ouvert, groupe d’élèves recruté ou procédé intégralement sauvegardé n’est attesté à ce point."
+    },
+    {
+      "title": "En jeu — propositions",
+      "body": "Une future visite peut commencer par une question sur une courbe, un bois ou une déformation tolérée. Ce dialogue n’a pas encore été joué. L’urgence de conserver un savoir ne dispense pas d’écouter la personne qui le pratique."
+    }
+  ],
+  "links": [
+    "PER-CB45-LEONIE-BRESSAC",
+    "GEO-CB45-CHAMBRE-METIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance consacrée à la transmission des savoirs et aux travaux en commun.",
+    "credit": "ImageGen intégré, illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Ambiance réutilisée ; aucun portrait, plan ni événement exact n’est représenté."
+  },
+  "provenance": "Campagne_Brut_4.5.docx, transcription locale du 3 décembre 2026 ; conversation 6ae53176-d990-83ea-be78-c6bfaea8f927. Adaptation de lore historique ; événements détaillés conservés dans les Archives. Illustration existante, dist/media/PROVENANCE.md, lot 09.",
+  "portee": "univers_partage",
+  "publish": true
+}

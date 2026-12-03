@@ -6,8 +6,8 @@ categorie: "personnage"
 canon_statut: "faits_joues"
 etat_editorial: "en_cours"
 ancre_documentaire: "CB45, CDLIV I–VIII ; CDLV II–III et VII–IX ; CDLVI IV–VI et VIII"
-source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; extraits accessibles des messages narratifs, chaque extrait limité à 20 000 caractères et tronqué en fin"
-derniere_revision_documentaire: "2026-12-02"
+source_brute: "Conversation CB45, 6ae53176-d990-83ea-be78-c6bfaea8f927 ; transcription intégrale récupérée le 3 décembre 2026, 244 messages ; voir l’index intégral CB45"
+derniere_revision_documentaire: "2026-12-03"
 visibilite: "publique_avec_avertissement"
 spoilers: true
 unlisted: true
