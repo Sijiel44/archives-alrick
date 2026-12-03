@@ -1,5 +1,7 @@
 # Sources intégrales de campagne — registre de transfert CB01–CB04-04
 
+> **État courant au 2 décembre 2026.** Ce registre décrit le paquet préparé en octobre, pas une consigne actuelle de transfert public. Les règles actuelles d’AGENTS.md et CONTRIBUTING.md gardent les bruts, paquets privés et sauvegardes hors des commits. Le corpus local a été revérifié ; aucun import intégral n’est annoncé. Voir [le contrôle des sources CB45](../../docs/MISE_A_JOUR_CB45_SOURCES_2026-12-02.md) et [la continuité des passages accessibles](../../content/jdr-alrick/cb45-journal-canon.md). La reprise exacte de CB45 demande encore ses passages manquants.
+
 **État : 30 octobre 2026.** Les **15 documents Word originaux** ont été reçus et validés localement comme DOCX, chacun avec une copie inchangée et une empreinte SHA-256. Un **paquet d'import indépendant du dépôt** a été préparé : pour chaque campagne, il comprend l'original, la transcription Markdown intégrale, l'index des chapitres, l'index des messages lorsque les en-têtes le permettent et le manifeste de provenance.
 
 **Important :** les originaux binaires et les 3 000 fragments Markdown du paquet complet **ne sont PAS encore dans ce dépôt**. Ils doivent être importés depuis le paquet local par GitHub Desktop ou une autre méthode autorisée de transfert binaire. Une page de registre, un lien ou un fichier ZIP ailleurs ne vaut pas dépôt effectif.

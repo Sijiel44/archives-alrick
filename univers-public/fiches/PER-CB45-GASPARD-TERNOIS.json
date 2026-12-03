@@ -1,0 +1,45 @@
+{
+  "id": "PER-CB45-GASPARD-TERNOIS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Gaspard Ternois",
+  "description": "Interlocuteur historique des capacités industrielles autour de la vallée des Saules.",
+  "introduction": "Gaspard Ternois est une personne de l’époque d’Orin, retenue ici comme référence historique. Les Chroniques se déroulent cinq cents ans plus tard : aucune entreprise contemporaine, descendance ou fonction toujours exercée n’est déduite de son intervention.",
+  "sections": [
+    {
+      "title": "Identifier les activités existantes",
+      "body": "Gaspard est invité à examiner les possibilités industrielles autour de la vallée des Saules. Il signale plusieurs fabricants d’équipements agricoles et de transport dans les environs. Cette information participe à l’examen des activités qu’une future gare pourrait desservir. Elle ne donne ni le nom des fabricants, ni leurs volumes, ni un état complet des compétences disponibles."
+    },
+    {
+      "title": "Ne pas confondre voisinage et capacité",
+      "body": "La présence de fabricants de matériel agricole ne prouve pas une capacité ferroviaire déjà acquise. Le propos de Gaspard ne devient donc ni une annonce de production de trains, ni une licence accordée, ni une usine ouverte. Son titre, son entreprise et son mandat exact ne sont pas précisés. Il ne dirige pas automatiquement une Chambre des métiers du seul fait de son invitation à une réflexion industrielle."
+    },
+    {
+      "title": "Une relation de travail documentée",
+      "body": "Gaspard contribue au même échange qu’Orin, Léonie Bressac, Maëlle Vernois, Hector Marvaux et Dalen Mir. Cette coopération n’établit pas de société commune, de contrat, d’affiliation à la Maison divine ou de parenté. Elle ne permet pas davantage de l’ajouter aux déplacements ultérieurs où sa présence n’est pas donnée."
+    },
+    {
+      "title": "Pistes pour d’autres personnages",
+      "body": "Pour une table contemporaine, son apport invite à créer un interlocuteur capable d’indiquer quels ateliers consulter, tout en acceptant une vérification sur place. Les joueurs peuvent comparer les outils existants aux besoins d’un projet, identifier des formations et laisser ouvertes les décisions de production. Ces actions seraient celles de la table, pas une mission historique attribuée à Gaspard. Aucune apparence, compétence chiffrée ou carrière complète n’est inventée pour enrichir artificiellement une intervention brève. Le savoir transmis est ici une prudence : repérer une activité constitue le début d’une étude, pas sa conclusion."
+    },
+    {
+      "title": "Illustration et lecture historique",
+      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+    }
+  ],
+  "links": [
+    "GEO-CB45-VALLEE-SAULES",
+    "GEO-CB45-POLE-SAULES",
+    "GEO-CB45-ATELIER-ORIGINES",
+    "PER-CB45-LEONIE-BRESSAC",
+    "PER-CB45-MAELLE-VERNOIS",
+    "PER-CB45-HECTOR-MARVAUX"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
+    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+  },
+  "provenance": "Adaptation de CB45, CDLIV IX, invitation à examiner les possibilités industrielles. Source limitée à une intervention brève ; aucune nomination ou biographie professionnelle complète attestée. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+}

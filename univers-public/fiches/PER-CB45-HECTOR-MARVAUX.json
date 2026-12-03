@@ -1,0 +1,48 @@
+{
+  "id": "PER-CB45-HECTOR-MARVAUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Hector Marvaux",
+  "description": "Charretier de l’époque d’Orin, référence historique pour penser le transport depuis l’expérience quotidienne.",
+  "introduction": "Hector Marvaux est le charretier expérimenté documenté dans la vallée des Saules à l’époque d’Orin. Il n’est pas présenté comme vivant cinq cents ans plus tard dans les Chroniques. Sa contribution fournit des repères pour imaginer d’autres transporteurs, sans leur attribuer ses rencontres.",
+  "sections": [
+    {
+      "title": "La mémoire d’un métier",
+      "body": "Hector évoque quarante années passées à transporter des pierres. Il raconte aussi les radeaux de bois conduits par son père, selon les saisons. À ses yeux, l’amélioration des routes, les charrettes des marchands et l’entretien des embarcations ont contribué à l’abandon de cet usage. Ce témoignage familial mérite d’être conservé avec sa portée : il n’explique pas à lui seul toute l’histoire du transport fluvial et ne constitue pas un relevé de navigation."
+    },
+    {
+      "title": "Ce que les plans doivent permettre",
+      "body": "Face au second pont envisagé, il demande de garder un accès direct aux véhicules agricoles. Autour de la future gare, il souhaite que les charrettes rejoignent les entrepôts sans traverser toutes les rues du village. Maëlle Vernois, Dorrik Basse-Pierre, Bellan et Dalen Mir apportent d’autres contraintes au même travail. Hector n’est pas pour autant nommé porte-parole de tous les transporteurs ; sa compétence vient ici de l’expérience qu’il partage, sans contrat public ou fonction nouvelle attestés."
+    },
+    {
+      "title": "Les innovations à hauteur de charrette",
+      "body": "Il découvre le trajet dans le train intérieur et s’intéresse au projet de chariot sans chevaux. Sa question essentielle porte sur une panne loin du premier atelier. Son envie d’apprendre à conduire ce véhicule ne vaut ni formation effectuée ni essai d’un prototype. Sur l’utilité sociale, il pense aux habitants qui ne possèdent pas une bonne charrette et aux services itinérants : un médecin, un enseignant ou un artisan passant entre les villages peut répondre à un besoin sans imposer une grande infrastructure."
+    },
+    {
+      "title": "Une question qui reste ouverte",
+      "body": "Hector demande enfin si quelques raccords publics pourraient aider une famille éloignée ou une personne ayant besoin de soins spécialisés. Les conditions d’accès, la sécurité et l’autonomie technique sont soulevées autour de cette idée. La source accessible coupe sa dernière intervention ; elle ne donne pas la réponse d’Orin ni l’ouverture d’un tel service. Une table contemporaine peut reprendre ce problème avec son propre transporteur : desservir qui, avec quels secours en cas de panne et quelles priorités ? Ces choix restent ceux des joueurs. Aucun réseau hérité d’Hector, descendant ou exploitant actuel n’est inventé."
+    },
+    {
+      "title": "Illustration et lecture historique",
+      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+    }
+  ],
+  "links": [
+    "GEO-CB45-VALLEE-SAULES",
+    "GEO-CB45-PONT-SAULES",
+    "GEO-CB45-POLE-SAULES",
+    "GEO-CB45-TAVERNE-GARRIK",
+    "GEO-CB45-ATELIER-ORIGINES",
+    "PER-CB45-MAELLE-VERNOIS",
+    "PER-CB45-DORRIK-BASSE-PIERRE",
+    "PER-CB45-BELLAN",
+    "PER-CB45-RENALD-VESS"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
+    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+  },
+  "provenance": "Adaptation historique de CB45, CDLIV I–II et IV–IX, CDLV I–IV et VIII, CDLVI II–III, V et XII. Témoignages distingués des études ; dernière intervention tronquée. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+}

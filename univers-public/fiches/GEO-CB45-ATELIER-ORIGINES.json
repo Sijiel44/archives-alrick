@@ -1,0 +1,56 @@
+{
+  "id": "GEO-CB45-ATELIER-ORIGINES",
+  "category": "atlas",
+  "name": "L’Atelier des Origines",
+  "description": "L’atelier historique d’Orin, où modèles, mesures et simulations donnent une forme aux questions.",
+  "introduction": "L’Atelier des Origines était l’atelier personnel d’Orin au Palais divin, dans l’Espace sur demande. Cette présentation se rapporte à l’Odyssée, cinq siècles avant le présent des Chroniques. Elle ne suppose ni accès public actuel, ni équipement resté identique, ni continuité de ses usages.",
+  "sections": [
+    {
+      "title": "Dans le domaine d’Orin",
+      "body": "L’Espace sur demande désigne le domaine et ses îles ; la Maison divine en est la communauté, tandis que le Palais divin constitue la résidence personnelle d’Orin. L’atelier appartient à ce palais. Des raccords spatiaux permettent, dans l’état historique, d’y conduire des visiteurs. Cette possibilité ne crée pas un droit d’entrée pour toute personne ni un réseau public de passages vers l’ensemble du domaine."
+    },
+    {
+      "title": "Un lieu pour faire et mesurer",
+      "body": "Hautes voûtes, établis, instruments de mesure et grandes tables de conception organisent le travail. Des matériaux peuvent être maintenus dans des structures magiques. L’atelier associe ainsi le geste de fabrication aux moyens de représenter un ouvrage avant sa réalisation. Aucune surface, liste exhaustive d’instruments ou capacité illimitée ne lui est attribuée. L’outillage sert les questions posées par les utilisateurs plutôt qu’une connaissance automatique de toute chose."
+    },
+    {
+      "title": "Représenter une vallée",
+      "body": "Une simulation des Saules y rassemble reliefs, rivière, bourgs, moulins, cultures et routes. Les éléments connus se distinguent des propriétés encore à vérifier. Charges et montée des eaux rendent certaines contraintes visibles. Cette différence est essentielle : le modèle aide à comparer des réponses, tout en conservant les observations et les relevés nécessaires. Les personnes connaissant les usages locaux peuvent ainsi corriger les premiers tracés."
+    },
+    {
+      "title": "Du modèle à l’ouvrage",
+      "body": "Le pont ancien des Saules offre un exemple de restauration préparée dans l’atelier puis réellement appliquée au site. Le second pont et le programme de gare demeurent, dans le même état historique, des conceptions représentées. Cette distinction permet de comprendre l’atelier : faire apparaître une idée n’équivaut pas toujours à construire. Les capacités d’Orin rendent un transfert possible dans certains cas, sans le présumer pour chaque projet."
+    },
+    {
+      "title": "Changer d’échelle",
+      "body": "L’atelier accueille aussi une représentation tridimensionnelle d’Orinor. Routes, reliefs, rivières, côtes, activités et bassins de population y servent à préparer une analyse multimodale. Le cadre distingue flux documentés, itinéraires plausibles et hypothèses de terrain. Les dimensions sociales, environnementales, techniques, politiques et culturelles précèdent les arbitrages financiers. La carte reste un outil de réflexion : sa précision visuelle ne vaut pas adoption d’un schéma national définitif."
+    },
+    {
+      "title": "Une histoire à dater",
+      "body": "Au présent des Chroniques, cinq siècles après l’Odyssée, l’accès, l’organisation et l’état de l’atelier demandent une référence propre à cette époque. Les outils historiques ne doivent pas être attribués à tous les artisans ni présentés comme un service disponible à volonté. Sa mémoire permet de penser un lieu où expérience, magie et discussion se rencontrent, sans imposer la survie intacte de chaque installation ou de chaque fonction."
+    },
+    {
+      "title": "Une piste pour votre table",
+      "body": "Une aventure proposée peut utiliser le principe d’un atelier de modèles : des spécialistes présentent une simulation, puis les personnages cherchent quelles données manquent pour lui faire confiance. Le lieu peut être adapté à votre campagne après définition de son époque et de ses accès. L’enquête laisse les résultats ouverts ; elle ne joue aucune nouvelle intervention d’Orin et ne confère pas ses capacités aux visiteurs."
+    }
+  ],
+  "links": [
+    "GEO-CB45-ILE-UNIVERSITAIRE",
+    "GEO-CB45-TAVERNE-GARRIK",
+    "GEO-CB45-VALLEE-SAULES",
+    "LORE-TRANSPORTS-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Peinture d’ambiance d’une bibliothèque où plusieurs personnes confrontent textes et témoignages.",
+    "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
+  },
+  "provenance": "Adaptation historique. CB45, CDLIV II–IV et VI–VIII (9757c366-6688-4576-9c09-c3a2b1ae494c) ; CDLV V–IX (df6776d2-fd0d-4850-8c09-6101aed6c4be) ; CDLVI I–XI (ee572d05-669a-4131-a4b8-bb2428546d80), passages accessibles partiellement. Distinctions Espace, Maison et Palais reprises du Contrat éditorial, correction prioritaire CB43. Illustration : dist/media/PROVENANCE.md, lot 09, bibliothèque d’ambiance sans représentation exacte de l’atelier.",
+  "geographie": {
+    "territoire": "espace-sur-demande",
+    "nomTerritoire": "Espace sur demande",
+    "type": "locality"
+  },
+  "portee": "univers_partage",
+  "publish": true
+}

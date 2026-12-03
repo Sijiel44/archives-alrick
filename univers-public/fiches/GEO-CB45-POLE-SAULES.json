@@ -1,0 +1,56 @@
+{
+  "id": "GEO-CB45-POLE-SAULES",
+  "category": "atlas",
+  "name": "La gare et le pôle projetés des Saules",
+  "description": "Un programme historique associant voyageurs, marchandises, services et activités locales.",
+  "introduction": "À l’époque d’Orin, cinq siècles avant le présent des Chroniques, une gare et des entrepôts furent représentés près du second pont envisagé dans la vallée des Saules. Ce programme reste un projet dans l’état historique décrit. Aucun service contemporain n’en découle automatiquement.",
+  "sections": [
+    {
+      "title": "Un lieu à plusieurs usages",
+      "body": "Le programme associait une gare, des entrepôts, des espaces de chargement, des quais et des ateliers d’entretien. Il comprenait également commerces, services et lieux de rencontre. Le projet cherchait une place dans la vie des bourgs, au-delà du seul déplacement des marchandises. La présence de ces bâtiments sur une représentation exprimait une organisation possible ; elle ne fixait ni leur construction ni leur capacité."
+    },
+    {
+      "title": "Séparer les circulations",
+      "body": "Une zone voyageurs et une zone de marchandises devaient limiter les croisements avec les convois lourds. Les accès reliaient le pôle aux deux bourgs, tout en permettant aux véhicules agricoles de gagner les entrepôts sans traverser toutes les rues. Ces ajustements donnaient une importance particulière aux parcours ordinaires. Ils restaient à vérifier sur le terrain et avec les personnes qui utiliseraient réellement les lieux."
+    },
+    {
+      "title": "Connaître ce qui circule",
+      "body": "Céréales, produits des vergers, élevage, transformation alimentaire, bois et équipements agricoles figuraient parmi les activités signalées dans la vallée et ses environs. Les volumes devaient encore justifier la dimension des installations. Le projet pouvait favoriser des transformations locales avant distribution, mais aucune filière nouvelle ou création d’emploi déjà réalisée n’est établie par ce programme. Une gare utile dépend d’abord des besoins qu’elle dessert."
+    },
+    {
+      "title": "Stocker et transférer",
+      "body": "Le travail représenté distinguait marchandises ordinaires, biens fragiles et denrées demandant une conservation particulière. Des possibilités de manutention compatibles avec les recherches de normalisation étaient envisagées. Le pôle pouvait devenir un site d’expérimentation pour des standards futurs. Il ne fournit pas une norme déjà adoptée, un équipement universel ou une garantie de conservation : les dispositifs, les règles et les essais demeuraient à définir."
+    },
+    {
+      "title": "Un réseau de relations",
+      "body": "Le pôle dépendait du projet de second pont, des futurs raccordements ferroviaires et des accès locaux. La rivière ouvrait une autre possibilité, sous réserve d’études de navigation. Aucune de ces liaisons ne devait être tenue pour disponible simplement parce que les bâtiments avaient trouvé une place sur la maquette. Entretien, exploitation, formation et responsabilités conditionnaient l’utilité durable de l’ensemble, autant que sa conception architecturale."
+    },
+    {
+      "title": "Le devenir reste à établir",
+      "body": "Cinq cents ans séparent ce programme du présent des Chroniques. Le dossier ne transforme pas cet intervalle en preuve de réalisation, de maintien ou de fermeture d’une gare. Avant d’utiliser ce lieu comme destination contemporaine, il faut préciser ce qu’il est devenu dans l’époque jouée. La vallée conserve ici une mémoire de réflexion logistique ; elle ne reçoit ni horaires, ni tarifs, ni ligne en service."
+    },
+    {
+      "title": "Une piste pour votre table",
+      "body": "Pour une aventure proposée, partez d’un besoin d’acheminement et faites comparer un grand pôle, plusieurs petits dépôts ou une amélioration des services existants. Les personnages peuvent écouter voyageurs, agriculteurs, artisans et personnes chargées de l’entretien. Le programme ancien sert de matière à discussion. La présence d’installations actuelles, le choix technique et l’issue appartiennent à votre table, sans nouvel événement attribué à Orin."
+    }
+  ],
+  "links": [
+    "GEO-CB45-SECOND-PONT",
+    "GEO-CB45-VALLEE-SAULES",
+    "LORE-TRANSPORTS-ORIN",
+    "PER-CB39-DALEN-MIR"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance d’un marché fluvial, avec péniches, marchandises et échanges entre habitants.",
+    "credit": "ImageGen intégré · illustration originale du Site, lot Cultures et vies ordinaires du 16 novembre 2026. Peinture d’ambiance non documentaire ; architecture et silhouettes ne fixent aucun lieu ni personnage."
+  },
+  "provenance": "Adaptation historique. CB45, CDLIV VIII–IX, message 9757c366-6688-4576-9c09-c3a2b1ae494c ; CDLV V–VII, message df6776d2-fd0d-4850-8c09-6101aed6c4be, passages accessibles partiellement. Programme représenté, dimensionnement, normes et exploitation ouverts ; aucune gare réelle n’est déclarée construite. Illustration : dist/media/PROVENANCE.md, lot 09, marché fluvial d’ambiance sans représentation exacte des installations.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "locality"
+  },
+  "portee": "univers_partage",
+  "publish": true
+}

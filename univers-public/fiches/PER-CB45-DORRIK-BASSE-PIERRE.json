@@ -1,0 +1,47 @@
+{
+  "id": "PER-CB45-DORRIK-BASSE-PIERRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Dorrik Basse-Pierre",
+  "description": "Figure historique de l’ingénieur qui éprouve une innovation par les charges, l’inspection et les conditions d’entretien.",
+  "introduction": "Dorrik Basse-Pierre est un jeune ingénieur de l’époque de l’Odyssée d’Orin. Les Chroniques se déroulent cinq cents ans plus tard : ce dossier propose une référence historique et une méthode de métier, sans le placer parmi les ingénieurs contemporains ni lui inventer des héritiers.",
+  "sections": [
+    {
+      "title": "L’ouvrage avant la prouesse",
+      "body": "Son travail documenté concerne le pont des Saules et la réflexion sur les transports de la vallée. Il examine fondations, déformations, pentes et mécanismes. Après la restauration réelle du vieux pont, il demande une inspection complète avant réouverture. Cette distinction entre intervention réussie et réception d’un ouvrage est centrale : l’éclat d’une création ne remplace pas les vérifications qui permettent à des habitants de l’utiliser. L’inspection achevée et la réouverture ne sont pas attestées dans la source disponible."
+    },
+    {
+      "title": "Coopérer autour des contraintes",
+      "body": "Dorrik confronte ses observations aux usages défendus par Maëlle Vernois, Hector Marvaux et Bellan. Un tracé destiné au rail doit composer avec les pentes, les terres productives, les accès agricoles et les berges. Dalen Mir apporte les questions de flux et de raccordements. Cette coopération historique ne lui donne pas une maîtrise d’œuvre générale, un emploi royal ou une autorité sur les autres participants. Le second pont et le pôle de gare examinés ne deviennent pas des réalisations simplement parce que leur simulation est détaillée."
+    },
+    {
+      "title": "Former et prévoir la panne",
+      "body": "Le train intérieur nourrit son intérêt pour le mouvement régulier des marchandises fragiles. Il souhaite des formations spécialisées et envisage une production ferroviaire par étapes. Pour le chariot autopropulsé encore à l’étude, il demande un freinage indépendant de l’alimentation magique. Il pense aussi aux itinéraires alternatifs : une route plus lente peut devenir indispensable quand une crue coupe le passage principal. Ce sont des orientations techniques ; aucun prototype routier fonctionnel ne lui est attribué."
+    },
+    {
+      "title": "Une référence pour une autre table",
+      "body": "Son intérêt réside dans les questions qu’il laisse au métier : comment inspecter, transmettre le savoir et maintenir une installation après le départ de son créateur ? Une table contemporaine peut inventer son propre ingénieur autour de ces préoccupations et comparer les avantages d’une passerelle, d’une route ou d’un ouvrage important. Cette création appartient à la table ; elle n’ajoute aucun disciple historique à Dorrik. Dorrik Basse-Pierre reste distinct de Dorrik Valeclef, ancien maître d’hôtel. Sa jeunesse est mentionnée, mais son peuple, son âge précis et son apparence ne sont pas établis ici."
+    },
+    {
+      "title": "Illustration et lecture historique",
+      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+    }
+  ],
+  "links": [
+    "GEO-CB45-PONT-SAULES",
+    "GEO-CB45-SECOND-PONT",
+    "GEO-CB45-POLE-SAULES",
+    "GEO-CB45-ILE-UNIVERSITAIRE",
+    "PER-CB45-MAELLE-VERNOIS",
+    "PER-CB45-HECTOR-MARVAUX",
+    "PER-CB45-BELLAN",
+    "PER-CB45-RENALD-VESS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
+    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+  },
+  "provenance": "Adaptation des passages accessibles CB45, chapitres CDLIV I–VIII, CDLV II–III et VII–IX, CDLVI IV–VI et VIII. Les extraits de séance sont incomplets ; les suites absentes ne sont pas complétées. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+}

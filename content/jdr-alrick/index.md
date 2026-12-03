@@ -20,7 +20,9 @@ Quand un élément du récit peut être repris par d’autres MJ, il garde une f
 
 Les [[univers/index|pages d'univers]] décrivent le cadre réutilisable ; [[jouer/index|le guide du joueur]] invite à y mener une autre histoire, et [[mj-ia/index|le guide de MJ assisté par IA]] prévoit une sauvegarde indépendante. Ces parcours ne modifient pas la continuité d'Orin.
 
-**Dernier arrêt documenté dans CB44 :** chapitre CCCLXXIII, dans un salon calme de la Maison divine, auprès d'**Elyan Corbeau-Gris**. Elyan vient de demander à Orin comment il va en tant que personne, sans ses titres ni ses responsabilités. **Orin n'a pas encore répondu**. Le déjeuner avec Édric et Maëlya, la visite des caves, le parc des quatre saisons et l'île de Brégan ont déjà été joués. Voir [[jdr-alrick/cb44-bilan-et-reprise|le point de reprise complet]].
+**Derniers passages accessibles : CB45, chapitres CDLIV–CDLVI.** Au pont des Saules puis dans le domaine d’Orin, restauration, visite et réflexion sur les transports sont documentées. Les réponses accessibles sont tronquées ; la dernière scène visible est la discussion des raccords publics à l’Atelier des Origines. Le [[jdr-alrick/cb46-passage-et-reprise|passage vers CB46]] précise le point accessible et le complément nécessaire pour une reprise exacte.
+
+Le [[jdr-alrick/cb45-journal-canon|journal détaillé CB45]], la [[jdr-alrick/cb45-decisions-et-projets|synthèse des décisions et projets]] et les [[jdr-alrick/cb45-fiches-et-sources|fiches de personnes et lieux]] distinguent réalisations, déclarations et simulations. La fin de CB44 auprès d’Elyan reste le dernier arrêt du [[jdr-alrick/cb44-bilan-et-reprise|brut CB44]] ; l’intervalle qui mène au début accessible de CB45 n’est pas reconstitué.
 
 ## Décisions de canon après le Compendium V03
 

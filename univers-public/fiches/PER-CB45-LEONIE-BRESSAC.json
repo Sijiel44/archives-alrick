@@ -1,0 +1,45 @@
+{
+  "id": "PER-CB45-LEONIE-BRESSAC",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Léonie Bressac",
+  "description": "Interlocutrice historique de l’économie locale, attentive à la transformation des productions près de leur lieu d’origine.",
+  "introduction": "Léonie Bressac est documentée à l’époque de l’Odyssée d’Orin. Cinq cents ans plus tard, ce dossier constitue une référence historique pour les Chroniques, sans en faire une entrepreneuse contemporaine, une fondatrice de dynastie ou une responsable d’institution.",
+  "sections": [
+    {
+      "title": "Une contribution limitée mais utile",
+      "body": "Léonie participe à l’examen des activités de la vallée des Saules. Elle mentionne plusieurs ateliers de transformation alimentaire et une petite activité de travail du bois. Ces informations rapportées complètent les évocations d’agriculture, de céréales, de vergers et d’élevage. Elles ne fournissent ni liste complète d’entreprises, ni quantité produite, ni effectif salarié."
+    },
+    {
+      "title": "Transformer avant d’expédier",
+      "body": "La possibilité de transformer localement davantage de matières premières lui paraît susceptible de créer des emplois sur place. Ce bénéfice reste espéré : aucun nouvel atelier, emploi ou marché conclu n’est établi par cette discussion. Le futur pôle de gare doit encore être proportionné aux volumes réels. Son intérêt historique tient à la place des activités locales dans un plan de transport, pas à une réussite industrielle attribuée après coup."
+    },
+    {
+      "title": "Relations et limites",
+      "body": "Elle échange dans le même cadre qu’Orin, Maëlle Vernois, Hector Marvaux, Gaspard Ternois et Dalen Mir. La source disponible ne précise pas son métier, son employeur ou un mandat commercial. Elle ne permet pas de la placer automatiquement dans toutes les visites ultérieures du groupe. Aucune apparence, parenté ou affiliation divine n’est déduite."
+    },
+    {
+      "title": "Une piste pour les tables contemporaines",
+      "body": "Une table peut créer sa propre interlocutrice autour d’une question semblable : quels métiers et ateliers faut-il entendre avant de choisir un grand entrepôt ? Les joueurs peuvent comparer des usages et laisser les producteurs définir leurs besoins. Ce prolongement est une possibilité de jeu, sans rencontre déjà jouée ni entreprise actuelle héritée de Léonie. Une biographie plus ample demanderait une source personnelle supplémentaire ; le dossier conserve donc une identité sobre plutôt que lui inventer une carrière."
+    },
+    {
+      "title": "Illustration et lecture historique",
+      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+    }
+  ],
+  "links": [
+    "GEO-CB45-VALLEE-SAULES",
+    "GEO-CB45-POLE-SAULES",
+    "GEO-CB45-ATELIER-ORIGINES",
+    "PER-CB45-MAELLE-VERNOIS",
+    "PER-CB45-HECTOR-MARVAUX",
+    "PER-CB45-GASPARD-TERNOIS"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
+    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+  },
+  "provenance": "Adaptation de l’intervention historique de CB45, CDLIV IX. Le passage accessible est bref et ne donne pas de biographie professionnelle ; aucun développement absent n’est ajouté. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+}

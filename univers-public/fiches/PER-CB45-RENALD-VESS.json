@@ -1,0 +1,43 @@
+{
+  "id": "PER-CB45-RENALD-VESS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Renald Vess",
+  "description": "Interlocuteur technique historique qui distingue la démonstration, la sûreté et le fonctionnement durable.",
+  "introduction": "Renald Vess appartient à l’époque d’Orin, cinq cents ans avant les Chroniques contemporaines. Son apport documenté se fait par communication à distance depuis les ateliers. Ce dossier ne lui attribue ni présence physique dans l’Atelier des Origines, ni titre de direction, ni héritier actuel.",
+  "sections": [
+    {
+      "title": "Préparer les compétences",
+      "body": "Pour une filière ferroviaire envisagée en Orinor, Renald demande de former aux systèmes de guidage, aux freins, à l’assistance et à la sécurité. Dalen Mir distingue construction des voies, entretien des véhicules et exploitation. La discussion montre la nécessité de compétences différentes ; elle ne nomme Renald à la tête d’aucune de ces activités et n’établit pas qu’une industrie complète est déjà en service."
+    },
+    {
+      "title": "Le contrôle en cas de défaillance",
+      "body": "Devant le projet de chariot autopropulsé, il demande de pouvoir immobiliser le véhicule si son entraînement se comporte mal. Sa remarque rejoint le freinage indépendant proposé par Dorrik Basse-Pierre et la question d’Hector Marvaux sur une panne loin d’un atelier. Le véhicule reste un projet représenté. Renald ne reçoit ni brevet, ni livraison, ni essai réussi attribué à son nom par cet échange."
+    },
+    {
+      "title": "La quille et le navire entier",
+      "body": "Renald distingue l’appendice relevable du tirant d’eau total d’un bateau chargé. Modifier la profondeur de la quille ne supprime pas la quantité d’eau déplacée par la coque et la cargaison. Il faut donc examiner architecture, masses, stabilisation et conditions des parcours. Les configurations discutées demandent des essais réels pour être départagées. Aucun navire variable homologué ou chantier de série n’est attesté dans ces passages."
+    },
+    {
+      "title": "L’autonomie comme question de métier",
+      "body": "Face aux solutions extraordinaires d’Orin, Renald oppose deux conditions de fonctionnement : une création qui devient autonome et un dispositif qui exige un maintien permanent de son créateur. Il demande aussi de penser les pièces de remplacement. Ce critère réapparaît pour les passages publics proposés afin de faciliter familles et soins ; leur faisabilité reste ouverte. Une autre table peut utiliser cette méthode pour concevoir son propre technicien, vérifier une installation et décider des secours en cas de panne. Cette figure serait une création contemporaine autonome, sans apprentissage auprès de Renald supposé. Sa profession exacte, ses capacités magiques et son apparence restent non définies par les sources consultées."
+    },
+    {
+      "title": "Illustration et lecture historique",
+      "body": "Illustration d’ambiance originale créée avec ImageGen pour les Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée d’après media/PROVENANCE.md. Elle ne représente pas ce personnage, une scène jouée ou un ouvrage historiquement identifié."
+    }
+  ],
+  "links": [
+    "GEO-CB45-ATELIER-ORIGINES",
+    "GEO-CB45-POLE-SAULES",
+    "PER-CB45-DORRIK-BASSE-PIERRE",
+    "PER-CB45-HECTOR-MARVAUX"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Peinture d’ambiance sur les métiers et les échanges ; aucun portrait attesté du personnage.",
+    "credit": "ImageGen intégré · illustration originale des Chroniques, lot Cultures et vies ordinaires du 16 novembre 2026, réutilisée selon media/PROVENANCE.md. Ambiance sans portrait attesté."
+  },
+  "provenance": "Adaptation historique de CB45, CDLV VII–IX et CDLVI V, VII–VIII, XI–XII. Participation à distance conservée ; métier et employeur exacts non établis. Adaptation historique pour les Chroniques, situées cinq cents ans après l’Odyssée. Les témoignages, méthodes et projets sont conservés à leur portée ; aucune survie, descendance ou réalisation ultérieure n’est déduite."
+}

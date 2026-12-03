@@ -627,17 +627,21 @@
     },
     {
       "id": "PER-CB39-DALEN-MIR",
-      "version": "cce2b56c3403c6fd414402dfb6a3cfb21c0353c5",
+      "version": "262cf3304004a132ebf2373d9f23a4cc110c3046",
       "name": "Dalen Mir",
-      "description": "Un administrateur qui dessine des routes sur ses carnets même à table.",
+      "description": "⚠ Révélations sur l’histoire d’Orin. Un administrateur qui dessine des routes sur ses carnets même à table.",
       "kind": "npc",
       "shelf": "pnj",
       "group": "Figures documentées",
       "status": "reference",
       "path": "content/personnages/PER-CB39-DALEN-MIR.md",
-      "tags": "pnj personnage savoirs dalen archives public",
+      "tags": "pnj personnage savoirs dalen archives avertissement revelations",
       "links": [],
       "details": [
+        [
+          "Révélations",
+          "Cette référence peut dévoiler des événements de l’Odyssée. La lecture est volontaire."
+        ],
         [
           "En scène (proposition)",
           "Pose une question sur les approvisionnements, note les réponses et accepte qu'un repas ne soit pas une séance de travail."
@@ -2427,21 +2431,25 @@
     },
     {
       "id": "PER-CB39-SARIEL-VARN",
-      "version": "ec8cb096713eaa26433cb3c7b8ecdb6810221b70",
+      "version": "3371d29a4d437b5dd922cc150c78a40c4f541755",
       "name": "Sariel Varn",
-      "description": "Représenter un Conseil, c'est parfois devoir dire non au souverain.",
+      "description": "⚠ Révélations sur l’histoire d’Orin. Représenter un Conseil, c'est parfois devoir dire non au souverain.",
       "kind": "npc",
       "shelf": "pnj",
       "group": "Figures documentées",
       "status": "reference",
       "path": "content/personnages/PER-CB39-SARIEL-VARN.md",
-      "tags": "pnj personnage savoirs sariel archives public",
+      "tags": "pnj personnage savoirs sariel archives avertissement revelations",
       "links": [],
       "art": {
         "src": "https://sijiel44.github.io/archives-alrick/images/personnages/sariel-concept-v01.webp",
         "alt": "Portrait conceptuel de Sariel Varn, interprétation graphique non canonique."
       },
       "details": [
+        [
+          "Révélations",
+          "Cette référence peut dévoiler des événements de l’Odyssée. La lecture est volontaire."
+        ],
         [
           "En scène (proposition)",
           "Sépare l'amitié de la charge, présente les objections et exige qu'une décision puisse être expliquée."
