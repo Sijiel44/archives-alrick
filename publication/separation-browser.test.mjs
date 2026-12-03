@@ -199,6 +199,30 @@ test('Un niveau choisi dans la fiche produit le même profil et sa copie dans la
   assert.deepEqual(result, { occurrences: 1, placed: true, elsewhere: false, level: 3, pv, source: 'ESP-ER-007' });
 });
 
+test('Une fiche publique prépare son profil même quand le stockage de campagne est indisponible', { timeout: 30000 }, async t => {
+  const fixture = await browserFixture(t);
+  const { page } = await fixture.open('profil-sans-stockage', { viewport: { width: 390, height: 844 } });
+  const target = await serve(t, '.publication/chroniques');
+  await page.addInitScript(() => {
+    Object.defineProperty(globalThis, 'indexedDB', { value: undefined, configurable: true });
+  });
+  await page.goto(`${target}/studio/fiches.html#fiche/ESP-ER-007`);
+  const panel = page.getByRole('region', { name: 'Profil de jeu 5d6' });
+  const level = panel.getByRole('slider', { name: 'Niveau de la rencontre', exact: true });
+  await level.press('ArrowRight');
+  await panel.getByRole('link', { name: 'Ouvrir ce profil dans le Studio' }).click();
+  await page.locator('#workshop-sheet').getByRole('heading', { name: 'Huppe des vergers' }).waitFor();
+  assert.equal(await page.locator('#workshop-level').inputValue(), '2');
+  await page.locator('#save-status').getByText('Aperçu 5d6 · stockage local indisponible').waitFor();
+  assert.ok(await page.locator('#workshop-save').isDisabled());
+  assert.ok(await page.locator('#workshop-place').isDisabled());
+  assert.ok(await page.locator('#create-campaign-submit').isDisabled());
+  const workshopSlider = page.getByRole('slider', { name: 'Ajuster le niveau en glissant' });
+  await workshopSlider.press('ArrowRight');
+  assert.equal(await page.locator('#workshop-level').inputValue(), '3');
+  await page.locator('#workshop-sheet').getByRole('heading', { name: 'Huppe des vergers' }).waitFor();
+});
+
 test('Portail Sites actuel et accueil des Archives : parcours et rendus distincts', { skip: !process.env.SITES_CHECKOUT, timeout: 45000 }, async t => {
   const f = await browserFixture(t), { page } = await f.open('portails');
   const base = await serve(t, path.join(process.env.SITES_CHECKOUT, 'dist'));
