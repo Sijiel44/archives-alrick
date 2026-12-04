@@ -26,7 +26,8 @@ export async function playerNotebook(records) {
   checkJSON(entries);
   checkEntries(entries);
   const payload = { entries };
-  const archive = { format: PLAYER_NOTEBOOK_FORMAT, version: 1, created: new Date().toISOString(), checksum: await sha256(JSON.stringify(payload)), payload };
+  const version = entries.some(entry => entry.payload.favoriteActions) ? 2 : 1;
+  const archive = { format: PLAYER_NOTEBOOK_FORMAT, version, created: new Date().toISOString(), checksum: await sha256(JSON.stringify(payload)), payload };
   checkJSON(archive);
   if (bytes(archive) > MAX_PLAYER_NOTEBOOK_BYTES) throw new Error('Le carnet dépasse 20 Mio. Sélectionne moins de fiches et conserve plusieurs fichiers.');
   return archive;
@@ -36,10 +37,13 @@ export async function readPlayerNotebook(text) {
   if (bytes(text) > MAX_PLAYER_NOTEBOOK_BYTES) throw new Error('Le carnet dépasse 20 Mio.');
   const archive = JSON.parse(text);
   checkJSON(archive);
-  if (!keys(archive, 'checksum,created,format,payload,version') || archive.format !== PLAYER_NOTEBOOK_FORMAT || archive.version !== 1) throw new Error('Ce fichier n’est pas un carnet joueur v1. Pour une fiche seule, utilise « Importer une fiche ».');
+  if (!keys(archive, 'checksum,created,format,payload,version') || archive.format !== PLAYER_NOTEBOOK_FORMAT || ![1, 2].includes(archive.version)) throw new Error('Ce fichier n’est pas un carnet joueur pris en charge. Pour une fiche seule, utilise « Importer une fiche ».');
   if (typeof archive.created !== 'string' || !Number.isFinite(Date.parse(archive.created)) || new Date(archive.created).toISOString() !== archive.created ||
       !keys(archive.payload, 'entries') || archive.checksum !== await sha256(JSON.stringify(archive.payload))) throw new Error('Le carnet est incomplet ou altéré. Aucune fiche n’a été importée.');
   checkEntries(archive.payload.entries);
+  if (archive.version === 1 && archive.payload.entries.some(entry => entry.payload.favoriteActions)) {
+    throw new Error('Ce carnet déclare une version incompatible avec ses actions favorites.');
+  }
   return archive;
 }
 

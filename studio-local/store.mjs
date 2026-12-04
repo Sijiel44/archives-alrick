@@ -30,6 +30,7 @@ const SCENE_IMAGE_BACKUP_VERSION = 20;
 const QUEST_BACKUP_VERSION = 21;
 // Les versions 22 et 23 sont utilisées par les profils et PNJ liés sur le Site.
 const TURN_ORDER_BACKUP_VERSION = 24;
+const TABLE_NOTES_BACKUP_VERSION = 25;
 const ADVENTURE_PACKAGE_FORMAT = 'chroniques-entre-rives.aventure';
 export const MAX_ADVENTURE_PACKAGE_BYTES = 512 * 1024;
 export const ADVENTURE_SOURCE_KEY = 'entreRivesAdventurePackageV16';
@@ -54,6 +55,7 @@ export const CREATIONS_KEY = 'entreRivesCreationsV10';
 export const ADVENTURE_SCENE_KEY = 'entreRivesAdventureSceneV11';
 export const SCENE_AMBIANCES_KEY = 'entreRivesSceneAmbiancesV12';
 export const SCENE_TURNS_KEY = 'entreRivesSceneTurnsV24';
+export const TABLE_NOTES_KEY = 'entreRivesTableNotesV25';
 export const SCENE_AMBIANCE_LIMIT = 12;
 export const BESTIARY_SCHEMA = 'alrick.bestiary.v1';
 export const LIBRARY_SOURCE_SCHEMAS = Object.freeze({
@@ -509,7 +511,18 @@ export const hitPointsAfterDamage = (current, damage) => Math.max(0, current - d
 
 const sceneFields = ['id', 'title', 'description', 'privateNotes', 'participantIds'];
 const markerFields = ['id', 'kind', 'title', 'description', 'sceneId'];
+const tableNoteFields = ['id', 'text', 'resume'];
+
+function validTableNote(note) {
+  return isId(note.id) && isText(note.text) && Boolean(note.text.trim()) && typeof note.resume === 'boolean';
+}
+
 const operations = {
+  'save-table-note': {
+    fields: ['sceneId', ...tableNoteFields],
+    valid: note => isId(note.sceneId) && validTableNote(note),
+    backupVersion: TABLE_NOTES_BACKUP_VERSION,
+  },
   'save-quest-step': { fields: QUEST_STEP_FIELDS, valid: validQuestStep, backupVersion: QUEST_BACKUP_VERSION },
   'record-quest-decision': { fields: ['id', 'state', 'at', 'note'], valid: validQuestDecision, backupVersion: QUEST_BACKUP_VERSION },
   'save-scene-image': { fields: ['sceneId', 'url', 'alt', 'credit', 'mode'], valid: validSceneImage, backupVersion: SCENE_IMAGE_BACKUP_VERSION },
@@ -718,6 +731,13 @@ function validateCampaign(campaign) {
     }
     if (Object.hasOwn(scene, SCENE_AMBIANCES_KEY)) validateSceneAmbiances(scene[SCENE_AMBIANCES_KEY]);
     if (Object.hasOwn(scene, SCENE_TURNS_KEY)) validateSceneTurns(scene);
+    if (Object.hasOwn(scene, TABLE_NOTES_KEY)) {
+      const notes = scene[TABLE_NOTES_KEY];
+      if (!Array.isArray(notes) || !notes.every(note => exactKeys(note, tableNoteFields) && validTableNote(note)) ||
+          new Set(notes.map(note => note.id)).size !== notes.length) {
+        fail('invalid-data', 'Les notes de table de la scène sont invalides.');
+      }
+    }
     if (Object.hasOwn(scene, FRESQUE_LANE_KEY) && !laneIds.has(scene[FRESQUE_LANE_KEY])) {
       fail('foreign-key', 'Un couloir de scène doit appartenir à la campagne.');
     }
@@ -964,6 +984,7 @@ function backupVersionFor({ campaign, journal }) {
   if (Object.hasOwn(campaign, SCENE_IMAGES_KEY)) version = SCENE_IMAGE_BACKUP_VERSION;
   if (Object.hasOwn(campaign, QUESTS_KEY)) version = QUEST_BACKUP_VERSION;
   if (campaign.scenes.some(scene => Object.hasOwn(scene, SCENE_TURNS_KEY))) version = TURN_ORDER_BACKUP_VERSION;
+  if (campaign.scenes.some(scene => Object.hasOwn(scene, TABLE_NOTES_KEY))) version = TABLE_NOTES_BACKUP_VERSION;
   return journal.reduce((minimum, event) => Math.max(minimum, operations[event.type].backupVersion ?? LEGACY_BACKUP_VERSION), version);
 }
 
@@ -1241,6 +1262,13 @@ function applyCommand(previous, { id, operationId, type, data }, resolveOppositi
         setTurnOrder(existing, existing[SCENE_TURNS_KEY].order.filter(id => retained.has(id)));
       }
       if (campaign.activeSceneId === null) campaign.activeSceneId = data.id;
+      break;
+    }
+    case 'save-table-note': {
+      const { sceneId, ...note } = data;
+      const scene = campaign.scenes.find(item => item.id === sceneId);
+      if (!scene) fail('foreign-key', 'La scène de la note doit appartenir à la campagne.');
+      upsert(scene[TABLE_NOTES_KEY] ??= [], note);
       break;
     }
     case 'set-scene-turn-order':
@@ -1644,7 +1672,7 @@ export async function openStudioStore({ name = DATABASE, injectFailure } = {}) {
     catch { fail('invalid-backup', 'Ce fichier ne contient pas un document JSON valide.'); }
     if (archive?.format !== FORMAT) fail('invalid-backup', 'Ce fichier n’est pas une sauvegarde privée du Studio.');
     if (!Number.isInteger(archive.version) || archive.version < LEGACY_BACKUP_VERSION ||
-        (archive.version > QUEST_BACKUP_VERSION && archive.version !== TURN_ORDER_BACKUP_VERSION)) {
+        (archive.version > QUEST_BACKUP_VERSION && ![TURN_ORDER_BACKUP_VERSION, TABLE_NOTES_BACKUP_VERSION].includes(archive.version))) {
       fail('backup-version', 'La version de cette sauvegarde n’est pas prise en charge.');
     }
     if (!exactKeys(archive, ['format', 'version', 'sha256', 'payload']) ||

@@ -300,12 +300,31 @@
           <div><p class="eyebrow accent">Studio · Séance</p><h1 id="play-title" tabindex="-1">Jouer la séance</h1></div>
           <button class="secondary" type="button" data-view="prepare">Revenir à la préparation</button>
         </header>
+        <div id="play-scene-header" class="play-scene-header" hidden>
+          <div class="scene-context">
+            <h2 id="current-scene-title" tabindex="-1"></h2>
+            <div class="scene-picker"><label for="jump-scene">Changer de scène</label><select id="jump-scene"></select></div>
+          </div>
+          <div id="play-turn-actions" class="play-turn-actions" hidden>
+            <p id="play-turn-status" role="status"></p>
+            <div class="actions">
+              <button id="play-turn-sheet" class="secondary" type="button">Fiche</button>
+              <button id="play-turn-roll" class="secondary" type="button">Préparer son jet 5d6</button>
+              <button id="play-turn-next" type="button">Tour suivant</button>
+            </div>
+          </div>
+        </div>
+        <details id="play-reminders" class="panel" hidden>
+          <summary>À reprendre <span id="play-reminder-count"></span></summary>
+          <ul id="play-reminder-list" class="record-list table-note-list"></ul>
+        </details>
         <div class="session-actions" role="group" aria-label="Actions rapides de séance">
           <div class="session-action-group" role="group" aria-label="Actions de table">
             <p class="eyebrow accent">À la table</p>
             <div class="actions">
               <button id="open-play-action" type="button" disabled>Arbitrer une action · 5d6</button>
               <button id="open-play-opposition" class="secondary" type="button" aria-describedby="play-opposition-hint" disabled>Opposition · M03</button>
+              <button id="play-table-note" class="secondary" type="button" disabled>Note de table</button>
               <button id="quick-notes" class="secondary" type="button" disabled>Notes MJ</button>
               <button id="improvise-scene" class="secondary" type="button">Improviser une scène</button>
             </div>
@@ -338,10 +357,6 @@
         <p id="play-empty" class="empty">Préparez une scène pour disposer d’un point de reprise.</p>
         <div id="play-content" class="dashboard-grid" hidden>
           <article class="panel session-scene">
-            <div class="panel-heading scene-context">
-              <div><p class="eyebrow accent">Scène courante · Point de reprise</p><h2 id="current-scene-title" tabindex="-1"></h2></div>
-              <div class="scene-picker"><label for="jump-scene">Changer de scène</label><select id="jump-scene"></select></div>
-            </div>
             <p id="current-scene-description" class="narrative"></p>
             <section id="play-adventure" class="private-note" aria-labelledby="play-adventure-title" hidden>
               <h3 id="play-adventure-title">Fiches liées à la scène</h3>
@@ -361,6 +376,10 @@
               <p id="current-private-notes" class="narrative"></p>
             </div>
             <button id="edit-current-scene" class="secondary" type="button">Modifier la scène ou ses notes</button>
+            <section id="play-table-notes" class="private-note" aria-labelledby="play-table-notes-title" hidden>
+              <h3 id="play-table-notes-title">Notes de table · Privé MJ</h3>
+              <ul id="play-table-note-list" class="record-list table-note-list"></ul>
+            </section>
             <div class="private-note" aria-labelledby="play-markers-title">
               <div class="panel-heading">
                 <div><p class="badge">Privé MJ</p><h3 id="play-markers-title">Repères de la scène</h3></div>
@@ -374,7 +393,7 @@
             <article class="panel">
               <div class="panel-heading"><h2>Participants</h2><button id="open-session-roster" class="secondary" type="button">Répertoire de séance</button></div>
               <details id="scene-turns" class="scene-turns" hidden>
-                <summary>Ordre des tours <span id="scene-turn-status" role="status"></span></summary>
+                <summary>Ordre des tours <span id="scene-turn-status"></span></summary>
                 <button id="scene-turn-setup" class="secondary" type="button">Préparer l’ordre</button>
                 <div id="scene-turn-controls" class="actions" hidden>
                   <button id="scene-turn-start" type="button">Commencer les tours</button>
@@ -808,10 +827,10 @@
         <li><strong>Résoudre et arbitrer.</strong> Lisez les cinq dés, le naturel et le total. Dans le moteur M01, les naturels 5 à 7 échouent. Les naturels 27 à 30 renforcent une réussite qui franchit le seuil. Un échec de justesse peut donner un progrès avec un coût décidé par le MJ.</li>
         <li><strong>Consigner puis rendre la main.</strong> Inscrivez la conséquence dans le journal de la scène. Revenez au choix du joueur. En fin de séance, confirmez les scènes jouées, préparez la reprise et relisez la chronique avant de l’approuver.</li>
       </ol>
-      <details>
+      <details id="play-protocol-modules">
         <summary>Combat, magie et autres modules historiques</summary>
         <dl class="protocol-references">
-          <dt><a href="https://github.com/Sijiel44/archives-alrick/blob/88f774f3d0d6d520d8d11443b72202b9caf4f94b/docs/rapports-missions/M03_COMBAT_BESTIAIRE_5D6.md" target="_blank" rel="noopener noreferrer">Opposition M03</a></dt><dd>Vérifiez la faisabilité, puis distinguez le contact, la pénétration et l’impact. Confirmez les dégâts après lecture des protections. Une riposte est une action distincte.</dd>
+          <dt id="play-protocol-m03" tabindex="-1"><a href="https://github.com/Sijiel44/archives-alrick/blob/88f774f3d0d6d520d8d11443b72202b9caf4f94b/docs/rapports-missions/M03_COMBAT_BESTIAIRE_5D6.md" target="_blank" rel="noopener noreferrer">Opposition M03</a></dt><dd>Vérifiez la faisabilité, puis distinguez le contact, la pénétration et l’impact. Confirmez les dégâts après lecture des protections. Une riposte est une action distincte.</dd>
           <dt><a href="https://github.com/Sijiel44/archives-alrick/blob/88f774f3d0d6d520d8d11443b72202b9caf4f94b/docs/GRIMOIRE_5D6_V1.md" target="_blank" rel="noopener noreferrer">Magie et Grimoire</a></dt><dd>Vérifiez le Cercle, la capacité approuvée, ses limites, les moyens et le coût réel. Pour un rite, vérifiez aussi les participants et leurs engagements.</dd>
           <dt><a href="https://github.com/Sijiel44/archives-alrick/blob/88f774f3d0d6d520d8d11443b72202b9caf4f94b/docs/rapports-missions/M01_PROGRESSION_5D6.md" target="_blank" rel="noopener noreferrer">Progression M01/M02</a></dt><dd>Consignez l’accomplissement et ses circonstances. L’attribution d’XP et l’activation d’une capacité relèvent d’une décision du MJ.</dd>
           <dt><a href="https://github.com/Sijiel44/archives-alrick/blob/88f774f3d0d6d520d8d11443b72202b9caf4f94b/content/jouer/decheance-systeme.md" target="_blank" rel="noopener noreferrer">Déchéance</a></dt><dd>Ce module thématique a son propre système 2d6, ses pactes et son Emprise.</dd>
@@ -826,6 +845,26 @@
         <li><a href="https://github.com/Sijiel44/archives-alrick/tree/88f774f3d0d6d520d8d11443b72202b9caf4f94b/content/jouer" target="_blank" rel="noopener noreferrer">Guides et modules du projet initial</a></li>
       </ul>
     </div>
+  </dialog>
+
+  <dialog id="table-note-dialog" aria-labelledby="table-note-heading">
+    <form id="table-note-form">
+      <h2 id="table-note-heading">Note de table</h2>
+      <p id="table-note-scene" class="muted"></p>
+      <label for="table-note-text">Note privée du MJ</label>
+      <textarea id="table-note-text" name="text" rows="5" maxlength="8000" required autofocus></textarea>
+      <div class="check-options">
+        <label><input type="checkbox" name="resume"> À reprendre</label>
+      </div>
+      <div class="form-feedback" hidden>
+        <p class="form-error notice error" role="alert"></p>
+        <button type="button" class="secondary reload-draft" hidden>Abandonner ce brouillon et actualiser</button>
+      </div>
+      <div class="actions">
+        <button type="submit">Enregistrer la note</button>
+        <button class="secondary cancel-edit" type="button">Annuler</button>
+      </div>
+    </form>
   </dialog>
 
   <dialog id="play-action-dialog" aria-labelledby="play-action-heading">
@@ -850,6 +889,7 @@
         </select>
         <fieldset id="play-opposition-fields" class="protocol-step" hidden disabled>
           <legend>Cible et impact</legend>
+        <button id="open-play-m03-rule" class="text-button" type="button">Règle d’opposition M03</button>
           <label for="play-target">Cible dans la scène</label>
           <select id="play-target" name="targetId" aria-describedby="play-target-info" required></select>
           <div class="form-row opposition-params">

@@ -37,7 +37,8 @@
 .bestiaire-stats dt { font-size: .82rem; color: #e5cfb0; }
 .bestiaire-stats dd { margin: .1rem 0 0; font-size: 1rem; font-weight: 650; font-variant-numeric: tabular-nums; }
 .bestiaire-profil summary { cursor: pointer; }
-.bestiaire-profil .bestiaire-transfer { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: .65rem; color: #ffd8a3; }
+.bestiaire-profil .bestiaire-profile-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; }
+.bestiaire-transfer { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: .65rem; color: #ffd8a3; }
 .bestiaire-profil-feedback:empty { display: none; }
 .bestiaire-profil :focus-visible { outline: 2px solid #f7cd97; outline-offset: .18rem; }
 .archive-article .bestiaire-profil { width: min(66ch, calc(100% - 2rem)); }

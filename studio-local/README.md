@@ -32,7 +32,11 @@ Dans **Jouer**, **Fiches liées à la scène** rassemble les références des no
 
 Dans **Jouer → Participants → Ordre des tours**, préparer la liste des participants liés à la scène. Les boutons **Monter**, **Descendre**, **Retirer** et **Ajouter** règlent l’ordre choisi par la table. **Commencer les tours** affiche la manche et le participant actif. Le tour précédent permet de revenir sur un clic. Terminer le suivi laisse la liste prête pour une prochaine rencontre.
 
-L’ordre, la manche et le tour actif sont propres à chaque scène et voyagent dans les sauvegardes privées **v24**. Le suivi ordonne les actions de la table. Les jets 5d6 et les effets utilisent les outils existants.
+Le bandeau de scène donne accès à la fiche et au jet 5d6 du participant actif, puis au tour suivant. Une actualisation du Studio dans **Jouer** reprend la campagne de cet onglet au dernier tour enregistré. L’ordre, la manche et le tour actif sont propres à chaque scène et voyagent dans les sauvegardes privées **v24**.
+
+**Note de table** ouvre un champ de saisie ou de dictée pour la scène en cours. Cochez **À reprendre** pour retrouver la note en tête de **Jouer** et dans le brouillon des repères de fin de séance. Pour retirer le rappel, modifiez la note et décochez-le. Les notes privées voyagent dans les sauvegardes de campagne **v25**.
+
+**Règle d’opposition M03** ouvre le passage correspondant du protocole depuis l’arbitrage et les profils publics du Bestiaire. La fermeture du protocole rend la main à l’arbitrage en cours.
 
 ## Créer et jouer son personnage
 
@@ -52,7 +56,9 @@ Ouvrir **Espace joueur** depuis [l’accueil de découverte](http://127.0.0.1:43
 
 Chaque espace conserve ses propres enregistrements. Les fichiers se transmettent manuellement. Lorsqu’une fiche joueur a changé dans un autre onglet, copier le texte en cours avant de recharger sa version enregistrée.
 
-La sauvegarde personnelle v4 inclut les jets consignés, le grimoire de références et le rangement de la fiche. Les sauvegardes personnelles v1 à v3 et les exports M02 historiques restent importables. La mise à jour du stockage reprend les personnages du même profil. Si un ancien onglet bloque cette mise à jour, le fermer puis recharger l’espace joueur.
+Dans **Dés**, choisissez une caractéristique et une maîtrise, nommez l’action, puis utilisez **Épingler cette action**. Trois actions peuvent figurer près des PV et du mana. Un favori remplit la préparation du jet pour que vous indiquiez le seuil annoncé.
+
+Les actions favorites voyagent avec la sauvegarde personnelle **v5** et le carnet **v2**. Les sauvegardes personnelles v1 à v4 et les exports M02 historiques restent importables. La mise à jour du stockage reprend les personnages du même profil. Si un ancien onglet bloque cette mise à jour, le fermer puis recharger l’espace joueur.
 
 ### Régie sonore du MJ
 

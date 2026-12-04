@@ -2,7 +2,7 @@ import { PLAY_STATS, validImageUrl } from './store.mjs';
 import { buildFreePJ, createFreePJ, createGuidedPJ, EDUCATION_PATHS, FREE_PJ_MASTERIES, LITERACY_LEVELS,
   MAX_PJ_FILE_BYTES, ORIGIN_STEPS, developmentBudget, effectiveMastery, effectiveStat, evaluatePJ, masteryCost, statCost } from './pj-m02.mjs';
 import { resolvePlayAction, studioDice } from './protocole.mjs';
-import { checkPlayerSheet, openPlayerStore, playerBackup, playerExchange, PLAYER_ROLL_LIMIT, readPlayerFile } from './espace-joueur-store.mjs';
+import { checkPlayerSheet, openPlayerStore, playerBackup, playerExchange, PLAYER_FAVORITE_LIMIT, PLAYER_ROLL_LIMIT, readPlayerFile } from './espace-joueur-store.mjs';
 import { readPortrait, validPortrait } from './portraits.mjs';
 import { EXCHANGE_KEY, compareExchange, makeExchange, receivedSheet, renderExchangePreview } from './echanges-pj.mjs';
 import { PLAYER_GRIMOIRE_LIMIT, PLAYER_MAGIC_DOMAINS, PLAYER_MAGIC_REFERENCES, PLAYER_SPELLS,
@@ -437,6 +437,10 @@ function render(record) {
     newItemSource = undefined;
     $('player-item-form').reset();
     $('player-filing-message').textContent = '';
+    $('player-favorites-feedback').textContent = '';
+    $('player-favorite-settings').open = false;
+    $('roll-intent').value = '';
+    $('roll-threshold').value = $('roll-threshold').defaultValue;
     latestRoll = undefined;
     inventoryLimit = 30;
     $('player-item-search').value = $('player-ability-search').value = '';
@@ -483,6 +487,7 @@ function render(record) {
   $('roll-mastery').replaceChildren(new Option('Aucune', ''), ...masteries.map(([key, rank]) => new Option(`${masteryName(key)} · ${rank}`, key)));
   $('roll-mastery').value = masteries.some(([key]) => key === selectedMastery) ? selectedMastery : '';
   renderRollModifiers();
+  renderFavoriteActions();
   renderInventory();
   renderAbilities();
   renderGrimoire();
@@ -511,6 +516,10 @@ function updatePlayerAccess() {
   notes.readOnly = archived;
   $('player-session-resources').disabled = archived || pending;
   $('player-edit-portrait').disabled = $('player-free-roll').disabled = archived || pending;
+  $('player-pin-action').disabled = archived || pending || (active.favoriteActions?.length ?? 0) >= PLAYER_FAVORITE_LIMIT;
+  for (const button of document.querySelectorAll('#player-favorites button, #player-favorite-settings button')) {
+    button.disabled = archived || pending;
+  }
   syncRollButton();
 }
 
@@ -1174,6 +1183,68 @@ function renderRollModifiers() {
   const masteryBonus = effectiveMastery(masteryRank);
   $('player-roll-modifiers').textContent = `Bonus au jet +${statBonus + masteryBonus} · Caractéristique +${statBonus} · Maîtrise +${masteryBonus}`;
 }
+
+function prepareFavoriteAction(favorite) {
+  if (!active || pending || isPlayerArchived(active)) return;
+  selectPanel('player-rolls');
+  history.replaceState(null, '', '#player-rolls');
+  $('roll-intent').value = favorite.label;
+  $('roll-stat').value = favorite.stat;
+  const mastery = $('roll-mastery');
+  mastery.value = [...mastery.options].some(option => option.value === favorite.mastery) ? favorite.mastery : '';
+  $('player-favorites-feedback').textContent = favorite.mastery && !mastery.value
+    ? 'Cette maîtrise est absente de la fiche actuelle. Choisis la maîtrise qui convient.' : '';
+  $('roll-threshold').value = '';
+  renderRollModifiers();
+  (favorite.mastery && !mastery.value ? mastery : $('roll-threshold')).focus();
+}
+
+function renderFavoriteActions() {
+  const favorites = active.favoriteActions ?? [];
+  $('player-favorites').hidden = $('player-favorite-settings').hidden = favorites.length === 0;
+  $('player-favorite-count').textContent = `· ${favorites.length} / ${PLAYER_FAVORITE_LIMIT}`;
+  $('player-favorite-actions').replaceChildren(...favorites.map(favorite => {
+    const button = node('button', favorite.label, 'secondary');
+    button.type = 'button';
+    button.addEventListener('click', () => prepareFavoriteAction(favorite));
+    return button;
+  }));
+  $('player-favorite-removals').replaceChildren(...favorites.map((favorite, index) => {
+    const row = node('li', '');
+    const remove = node('button', 'Retirer', 'text-button');
+    remove.type = 'button';
+    remove.setAttribute('aria-label', `Retirer l’action favorite ${favorite.label}`);
+    remove.addEventListener('click', async () => {
+      if (pending || isPlayerArchived(active)) return;
+      const favoriteActions = favorites.filter((_, option) => option !== index);
+      if (await save({ ...active, favoriteActions })) {
+        $('player-favorites-feedback').textContent = 'Action retirée des favoris.';
+        (favoriteActions.length ? $('player-favorite-settings').querySelector('summary') : $('player-pin-action')).focus();
+      }
+    });
+    row.append(node('span', favorite.label), remove);
+    return row;
+  }));
+}
+
+$('player-pin-action').addEventListener('click', async () => {
+  if (!active || pending || isPlayerArchived(active)) return;
+  const favorites = active.favoriteActions ?? [];
+  if (favorites.length >= PLAYER_FAVORITE_LIMIT) return;
+  const label = $('roll-intent').value.trim();
+  const feedback = $('player-favorites-feedback');
+  if (!label) {
+    feedback.textContent = 'Donne un nom à l’action pour l’épingler.';
+    $('roll-intent').focus();
+    return;
+  }
+  const favorite = { label, stat: $('roll-stat').value, mastery: $('roll-mastery').value };
+  if (favorites.some(item => item.label === label && item.stat === favorite.stat && item.mastery === favorite.mastery)) {
+    feedback.textContent = 'Cette action figure déjà dans tes favoris.';
+    return;
+  }
+  if (await save({ ...active, favoriteActions: [...favorites, favorite] })) feedback.textContent = 'Action épinglée sur la fiche.';
+});
 
 for (const id of ['roll-stat', 'roll-mastery']) $(id).addEventListener('change', renderRollModifiers);
 $('player-roll-form').addEventListener('submit', event => {

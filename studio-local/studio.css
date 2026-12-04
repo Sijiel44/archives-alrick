@@ -380,8 +380,30 @@ button.text-button:hover:not(:disabled) { background: transparent; color: var(--
 .session-action-group + .session-action-group { border-inline-start: 1px solid var(--line); padding-inline-start: .85rem; }
 #play-content { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
 .session-scene { border-top-color: #a47f64; }
-.scene-context { align-items: end; }
-.scene-context h2 { margin-top: .3rem; }
+.play-scene-header {
+  margin-bottom: 1rem;
+  padding: .85rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top-color: var(--copper);
+  border-radius: .6rem;
+}
+.play-scene-header .scene-context, .play-turn-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .55rem 1rem;
+}
+.play-scene-header .scene-context { align-items: end; }
+.play-scene-header h2 { flex: 1 1 14rem; min-width: 0; }
+.play-turn-actions { align-items: center; padding-top: .65rem; margin-top: .65rem; border-top: 1px solid var(--line); }
+.play-turn-actions p { flex: 1 1 10rem; min-width: 0; margin: 0; color: var(--gold); font-weight: 700; }
+#play-reminders { margin-bottom: 1rem; }
+.table-note-list .record-name { white-space: pre-wrap; font-weight: 500; }
+#table-note-form textarea { margin-block: .35rem .7rem; }
+@media (min-width: 50rem) and (min-height: 39rem) {
+  .play-scene-header { position: sticky; top: 0; z-index: 2; }
+}
 .scene-picker { flex: 1 0 min(12rem, 100%); max-width: 16rem; }
 .scene-picker label { font-size: .86rem; margin-bottom: .22rem; }
 #play-engine-unavailable { margin-bottom: 1rem; }
