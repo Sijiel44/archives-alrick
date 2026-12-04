@@ -49,7 +49,14 @@ test('Les tours suivent la scène et reprennent à la bonne manche sur télépho
     .evaluate(button => button === document.activeElement));
   await tracker.getByRole('button', { name: 'Commencer les tours' }).click();
   await status('Manche 1 · Lio');
+  const summary = page.locator('#play-turn-actions');
+  await summary.getByText('Manche 1 · Lio', { exact: true }).waitFor();
   assert.equal(await current(), 'Lio');
+  assert.equal(new URL(page.url()).hash, '#jouer');
+  await summary.getByRole('button', { name: 'Tour suivant', exact: true }).click();
+  await status('Manche 1 · Éloïse');
+  await tracker.getByRole('button', { name: 'Tour précédent', exact: true }).click();
+  await status('Manche 1 · Lio');
   const next = tracker.getByRole('button', { name: 'Tour suivant' });
   const previous = tracker.getByRole('button', { name: 'Tour précédent' });
   assert.ok(await previous.isDisabled());
@@ -70,8 +77,23 @@ test('Les tours suivent la scène et reprennent à la bonne manche sur télépho
   assert.equal(await marker.textContent(), '');
   await page.locator('#jump-scene').selectOption('gue');
   await status('Manche 1 · Lio');
-  await page.goto(f.url + '?reprise=1#reprendre');
+  await page.evaluate(async () => {
+    const { openStudioStore } = await import('./store.mjs');
+    const store = await openStudioStore();
+    try {
+      await store.execute({
+        id: 'autre-table', operationId: crypto.randomUUID(), expectedRevision: 0, type: 'create',
+        data: { name: 'Autre campagne', description: '', style: 'one-shot', startingLevel: 1 },
+      });
+      localStorage.setItem('entre-rives:derniere-campagne', 'autre-table');
+    } finally {
+      store.close();
+    }
+  });
+  await page.reload();
   await status('Manche 1 · Lio');
+  await summary.getByText('Manche 1 · Lio', { exact: true }).waitFor();
+  assert.equal(await page.locator('#current-scene-title').textContent(), 'Le gué');
   assert.ok(await tracker.evaluate(element => element.open && element.scrollWidth <= element.clientWidth + 1));
   await tracker.getByRole('button', { name: 'Terminer les tours' }).click();
   await tracker.getByRole('button', { name: 'Commencer les tours' }).waitFor();

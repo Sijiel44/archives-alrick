@@ -107,6 +107,80 @@ test('Le répertoire passe entre PJ, PNJ et créatures sans écrire dans la camp
   assert.equal(await archive(page), before);
 });
 
+test('Le bandeau de séance ouvre la fiche et la règle M03 en gardant l’opposition préparée', { timeout: 45000 }, async t => {
+  const f = await browserFixture(t);
+  const { page } = await f.open('tour-m03', { viewport: { width: 1440, height: 900 } });
+  await seed(page, f.url);
+  await page.locator('#scene-turns summary').click();
+  await page.locator('#scene-turn-setup').click();
+  await page.locator('#scene-turn-start').click();
+  await page.locator('#play-turn-status').getByText('Manche 1 · Éloïse des Saules', { exact: true }).waitFor();
+  await page.locator('#play-turn-sheet').click();
+  await page.locator('#resource-title').getByText('Éloïse des Saules', { exact: true }).waitFor();
+  await page.keyboard.press('Escape');
+  await page.locator('#resource-dialog').waitFor({ state: 'hidden' });
+  await page.locator('#play-turn-roll').click();
+  assert.equal(await page.locator('#play-actor').inputValue(), 'Éloïse des Saules');
+  await page.locator('#play-mode').selectOption('opposition');
+  await page.locator('#play-target').selectOption('renarde');
+  await page.locator('#play-intent').fill('Écarter la renarde de la barque');
+  await page.locator('#open-play-m03-rule').click();
+  const guide = page.locator('#play-protocol-dialog');
+  const action = page.locator('#play-action-dialog');
+  await guide.locator('#play-protocol-m03').waitFor();
+  assert.equal(await action.getAttribute('open'), '');
+  await guide.getByRole('button', { name: 'Fermer le protocole' }).click();
+  await guide.waitFor({ state: 'hidden' });
+  assert.equal(await page.locator('#play-intent').inputValue(), 'Écarter la renarde de la barque');
+  assert.equal(await page.locator('#play-target').inputValue(), 'renarde');
+  page.once('dialog', dialog => dialog.accept());
+  await page.keyboard.press('Escape');
+  await action.waitFor({ state: 'hidden' });
+  await page.locator('#play-journal-title').scrollIntoViewIfNeeded();
+  const bounds = await page.locator('#play-scene-header').boundingBox();
+  assert.ok(bounds.y >= 0 && bounds.y + bounds.height <= 900);
+  await page.goto(f.url + '#regle-m03');
+  await guide.locator('#play-protocol-m03').waitFor();
+});
+
+test('Les notes de table reviennent dans le bilan privé et la sauvegarde', { timeout: 45000 }, async t => {
+  const f = await browserFixture(t);
+  const { page } = await f.open('notes-de-table');
+  await seed(page, f.url);
+  const note = 'CANARI_TABLE_PRIVEE · La batelière attend la réponse.\nRelire le message à la reprise.';
+  await page.locator('#play-table-note').click();
+  await page.locator('#table-note-text').fill(note);
+  await page.locator('#table-note-form').getByRole('checkbox', { name: 'À reprendre' }).check();
+  await page.locator('#table-note-form').getByRole('button', { name: 'Enregistrer la note' }).click();
+  await page.locator('#table-note-dialog').waitFor({ state: 'hidden' });
+  await page.reload();
+  await page.locator('#play-reminders summary').click();
+  await page.locator('#play-reminder-list').getByText(/CANARI_TABLE_PRIVEE/).waitFor();
+  await page.locator('#share-title').check();
+  await page.locator('#show-projection').click();
+  const projection = page.locator('#projection iframe');
+  await projection.waitFor();
+  assert.doesNotMatch(await projection.getAttribute('srcdoc'), /CANARI_TABLE_PRIVEE/);
+  await page.locator('#nav-archive').click();
+  await page.locator('#add-session').click();
+  assert.equal(await page.locator('#session-next').inputValue(), 'Le passage du gué · ' + note);
+  assert.equal(await page.locator('#session-chronicle').inputValue(), '');
+  const backup = await archive(page);
+  const restored = await page.evaluate(async text => {
+    const { openStudioStore, TABLE_NOTES_KEY } = await import('./store.mjs');
+    const store = await openStudioStore({ name: 'notes-restaurees' });
+    try {
+      const campaign = await store.restoreBackup(await store.previewBackup(text));
+      return campaign.scenes[0][TABLE_NOTES_KEY][0];
+    } finally {
+      store.close();
+    }
+  }, backup);
+  assert.equal(JSON.parse(backup).version, 25);
+  assert.equal(restored.text, note);
+  assert.equal(restored.resume, true);
+});
+
 test('La navigation au clavier, les longues listes et la lecture mobile gardent la fiche choisie', { timeout: 45000 }, async t => {
   const f = await browserFixture(t);
   const { page } = await f.open('regie-mobile', { reducedMotion: 'reduce' });
