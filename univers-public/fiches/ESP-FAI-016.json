@@ -1,0 +1,61 @@
+{
+  "id": "ESP-FAI-016",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Ravaudeuse d'écarts",
+  "description": "Arthropode à huit pattes de la taille d'un grand chien, doté de filières qui tressent une soie à la fois souple et rigide sur les bords de petites anomalies spatiales.",
+  "introduction": "Fils mats tendus de travers, poussière accumulée sur des angles et insectes captifs. Elle répare d'abord les fils arrachés, puis défend les cocons si un intrus insiste.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-016.webp",
+    "alt": "Arthropode à huit pattes couleur brun cuivre, filières imposantes, fils mats entre deux angles d'une ruine, cocons protégés.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Elle capture des insectes et des proies modestes près de ses ouvrages. Les adultes tissent des abris pour les œufs sur des supports stables. Elle peut utiliser une discontinuité existante, mais ne crée pas de lien entre les Couronnes et ne ferme pas une Faille."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Fils mats tendus de travers, poussière accumulée sur des angles et insectes captifs. Elle répare d'abord les fils arrachés, puis défend les cocons si un intrus insiste."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Fil de barrage : obstacle visible que les PJ peuvent couper ou contourner ; entrave chiffrée à valider. Morsure : attaque physique de référence. Réparation : action descriptive nécessitant du fil et un support, sans régénération instantanée. Un support brisé réduit son contrôle du terrain."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Formes à fil clair et sombre, même espèce. Une galerie comporte plusieurs obstacles qui ressemblent à des scellés rituels ; déterminer lesquels sont biologiques et lesquels sont magiques permet une progression sûre. La soie abandonnée intéresse les tisserands."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 8, plage habituelle 6–10, archétype mystique, rôle defensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse"
+    ],
+    "habitats": [
+      "foret",
+      "souterrain",
+      "habite"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION",
+      "COSMIQUE"
+    ],
+    "profil": {
+      "archetype": "mystique",
+      "role": "defensif",
+      "niveau": 8,
+      "min": 6,
+      "max": 10
+    }
+  }
+}

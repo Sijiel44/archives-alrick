@@ -1,0 +1,62 @@
+{
+  "id": "ESP-FAI-015",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Bélier de l'angle mort",
+  "description": "Grand herbivore à quatre pattes et au crâne aplati en coin, haut comme un cheval, portant des plaques osseuses qui déforment légèrement les ombres voisines.",
+  "introduction": "Empreintes profondes, végétaux arrachés et ombres dont les bords paraissent irréguliers quand l'animal bouge. Il gratte le sol, baisse la tête puis charge si le passage reste bloqué.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-015.webp",
+    "alt": "Grand herbivore aux plaques osseuses, crâne en coin sans cornes, plateau montagneux, ombres légèrement décalées.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il se nourrit de lichens minéraux et de plantes à racines profondes. Les groupes se déplacent entre les ressources ; les mâles défendent surtout les jeunes. Des ruptures peuvent couper une migration et pousser des individus vers les routes."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Empreintes profondes, végétaux arrachés et ombres dont les bords paraissent irréguliers quand l'animal bouge. Il gratte le sol, baisse la tête puis charge si le passage reste bloqué."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Charge en coin : attaque physique M03 de référence ; déplacement et recul éventuel selon règles applicables. Crâne de rupture : sa morphologie peut endommager un obstacle fragile, pas traverser un mur ni annuler une défense. La charge demande un trajet praticable ; les virages serrés la limitent."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Jeune, adulte et mâle territorial ; pas d'évolution automatique au niveau 25. Un troupeau s'engage vers un pont encombré : ouvrir une déviation ou protéger les civils est prioritaire. Les plaques naturellement détachées sont étudiées en artisanat."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 9, plage habituelle 7–10, archétype colosse, rôle offensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "ouvert",
+      "montagne",
+      "habite"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION",
+      "COSMIQUE"
+    ],
+    "profil": {
+      "archetype": "colosse",
+      "role": "offensif",
+      "niveau": 9,
+      "min": 7,
+      "max": 10
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ESP-FAI-013",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Étreigneur des vannes",
+  "description": "Amphibien massif au dos annelé, long de deux mètres, dont les six membres se terminent par des coussinets capables de saisir la pierre mouillée.",
+  "introduction": "Marques circulaires sur les vannes, boue comprimée, claquements sourds sous les passerelles. Il saisit les intrus qui s'approchent de son abri, mais n'abandonne guère son territoire pour les poursuivre.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-013.webp",
+    "alt": "Grand amphibien annelé à six pattes et larges coussinets, installé sous une ancienne vanne de pierre.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il filtre de petites proies dans des courants réguliers et aménage un abri au bord des conduits naturels. Les adultes territoriaux protègent les œufs sous l'eau. Après une incursion, les biefs et ouvrages hydrauliques constituent des habitats de substitution."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Marques circulaires sur les vannes, boue comprimée, claquements sourds sous les passerelles. Il saisit les intrus qui s'approchent de son abri, mais n'abandonne guère son territoire pour les poursuivre."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Étreinte : attaque physique de référence, maintien de la cible à traiter par une règle de prise validée. Ancrage humide : posture défensive sur une surface adhérente ; aucune résistance supplémentaire automatique. Sur terrain sec et friable il se déplace moins bien. Il ne contrôle pas le courant."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Adulte gardien, adulte errant, portée de jeunes : une rencontre collective est à évaluer séparément. Une vanne bloquée menace une vallée d'inondation ; déplacer l'animal ou rétablir une issue humide peut éviter le combat. Les mues de coussinets constituent un matériau d'étude."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 7, plage habituelle 6–9, archétype gardien, rôle defensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "aquatique",
+      "habite",
+      "souterrain"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "gardien",
+      "role": "defensif",
+      "niveau": 7,
+      "min": 6,
+      "max": 9
+    }
+  }
+}

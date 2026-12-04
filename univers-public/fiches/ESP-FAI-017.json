@@ -1,0 +1,61 @@
+{
+  "id": "ESP-FAI-017",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Bec de suie",
+  "description": "Grand oiseau terrestre à bec recourbé et pattes longues, au plumage noir tacheté d'ocre, qui recherche les proies exposées dans les zones brûlées.",
+  "introduction": "Traces à trois doigts, plumes encrassées et os déplacés hors des abris. Il progresse en alternant des courses courtes et des arrêts, évite les groupes serrés et peut harceler un voyageur isolé.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-017.webp",
+    "alt": "Grand oiseau coureur aux plumes noir et ocre, bec recourbé, lisière de terre brûlée sans flammes.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il chasse les petits animaux sortant de leurs refuges après une perturbation du sol. Il mange aussi des charognes fraîches. Il pond dans les endroits abrités et ne produit ni feu ni cendres par magie. Les jeunes apprennent à suivre les mouvements de l'adulte."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Traces à trois doigts, plumes encrassées et os déplacés hors des abris. Il progresse en alternant des courses courtes et des arrêts, évite les groupes serrés et peut harceler un voyageur isolé."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Coup de bec : attaque physique de mêlée de référence. Harcèlement : choix tactique consistant à se replier après une attaque si les règles d'action le permettent. Il ne crache pas de flammes et reste vulnérable aux obstacles qui gênent sa course."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Individus solitaires et couples de chasse, même espèce. Après une incursion sur un terrain incendié, un village accuse le Frélin des cendres de disparitions : les traces peuvent réorienter l'enquête, sans établir le Frélin comme espèce de Faille. Plumes tombées pour décoration."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 7, plage habituelle 6–9, archétype predateur, rôle offensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "ouvert",
+      "habite",
+      "montagne"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "predateur",
+      "role": "offensif",
+      "niveau": 7,
+      "min": 6,
+      "max": 9
+    }
+  }
+}
