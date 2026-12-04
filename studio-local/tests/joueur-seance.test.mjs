@@ -74,6 +74,15 @@ test('Une action favorite prépare le jet et suit la sauvegarde personnelle', { 
   const exchange = await download(page, 'player-exchange');
   assert.doesNotMatch(JSON.stringify(exchange), /Lire les runes du gué|favoriteActions/);
 
+  const notebook = await page.evaluate(async () => {
+    const { openPlayerStore } = await import('./espace-joueur-store.mjs');
+    const { playerNotebook, readPlayerNotebook } = await import('./carnet-joueur.mjs');
+    const store = await openPlayerStore();
+    return readPlayerNotebook(JSON.stringify(await playerNotebook(await store.list())));
+  });
+  assert.equal(notebook.version, 2);
+  assert.deepEqual(notebook.payload.entries[0].payload.favoriteActions, file.payload.favoriteActions);
+
   const { page: mobile } = await fixture.open('joueur-favoris-mobile', { viewport: { width: 390, height: 844 } });
   await mobile.goto(url);
   await importFile(mobile, JSON.stringify(file));

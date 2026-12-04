@@ -1264,7 +1264,6 @@ function applyCommand(previous, { id, operationId, type, data }, resolveOppositi
       if (campaign.activeSceneId === null) campaign.activeSceneId = data.id;
       break;
     }
-    case 'set-scene-turn-order':
     case 'save-table-note': {
       const { sceneId, ...note } = data;
       const scene = campaign.scenes.find(item => item.id === sceneId);
@@ -1272,6 +1271,7 @@ function applyCommand(previous, { id, operationId, type, data }, resolveOppositi
       upsert(scene[TABLE_NOTES_KEY] ??= [], note);
       break;
     }
+    case 'set-scene-turn-order':
     case 'mark-scene-turn': {
       const scene = campaign.scenes.find(item => item.id === data.sceneId);
       if (!scene) fail('foreign-key', 'Cette scène ne fait pas partie de la campagne.');

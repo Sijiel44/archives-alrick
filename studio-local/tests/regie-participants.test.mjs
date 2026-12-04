@@ -161,6 +161,7 @@ test('Les notes de table reviennent dans le bilan privé et la sauvegarde', { ti
   const projection = page.locator('#projection iframe');
   await projection.waitFor();
   assert.doesNotMatch(await projection.getAttribute('srcdoc'), /CANARI_TABLE_PRIVEE/);
+  await page.locator('#stop-projection').click();
   await page.locator('#nav-archive').click();
   await page.locator('#add-session').click();
   assert.equal(await page.locator('#session-next').inputValue(), 'Le passage du gué · ' + note);
