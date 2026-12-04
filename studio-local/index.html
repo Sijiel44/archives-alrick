@@ -856,10 +856,13 @@
       <div class="check-options">
         <label><input type="checkbox" name="resume"> À reprendre</label>
       </div>
-      <p class="notice error form-feedback" role="alert" hidden></p>
+      <div class="form-feedback" hidden>
+        <p class="form-error notice error" role="alert"></p>
+        <button type="button" class="secondary reload-draft" hidden>Abandonner ce brouillon et actualiser</button>
+      </div>
       <div class="actions">
         <button type="submit">Enregistrer la note</button>
-        <button class="secondary" type="button" data-cancel>Annuler</button>
+        <button class="secondary cancel-edit" type="button">Annuler</button>
       </div>
     </form>
   </dialog>
