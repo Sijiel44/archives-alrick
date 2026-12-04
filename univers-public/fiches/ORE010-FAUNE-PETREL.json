@@ -1,0 +1,31 @@
+{
+  "id": "ORE010-FAUNE-PETREL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "bestiaire",
+  "name": "Le Pétrel aux rémiges d'argent — observations d'Orélys",
+  "description": "Extension d'observation proposée du concept CÔTES-003.B déjà décrit : colonies et vols au-dessus du littoral, plumage aux reflets argentés, approche à distance.",
+  "introduction": "Cap de Sélyra et îlots — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Extension d'observation proposée du concept CÔTES-003.B déjà décrit : colonies et vols au-dessus du littoral, plumage aux reflets argentés, approche à distance. Aucun nouveau taxon, code ESP ou effectif. Vérification atelier Bestiaire avant rattachement définitif.\n\nConcept documentaire ou observation locale à transmettre au Bestiaire ; aucun profil de combat, code ESP, rareté chiffrée ou pouvoir validé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

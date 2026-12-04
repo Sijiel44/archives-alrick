@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-006-0C99D69A33",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Sélor Avelonne",
+  "description": "Patient, passionné de sols et de millésimes, ne promet pas une récolte avant la saison. Partenaire Dalia et les producteurs d'Orignac ; aucun lien ancestral avec Orin.",
+  "introduction": "Référence : ORE006-PNJ-SELOR. Véloria — district d'Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.\n\n*Vigneron*",
+  "sections": [
+    {
+      "title": "Portrait et relations",
+      "body": "Patient, passionné de sols et de millésimes, ne promet pas une récolte avant la saison. Partenaire Dalia et les producteurs d'Orignac ; aucun lien ancestral avec Orin."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Le personnage peut accueillir, former, négocier ou conseiller dans le cadre de son métier. Voix, choix et limites propres ; aucune parenté historique, foi, richesse ou compétence 5d6 fixée."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-006",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

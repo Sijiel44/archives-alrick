@@ -1,0 +1,35 @@
+{
+  "id": "ORE007-PNJ-ARIA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Aria Ventel",
+  "description": "Aime les lettres et les itinéraires, attachée à la confidentialité.",
+  "introduction": "Courriers d'Azur — district d'Orélys.\n\nResponsable de messagerie",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Aime les lettres et les itinéraires, attachée à la confidentialité. Elle cherche à rendre les bureaux accessibles aux voyageurs qui ne lisent pas la langue locale."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent demander un service, proposer un projet ou rencontrer la personne hors fonction. Aucun Cercle, parenté historique ou niveau imposé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

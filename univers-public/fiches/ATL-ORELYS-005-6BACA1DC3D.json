@@ -1,0 +1,25 @@
+{
+  "id": "ATL-ORELYS-005-6BACA1DC3D",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Nélian Arve",
+  "description": "Directeur du Conservatoire",
+  "introduction": "Référence : ORE005-PNJ-NELIAN. Orélys — Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Directeur du Conservatoire*\n\nEnseignant patient, aime les ensembles de musiciens débutants et confirmés. Encourage les traditions régionales ; ne confond pas talent musical et maîtrise magique.\n\nPersonnage contemporain original ; les PJ peuvent le rencontrer dans son milieu, participer à un projet ou discuter de ses choix. Aucune parenté, fonction historique, rang ou Cercle chiffré présumé.",
+  "sections": [],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-005",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

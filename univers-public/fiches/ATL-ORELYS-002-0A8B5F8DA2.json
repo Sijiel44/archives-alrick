@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-002-0A8B5F8DA2",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Livia Seran",
+  "description": "Intendante des jardins",
+  "introduction": "Référence de travail : ORE002-PNJ-LIVIA-SERAN. Jardins suspendus — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.\n\n*Intendante des jardins*",
+  "sections": [
+    {
+      "title": "Portrait et relations",
+      "body": "Jardinière et coordinatrice, aime les floraisons saisonnières et les petits espaces publics. Elle refuse les commandes qui privatiseraient les promenades et apprécie la coopération avec les Compagnons du Vivant. Parfois trop présente au travail."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Personnage contemporain, fonction proposée, aucun fait joué, Cercle, niveau ou parenté historique ajouté."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-002",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

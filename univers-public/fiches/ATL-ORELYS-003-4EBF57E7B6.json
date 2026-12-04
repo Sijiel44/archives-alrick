@@ -1,0 +1,31 @@
+{
+  "id": "ATL-ORELYS-003-4EBF57E7B6",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "L'Intendance des Cinq Horizons",
+  "description": "Maëron Valis coordonne accueil, jardins, entretien, intendance et cérémonies de la résidence terrestre. Budget et espaces officiels distincts des biens personnels et de la Maison divine. Le palais n'est pas siège du Gouvernement ni accès libre à l'Espace sur demande.",
+  "introduction": "Référence : ORE003-SERVICES-PALAIS-SERVICE. Palais des Cinq Horizons — Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\nMaëron Valis coordonne accueil, jardins, entretien, intendance et cérémonies de la résidence terrestre. Budget et espaces officiels distincts des biens personnels et de la Maison divine. Le palais n'est pas siège du Gouvernement ni accès libre à l'Espace sur demande.\n\nInstitution ou service contemporain proposé ; règles d'accès et effectifs ouverts. Les PJ peuvent consulter, travailler ou demander une audience selon rôle.",
+  "sections": [
+    {
+      "title": "Les métiers du domaine",
+      "body": "Maëron Valis coordonne l’accueil, les cuisines, les jardins, les bibliothèques, les fournisseurs et la préparation des cérémonies. Les équipes de maintenance entretiennent la ventilation et les installations de conservation. Des registres et des rotations distinctes permettent de suivre les fournitures et les temps de repos du personnel."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000",
+    "ATL-ORELYS-001-454944955C"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-003. Complément du lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

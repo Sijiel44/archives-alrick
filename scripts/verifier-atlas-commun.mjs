@@ -31,7 +31,14 @@ for (const item of fichesPubliques) {
   assert(item.links.every(id=>byId.get(id)?.variants.some(v=>v.kind==='reading')));
 }
 assert.equal(entries.filter(e=>inTerritory(e,{territoire:'orinor',kind:'terroir'})).length,6);
-assert.equal(entries.filter(e=>inTerritory(e,{territoire:'orinor',region:'capital'})).length,1);
+const regionCapitale = { territoire: 'orinor', region: 'capital' };
+const ancienneAdresseCapitale = { territoire: 'orinor', region: 'ORI-CIT-000' };
+assert(inTerritory(byId.get('ORI-CIT-000'), regionCapitale));
+assert(inTerritory(byId.get('ORI-CIT-000'), ancienneAdresseCapitale));
+for (const fiche of fichesPubliques.filter(({ geographie }) => geographie?.territoire === 'orinor' && geographie.region === 'ORI-CIT-000')) {
+  assert(inTerritory(byId.get(fiche.id), regionCapitale), fiche.id);
+  assert(inTerritory(byId.get(fiche.id), ancienneAdresseCapitale), fiche.id);
+}
 assert(entries.filter(e=>e.category==='atlas').some(e=>!inTerritory(e,{territoire:'orinor'})));
 for (const [old,expected] of [['?q=port&region=ORI-REG-002&kind=city',{q:'port',region:'ORI-REG-002',kind:'city',category:'atlas'}],['#lore',{kind:'lore'}],['#terroirs',{kind:'terroir'}],['#groupe-ORI-REG-001',{region:'ORI-REG-001'}]]) {
   let result;

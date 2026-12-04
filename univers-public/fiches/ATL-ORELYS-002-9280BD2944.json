@@ -1,0 +1,40 @@
+{
+  "id": "ATL-ORELYS-002-9280BD2944",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Monorail urbain d'Orélys",
+  "description": "Rames guidées, traction et récupération assistées, correspondances avec la Grande Gare royale ORE001-LIEUX-GARE, desserte progressive des communes. Veirak et Nacelle partenaires potentiels, pas de monopole ni trajet chiffré. Arrêt et freinage sûrs indépendants de la magie…",
+  "introduction": "Référence de travail : ORE002-INFRASTRUCTURES-TRAM. Cité et couronne — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.",
+  "sections": [
+    {
+      "title": "Fonctionnement",
+      "body": "Rames guidées, traction et récupération assistées, correspondances avec la Grande Gare royale ORE001-LIEUX-GARE, desserte progressive des communes. Veirak et Nacelle partenaires potentiels, pas de monopole ni trajet chiffré. Arrêt et freinage sûrs indépendants de la magie selon conception ; distinct du raccord spatial."
+    },
+    {
+      "title": "Continuité et jeu",
+      "body": "Service contemporain, coût, capacité, horaires et tracés à définir. Les PJ peuvent obtenir un contrat, participer à une étude ou utiliser un service selon conditions. Ingénierie hybride, limites et maintenance documentées."
+    },
+    {
+      "title": "Les trois corridors étudiés",
+      "body": "La ligne de la Baie relierait le Port, les Rives d’Azur et Santélia. La ligne des Terrasses desservirait les Faubourgs, les Halles et le Conseil avec des correspondances verticales. La ligne des Coteaux partirait de la Grande Gare vers Véloria et Sorélia, avec des correspondances pour Ilvarane et Maravelle. Ardel Morn suit le projet pour l’opérateur métropolitain, qui coordonne le travail avec Veirak et Nacelle. Les emprises et tracés précis restent à mesurer."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000",
+    "ATL-ORELYS-001-17FE97651A",
+    "ORE007-TRANSPORTS-NAVETTES"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-002. Complément du lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "locality",
+    "region": "ORI-CIT-000"
+  }
+}

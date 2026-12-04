@@ -1,0 +1,35 @@
+{
+  "id": "ORE008-PARC-NUAGES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Théâtre des Nuages",
+  "description": "Scène ouverte et galerie abritée pour acrobates, musiciens et illusions aériennes.",
+  "introduction": "Élysaréa — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Portrait et fonctionnement",
+      "body": "Scène ouverte et galerie abritée pour acrobates, musiciens et illusions aériennes. Les artistes sont soutenus par des équipements mécaniques entretenus ; les effets ne remplacent pas les protections. Répertoire local et troupes invitées, spectacles adaptés aux publics."
+    },
+    {
+      "title": "En jeu",
+      "body": "Visite, activité, emploi ou collaboration avec les équipes. Prix, capacité, calendrier et performances à préciser ; les zones internes ne sont pas des entreprises distinctes."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

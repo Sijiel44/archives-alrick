@@ -1,0 +1,36 @@
+{
+  "id": "ORE010-MARITIME-GARE-MARITIME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Gare maritime des Deux Rives",
+  "description": "Terminal de voyageurs et liaisons maritimes longues, accueil, bagages, information multilingue et correspondances avec les Voiles de la Baie.",
+  "introduction": "Port des Couronnes — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Fonction",
+      "body": "Terminal de voyageurs et liaisons maritimes longues, accueil, bagages, information multilingue et correspondances avec les Voiles de la Baie. Responsable Lénia Ordel. Aucun itinéraire international, horaire ou traité fixé ; voies passagers séparées des opérations de fret."
+    },
+    {
+      "title": "En jeu",
+      "body": "Travail, voyage ou collaboration selon mandat. Aucun tonnage, trajet, prix ou calendrier fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE010-PNJ-LENIA"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Charpentiers de marine au travail près des quais d’un port",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

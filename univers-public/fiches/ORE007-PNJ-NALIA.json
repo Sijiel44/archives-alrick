@@ -1,0 +1,35 @@
+{
+  "id": "ORE007-PNJ-NALIA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Nalia Rosten",
+  "description": "Navigatrice, attentive aux conditions de mer et aux passagers, apprécie les petits ports.",
+  "introduction": "Voiles de la Baie — district d'Orélys.\n\nResponsable de navettes",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Navigatrice, attentive aux conditions de mer et aux passagers, apprécie les petits ports. Refuse de maintenir une traversée si les conditions ne conviennent pas."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent demander un service, proposer un projet ou rencontrer la personne hors fonction. Aucun Cercle, parenté historique ou niveau imposé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

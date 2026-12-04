@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-002-RESILIENCE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les réserves, l'entretien et les besoins critiques",
+  "description": "Identifier les besoins critiques : aliments, eau, énergie, soins, pièces, transport et habitat.",
+  "introduction": "La prospérité dépend aussi de la continuité des services.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Identifier les besoins critiques : aliments, eau, énergie, soins, pièces, transport et habitat. Pour chaque filière : stock utilisable, délai de remplacement, origine alternative, personnels formés, maintenance et mode sans magie quand possible. Soutenir les coopératives de proximité et les échanges avec les Montagnes si la production locale est insuffisante. Ne pas supposer une autarcie complète ni imposer des exportations de biens indispensables. Les réserves publiques sont votées ; stocks d'entreprises et fonds de banque restent distincts. Les PJ peuvent jouer les préparatifs saisonniers ou la remise en service d'un atelier."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-002 (PR 240). #197 ECHANGES ; #208 FILIERE ; ÉCONOMIE-001, proposition contemporaine.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

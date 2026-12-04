@@ -1,0 +1,38 @@
+{
+  "id": "ORI-ECO-003-METIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les rémunérations des métiers d'Orinor",
+  "description": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Hypothèses de départ",
+      "body": "Fourchettes de revenu disponible mensuel à temps plein, non grilles statutaires. Les métiers traversent plusieurs qualifications ; expérience, territoire, conditions et responsabilités expliquent les variations."
+    },
+    {
+      "title": "Valeurs de référence",
+      "body": "Agriculture et élevage — Métier Ouvrier agricole · Bas 1 200 · Haut 1 700.\nAlimentation — Métier Boulanger qualifié · Bas 1 600 · Haut 2 200.\nArtisanat — Métier Couturier qualifié · Bas 1 600 · Haut 2 300.\nConstruction — Métier Maçon qualifié · Bas 1 700 · Haut 2 400.\nIndustrie — Métier Mécanicien de maintenance · Bas 1 800 · Haut 2 800.\nTransport — Métier Conducteur de monorail · Bas 1 900 · Haut 2 800.\nMagie — Métier Runiste spécialisé · Bas 2 400 · Haut 4 000.\nSanté — Métier Soignant qualifié · Bas 1 800 · Haut 2 800.\nSanté — Métier Médecin expérimenté · Bas 3 500 · Haut 6 500.\nEnseignement — Métier Enseignant · Bas 1 800 · Haut 3 000.\nTourisme — Métier Employé hôtelier · Bas 1 200 · Haut 1 800.\nCommerce — Métier Comptable · Bas 1 800 · Haut 3 000.\nAdministration — Métier Agent administratif · Bas 1 400 · Haut 2 300.\nProtection — Métier Garde professionnel · Bas 1 700 · Haut 2 800.\nIngénierie — Métier Ingénieur confirmé · Bas 3 000 · Haut 5 000."
+    },
+    {
+      "title": "Bilan et limites",
+      "body": "Un artisan indépendant calcule son bénéfice après intrants, amortissements, charges, rémunération des travailleurs et impôts éventuels ; une recette brute n'est pas son revenu personnel. Les revenus de charges publiques suivent une grille à voter."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242). ÉCONOMIE-002 métiers et filières ; CB36 FINANCES-COURONNE ; simulation originale.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

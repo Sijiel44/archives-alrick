@@ -1,0 +1,30 @@
+{
+  "id": "ATL-ORELYS-004-361CB4DE53",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Démian Vorès",
+  "description": "Responsable de la Bourse des Entreprises",
+  "introduction": "Référence : ORE004-PNJ-DEMIAN. Orélys — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Responsable de la Bourse des Entreprises*",
+  "sections": [
+    {
+      "title": "Personnalité et rencontre",
+      "body": "Négociateur curieux et précis, apprécie les inventeurs mais peut surestimer l'enthousiasme d'un partenaire. Défend la transparence des risques ; organise des rencontres.\n\nCréation contemporaine ; aucune richesse chiffrée, parenté supplémentaire, foi ou lien historique avec Orin supposés."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-004",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

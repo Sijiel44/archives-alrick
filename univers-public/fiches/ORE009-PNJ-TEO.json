@@ -1,0 +1,37 @@
+{
+  "id": "ORE009-PNJ-TEO",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Téo Mervec",
+  "description": "Membre déjà nommé de la famille Mervec ORE008-FAMILLES-MERVEC.",
+  "introduction": "Atelier des Petites Pannes — district d'Orélys.\n\nApprenti mécanicien adulte",
+  "sections": [
+    {
+      "title": "Personnalité et relations",
+      "body": "Membre déjà nommé de la famille Mervec ORE008-FAMILLES-MERVEC. Curieux des réparations et des objets simples, il travaille sous supervision et documente ses erreurs. Partenaire Iven Morcal."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent demander un service, partager un projet ou rencontrer la personne dans sa vie quotidienne. Espèce, niveau, Cercle et profil 5d6 non imposés."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE008-FAMILLES-MERVEC",
+    "ATL-ORELYS-006-4ED3F071CD"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-002-FFA52C5CA2",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Elian Merove",
+  "description": "Astronome et navigateur",
+  "introduction": "Référence de travail : ORE002-PNJ-ELIAN-MEROVE. Observatoire des Deux Azurs — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.\n\n*Astronome et navigateur*",
+  "sections": [
+    {
+      "title": "Portrait et relations",
+      "body": "Il compare patiemment mesures et récits, aime enseigner les étoiles aux enfants, peut se laisser absorber par une nuit claire. Partenaire Anwen Alcyon, Maëlys et chercheurs de Clairseuil."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Personnage contemporain, fonction proposée, aucun fait joué, Cercle, niveau ou parenté historique ajouté."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-002",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

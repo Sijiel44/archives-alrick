@@ -1,0 +1,35 @@
+{
+  "id": "ORE010-ATLAS-ROUTES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Trois Balades d'Orélys",
+  "description": "District capital — district d'Orélys.",
+  "introduction": "District capital — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "Parcours conceptuels : mer (Marina, Santélia, Cap de Sélyra), coteaux (Véloria, Calénor, Montélune), arts et jardins (Vieille Cité, Terrasses des Arts, Jardins suspendus). Choisir transports et accès existants selon conditions ; aucune durée ou distance précise. Les itinéraires ne créent pas de nouveaux lieux."
+    },
+    {
+      "title": "En jeu",
+      "body": "Exploration, promenade, observation et rencontre ; préservation des habitats et accès selon conditions."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

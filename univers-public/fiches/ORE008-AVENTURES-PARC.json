@@ -1,0 +1,31 @@
+{
+  "id": "ORE008-AVENTURES-PARC",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Une journée à Élysaréa",
+  "description": "Les PJ découvrent les jardins, choisissent leurs attractions ou aident des artistes à préparer une séquence.",
+  "introduction": "District d'Orélys — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Les PJ découvrent les jardins, choisissent leurs attractions ou aident des artistes à préparer une séquence. Un repos tranquille est aussi une issue.\n\nAmorce non jouée, choix ouverts, pas de récompense mécanique fixée."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

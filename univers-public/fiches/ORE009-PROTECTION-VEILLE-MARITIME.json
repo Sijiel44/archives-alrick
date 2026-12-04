@@ -1,0 +1,35 @@
+{
+  "id": "ORE009-PROTECTION-VEILLE-MARITIME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "La Veille maritime d'Orinor",
+  "description": "Service national de protection et de secours maritime, coopération avec le port et les navettes, coordination de la navigation et des interventions sous…",
+  "introduction": "Port des Couronnes — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Rôle",
+      "body": "Service national de protection et de secours maritime, coopération avec le port et les navettes, coordination de la navigation et des interventions sous autorités compétentes. Distinct de l'Office, du club et des compagnies privées ; doctrine, effectifs et commandement détaillé ouverts."
+    },
+    {
+      "title": "En jeu",
+      "body": "Rencontre, candidature ou collaboration selon règles et mandat. Aucun effectif, grade chiffré, profil de combat ou équipement réglementaire fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Charpentiers de marine au travail près des quais d’un port",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ATL-ORELYS-005-E5D3120D08",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "La Banque d'Orin — direction d'Orinor",
+  "description": "CB37 p.413 L17642–17650 : Orin propose d'affecter une partie de sa fortune à une banque d'investissement pour que les habitants puissent réaliser leurs propres projets et posséder leurs entreprises. CB37 p.432–434 L18447–18532 : siège à Aldhammar et expertise à Skalor…",
+  "introduction": "Référence : ORE001-INSTITUTIONS-BANQUE. Arcades d'Or, Orélys — Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.",
+  "sections": [
+    {
+      "title": "Origine et identité",
+      "body": "CB37 p.413 L17642–17650 : Orin propose d'affecter une partie de sa fortune à une banque d'investissement pour que les habitants puissent réaliser leurs propres projets et posséder leurs entreprises. CB37 p.432–434 L18447–18532 : siège à Aldhammar et expertise à Skalor envisagés. CB37 p.446–448 L19019–19113 : grande implantation à la capitale d'Orinor, direction locale capable de décider, administrateurs majoritairement issus d'Orinor, représentation au conseil général de la banque. Ces passages décrivent le projet, pas une ouverture historiquement certifiée."
+    },
+    {
+      "title": "État contemporain",
+      "body": "Demande du créateur de développer la banque d'Orin en Orinor : proposition de réutiliser ORE001-INSTITUTIONS-BANQUE, la Grande Banque d'Orinor enrichie #225, comme direction nationale du réseau bancaire fondé à l'initiative d'Orin, et non comme deuxième institution. Nom commercial du réseau, propriété exacte actuelle, statut et histoire d'ouverture à retrouver. Istria Valène conserve sa direction locale proposée. Conseil d'administration majoritairement d'Orinor et représentation au conseil général ; nombre de sièges ouvert. Le siège général à Aldhammar reste un projet historiquement attesté, localisation contemporaine à confirmer. Financement d'ateliers, logements, fermes, compagnies maritimes, innovation, infrastructures selon conditions et autonomie des propriétaires. Dépôts et autres services à formaliser juridiquement. Capital de la banque, Trésor, biens d'Orin et Maison divine distincts ; ECON-CB37-BANQUE-TRESOR P16590–16649. Aucune garantie implicite de l'État ni critère religieux. Aucun taux, capital ou part de marché fixé."
+    },
+    {
+      "title": "L’implantation régionale à l’étude",
+      "body": "La direction d’Orinor pourrait s’appuyer sur des bureaux à Bréval pour les terroirs, Bellécume pour les activités maritimes, Brumehaute pour les métiers ruraux, Pontelier pour l’industrie et Clairseuil pour les savoirs et la recherche. Le projet prévoit d’étudier les coopérations avec les agences de proximité, ainsi que les conditions de dépôt, de paiement et de recours. Les engagements financiers et les modalités prudentielles restent à préciser."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000",
+    "ORI-ECO-001-BANQUE",
+    "ORI-ECO-001-REINVESTISSEMENT",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-005. Complément du lot ORINOR-ÉCONOMIE-001 (PR 233).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ORE009-EQUIPEMENTS-FOYER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "objets",
+  "name": "Foyers Clairs — Table de cuisson Orélys",
+  "description": "Déclinaison commerciale proposée de la manufacture des Bassins, non nouvelle maison : surface de cuisson à réglages gradués, supports ordinaires et…",
+  "introduction": "Cuisines et foyers — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Modèle et usage",
+      "body": "Déclinaison commerciale proposée de la manufacture des Bassins, non nouvelle maison : surface de cuisson à réglages gradués, supports ordinaires et assistance thermique. Arrêt manuel et vérification de température, pas de cuisson automatique universelle."
+    },
+    {
+      "title": "Mécanique",
+      "body": "Prix, capacité, énergie, déclenchement et prérequis à établir avec Magie/MATH. Conception et activation distinctes ; aucune augmentation de Cercle, autonomie illimitée ni effet mécanique validé. Les modèles sont des propositions contemporaines, non produits joués."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

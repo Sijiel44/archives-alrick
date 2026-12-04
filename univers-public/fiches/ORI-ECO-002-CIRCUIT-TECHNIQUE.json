@@ -1,0 +1,33 @@
+{
+  "id": "ORI-ECO-002-CIRCUIT-TECHNIQUE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "De l'invention au foyer",
+  "description": "Recherche à Clairseuil, Skalor ou Institut d'ingénierie ; identification du titulaire des droits ; prototype ; pièces Bellorne/verrerie ; fabrication…",
+  "introduction": "Un modèle de diffusion de la technologie magique, à partir des licences d'Orin et des améliorations des artisans.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Recherche à Clairseuil, Skalor ou Institut d'ingénierie ; identification du titulaire des droits ; prototype ; pièces Bellorne/verrerie ; fabrication dans les Bassins ; contrôle ; distribution régionale ; formation et activation de Cercle I quand le modèle le permet ; réparation et recyclage. Le Cercle de conception reste distinct. Exemple : table de cuisson Foyers Clairs et véhicule Veirak Familia. Contrats et redevances écrits, contribution volontaire séparée, financement bancaire selon dossier. Les PJ peuvent devenir concepteurs, techniciens, distributeurs ou usagers."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-LICENCES",
+    "ORI-ECO-001-CONTRIBUTION",
+    "ORI-ECO-002-INDUSTRIE",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-002 (PR 240). #207–208 index/FILIERE ; #231 index ; ÉCONOMIE-001 licences.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

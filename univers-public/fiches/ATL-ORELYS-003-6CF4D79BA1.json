@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-003-6CF4D79BA1",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Aveline Seris",
+  "description": "Ministre de la Santé et des Solidarités — titulaire contemporain proposé.",
+  "introduction": "Référence : ORE003-PNJ-AVELINE. Orélys — Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Ministre de la Santé et des Solidarités — titulaire contemporain proposé.*",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Ancienne coordinatrice de services de soin, défend les réseaux de proximité et l'indépendance des soignants. Elle accepte trop de dossiers et apprend à déléguer. Aucun rôle médical divin présumé."
+    },
+    {
+      "title": "À la table",
+      "body": "Échange sur un projet, audience selon compétence ou rencontre hors travail. Voix, priorités et limites propres ; aucune ascendance, foi, Cercle, résultat électoral historique ni lien personnel avec Orin inventé."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-003",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

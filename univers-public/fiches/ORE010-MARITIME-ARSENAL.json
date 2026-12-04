@@ -1,0 +1,37 @@
+{
+  "id": "ORE010-MARITIME-ARSENAL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Chantiers des Horizons d’Orélys",
+  "description": "Au Port des Couronnes, le chantier construit et entretient des navires de service, de fret et de secours.",
+  "introduction": "Au Port des Couronnes, Sélian Varec dirige les cales, les ateliers de gréement et les bancs d’essai des Chantiers des Horizons d’Orélys.",
+  "sections": [
+    {
+      "title": "Construction et entretien",
+      "body": "Le chantier travaille sur des navires de service, de fret et de secours. Les commandes publiques suivent un circuit distinct des commandes privées. Les maisons de plaisance conservent leurs propres ateliers et commandes de yachts."
+    },
+    {
+      "title": "Rencontres au chantier",
+      "body": "Un équipage peut venir faire inspecter son gréement, demander un entretien ou collaborer avec les ateliers selon son mandat. Le prix et le délai dépendent du navire et de la nature du travail."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ATL-COTES-001-F49BFC318F",
+    "ORE010-MARITIME-DARSE",
+    "ORE010-MARITIME-FLOTTE"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Charpentiers de marine au travail près des quais d’un port",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "ORÉLYS-010 (PR 231), chantier de service du Port des Couronnes. Le chantier de plaisance homonyme des Côtes lumineuses conserve sa fiche et ses usages.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

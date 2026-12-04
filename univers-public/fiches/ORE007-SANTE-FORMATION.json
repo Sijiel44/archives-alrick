@@ -1,0 +1,36 @@
+{
+  "id": "ORE007-SANTE-FORMATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "L'Institut des Arts du Soin d'Orélys",
+  "description": "Formation locale des soignants, techniciens et secouristes : cours, simulation, stages supervisés, bibliothèque et ateliers.",
+  "introduction": "Campus du Grand Hôpital — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Organisation et rôle",
+      "body": "Formation locale des soignants, techniciens et secouristes : cours, simulation, stages supervisés, bibliothèque et ateliers. Directrice Iléna Veyrane. Partenaire de la division médicale de l'Interuniversité BAS009-DIVISION-MEDECINE et des instituts régionaux, non nouvelle université divine. Parcours et diplômes à formaliser ; aucun Cercle conféré par diplôme seul."
+    },
+    {
+      "title": "Usage en jeu",
+      "body": "Rencontres professionnelles, stages, secours et services selon besoin. Aucun tarif, capacité, délai, effet de soin 5d6 ou droit d'accès divin fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE007-PNJ-ILENA"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Des lecteurs consultent des livres et des tablettes dans une bibliothèque haute",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

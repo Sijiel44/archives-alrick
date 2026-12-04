@@ -1,0 +1,30 @@
+{
+  "id": "ATL-ORELYS-004-83EE61D27F",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Ysandro Vélis",
+  "description": "Chef de la Table des Oliviers",
+  "introduction": "Référence : ORE004-PNJ-YSANDRO. Orélys — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Chef de la Table des Oliviers*",
+  "sections": [
+    {
+      "title": "Personnalité et rencontre",
+      "body": "Cuisinier passionné de terroirs et de cuisine marine, adapte ses menus aux saisons. Peut être perfectionniste ; invite les producteurs à présenter leurs produits.\n\nCréation contemporaine ; aucune richesse chiffrée, parenté supplémentaire, foi ou lien historique avec Orin supposés."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-004",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

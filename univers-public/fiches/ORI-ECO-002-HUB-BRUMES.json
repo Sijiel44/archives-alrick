@@ -1,0 +1,34 @@
+{
+  "id": "ORI-ECO-002-HUB-BRUMES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Hautes Terres brumeuses — économie rurale",
+  "description": "Élevage, laine, textiles, fromages, travail du bois à documenter, refuges, guidage et sports de nature.",
+  "introduction": "Brumehaute ; 220 000 habitants estimés, hypothèse de district séparé inchangée.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Élevage, laine, textiles, fromages, travail du bois à documenter, refuges, guidage et sports de nature. Demande outils, transports fiables et services de santé ; fournit produits de montagne et hébergement. Risque : éloignement et hiver. Priorité : entretien des liaisons et transformation en région.\n\nLe volume des échanges reste à mesurer. Les circuits sont des orientations économiques des Chroniques, pas des livraisons historiques documentées."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-REG-003",
+    "ORI-ECO-002-TEXTILES",
+    "ORI-ECO-002-LOISIRS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-002 (PR 240). #201 index et Étoffe d'Avelenn",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-REG-003",
+    "type": "lore"
+  }
+}

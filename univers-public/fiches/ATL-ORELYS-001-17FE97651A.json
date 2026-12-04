@@ -1,0 +1,36 @@
+{
+  "id": "ATL-ORELYS-001-17FE97651A",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Grande Gare royale",
+  "description": "Nœud ferroviaire proposé des Chroniques, lien avec réseau monorail mature et services urbains. Lignes, tracés, temps et capacités à établir avec Veirak et autres opérateurs. Aucun raccord à l'Espace sur demande créé par cette gare.",
+  "introduction": "Référence : ORE001-LIEUX-GARE. Faubourgs de la Baie. Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\nNœud ferroviaire proposé des Chroniques, lien avec réseau monorail mature et services urbains. Lignes, tracés, temps et capacités à établir avec Veirak et autres opérateurs. Aucun raccord à l'Espace sur demande créé par cette gare.",
+  "sections": [
+    {
+      "title": "Rencontre",
+      "body": "Lieu contemporain proposé, visite ou service selon conditions, prix et capacités à préciser."
+    },
+    {
+      "title": "Le carrefour national",
+      "body": "Dans les Faubourgs de la Baie, la directrice Maëline Derval supervise les quais interrégionaux, la bagagerie, les correspondances métropolitaines et l’information multilingue. Les circuits de fret et de voyageurs empruntent des espaces séparés. Des navettes rejoignent les quartiers et les services de soins. Le réseau décrit ici appartient à l’époque des Chroniques."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000",
+    "ATL-ORELYS-002-9280BD2944",
+    "ORE007-SANTE-HOPITAL"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-001. Complément du lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "locality",
+    "region": "ORI-CIT-000"
+  }
+}

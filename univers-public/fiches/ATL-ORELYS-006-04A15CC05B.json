@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-006-04A15CC05B",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Dalia Virelle",
+  "description": "Aubergiste et cheffe",
+  "introduction": "Référence : ORE006-PNJ-DALIA. Véloria — district d'Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.\n\n*Aubergiste et cheffe*",
+  "sections": [
+    {
+      "title": "Portrait et relations",
+      "body": "Elle cuisine les produits du jour, connaît les producteurs et aime accueillir les groupes de voyageurs. Parfois trop généreuse dans ses portions et son temps. Partenaire Sélor, Ena et Nolan Dorévan."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Le personnage peut accueillir, former, négocier ou conseiller dans le cadre de son métier. Voix, choix et limites propres ; aucune parenté historique, foi, richesse ou compétence 5d6 fixée."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-006",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

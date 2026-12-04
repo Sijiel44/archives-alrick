@@ -1,0 +1,30 @@
+{
+  "id": "ATL-ORELYS-004-36A8373A56",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Doran Valterre",
+  "description": "Artisan de bagagerie",
+  "introduction": "Référence : ORE004-PNJ-DORAN. Orélys — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Artisan de bagagerie*",
+  "sections": [
+    {
+      "title": "Personnalité et rencontre",
+      "body": "Ancien voyageur, préfère un sac réparable à un objet spectaculaire, apprécie les récits d'expédition. Partenaire Bellorne ; peut adapter du matériel.\n\nCréation contemporaine ; aucune richesse chiffrée, parenté supplémentaire, foi ou lien historique avec Orin supposés."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-004",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ORI-ECO-003-BUDGET-CAPITAL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Budget — Adulte qualifié, Orélys",
+  "description": "Simulation mensuelle du budget d’un adulte qualifié à Orélys, avec le loyer et les autres dépenses de la capitale.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Hypothèses de départ",
+      "body": "Revenu disponible mensuel : 1 600 UM. Hypothèse locataire, prix finaux de simulation, aucun barème fiscal arrêté."
+    },
+    {
+      "title": "Dépenses par poste",
+      "body": "Logement — UM/mois 650.\nAlimentation — UM/mois 270.\nEau, énergie et recharge domestique — UM/mois 90.\nTransport — UM/mois 70.\nSanté, hygiène et vêtements — UM/mois 90.\nLoisirs courants — UM/mois 100.\nEntretien / remplacement — UM/mois 60.\nImprévus courants — UM/mois 90."
+    },
+    {
+      "title": "Bilan et limites",
+      "body": "Total dépenses : 1 420 UM. Marge : 180 UM (11,25 % du revenu). Marge avant épargne volontaire, vacances non ordinaires, achat de gros équipement et remboursement de crédits nouveaux. Le poste imprévus couvre des dépenses courantes, pas une réserve financière déjà épargnée. Aucun transfert public supplémentaire supposé. Les familles à revenu unique ou loyers élevés peuvent avoir besoin d'aide, de logement adapté ou d'une autre organisation ; aucune promesse universelle de solvabilité."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242). ÉCONOMIE-003 simulation originale et ÉCONOMIE-002 démographie/gammes.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

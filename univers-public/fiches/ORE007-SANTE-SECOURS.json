@@ -1,0 +1,36 @@
+{
+  "id": "ORE007-SANTE-SECOURS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Le Service des Ambulances de la Baie",
+  "description": "Équipes de secours terrestres et maritimes, véhicules guidés ou routiers équipés de brancards modulables, réserve de matériel et communication de service.",
+  "introduction": "District capital — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Organisation et rôle",
+      "body": "Équipes de secours terrestres et maritimes, véhicules guidés ou routiers équipés de brancards modulables, réserve de matériel et communication de service. Coordination Narek Vossel. Les transports prioritaires empruntent des itinéraires appropriés et les correspondances avec l'hôpital sont confirmées par les équipes. Pas de téléportation individuelle ni de soin automatique. Les navettes ordinaires ne remplacent pas les secours."
+    },
+    {
+      "title": "Usage en jeu",
+      "body": "Rencontres professionnelles, stages, secours et services selon besoin. Aucun tarif, capacité, délai, effet de soin 5d6 ou droit d'accès divin fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE007-PNJ-NAREK"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Des lecteurs consultent des livres et des tablettes dans une bibliothèque haute",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ORE008-PNJ-NAIRA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Naïra Corbel",
+  "description": "Elle rêve de jardins publics qui laissent la mer visible, dessine des parcours et écoute les habitants.",
+  "introduction": "Santélia — district d'Orélys.\n\nApprentie paysagiste adulte",
+  "sections": [
+    {
+      "title": "Personnalité et relations",
+      "body": "Elle rêve de jardins publics qui laissent la mer visible, dessine des parcours et écoute les habitants. Partenaire Livia Seran et ateliers locaux ; manque parfois d'assurance devant les grands projets."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent participer à un projet, suivre un apprentissage, visiter ou discuter avec la personne. Profil 5d6, espèce et éventuelle foi non imposés."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ATL-ORELYS-002-0A8B5F8DA2"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

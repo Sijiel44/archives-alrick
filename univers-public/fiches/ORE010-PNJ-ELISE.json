@@ -1,0 +1,31 @@
+{
+  "id": "ORE010-PNJ-ELISE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Élise Ambrélis",
+  "description": "Maison Ambrélis — district d'Orélys.",
+  "introduction": "Maison Ambrélis — district d'Orélys.\n\nChocolatière\n\nCurieuse des ingrédients et de leur provenance, préfère les associations sobres, s'enthousiasme pour les coffrets saisonniers. Travaille avec producteurs et négociants.",
+  "sections": [
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent visiter, commander, proposer un partenariat ou discuter avec ce personnage. Aucun niveau, espèce ou parenté historique fixé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

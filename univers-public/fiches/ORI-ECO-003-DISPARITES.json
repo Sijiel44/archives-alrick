@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-003-DISPARITES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les différences territoriales de niveau de vie",
+  "description": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "Un même salaire ne procure pas le même confort dans tous les territoires. Orélys : loyers et services de prestige plus coûteux, salaires spécialisés éventuellement plus élevés. Orignac et Hautes Terres : logement parfois moins cher, mais mobilité et saisonnalité peuvent peser. Bassins : emplois techniques, entretien et coût urbain ; Marches : logements étudiants et dépenses de formation ; Côtes : variations touristiques. Ne pas appliquer un multiplicateur régional fixe à tout produit. Comparer postes logement, nourriture, transport, services et revenus séparément. Les foyers ruraux peuvent avoir une production propre, à valoriser sans la traiter comme revenu monétaire."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242). ÉCONOMIE-002 six dossiers territoriaux ; proposition.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

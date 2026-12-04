@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-002-899B8F92B3",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Ilyana Lior",
+  "description": "Artiste illusionniste",
+  "introduction": "Référence de travail : ORE002-PNJ-ILYANA-LIOR. Galerie des Créatures de Lumière — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.\n\n*Artiste illusionniste*",
+  "sections": [
+    {
+      "title": "Portrait et relations",
+      "body": "Elle aime les formes légères et les récits de voyageurs, privilégie l'émerveillement plutôt que l'imitation parfaite. Parfois trop ambitieuse pour ses budgets. Partenaire Ilyan Lumerie et artistes invités, aucune parenté présumée."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Personnage contemporain, fonction proposée, aucun fait joué, Cercle, niveau ou parenté historique ajouté."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-002",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

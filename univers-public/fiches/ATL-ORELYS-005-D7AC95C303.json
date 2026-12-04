@@ -1,0 +1,25 @@
+{
+  "id": "ATL-ORELYS-005-D7AC95C303",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Érinna Vals",
+  "description": "Conservatrice du Panthéon",
+  "introduction": "Référence : ORE005-PNJ-ERINNA. Orélys — Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Conservatrice du Panthéon*\n\nArchiviste attentive aux nuances et à la provenance, aime écouter les témoins, refuse d'inscrire un exploit douteux. Coopère avec Archives nationales.\n\nPersonnage contemporain original ; les PJ peuvent le rencontrer dans son milieu, participer à un projet ou discuter de ses choix. Aucune parenté, fonction historique, rang ou Cercle chiffré présumé.",
+  "sections": [],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-005",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

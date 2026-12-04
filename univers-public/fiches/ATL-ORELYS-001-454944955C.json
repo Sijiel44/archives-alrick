@@ -1,0 +1,39 @@
+{
+  "id": "ATL-ORELYS-001-454944955C",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Palais des Cinq Horizons",
+  "description": "Résidence terrestre et lieu de représentation d'Orin, salles de réception, jardins publics séparés des appartements privés, bureaux de la Couronne. Le souverain peut recevoir les élus et délégations sans remplacer leurs délibérations. Aucun passage vers le Palais divin présumé.",
+  "introduction": "Référence : ORE001-INSTITUTIONS-PALAIS-ROYAL. Couronne Haute. Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.",
+  "sections": [
+    {
+      "title": "Fonction et architecture",
+      "body": "Résidence terrestre et lieu de représentation d'Orin, salles de réception, jardins publics séparés des appartements privés, bureaux de la Couronne. Le souverain peut recevoir les élus et délégations sans remplacer leurs délibérations. Aucun passage vers le Palais divin présumé."
+    },
+    {
+      "title": "Accueil et usage",
+      "body": "Espaces publics et espaces de travail distincts ; rencontres et démarches selon compétence. Noms, bâtiments et fonctionnement détaillé créés aux Chroniques, aucune nomination ou loi historique inventée."
+    },
+    {
+      "title": "Les composantes du domaine terrestre",
+      "body": "La Grande Salle des Horizons, la galerie des Cinq Terres, la bibliothèque royale terrestre et les jardins accueillent des cérémonies ou des visites selon leur ouverture. Les salons des invités et les appartements du souverain ont leurs propres règles d’accès. Maëron Valis coordonne les services et associe les responsables de chaque composante à la gestion du domaine."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000",
+    "ATL-ORELYS-003-4EBF57E7B6"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-001. Complément du lot ORÉLYS-007 (PR 228).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "locality",
+    "region": "ORI-CIT-000"
+  }
+}

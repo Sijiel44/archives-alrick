@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-002-EC8B24EE65",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Odran Sorel",
+  "description": "Sculpteur et mécanicien",
+  "introduction": "Référence de travail : ORE002-PNJ-ODRAN-SOREL. Place des Statues vivantes — Orélys (ORI-CIT-000), Saint-Royaume d'Orinor. Création contemporaine, non fait joué.\n\n*Sculpteur et mécanicien*",
+  "sections": [
+    {
+      "title": "Portrait et relations",
+      "body": "Passionné des gestes des animaux et du mouvement de la pierre, apprécie les ateliers ouverts, critique les effets gratuits. Travaille avec Ilyana et les ingénieurs ; aucun lien avec Odran Valcendre ou Elven Sorell présumé."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Personnage contemporain, fonction proposée, aucun fait joué, Cercle, niveau ou parenté historique ajouté."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-002",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

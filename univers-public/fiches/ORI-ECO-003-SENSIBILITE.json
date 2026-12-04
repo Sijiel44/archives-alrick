@@ -1,0 +1,42 @@
+{
+  "id": "ORI-ECO-003-SENSIBILITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Éprouver la robustesse des budgets",
+  "description": "Trois chocs de simulation : logement +20 % et alimentation +10 %, revenu -10 %, puis combinaison. Les dépenses autres restent constantes ; pas de prévision réelle.",
+  "introduction": "Modèle économique de travail : valeurs proposées, pas de barème officiel.",
+  "sections": [
+    {
+      "title": "Hypothèses de départ",
+      "body": "Trois chocs de simulation : logement +20 % et alimentation +10 %, revenu -10 %, puis combinaison. Les dépenses autres restent constantes ; pas de prévision réelle."
+    },
+    {
+      "title": "Continuité",
+      "body": "Calculs du présent modèle, aucune prévision ni droit adopté."
+    },
+    {
+      "title": "Valeurs de référence",
+      "body": "Adulte seul, ville régionale — Marge initiale 180 · Prix en hausse 71 · Revenu en baisse 60 · Combiné -49.\nAdulte qualifié, Orélys — Marge initiale 180 · Prix en hausse 23 · Revenu en baisse 20 · Combiné -137.\nDeux adultes et deux enfants — Marge initiale 500 · Prix en hausse 272 · Revenu en baisse 200 · Combiné -28."
+    },
+    {
+      "title": "Bilan et limites",
+      "body": "Un foyer modeste à 1 200 UM devient déficitaire de 49 UM en choc combiné. Un foyer familial avec seulement 1 800 UM de revenu et le panier à 2 500 UM présente un déficit de 700 UM. Ne pas compenser en supposant un don d'Orin automatique. Étudier protection du logement, services de base, aides votées, réserves et assurance sans multiplier la fiscalité. Le prochain lot chiffre les coûts et les assiettes avant de choisir les taux."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-003 (PR 242).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

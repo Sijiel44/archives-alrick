@@ -1,0 +1,33 @@
+{
+  "id": "ORI-ECO-002-GASTRONOMIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Viticulture, gastronomie et produits de terroir",
+  "description": "Orignac : Clair-Coteau de Vaurenne, Meule du Bassin, Chèvre du Pressoir, Pain des Six Grains et Réserve des Halles Hautes.",
+  "introduction": "Les produits courants font vivre les terroirs ; le prestige valorise les petites séries.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Orignac : Clair-Coteau de Vaurenne, Meule du Bassin, Chèvre du Pressoir, Pain des Six Grains et Réserve des Halles Hautes. Véloria : Avelonne et Virelune. Les restaurants, cavistes, auberges et maisons Dorévan et Ambrélis achètent selon provenance, maturité et disponibilité. Séparer récolte, transformation, affinage et assemblage ; les producteurs gardent leur nom. Métiers : vigneron, tonnelier, affineur, cuisinier, pâtissier, sommelier. Gammes quotidiennes, artisanales et prestige ; boissons non alcoolisées et autres aliments restent des marchés importants. Le cacao dépend de fournisseurs non identifiés ; pas de culture locale présumée. Mesurer coûts d'affinage, stocks, prix producteurs et fréquentation."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ATL-ORELYS-006-F700C46317",
+    "ATL-ORELYS-004-AA36B409E3",
+    "ORE010-MAISONS-CHOCOLATERIE",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-002 (PR 240). #190 index/APPELLATIONS ; #225, #227 et #231 index.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

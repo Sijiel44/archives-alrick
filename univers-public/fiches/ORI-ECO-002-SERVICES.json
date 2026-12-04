@@ -1,0 +1,33 @@
+{
+  "id": "ORI-ECO-002-SERVICES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Finance, commerce, services et administration",
+  "description": "Orélys : direction autonome de la banque d'Orin, Chambre des Cinq Terres, Bourse des Entreprises et Caisse des Métiers ; Ressenne et marchés régionaux : négoce.",
+  "introduction": "Les services coordonnent l'activité réelle, sans créer deux fois la même richesse.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Orélys : direction autonome de la banque d'Orin, Chambre des Cinq Terres, Bourse des Entreprises et Caisse des Métiers ; Ressenne et marchés régionaux : négoce. Services de comptabilité, réparation, messagerie, conseil, justice, administration et formation. Distinguer revenus de services, intérêts, principal remboursé, dépôts, impôts et fonds privés d'Orin. Les entreprises gardent le choix du financeur. Métiers : comptable, courtier, agent bancaire, commerçant, administrateur, messager. Mesurer emploi, commissions, coûts et accès ; la valeur d'un prêt n'est pas du PIB."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ATL-ORELYS-005-E5D3120D08",
+    "ATL-ORELYS-004-126CA18846",
+    "ATL-ORELYS-004-3FF0608F26",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-002 (PR 240). #225, #207 index ; ÉCONOMIE-001 banque, réinvestissement et fiscalité.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

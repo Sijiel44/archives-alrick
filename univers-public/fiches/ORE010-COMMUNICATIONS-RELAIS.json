@@ -1,0 +1,36 @@
+{
+  "id": "ORE010-COMMUNICATIONS-RELAIS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Relais de Correspondance",
+  "description": "Courriers d'Azur ORE007-SERVICES-MESSAGERIE — district d'Orélys.",
+  "introduction": "Courriers d'Azur ORE007-SERVICES-MESSAGERIE — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "Bureaux et stations permettant d'acheminer de courts messages encodés entre supports compatibles préalablement reliés ; portée, énergie et débit à tester. Agents vérifient destinataire et consentement, registres limités, messagerie physique de secours. Pas de réseau mondial instantané ni de lecture des pensées."
+    },
+    {
+      "title": "Conditions",
+      "body": "Fonctions contemporaines de conception ; architecture, alimentation, portée, confidentialité et coût restent à valider avec Magie et ingénierie. Aucun nouveau passage spatial."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORE007-SERVICES-MESSAGERIE",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Des lecteurs consultent des livres et des tablettes dans une bibliothèque haute",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

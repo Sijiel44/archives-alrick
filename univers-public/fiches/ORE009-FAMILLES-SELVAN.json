@@ -1,0 +1,32 @@
+{
+  "id": "ORE009-FAMILLES-SELVAN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "La famille Selvan",
+  "description": "Marek Selvan, sa conjointe Nélia, jardinière, et leur fils adulte Eloan, étudiant en droit.",
+  "introduction": "Faubourgs de la Baie — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Points de repère",
+      "body": "Marek Selvan, sa conjointe Nélia, jardinière, et leur fils adulte Eloan, étudiant en droit. Leur auberge reste une activité indépendante ; chacun conserve ses projets.\n\nFamille contemporaine originale. Parentés limitées aux relations indiquées ; aucune noblesse, ascendance divine ou lien historique supposé."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE009-PNJ-MAREK"
+  ],
+  "art": {
+    "src": "./media/couronnes/conseil-des-passages.webp",
+    "alt": "Des représentants de plusieurs peuples discutent dans un paysage de vallées",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-001-LOISIRS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "L'économie du temps libre",
+  "description": "Vacances, hôtels, auberges, résidences, croisières, parcs d'attractions, spectacles, sports, fêtes et patrimoine constituent une filière majeure d'Orinor.",
+  "introduction": "Vacances, hôtels, auberges, résidences, croisières, parcs d'attractions, spectacles, sports, fêtes et patrimoine constituent une filière majeure d'Orinor.",
+  "sections": [
+    {
+      "title": "Fonctionnement et conditions",
+      "body": "La demande des habitants des deux royaumes soutient les activités avant le tourisme étranger. Les Côtes, Orélys, les Hautes Terres, les Bassins et les Marches proposent des offres complémentaires. Développer des offres populaires, familiales et de prestige, transports, restauration, produits artisanaux et emplois qualifiés ; valoriser les cinq fêtes des Autorités sans obligation cultuelle. Assurer entretien, repos des travailleurs, saisonnalité et protection des espaces publics. Aucune fréquentation, durée de congés ou recette chiffrée imposée."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). Décision du créateur ; lots Orélys #226–231 et précédents développements régionaux.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

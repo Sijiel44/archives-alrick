@@ -1,0 +1,36 @@
+{
+  "id": "ORE009-ACADEMIES-NAVIGATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "École supérieure de Navigation",
+  "description": "Navigation, cartographie, météorologie, entretien maritime et organisation des secours.",
+  "introduction": "Port des Couronnes — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Fonction et enseignement",
+      "body": "Navigation, cartographie, météorologie, entretien maritime et organisation des secours. Directrice Séréna Valsel. Coopération Observatoire des Deux Azurs, Club Nérélys et compagnies maritimes ; formation en mer selon conditions et encadrement. Aucun brevet, temps de traversée ou pouvoir de contrôler le vent imposé."
+    },
+    {
+      "title": "En jeu",
+      "body": "Études, apprentissage, recherche ou projet selon qualifications et disponibilité. Diplômes, durées, frais et mécanique 5d6 ouverts."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE009-PNJ-SERENA"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Charpentiers de marine au travail près des quais d’un port",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}

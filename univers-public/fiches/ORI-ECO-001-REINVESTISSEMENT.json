@@ -1,0 +1,30 @@
+{
+  "id": "ORI-ECO-001-REINVESTISSEMENT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le circuit du réinvestissement bancaire",
+  "description": "Les remboursements de principal reconstituent les fonds prêtables : ce ne sont pas des bénéfices.",
+  "introduction": "Les remboursements de principal reconstituent les fonds prêtables : ce ne sont pas des bénéfices.",
+  "sections": [
+    {
+      "title": "Fonctionnement et conditions",
+      "body": "Intérêts, commissions et revenus de participations constituent des recettes ; coûts, pertes, provisions et impôts précèdent le calcul du bénéfice distribuable. Proposition : une politique de réinvestissement majoritaire ou substantielle en Orinor, sans pourcentage fixé, via crédits aux PME, modernisation, formation, logement, infrastructures, tourisme et filières locales. Une réserve prudentielle garantit la continuité de la banque ; les dividendes distribués à Orin sont distincts des bénéfices conservés. Les investissements ne sont pas des dons automatiques : contrats, risques et droits des bénéficiaires explicites. L'argent de la banque ne doit pas financer sans procédure le budget de l'État. Les entreprises conservent leurs titres et leur indépendance."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). CB37 p.413 et p.446–448 ; ECON-CB37-BANQUE-TRESOR ; décision du créateur. Modalités prudentielles : propositions.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

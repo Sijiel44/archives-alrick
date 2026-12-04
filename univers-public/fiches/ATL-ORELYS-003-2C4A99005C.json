@@ -1,0 +1,34 @@
+{
+  "id": "ATL-ORELYS-003-2C4A99005C",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Élia Sorevan",
+  "description": "Défenseure civique — titulaire contemporain proposé.",
+  "introduction": "Référence : ORE003-PNJ-ELIA. Orélys — Orélys, Saint-Royaume d'Orinor. Création contemporaine sauf mention sourcée.\n\n*Défenseure civique — titulaire contemporain proposé.*",
+  "sections": [
+    {
+      "title": "Portrait",
+      "body": "Ancienne médiatrice, attentive aux personnes qui n'accèdent pas aux services. Elle peut enquêter, recommander et orienter vers un recours, sans prononcer elle-même de sanction judiciaire."
+    },
+    {
+      "title": "À la table",
+      "body": "Échange sur un projet, audience selon compétence ou rencontre hors travail. Voix, priorités et limites propres ; aucune ascendance, foi, Cercle, résultat électoral historique ni lien personnel avec Orin inventé."
+    }
+  ],
+  "links": [
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Tableau d’assemblée et de vie civique utilisé comme ambiance de la capitale reconstruite, sans représentation topographique.",
+    "credit": "Illustration du territoire"
+  },
+  "provenance": "Atlas d’Orinor · ORELYS-003",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore",
+    "region": "ORI-CIT-000"
+  }
+}

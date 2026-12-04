@@ -1,0 +1,39 @@
+{
+  "id": "ORE009-EQUIPEMENTS-CHARIOT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "objets",
+  "name": "Veirak — Calèche Rivelle",
+  "description": "Calèche familiale à cabine et roues, direction et freinage mécaniques, assistance à la traction rechargeable aux points compatibles.",
+  "introduction": "Veirak, distribution à Orélys — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Modèle et usage",
+      "body": "Calèche familiale à cabine et roues, direction et freinage mécaniques, assistance à la traction rechargeable aux points compatibles. Version découverte et version fermée. Coffre modulable, entretien par atelier. Le nom Rivelle est déjà porté par Orsel BAS003-ORSEL-RIVELLE : conserver le code ORE009-EQUIPEMENTS-CHARIOT, employer la désignation complète Veirak — Calèche Rivelle, nom commercial à différencier lors de consolidation."
+    },
+    {
+      "title": "Mécanique",
+      "body": "Prix, capacité, énergie, déclenchement et prérequis à établir avec Magie/MATH. Conception et activation distinctes ; aucune augmentation de Cercle, autonomie illimitée ni effet mécanique validé. Les modèles sont des propositions contemporaines, non produits joués."
+    },
+    {
+      "title": "Service et entretien",
+      "body": "Vente, location ou commande selon distribution. Prix, masse, capacité, vitesse, autonomie, énergie et effets 5d6 restent à établir. Enchantements assistent la mécanique ; freinage, contrôle et arrêt de secours indépendants."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230) et Lot ORÉLYS-010 (PR 231).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

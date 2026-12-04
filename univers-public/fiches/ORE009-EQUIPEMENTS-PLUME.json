@@ -1,0 +1,35 @@
+{
+  "id": "ORE009-EQUIPEMENTS-PLUME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "objets",
+  "name": "Velsarine — Écritoire des Correspondances",
+  "description": "Support de prise de notes, classement et copie de textes choisis, variante compatible avec outils de transcription du royaume.",
+  "introduction": "Bureaux et foyers — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Modèle et usage",
+      "body": "Support de prise de notes, classement et copie de textes choisis, variante compatible avec outils de transcription du royaume. Autorisation de transcription, données locales, possibilité de correction manuelle. Pas de détection du mensonge ou lecture de pensée."
+    },
+    {
+      "title": "Mécanique",
+      "body": "Prix, capacité, énergie, déclenchement et prérequis à établir avec Magie/MATH. Conception et activation distinctes ; aucune augmentation de Cercle, autonomie illimitée ni effet mécanique validé. Les modèles sont des propositions contemporaines, non produits joués."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

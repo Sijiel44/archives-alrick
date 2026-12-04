@@ -1,0 +1,35 @@
+{
+  "id": "ORE008-PNJ-MAEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Maël Rosven",
+  "description": "Connaît les chevaux et les familles de producteurs, apprécie les rencontres sportives, parfois trop pris par les calendriers.",
+  "introduction": "Véloria — district d'Orélys.\n\nResponsable de l'hippodrome",
+  "sections": [
+    {
+      "title": "Personnalité et relations",
+      "body": "Connaît les chevaux et les familles de producteurs, apprécie les rencontres sportives, parfois trop pris par les calendriers. Coopère avec Elina et les vétérinaires."
+    },
+    {
+      "title": "Rencontre",
+      "body": "Les PJ peuvent participer à un projet, suivre un apprentissage, visiter ou discuter avec la personne. Profil 5d6, espèce et éventuelle foi non imposés."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-008 (PR 229).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ORE009-COMMERCES-EPICERIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "L'Épicerie de la Cour",
+  "description": "Jardins de l'Union — district d'Orélys.",
+  "introduction": "Jardins de l'Union — district d'Orélys.",
+  "sections": [
+    {
+      "title": "Description",
+      "body": "Commerce de produits quotidiens, légumes, pains et petits articles, approvisionnement auprès des producteurs locaux et Halles. Gérante Mira Saric, déjà nommée cuisinière dans ORE008-FAMILLES-SARIC ; activité de cuisine et épicerie familiale combinées. Pas de prix ou stocks garantis."
+    },
+    {
+      "title": "À la table",
+      "body": "Rencontre, achat, réparation ou emploi selon disponibilité. Pas de tarif chiffré ni monopole."
+    }
+  ],
+  "links": [
+    "ATL-ORELYS-001-7C1567AA76",
+    "ORI-CIT-000",
+    "ORE008-FAMILLES-SARIC",
+    "ORE009-PNJ-MIRA"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
+  },
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORÉLYS-009 (PR 230).",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "region": "ORI-CIT-000",
+    "type": "locality"
+  }
+}
