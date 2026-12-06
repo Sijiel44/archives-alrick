@@ -1,0 +1,61 @@
+{
+  "id": "ESP-FAI-011",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Traqueur sans yeux",
+  "description": "Quadrupède de la taille d'un loup, dépourvu d'yeux, dont le museau porte des filaments sensoriels qui se déploient à proximité de manifestations magiques.",
+  "introduction": "Les voyageurs trouvent des empreintes à quatre doigts, des touffes de filaments et des traces de poursuite autour d'un foyer magique récent. Il s'oriente aussi à l'odorat et au bruit : arrêter de lancer des sorts n'assure pas l'invisibilité.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-011.webp",
+    "alt": "Prédateur quadrupède aveugle à la peau gris bleuté, filaments pâles autour du museau, forêt de pierres humides et mousses.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il chasse les petits organismes producteurs de lumière ou de chaleur magique dans les galeries et bois étrangers. Après le franchissement d'une Faille, les enchantements actifs peuvent attirer son attention. Les femelles élèvent leurs jeunes dans une cavité protégée ; les adultes chassent seuls ou en couple."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Les voyageurs trouvent des empreintes à quatre doigts, des touffes de filaments et des traces de poursuite autour d'un foyer magique récent. Il s'oriente aussi à l'odorat et au bruit : arrêter de lancer des sorts n'assure pas l'invisibilité."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Morsure de chasse : attaque physique de mêlée M03 de référence. Pistage arcanique : peut suivre une manifestation perceptible, mais pas lire les réserves d'un mage à distance. Bond sur une proie distraite : embuscade proposée, à résoudre selon les règles applicables ; aucun bonus gratuit. Les obstacles massifs et les perturbations sensorielles peuvent le désorienter."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Formes forestière et cavernicole, sans espèces supplémentaires. Une équipe cherche un mage disparu dont la lanterne enchantée est encore allumée ; elle peut détourner l'animal, le repousser ou combattre. Les filaments naturellement tombés intéressent les chercheurs."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 8, plage habituelle 6–10, archétype predateur, rôle offensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "foret",
+      "souterrain",
+      "confins"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "predateur",
+      "role": "offensif",
+      "niveau": 8,
+      "min": 6,
+      "max": 10
+    }
+  }
+}
