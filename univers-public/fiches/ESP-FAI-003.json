@@ -1,0 +1,61 @@
+{
+  "id": "ESP-FAI-003",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Rampant des fissures",
+  "description": "Prédateur de 40 à 70 cm à six pattes, aux écailles de schiste et au corps souple, spécialisé dans les fissures rocheuses.",
+  "introduction": "Claquements secs derrière la pierre, griffures étroites, mues minérales. Il observe depuis un abri puis mord une proie proche. En terrain ouvert, il préfère retrouver un refuge.",
+  "provenance": "Création originale BEST-FAI-001, atelier 22.2, 3 décembre 2026. Cadre MON-FAI-02 et modèle public sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à l’Odyssée. Profil de référence M03 proposé, capacités spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-003.webp",
+    "alt": "Petit reptile étranger à six pattes, écailles gris ardoise, yeux ambrés, sortant d'une faille étroite dans une galerie.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Chasse insectes et petits mammifères à l'affût. Les femelles déposent quelques œufs dans les fentes sèches ; les jeunes quittent tôt le refuge. Une galerie riche en proies peut abriter plusieurs individus sans vraie meute."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Claquements secs derrière la pierre, griffures étroites, mues minérales. Il observe depuis un abri puis mord une proie proche. En terrain ouvert, il préfère retrouver un refuge."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Morsure de schiste : attaque physique de référence. Bond de fissure : embuscade depuis une ouverture réellement accessible. Retrait minéral : fuite par une fissure assez large ; pas de téléportation ni traversée de matière solide."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Jeune, adulte et adulte territorial, même espèce. Une mine rouverte abrite plusieurs Rampants ; les aventuriers peuvent sauver un ouvrier, fermer un refuge ou organiser un transfert. Écailles et mues intéressent l'artisanat ; aucun bonus automatique."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace mineure. Référence N4, plage habituelle N2–5, archétype predateur, rôle offensif. Les valeurs numériques sont calculées par le moteur M03 existant. Les aptitudes spéciales sont des suggestions de jeu, sans effet numérique automatique. Le MJ adapte l'effectif, le terrain et les objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "souterrain",
+      "montagne",
+      "habite"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "predateur",
+      "role": "offensif",
+      "niveau": 4,
+      "min": 2,
+      "max": 5
+    }
+  }
+}
