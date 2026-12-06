@@ -80,6 +80,10 @@
             <a class="player-quick-action" href="#player-rolls">Préparer une action</a>
             <button id="player-session-resources" class="secondary" type="button">Ajuster PV et mana</button>
           </div>
+          <div id="player-favorites" class="player-favorites" role="group" aria-label="Actions favorites" hidden>
+            <p>Actions favorites</p>
+            <div id="player-favorite-actions" class="actions"></div>
+          </div>
         </div>
       </header>
       <div class="actions sheet-nav" role="tablist" aria-label="Sections de la fiche">
@@ -117,8 +121,17 @@
             <div><label for="roll-threshold">Seuil annoncé par le MJ</label><input id="roll-threshold" type="number" min="0" max="999" value="15" required></div>
           </div>
           <p id="player-roll-modifiers" class="field-help" role="status"></p>
-          <div class="actions"><button type="submit">Lancer une action 5d6</button><button id="player-free-roll" class="secondary" type="button">Lancer 5d6 libres</button></div>
+          <div class="actions">
+            <button type="submit">Lancer une action 5d6</button>
+            <button id="player-free-roll" class="secondary" type="button">Lancer 5d6 libres</button>
+            <button id="player-pin-action" class="text-button" type="button">Épingler cette action</button>
+          </div>
         </form>
+        <p id="player-favorites-feedback" class="field-help" role="status"></p>
+        <details id="player-favorite-settings" hidden>
+          <summary>Gérer les actions favorites <span id="player-favorite-count"></span></summary>
+          <ul id="player-favorite-removals" class="roll-history"></ul>
+        </details>
         <div id="player-dice" class="dice-tray" aria-hidden="true"></div>
         <p id="player-roll-result" class="muted" role="status"></p>
         <button id="player-keep-roll" class="secondary" type="button" disabled>Consigner ce jet</button>

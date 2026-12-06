@@ -64,9 +64,17 @@ export function mountBestiaryProfile(host, entry, { studio = './', selection } =
   const details = element('details');
   details.append(element('summary', 'Défenses et protections'), defenses);
   const transfer = element('a', 'Ouvrir ce profil dans le Studio', 'bestiaire-transfer');
+  const rule = element('a', 'Règle d’opposition M03');
+  const ruleUrl = new URL(studio, location.href);
+  ruleUrl.hash = 'regle-m03';
+  rule.href = ruleUrl.href;
+  rule.target = '_blank';
+  rule.rel = 'noopener noreferrer';
+  const actions = element('div', undefined, 'bestiaire-profile-actions');
+  actions.append(transfer, rule);
   const feedback = element('p', '', 'bestiaire-profil-feedback');
   feedback.setAttribute('role', 'status');
-  panel.append(title, origin, label, selectors, note, stats, details, transfer, feedback);
+  panel.append(title, origin, label, selectors, note, stats, details, actions, feedback);
   host.replaceChildren(panel);
 
   let rules;

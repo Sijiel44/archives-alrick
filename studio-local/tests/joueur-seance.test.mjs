@@ -48,6 +48,52 @@ async function download(page, button) {
   return JSON.parse(await readFile(await file.path(), 'utf8'));
 }
 
+test('Une action favorite prépare le jet et suit la sauvegarde personnelle', { timeout: 45000 }, async t => {
+  const fixture = await browserFixture(t);
+  const { page } = await fixture.open('joueur-favoris', { viewport: { width: 1440, height: 900 } });
+  const url = fixture.url + 'espace-joueur.html';
+  await page.goto(url + '#player-rolls');
+  await importFile(page, await fixtureFile(page));
+  await page.locator('#roll-intent').fill('Lire les runes du gué');
+  await page.locator('#roll-stat').selectOption('esprit');
+  await page.locator('#roll-mastery').selectOption('magie');
+  await page.locator('#player-pin-action').click();
+  const favorite = page.locator('#player-favorite-actions').getByRole('button', { name: 'Lire les runes du gué' });
+  await favorite.waitFor();
+  await page.reload();
+  await page.getByRole('tab', { name: 'Fiche', exact: true }).click();
+  await favorite.click();
+  assert.equal(await page.locator('#roll-intent').inputValue(), 'Lire les runes du gué');
+  assert.equal(await page.locator('#roll-stat').inputValue(), 'esprit');
+  assert.equal(await page.locator('#roll-mastery').inputValue(), 'magie');
+  assert.equal(await page.locator('#roll-threshold').inputValue(), '');
+  assert.equal(await page.locator('#player-dice').textContent(), '');
+  const file = await download(page, 'player-backup');
+  assert.equal(file.version, 5);
+  assert.deepEqual(file.payload.favoriteActions, [{ label: 'Lire les runes du gué', stat: 'esprit', mastery: 'magie' }]);
+  const exchange = await download(page, 'player-exchange');
+  assert.doesNotMatch(JSON.stringify(exchange), /Lire les runes du gué|favoriteActions/);
+
+  const notebook = await page.evaluate(async () => {
+    const { openPlayerStore } = await import('./espace-joueur-store.mjs');
+    const { playerNotebook, readPlayerNotebook } = await import('./carnet-joueur.mjs');
+    const store = await openPlayerStore();
+    return readPlayerNotebook(JSON.stringify(await playerNotebook(await store.list())));
+  });
+  assert.equal(notebook.version, 2);
+  assert.deepEqual(notebook.payload.entries[0].payload.favoriteActions, file.payload.favoriteActions);
+
+  const { page: mobile } = await fixture.open('joueur-favoris-mobile', { viewport: { width: 390, height: 844 } });
+  await mobile.goto(url);
+  await importFile(mobile, JSON.stringify(file));
+  await mobile.locator('#player-favorite-actions').getByRole('button', { name: 'Lire les runes du gué' }).click();
+  assert.equal(await mobile.locator('#roll-mastery').inputValue(), 'magie');
+  assert.ok(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  await mobile.locator('#player-favorite-settings summary').click();
+  await mobile.getByRole('button', { name: 'Retirer l’action favorite Lire les runes du gué' }).click();
+  await mobile.locator('#player-favorites').waitFor({ state: 'hidden' });
+});
+
 test('La fiche mobile rejoint les ressources et affiche les bonus employés par les dés', { timeout: 45000 }, async t => {
   const fixture = await browserFixture(t);
   const { page } = await fixture.open('joueur-acces-seance', { viewport: { width: 320, height: 900 } });

@@ -8,7 +8,7 @@ import { bestiaryChoice, bestiaryMetadata, isCreatureReference, publicBestiaryIn
 import {
   ADVENTURE_SCENE_KEY, ADVENTURE_SOURCE_KEY, MAX_ADVENTURE_PACKAGE_BYTES, importedAdventure, readAdventurePackage,
   BESTIARY_PROFILE_KEY, BESTIARY_SCHEMA, CREATIONS_KEY, FRESQUE_LINKS_KEY, FRESQUE_MARKERS_KEY, FRESQUE_REFERENCE_KEY,
-  LIBRARY_SOURCE_SCHEMAS, MARKER_KINDS, OPPOSITION_MODES, PJ_SOURCE_KEY, PJ_UPDATES_KEY, PLAY_ACTIONS_KEY, PLAY_STATS,
+  LIBRARY_SOURCE_SCHEMAS, MARKER_KINDS, OPPOSITION_MODES, PJ_SOURCE_KEY, PJ_UPDATES_KEY, PLAY_ACTIONS_KEY, PLAY_STATS, TABLE_NOTES_KEY,
   SCENE_AMBIANCE_LIMIT, SCENE_AMBIANCES_KEY, SCENE_TURNS_KEY, SESSION_ARCHIVES_KEY,
   FRESQUE_LANE_KEY, FRESQUE_LANES_KEY, FRESQUE_LANE_LIMIT,
   INTERLUDES_KEY, INTERLUDE_KINDS,
@@ -174,6 +174,12 @@ function revokeProjection() {
 function navigate(next, moveFocus = true) {
   if (!campaign && campaignViews.includes(next)) return;
   if (view === 'play' && next !== 'play') revokeProjection();
+  const playPath = location.pathname + location.search;
+  if (next === 'play' && activeScene() && (!location.hash || location.hash === '#jouer')) {
+    history.replaceState({ ...history.state, studioPlayCampaignId: campaign.id }, '', playPath + '#jouer');
+  } else if (location.hash === '#jouer') {
+    history.replaceState(history.state, '', playPath);
+  }
   if (view !== next) revokePlayerShare();
   view = next;
   for (const section of views) {
@@ -671,13 +677,19 @@ function saveTurnOrder(scene, order, onSaved) {
   return quickCommand('set-scene-turn-order', scene.id, () => ({ sceneId: scene.id, order }), onSaved);
 }
 
-function changeSceneTurn(step) {
+function changeSceneTurn(step, button = $(`scene-turn-${step}`)) {
   const scene = activeScene();
   if (!scene || campaignMayBeStale) return;
   return quickCommand('mark-scene-turn', scene.id, () => ({ sceneId: scene.id, action: step }), () => {
-    const button = $(`scene-turn-${step}`);
     if (button.hidden || button.disabled) $(step === 'stop' ? 'scene-turn-start' : 'scene-turn-next').focus();
   });
+}
+
+function currentTurnActor() {
+  const scene = activeScene();
+  const turns = scene?.[SCENE_TURNS_KEY];
+  if (!turns?.round) return undefined;
+  return actors().find(actor => actor.id === turns.activeId && scene.participantIds.includes(actor.id));
 }
 
 function renderSceneTurns(scene, participants) {
@@ -694,6 +706,11 @@ function renderSceneTurns(scene, participants) {
   }
   const status = active ? `Manche ${turns.round} · ${names.get(turns.activeId)}` : '';
   if ($('scene-turn-status').textContent !== status) $('scene-turn-status').textContent = status;
+  const actor = active ? participants.find(entry => entry.id === turns.activeId) : undefined;
+  $('play-turn-actions').hidden = !actor;
+  if ($('play-turn-status').textContent !== status) $('play-turn-status').textContent = status;
+  $('play-turn-roll').disabled = !actor || !playRules;
+  $('play-turn-next').disabled = campaignMayBeStale;
   $('scene-turn-setup').hidden = Boolean(turns);
   $('scene-turn-controls').hidden = !turns;
   $('scene-turn-start').hidden = active;
@@ -733,11 +750,33 @@ function renderSceneTurns(scene, participants) {
   $('scene-turn-actor').replaceChildren(...options.map(entry => new Option(entry.name, entry.id)));
 }
 
+function tableReminders() {
+  return campaign.scenes.flatMap(scene => (scene[TABLE_NOTES_KEY] ?? [])
+    .filter(note => note.resume).map(note => ({ scene, note })));
+}
+
+function renderTableNotes(scene) {
+  const notes = scene?.[TABLE_NOTES_KEY] ?? [];
+  const reminders = scene ? tableReminders() : [];
+  $('play-table-notes').hidden = notes.length === 0;
+  $('play-table-note-list').replaceChildren(...notes.map(note => record(note.text, note.resume ? 'À reprendre' : '', [
+    action('Modifier', () => editTableNote(scene, note), 'text-button'),
+  ])));
+  $('play-reminders').hidden = reminders.length === 0;
+  $('play-reminder-count').textContent = `· ${reminders.length}`;
+  $('play-reminder-list').replaceChildren(...reminders.map(({ scene: source, note }) =>
+    record(note.text, source.title, [
+      action('Ouvrir la scène', () => selectScene(source.id), 'secondary', `Ouvrir la scène ${source.title}`),
+    ])));
+}
+
 function renderPlay() {
   renderCockpitSearch();
   const scene = activeScene();
   $('open-session-roster').disabled = !scene;
   $('quick-notes').disabled = !scene;
+  $('play-table-note').disabled = !scene;
+  renderTableNotes(scene);
   $('quick-present').disabled = !scene;
   $('quick-quests').disabled = !scene;
   $('quick-ambiances').disabled = !scene;
@@ -749,6 +788,7 @@ function renderPlay() {
   $('play-opposition-hint').hidden = !scene || canOppose;
   $('play-opposition-hint').textContent = oppositionRules ? 'Rattachez un profil 5d6 à la scène pour résoudre une opposition.' : 'Le moteur M03 est indisponible.';
   $('play-empty').hidden = Boolean(scene);
+  $('play-scene-header').hidden = !scene;
   $('play-content').hidden = !scene;
   $('play-ambiances').replaceChildren(...(scene ? ambianceControls(scene, true) : []));
   renderSceneReferences(scene);
@@ -2923,6 +2963,13 @@ function showPlayDeclaration() {
   updatePlayDiceSource();
 }
 
+function openOppositionRule() {
+  if (busy) return;
+  $('play-protocol-modules').open = true;
+  $('play-protocol-dialog').showModal();
+  $('play-protocol-m03').focus();
+}
+
 function editPlayAction({ attacker, mode = 'check', targetId = '' } = {}) {
   const scene = activeScene();
   if (!scene || !playRules || busy || view !== 'play') return;
@@ -2940,7 +2987,8 @@ function editPlayAction({ attacker, mode = 'check', targetId = '' } = {}) {
   )));
   $('play-target').value = targetId;
   const profile = combatProfile(attacker);
-  $('play-attacker-level').value = profile?.level ?? campaign.startingLevel;
+  $('play-actor').value = attacker?.name ?? '';
+  $('play-attacker-level').value = profile?.level ?? attacker?.level ?? campaign.startingLevel;
   if (profile?.ruleset === 'm03') {
     $('play-base-damage').value = profile.baseDamage;
     $('play-penetration').value = profile.penetration;
@@ -2951,7 +2999,6 @@ function editPlayAction({ attacker, mode = 'check', targetId = '' } = {}) {
   masterySelect.replaceChildren(new Option('Saisir le rang', ''));
   $('play-profile-mastery-field').hidden = !profile;
   if (profile) {
-    $('play-actor').value = attacker.name;
     $('play-raw-stat').value = profile.stats[$('play-stat').value];
     hint.textContent = `Valeurs de la fiche de ${attacker.name}`;
     masterySelect.append(...Object.entries(profile.masteries).map(([name, rank]) => new Option(`${name} · rang ${rank}`, name)));
@@ -3087,6 +3134,17 @@ function removeInterlude(entry) {
   return quickCommand('remove-interlude', entry.id, () => ({ id: entry.id }), () => $('add-interlude').focus());
 }
 
+function editTableNote(scene, note) {
+  if (!scene || busy) return;
+  const form = $('table-note-form');
+  $('table-note-heading').textContent = note ? 'Modifier la note de table' : 'Note de table';
+  $('table-note-scene').textContent = scene.title;
+  form.elements.text.value = note?.text ?? '';
+  form.elements.resume.checked = note?.resume ?? false;
+  beginEdit(form, note?.id, 'save-table-note');
+  draft.sceneId = scene.id;
+}
+
 function editSession(session) {
   if (!campaign || busy) return;
   const form = $('archive-form');
@@ -3097,7 +3155,10 @@ function editSession(session) {
   form.elements.resumeSceneId.value = resumeSceneId ?? '';
   $('session-resume').textContent = `Point de reprise · ${sceneTitle(campaign, resumeSceneId) || 'Aucune scène'}`;
   form.elements.privateSummary.value = session?.privateSummary ?? '';
-  form.elements.nextSession.value = session?.nextSession ?? '';
+  const nextSession = form.elements.nextSession;
+  const suggested = session?.nextSession ?? tableReminders().map(({ scene, note }) => `${scene.title} · ${note.text}`).join('\n\n');
+  nextSession.value = suggested.length > nextSession.maxLength
+    ? suggested.slice(0, nextSession.maxLength - 1) + '…' : suggested;
   form.elements.chronicle.value = session?.chronicle ?? '';
   const confirmed = new Set(session?.confirmedSceneIds);
   const choices = campaign.scenes.map(scene => {
@@ -3510,6 +3571,16 @@ for (const [kind, label] of Object.entries(MARKER_KINDS)) {
 $('improvise-scene').addEventListener('click', () => editScene(undefined, { improvised: true }));
 $('quick-search').addEventListener('click', () => $('cockpit-search').focus());
 $('open-session-roster').addEventListener('click', () => openSessionRoster());
+$('play-turn-sheet').addEventListener('click', () => {
+  const actor = currentTurnActor();
+  if (actor) openActor(actor);
+});
+$('play-turn-roll').addEventListener('click', () => {
+  const actor = currentTurnActor();
+  if (actor) editPlayAction({ attacker: actor });
+});
+$('play-turn-next').addEventListener('click', event => changeSceneTurn('next', event.currentTarget));
+
 $('scene-turn-setup').addEventListener('click', () => {
   const scene = activeScene();
   if (!scene?.participantIds.length) return;
@@ -3587,6 +3658,8 @@ $('resource-dialog').addEventListener('close', () => {
     target?.focus({ preventScroll: true });
   });
 });
+$('open-play-m03-rule').addEventListener('click', openOppositionRule);
+$('play-table-note').addEventListener('click', () => editTableNote(activeScene()));
 $('quick-notes').addEventListener('click', () => {
   const scene = activeScene();
   if (!scene || busy) return;
@@ -3907,6 +3980,9 @@ attachEditor($('interlude-form'), (data, id) => ({
 attachEditor($('interlude-result-form'), (data, id) => ({
   id, date: data.get('date'), notes: data.get('notes').trim(),
 }), () => $(view === 'archive' ? 'interlude-journal-title' : 'open-interlude-journal'));
+attachEditor($('table-note-form'), (data, id, _type, currentDraft) => ({
+  id, sceneId: currentDraft.sceneId, text: data.get('text').trim(), resume: data.has('resume'),
+}), () => $('play-table-note'));
 attachEditor($('archive-form'), (data, id) => ({
   id,
   title: data.get('title').trim(),
@@ -4339,6 +4415,11 @@ window.addEventListener('beforeunload', (event) => {
 
 async function followDiscoveryEntry() {
   const entry = location.hash;
+  if (entry === '#regle-m03') {
+    history.replaceState(history.state, '', location.pathname + location.search);
+    openOppositionRule();
+    return;
+  }
   if (entry === '#profil-bestiaire') {
     const parameters = new URLSearchParams(location.search);
     const id = parameters.get('creature');
@@ -4374,15 +4455,16 @@ async function followDiscoveryEntry() {
     }
     return;
   }
-  if (!['#reprendre', '#campagne', '#bibliotheque'].includes(entry)) return;
+  if (!['#reprendre', '#jouer', '#campagne', '#bibliotheque'].includes(entry)) return;
+  const tabCampaignId = entry === '#jouer' ? history.state?.studioPlayCampaignId : undefined;
   history.replaceState(history.state, '', location.pathname + location.search);
 
   if (entry === '#bibliotheque') {
     openLibraryShelf('bestiaire', 'demo');
     return;
   }
-  if (entry === '#reprendre') {
-    const recent = recentCampaign();
+  if (entry === '#reprendre' || entry === '#jouer') {
+    const recent = tabCampaignId ? campaigns.find(item => item.id === tabCampaignId) : recentCampaign();
     if (recent) return resumeCampaign(recent);
     if (unreadableCampaignCount) {
       setStatus('Aucune campagne lisible dans ce profil.');
@@ -4404,7 +4486,8 @@ async function init() {
       store = await openStudioStore();
       await loadCampaignInventory();
     } catch (error) {
-      if (location.hash !== '#profil-bestiaire' || (error.code !== 'storage' && !(error instanceof DOMException))) throw error;
+      if (!['#profil-bestiaire', '#regle-m03'].includes(location.hash) ||
+          (error.code !== 'storage' && !(error instanceof DOMException))) throw error;
       store?.close();
       store = undefined;
       workshopStorageError = error;
@@ -4426,6 +4509,7 @@ async function init() {
       notifications.addEventListener('message', (event) => {
         if (event.data !== 'saved') return;
         campaignMayBeStale = Boolean(campaign);
+        $('play-turn-next').disabled = campaignMayBeStale;
         renderBackupTracking();
         if (sessionRoster) sessionRoster.stale = true;
         if (rosterIsActive() && $('resource-dialog').open) renderSessionRoster();

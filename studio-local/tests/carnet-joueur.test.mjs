@@ -177,7 +177,7 @@ test('Un carnet altéré, futur ou trop volumineux et une fiche invalide sont re
     const { sha256 } = await import('./store.mjs');
     const { openPlayerStore } = await import('./espace-joueur-store.mjs');
     const attempts = [];
-    for (const change of [value => value.version = 2, value => value.payload.entries[0].payload.notes = 'altérée',
+    for (const change of [value => value.version = 3, value => value.payload.entries[0].payload.notes = 'altérée',
       value => value.payload.entries[0].payload.sheet.stats.physique = -2, value => value.payload.entries[0].payload.filing.archivedAt = 'hier',
       value => value.payload.entries.push(structuredClone(value.payload.entries[0])), value => value.payload.unknown = true]) {
       const value = structuredClone(original); change(value);
@@ -201,7 +201,7 @@ test('Un carnet altéré, futur ou trop volumineux et une fiche invalide sont re
   assert.deepEqual(results, Array(11).fill(true));
   await page.locator('#player-notebook-import').click();
   await page.locator('#notebook-file').setInputFiles(input({ ...file, version: 99 }));
-  await page.locator('#notebook-message').getByText(/n’est pas un carnet joueur v1/).waitFor();
+  await page.locator('#notebook-message').getByText(/n’est pas un carnet joueur pris en charge/).waitFor();
   assert.equal(await page.locator('#notebook-confirm').isDisabled(), true);
   assert.deepEqual(await state(page), before);
 });

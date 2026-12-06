@@ -1,4 +1,4 @@
-import { checkJSON, sha256, validPJSource } from './store.mjs';
+import { checkJSON, PLAY_STATS, sha256, validPJSource } from './store.mjs';
 import { evaluatePJ, MAX_PJ_FILE_BYTES, readPJExport } from './pj-m02.mjs';
 import { EXCHANGE_FORMAT, readExchange, receivedSheet } from './echanges-pj.mjs';
 import { checkPlayerGrimoire } from './grimoire-joueur.mjs';
@@ -8,20 +8,39 @@ export { playerExchange } from './echanges-pj.mjs';
 
 const FORMAT = 'chroniques-entre-rives.joueur';
 export const PLAYER_ROLL_LIMIT = 50;
+export const PLAYER_FAVORITE_LIMIT = 3;
 export const PLAYER_NOTEBOOK_LIMIT = 100;
 export const MAX_PLAYER_NOTEBOOK_BYTES = 20 * 1024 * 1024;
 const recordDefaults = record => ({ ...record, rolls: record.rolls ?? [], grimoire: record.grimoire ?? [], filing: record.filing ?? { archivedAt: null } });
 
-export const playerPayload = ({ sheet, notes, rolls = [], grimoire = [], filing = { archivedAt: null } }) => ({ sheet, notes, rolls, grimoire, filing });
+const payloadKeys = 'filing,grimoire,notes,rolls,sheet';
+const favoritePayloadKeys = 'favoriteActions,' + payloadKeys;
+
+export const playerPayload = ({ sheet, notes, rolls = [], grimoire = [], filing = { archivedAt: null }, favoriteActions }) => ({
+  sheet, notes, rolls, grimoire, filing,
+  ...(favoriteActions?.length ? { favoriteActions } : {}),
+});
+
+function checkFavoriteActions(actions) {
+  if (!Array.isArray(actions) || actions.length > PLAYER_FAVORITE_LIMIT || actions.some(action =>
+    !action || Object.keys(action).sort().join(',') !== 'label,mastery,stat' ||
+    typeof action.label !== 'string' || !action.label.trim() || action.label.length > 120 ||
+    typeof action.stat !== 'string' || !Object.hasOwn(PLAY_STATS, action.stat) ||
+    typeof action.mastery !== 'string' || action.mastery.length > 120)) {
+    throw new Error('Les actions favorites de la fiche sont invalides.');
+  }
+}
+
 export function checkPlayerPayload(payload) {
   checkJSON(payload);
-  if (!payload || Object.keys(payload).sort().join(',') !== 'filing,grimoire,notes,rolls,sheet' ||
+  if (!payload || ![payloadKeys, favoritePayloadKeys].includes(Object.keys(payload).sort().join(',')) ||
       typeof payload.notes !== 'string' || payload.notes.length > 8000 ||
       new TextEncoder().encode(JSON.stringify(payload)).length > MAX_PJ_FILE_BYTES - 512) throw new Error('Une fiche du carnet est incomplète ou dépasse la taille prise en charge.');
   checkPlayerSheet(payload.sheet);
   checkRolls(payload.rolls);
   checkPlayerGrimoire(payload.grimoire);
   checkPlayerFiling(payload.filing);
+  if (Object.hasOwn(payload, 'favoriteActions')) checkFavoriteActions(payload.favoriteActions);
   return payload;
 }
 
@@ -56,9 +75,10 @@ export async function readPlayerFile(text) {
   if (archive?.format !== FORMAT) {
     return { format: 'Export M02', created: archive?.created, records: readPJExport(text).sheets.map(sheet => ({ sheet, notes: '', rolls: [], grimoire: [] })) };
   }
-  if (![1, 2, 3, 4].includes(archive.version)) throw new Error('Cette version de sauvegarde joueur est inconnue.');
+  const keysByVersion = [null, 'notes,sheet', 'notes,rolls,sheet', 'grimoire,notes,rolls,sheet', payloadKeys, favoritePayloadKeys];
+  if (!Number.isInteger(archive.version) || !keysByVersion[archive.version]) throw new Error('Cette version de sauvegarde joueur est inconnue.');
   const { payload, checksum } = archive;
-  const keys = archive.version === 1 ? 'notes,sheet' : archive.version === 2 ? 'notes,rolls,sheet' : archive.version === 3 ? 'grimoire,notes,rolls,sheet' : 'filing,grimoire,notes,rolls,sheet';
+  const keys = keysByVersion[archive.version];
   if (!payload || Object.keys(payload).sort().join(',') !== keys || typeof payload.notes !== 'string' ||
       payload.notes.length > 8000 || checksum !== await sha256(JSON.stringify(payload))) {
     throw new Error('La sauvegarde joueur est incomplète ou altérée.');
@@ -70,12 +90,14 @@ export async function readPlayerFile(text) {
   checkPlayerGrimoire(grimoire);
   const filing = archive.version < 4 ? { archivedAt: null } : payload.filing;
   checkPlayerFiling(filing);
+  if (archive.version === 5) checkFavoriteActions(payload.favoriteActions);
   return { format: `Sauvegarde joueur v${archive.version}`, created: archive.created, records: [{ ...payload, rolls, grimoire, filing }] };
 }
 
 export async function playerBackup(record) {
   const payload = checkPlayerPayload(playerPayload(record));
-  return { format: FORMAT, version: 4, created: new Date().toISOString(), checksum: await sha256(JSON.stringify(payload)), payload };
+  const version = payload.favoriteActions ? 5 : 4;
+  return { format: FORMAT, version, created: new Date().toISOString(), checksum: await sha256(JSON.stringify(payload)), payload };
 }
 
 export async function openPlayerStore() {
@@ -175,7 +197,7 @@ export async function openPlayerStore() {
       request.onsuccess = () => done(request.result.map(recordDefaults)
         .sort((a, b) => b.updatedAt - a.updatedAt));
     }),
-    save: ({ sheet, notes, rolls = [], grimoire = [], filing, id = crypto.randomUUID(), revision = 0 }, compared, fromDraft) => {
+    save: ({ sheet, notes, rolls = [], grimoire = [], filing, favoriteActions, id = crypto.randomUUID(), revision = 0 }, compared, fromDraft) => {
       checkJSON(sheet);
       checkJSON(rolls);
       checkJSON(grimoire);
@@ -183,6 +205,10 @@ export async function openPlayerStore() {
       checkPlayerSheet(sheet);
       checkRolls(rolls);
       if (filing !== undefined) checkPlayerFiling(filing);
+      if (favoriteActions !== undefined) {
+        checkJSON(favoriteActions);
+        checkFavoriteActions(favoriteActions);
+      }
       if (fromDraft) {
         checkCreationDraft(fromDraft.snapshot);
         if (!Number.isSafeInteger(fromDraft.revision) || fromDraft.revision < 1 ||
@@ -224,6 +250,8 @@ export async function openPlayerStore() {
             record.filing = { ...current.filing, ...(filing ?? {}), archivedAt: null };
           }
           try { checkPlayerFiling(record.filing); } catch (error) { return abort(error.message); }
+          const savedFavorites = favoriteActions ?? current?.favoriteActions;
+          if (savedFavorites?.length) record.favoriteActions = savedFavorites;
           if (new TextEncoder().encode(JSON.stringify(record)).length > MAX_PJ_FILE_BYTES - 512) return abort('Le personnage dépasse la taille prise en charge.');
           table.put(record);
           done(record);
