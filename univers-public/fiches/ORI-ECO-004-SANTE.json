@@ -1,0 +1,35 @@
+{
+  "id": "ORI-ECO-004-SANTE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le financement de la santé et de la médecine",
+  "description": "Le réseau de soins associe hôpitaux, soins de proximité, prévention, secours et innovations médicales. Les Bassins de la Reprise et les établissements régionaux gardent leur identité. Les liens avec la division médicale de Torven ne transfèrent pas automatiquement la direction des hôpitaux.",
+  "introduction": "Le réseau de soins associe hôpitaux, soins de proximité, prévention, secours et innovations médicales. Les Bassins de la Reprise et les établissements régionaux gardent leur identité. Les liens avec la division médicale de Torven ne transfèrent pas automatiquement la direction des hôpitaux.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Le réseau de soins associe hôpitaux, soins de proximité, prévention, secours et innovations médicales. Les Bassins de la Reprise et les établissements régionaux gardent leur identité. Les liens avec la division médicale de Torven ne transfèrent pas automatiquement la direction des hôpitaux."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Enveloppe simulée de 2,55 Md UM : accès aux soins essentiels, personnel, médicaments, maintenance arcanique et urgences. La gratuité au point d’usage n’est pas la gratuité de production. Distinguer traitements publics et prestations privées, et contrôler le coût par habitant."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-BUDGET",
+    "ORI-REG-004"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

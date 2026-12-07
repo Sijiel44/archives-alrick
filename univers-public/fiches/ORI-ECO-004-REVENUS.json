@@ -1,0 +1,36 @@
+{
+  "id": "ORI-ECO-004-REVENUS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Répartition des revenus et niveau de vie",
+  "description": "Le modèle préserve les revenus disponibles du lot 003 et ses quatre budgets. Une société prospère laisse aux ménages du temps et des moyens pour créer, se former, voyager ou entreprendre ; elle n’abolit pas les différences de revenu ni les besoins d’aide.",
+  "introduction": "Le modèle préserve les revenus disponibles du lot 003 et ses quatre budgets. Une société prospère laisse aux ménages du temps et des moyens pour créer, se former, voyager ou entreprendre ; elle n’abolit pas les différences de revenu ni les besoins d’aide.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Le modèle préserve les revenus disponibles du lot 003 et ses quatre budgets. Une société prospère laisse aux ménages du temps et des moyens pour créer, se former, voyager ou entreprendre ; elle n’abolit pas les différences de revenu ni les besoins d’aide."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Répartition illustrative des ETP : 20 % à 1 300, 25 % à 1 600, 25 % à 2 200, 17 % à 3 000, 10 % à 4 400, 3 % à 6 500 UM net mensuel. Moyenne pondérée 2 355 UM ; le brut est obtenu en inversant le barème, pas en ajoutant arbitrairement un taux. Indépendants, pensions et revenus de patrimoine hors de cette grille."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-SALAIRES",
+    "ORI-ECO-003-BUDGET-MODESTE",
+    "ORI-ECO-003-BUDGET-FAMILLE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

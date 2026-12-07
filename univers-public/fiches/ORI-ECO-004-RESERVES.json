@@ -1,0 +1,36 @@
+{
+  "id": "ORI-ECO-004-RESERVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les grandes réserves financières d’Orinor",
+  "description": "Les apports fondateurs d’Orin, les excédents successifs et la capitalisation sur cinq siècles permettent de constituer un patrimoine financier public exceptionnel. Le fonds de réserve appartient au royaume et non à la banque privée ou à Orin. Les réserves monétaires communes relèvent d’une autre comptabilité.",
+  "introduction": "Les apports fondateurs d’Orin, les excédents successifs et la capitalisation sur cinq siècles permettent de constituer un patrimoine financier public exceptionnel. Le fonds de réserve appartient au royaume et non à la banque privée ou à Orin. Les réserves monétaires communes relèvent d’une autre comptabilité.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Les apports fondateurs d’Orin, les excédents successifs et la capitalisation sur cinq siècles permettent de constituer un patrimoine financier public exceptionnel. Le fonds de réserve appartient au royaume et non à la banque privée ou à Orin. Les réserves monétaires communes relèvent d’une autre comptabilité."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Scénario proposé : actifs financiers publics de réserve 28 Md UM, dont 8 Md mobilisables à court terme et 20 Md investis à long terme. Soit 2,5 années de dépenses en valeur brute, mais seulement 8,6 mois immédiatement mobilisables. Montants non attestés et à éprouver ; dette, engagements, valorisations et liquidité à publier séparément. Pas de rendement garanti ni de dépense annuelle égale au stock."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-BUDGET",
+    "ORI-ECO-004-MONNAIE",
+    "ORI-ECO-004-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

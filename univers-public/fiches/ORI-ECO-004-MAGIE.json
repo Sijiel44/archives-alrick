@@ -1,0 +1,37 @@
+{
+  "id": "ORI-ECO-004-MAGIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "L’économie magique et arcanotechnologique",
+  "description": "Orinor est un pôle de fabrication, de recherche, de réparation et d’exportation d’équipements magiques. Les Marches des Passages, les Bassins de la Reprise et Orélys se complètent. Le premier Cercle facilite l’usage de dispositifs conçus à cet effet sans rendre chacun capable de les fabriquer.",
+  "introduction": "Orinor est un pôle de fabrication, de recherche, de réparation et d’exportation d’équipements magiques. Les Marches des Passages, les Bassins de la Reprise et Orélys se complètent. Le premier Cercle facilite l’usage de dispositifs conçus à cet effet sans rendre chacun capable de les fabriquer.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Orinor est un pôle de fabrication, de recherche, de réparation et d’exportation d’équipements magiques. Les Marches des Passages, les Bassins de la Reprise et Orélys se complètent. Le premier Cercle facilite l’usage de dispositifs conçus à cet effet sans rendre chacun capable de les fabriquer."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Les échanges avec Skalor et Forgeciel soutiennent formation, matériaux, licences, normes et maintenance. Les produits exportés apportent de la valeur ajoutée, les licences des revenus distincts ; aucun pouvoir nouveau ni coût 5d6 n’est institué. Les ressources rares, l’énergie et la sécurité limitent la production."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-CERCLE",
+    "ORI-ECO-001-LICENCES",
+    "ORI-REG-005",
+    "ORI-REG-004"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

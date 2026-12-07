@@ -1,0 +1,36 @@
+{
+  "id": "ORI-ECO-004-BANQUE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La Banque d’Orin et le réinvestissement territorial",
+  "description": "Chaque implantation du réseau bancaire réinvestit une part majoritaire de ses bénéfices distribuables dans son royaume : Orinor en Orinor, Montagnes de l’Aube dans les Montagnes. Les autres implantations suivront les conventions locales. Le siège général à Aldhammar et la direction oridorienne restent distincts.",
+  "introduction": "Chaque implantation du réseau bancaire réinvestit une part majoritaire de ses bénéfices distribuables dans son royaume : Orinor en Orinor, Montagnes de l’Aube dans les Montagnes. Les autres implantations suivront les conventions locales. Le siège général à Aldhammar et la direction oridorienne restent distincts.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Chaque implantation du réseau bancaire réinvestit une part majoritaire de ses bénéfices distribuables dans son royaume : Orinor en Orinor, Montagnes de l’Aube dans les Montagnes. Les autres implantations suivront les conventions locales. Le siège général à Aldhammar et la direction oridorienne restent distincts."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Après impôts, provisions, liquidité et fonds propres, scénario indicatif : 70 % du bénéfice distribuable local réinvesti, 30 % distribuable selon gouvernance. Exemple : sur 200 M distribuables, 140 M investis localement. Aucun taux obligatoire décidé ni garantie de rendement. Crédit, fonds propres, dons et taxes ne se confondent pas. Les prêts ne sont pas des recettes publiques."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-BANQUE",
+    "ORI-ECO-001-REINVESTISSEMENT",
+    "ORI-ECO-004-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

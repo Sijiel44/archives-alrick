@@ -1,0 +1,34 @@
+{
+  "id": "ORI-ECO-004-SECURITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Défense, justice et sécurité civile",
+  "description": "Le royaume finance protection des habitants, justice, secours, défense et sécurité des voies. La prospérité repose aussi sur la confiance dans les contrats et la protection des personnes, y compris celles qui ne partagent pas une foi.",
+  "introduction": "Le royaume finance protection des habitants, justice, secours, défense et sécurité des voies. La prospérité repose aussi sur la confiance dans les contrats et la protection des personnes, y compris celles qui ne partagent pas une foi.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Le royaume finance protection des habitants, justice, secours, défense et sécurité des voies. La prospérité repose aussi sur la confiance dans les contrats et la protection des personnes, y compris celles qui ne partagent pas une foi."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Enveloppes simulées : défense et sécurité 0,9 Md, justice 0,45 Md. Définir les coûts des personnels, bâtiments, équipements et réserves sans ajouter les mêmes services à plusieurs budgets. Les missions publiques de secours ne présument pas l’accès aux pouvoirs divins."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-BUDGET"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

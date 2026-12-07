@@ -1,0 +1,36 @@
+{
+  "id": "ORI-ECO-004-STABILITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Simulations, réserves et stabilité économique",
+  "description": "Le budget ordinaire doit pouvoir financer les services sans dépendre d’un don exceptionnel. Une crise peut toucher la consommation, les bénéfices, les salaires ou entraîner des dépenses de secours. Les réserves peuvent amortir un choc temporaire, sans masquer un déficit structurel.",
+  "introduction": "Le budget ordinaire doit pouvoir financer les services sans dépendre d’un don exceptionnel. Une crise peut toucher la consommation, les bénéfices, les salaires ou entraîner des dépenses de secours. Les réserves peuvent amortir un choc temporaire, sans masquer un déficit structurel.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Le budget ordinaire doit pouvoir financer les services sans dépendre d’un don exceptionnel. Une crise peut toucher la consommation, les bénéfices, les salaires ou entraîner des dépenses de secours. Les réserves peuvent amortir un choc temporaire, sans masquer un déficit structurel."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Scénario de référence : Masse salariale brute 31,323 Md UM ; nette 28,260 ; retenues 3,063 ; employeurs 3,132 ; TVA 3,122 ; bénéfices 1,575 ; autres 1,050. Recettes 11,943 ; dépenses 11,200 ; solde 0,743 Md UM. Un recul de 10 % des recettes de TVA, de 20 % de l’impôt des bénéfices et de 5 % des recettes salariales réduit les recettes de 0,937 Md. Le simulateur utilise ces sensibilités simplifiées, non un modèle actuariel. Les dons affectés ne sont pas ajoutés au solde ordinaire."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-BUDGET",
+    "ORI-ECO-004-RESERVES",
+    "ORI-ECO-004-TVA"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}
