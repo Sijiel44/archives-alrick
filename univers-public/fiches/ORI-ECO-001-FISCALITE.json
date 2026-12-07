@@ -10,18 +10,24 @@
     {
       "title": "Fonctionnement et conditions",
       "body": "Modèle privilégié à étudier : taxe sur valeur ajoutée, montant affiché, déduction de la taxe déjà payée sur achats professionnels, remboursement de crédit éventuel et seuil simplifié pour petits artisans. Pas de taux fixé. Prévoir protection des biens essentiels ou crédit forfaitaire aux ménages modestes, sans multiplier les exceptions. Impôts complémentaires éventuels strictement justifiés (revenus/profits élevés, usages particuliers, environnement) et votés ; pas de surtaxes multiples par territoire ou métier. Vérifier que les recettes financent les services et investissements réels avant de promettre un taux faible. Fiscalité des deux royaumes coordonnée mais budgets et choix nationaux distincts. La redevance d'invention et la contribution religieuse ne sont pas des impôts."
+    },
+    {
+      "title": "Prolongement — ÉCONOMIE-004",
+      "body": "ÉCONOMIE-004 propose des barèmes de simulation (TVA 0/5/15/20 %, impôt progressif, cotisations et bénéfices). Ce ne sont pas des taux historiques attestés ni un barème définitivement fixé."
     }
   ],
   "links": [
     "ATL-ORI-PARCOURS",
-    "ORI-ECO-001-ALLIANCE"
+    "ORI-ECO-001-ALLIANCE",
+    "ORI-ECO-004-TVA",
+    "ORI-ECO-004-RAPPORT"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",
     "alt": "Marché fluvial, péniches au confluent et balance de laiton",
     "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen. Provenance dans les crédits des médias du Site."
   },
-  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). Créateur 2026-12-02 ; INST-CB35-FISCALITE-ROYAUME (inventaire historique, pas de taux adopté) ; assiette et mécanisme : propositions à simuler.",
+  "provenance": "Sources éditoriales des Chroniques, cinq siècles après L’Odyssée. Lot ORINOR-ÉCONOMIE-001 (PR 233). Créateur 2026-12-02 ; INST-CB35-FISCALITE-ROYAUME (inventaire historique, pas de taux adopté) ; assiette et mécanisme : propositions à simuler. Complément éditorial du 6 décembre 2026.",
   "geographie": {
     "territoire": "orinor",
     "nomTerritoire": "Saint Royaume d’Orinor",

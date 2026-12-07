@@ -13,7 +13,7 @@
     },
     {
       "title": "Implantations contemporaines",
-      "body": "Priorité aux Hautes Terres brumeuses : rechercher les vallées d’altitude adaptées avant d’arrêter un emplacement ou un nom. Des stations saisonnières peuvent être envisagées dans les reliefs attestés des autres régions, uniquement après vérification de la neige, des pentes et de l’accès. Thermalisme, randonnées, sports d’hiver et séjours familiaux permettent une activité annuelle diversifiée."
+      "body": "Les Hautes Terres brumeuses possèdent déjà les Crêtes de Lysarn, des cols et des pistes aménagées distinctes des espaces sauvages ; la Maison des Neiges sert de repère d’accueil. Les Skis de Kervan, le Bureau des Ouvrages de Montagne et la Maison des Secours de Montagne constituent des partenaires existants. Le massif autour d’Aelthéa est distinct du Mont Kairash et de Kyorann : aucune piste nouvelle ne traverse automatiquement la résidence de Dhoréa ni un sanctuaire. Développer des domaines skiables, des itinéraires de fond et des séjours neige-thermalisme en s’appuyant sur ces fiches plutôt qu’en créant une station concurrente. Dans les autres régions, identifier d’abord des reliefs et enneigements adaptés ; ne pas inventer d’altitude ni de neige permanente. Les implantations précises relèvent de l’Atlas."
     },
     {
       "title": "Exploitation",
@@ -23,14 +23,19 @@
   "links": [
     "ORI-ECO-004-RAPPORT",
     "ORI-REG-003",
-    "ORI-ECO-001-LOISIRS"
+    "ORI-ECO-001-LOISIRS",
+    "ATL-BRUMES-003-EC1B6E901A",
+    "ATL-BRUMES-004-2A99A3F596",
+    "ATL-BRUMES-002-DC468AB53C",
+    "ATL-BRUMES-002-4063F6D72E",
+    "ATL-BRUMES-007-E64E660BB1"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",
     "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
     "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
   },
-  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques. Catalogue public consulté le 6 décembre 2026 : cinq fiches BRUMES associées.",
   "geographie": {
     "territoire": "orinor",
     "nomTerritoire": "Saint Royaume d’Orinor",
