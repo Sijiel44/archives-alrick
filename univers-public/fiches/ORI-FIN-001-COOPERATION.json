@@ -1,0 +1,43 @@
+{
+  "id": "ORI-FIN-001-COOPERATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Orinor et les royaumes partenaires",
+  "description": "La coopération des Deux Couronnes ne signifie pas fusion des États. Orinor entretient une relation privilégiée avec les Montagnes de l’Aube et développe ses liens avec le royaume elfique de Freya.",
+  "introduction": "La coopération des Deux Couronnes ne signifie pas fusion des États. Orinor entretient une relation privilégiée avec les Montagnes de l’Aube et développe ses liens avec le royaume elfique de Freya.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "La coopération des Deux Couronnes ne signifie pas fusion des États. Orinor entretient une relation privilégiée avec les Montagnes de l’Aube et développe ses liens avec le royaume elfique de Freya."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "Les échanges concernent la monnaie commune ouverte, les transports, les technologies, l’artisanat, les recherches et l’éducation. Les gouvernements et budgets demeurent indépendants ; la participation d’autres royaumes est volontaire et demande des conventions. Les établissements d’Orinor gardent leurs directions ; l’Interuniversité constitue un partenaire distinct."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Le chantier des Montagnes développera le cœur historique puis les constellations de Bordeciel et d’Aubegrise. Les relations avec Freya seront enrichies lorsque sa géographie sera définie. Les statuts précis des territoires associés et les dates des ratifications doivent être vérifiés dans les sources avant toute nouvelle affirmation historique."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-006-FREYA",
+    "ORI-ECO-004-MONNAIE",
+    "ATL-SUD-001",
+    "ATL-NOR-001",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché et échanges fluviaux",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ORI-FIN-001-VIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La vie quotidienne au Saint Royaume",
+  "description": "La prospérité d’Orinor s’exprime dans les logements, les déplacements, les soins, l’alimentation, les sports, les fêtes et la possibilité d’entreprendre. La vie d’une famille d’Orignac ne ressemble pas entièrement à celle d’un étudiant de Clairseuil.",
+  "introduction": "La prospérité d’Orinor s’exprime dans les logements, les déplacements, les soins, l’alimentation, les sports, les fêtes et la possibilité d’entreprendre. La vie d’une famille d’Orignac ne ressemble pas entièrement à celle d’un étudiant de Clairseuil.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "La prospérité d’Orinor s’exprime dans les logements, les déplacements, les soins, l’alimentation, les sports, les fêtes et la possibilité d’entreprendre. La vie d’une famille d’Orignac ne ressemble pas entièrement à celle d’un étudiant de Clairseuil."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "Le royaume dispose de services et d’activités complémentaires : terroirs et gastronomie, plaisance, thermalisme et montagne, industrie et soins, recherche magique, culture et administrations. Les revenus et budgets du lot 003 constituent des repères de simulation. Le travail de référence, les congés et les protections restent des orientations économiques, pas un nouveau règlement de jeu."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Les institutions religieuses peuvent financer des œuvres et attirer des visiteurs. La Contribution de Reconnaissance demeure volontaire, les droits civiques indépendants de la foi. Les prix, transports, logements et métiers s’étudient dans leurs dossiers spécialisés. Une campagne peut se dérouler entièrement dans Orinor autour d’une famille, d’un atelier, d’une école ou d’une compagnie."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-ECO-003-SALAIRES",
+    "ORI-ECO-003-LOISIRS",
+    "ORI-ECO-004-RELIGION",
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-007-DOSSIER",
+    "ATL-ORI-PARCOURS"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Paysage de vignobles d’Orignac",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

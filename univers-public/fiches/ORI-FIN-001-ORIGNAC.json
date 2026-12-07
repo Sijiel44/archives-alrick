@@ -1,0 +1,41 @@
+{
+  "id": "ORI-FIN-001-ORIGNAC",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les études des terroirs — réseau de Bréval",
+  "description": "Les six terroirs d’Orignac offrent un campus vivant : domaines, fermes, coopératives, caves, ateliers et marchés deviennent des lieux de formation.",
+  "introduction": "Les six terroirs d’Orignac offrent un campus vivant : domaines, fermes, coopératives, caves, ateliers et marchés deviennent des lieux de formation.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Les six terroirs d’Orignac offrent un campus vivant : domaines, fermes, coopératives, caves, ateliers et marchés deviennent des lieux de formation."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "Le pôle des Terroirs de Bréval est une coordination contemporaine proposée, sans nouveau bâtiment ni recteur imposé. Il associe agronomie, viticulture, élevage, transformation alimentaire, gastronomie, économie rurale et botanique appliquée. Les exploitations gardent la maîtrise de leurs terres ; les étudiants travaillent sur convention, les stages productifs sont rémunérés selon les règles retenues."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Un apprenti peut étudier les sols dans un terroir, apprendre la fermentation dans un autre et présenter un projet auprès des producteurs. Partenaires naturels : Entre-Rives, Mérien, chercheurs nahrim pour l’eau, établissements de Freya pour le vivant, sans présumer leurs accords précis. L’Institut Cendreval de Bréval demeure un établissement de soin distinct."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-REG-001",
+    "ORI-CIT-003",
+    "ORI-ECO-005-COOPERATIVES",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Paysage de vignobles d’Orignac",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

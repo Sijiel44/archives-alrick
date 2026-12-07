@@ -1,0 +1,40 @@
+{
+  "id": "ORI-FIN-001-MEMOIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La mémoire de la reconstruction",
+  "description": "Les habitants d’Orinor ne partagent pas tous le même récit de Duchaine. Certaines familles ont résisté, d’autres ont participé à l’ancien régime ou simplement tenté de survivre. La reconstruction transforme les institutions sans effacer le passé.",
+  "introduction": "Les habitants d’Orinor ne partagent pas tous le même récit de Duchaine. Certaines familles ont résisté, d’autres ont participé à l’ancien régime ou simplement tenté de survivre. La reconstruction transforme les institutions sans effacer le passé.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Les habitants d’Orinor ne partagent pas tous le même récit de Duchaine. Certaines familles ont résisté, d’autres ont participé à l’ancien régime ou simplement tenté de survivre. La reconstruction transforme les institutions sans effacer le passé."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "Les archives, monuments, récits et musées existants permettent de transmettre cette mémoire. Les témoignages historiques doivent être distingués des reconstructions contemporaines et des récits de famille. Les noms des anciennes localités et les responsabilités individuelles ne sont pas déduits de la seule appartenance sociale. Les Bassins de la Reprise incarnent notamment les enjeux de réhabilitation et de transmission."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "En jeu : un héritier souhaite donner des documents à une bibliothèque ; une commune débat d’une commémoration ; un ancien atelier est restauré avec l’aide des habitants. Les PJ peuvent préserver plusieurs voix et distinguer preuves, traditions et hypothèses. Ne pas présenter de révélation de campagne secrète dans une fiche publique."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-FIN-001-HISTOIRE",
+    "ORI-REG-004",
+    "ATL-ORELYS-001-72E5B24716"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée réunie dans un espace institutionnel",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

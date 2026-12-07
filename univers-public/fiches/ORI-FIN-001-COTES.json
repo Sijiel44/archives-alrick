@@ -1,0 +1,43 @@
+{
+  "id": "ORI-FIN-001-COTES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le réseau des académies maritimes",
+  "description": "Bellécume et Ansevoile disposent déjà d’établissements liés à la mer et à la plaisance. Le réseau réunit ces institutions plutôt que de les remplacer.",
+  "introduction": "Bellécume et Ansevoile disposent déjà d’établissements liés à la mer et à la plaisance. Le réseau réunit ces institutions plutôt que de les remplacer.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Bellécume et Ansevoile disposent déjà d’établissements liés à la mer et à la plaisance. Le réseau réunit ces institutions plutôt que de les remplacer."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "L’École des Métiers de la Mer des Terrasses Hautes enseigne métiers portuaires, pêche, navigation, gestion, langues, accueil et sciences de la mer. Elle travaille avec l’Académie des Horizons d’Ansevoile et l’École de la Grande Hospitalité. La coordination proposée facilite stages en chantier, sécurité et navigation, météorologie, construction de plaisance et protection des milieux marins."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Un élève peut passer de l’hospitalité à la navigation par un parcours de formation convenu. Les échanges avec Valbrume et Rivebrume portent sur les chantiers, le secours et le savoir maritime. Les compétences acquises ne donnent pas automatiquement un titre de capitaine, un navire ou une maîtrise magique."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-REG-002",
+    "ORI-CIT-001",
+    "ATL-COTES-002-2D624D4F9C",
+    "ATL-COTES-002-FF65D029DC",
+    "ORI-ECO-006-TRANSPORTS",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Chantier maritime, illustration d’ambiance",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

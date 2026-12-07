@@ -1,0 +1,44 @@
+{
+  "id": "ORI-FIN-001-BRUMES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les études des Hautes Terres",
+  "description": "Les Hautes Terres brumeuses possèdent une tradition de connaissance du relief, des eaux, du climat et des activités de montagne.",
+  "introduction": "Les Hautes Terres brumeuses possèdent une tradition de connaissance du relief, des eaux, du climat et des activités de montagne.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Les Hautes Terres brumeuses possèdent une tradition de connaissance du relief, des eaux, du climat et des activités de montagne."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "L’Institut des Eaux et du Repos d’Eiral étudie les sources, leur qualité et leurs usages, et forme les personnels des bains. L’École de Naraël, la Voie des Cimes et les autres établissements de montagne conservent leurs fonctions. Un réseau de formation régional proposé facilite études de terrain, sylviculture, secours, architecture de montagne et gestion durable des domaines skiables, sans renommer les institutions existantes."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Une équipe d’étudiants peut accompagner un guide pour examiner la sécurité d’un itinéraire, ou un ingénieur pour étudier une remontée. Aucune propriété curative des eaux, neige permanente ou capacité magique n’est présumée. Dornaël, Keldrun et Sylvehaute sont des interlocuteurs possibles pour la recherche future."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-REG-003",
+    "ORI-CIT-004",
+    "ATL-BRUMES-002-38B6A4314F",
+    "ATL-BRUMES-005-3CF80A4DF2",
+    "ATL-BRUMES-004-D8DF97C646",
+    "ORI-ECO-004-SKI",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage de hautes terres, illustration d’ambiance",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

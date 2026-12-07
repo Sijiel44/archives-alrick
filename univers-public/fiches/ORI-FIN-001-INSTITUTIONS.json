@@ -1,0 +1,41 @@
+{
+  "id": "ORI-FIN-001-INSTITUTIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Vivre dans une monarchie constitutionnelle",
+  "description": "Orinor est une monarchie constitutionnelle dont Orin demeure le souverain actif. Les institutions civiles ne se confondent ni avec sa Maison divine ni avec son patrimoine privé.",
+  "introduction": "Orinor est une monarchie constitutionnelle dont Orin demeure le souverain actif. Les institutions civiles ne se confondent ni avec sa Maison divine ni avec son patrimoine privé.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Orinor est une monarchie constitutionnelle dont Orin demeure le souverain actif. Les institutions civiles ne se confondent ni avec sa Maison divine ni avec son patrimoine privé."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "Le Grand Conseil élu vote les lois et le budget et contrôle le gouvernement ; le Premier ministre conduit l’action quotidienne, la Haute Cour indépendante contrôle la légalité. Les fiches constitutionnelles existantes proposent 150 sièges et un mandat de cinq ans ; les modalités électorales, pouvoirs de renvoi, urgence, dissolution et succession restent à arbitrer. Orin peut exercer un rôle politique sans autorité illimitée sur les finances publiques."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "La liberté de conscience, le droit de critique et de recours, l’égalité civique entre peuples et l’autonomie des institutions demeurent centraux. Un PJ peut saisir une administration, participer à un débat ou demander des comptes. Ce guide ne remplace pas les deux fiches constitutionnelles : il les rend plus faciles à retrouver."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ATL-ORELYS-001-72E5B24716",
+    "ATL-ORELYS-003-1A51F03D55",
+    "ORI-ECO-001-MONARCHIES",
+    "ORI-ECO-004-CONTROLE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée réunie dans un espace institutionnel",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

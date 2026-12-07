@@ -1,0 +1,40 @@
+{
+  "id": "ORI-FIN-001-JEUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les jeux et rencontres universitaires",
+  "description": "Les compétitions étudiantes font de la transmission une fête populaire. Elles permettent aux écoles d’Orinor de se rencontrer et de participer aux échanges des Deux Couronnes et, selon conventions, avec Freya.",
+  "introduction": "Les compétitions étudiantes font de la transmission une fête populaire. Elles permettent aux écoles d’Orinor de se rencontrer et de participer aux échanges des Deux Couronnes et, selon conventions, avec Freya.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Les compétitions étudiantes font de la transmission une fête populaire. Elles permettent aux écoles d’Orinor de se rencontrer et de participer aux échanges des Deux Couronnes et, selon conventions, avec Freya."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "Les épreuves proposées combinent sport, débat, arts, conception, artisanat, secours et maîtrise technique ou magique dans un cadre sûr. Chaque établissement conserve ses couleurs et traditions. Des rencontres régionales et nationales peuvent précéder les éditions internationales, dont la fréquence et les disciplines exactes restent à définir."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Un PJ peut participer comme compétiteur, journaliste, artisan, soignant, musicien ou organisateur. L’issue appartient à la table ; les règles sportives et mécaniques sont à traiter avec les ateliers compétents. CB3.2 témoigne du projet de compétitions et de saines rivalités, pas de leurs résultats futurs."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-ECO-007-TEMPS-LIBRE",
+    "ORI-ECO-004-EDUCATION",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et lecteurs",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

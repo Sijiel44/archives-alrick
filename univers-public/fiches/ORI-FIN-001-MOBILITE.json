@@ -1,0 +1,41 @@
+{
+  "id": "ORI-FIN-001-MOBILITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Bourses et circulation des savoirs",
+  "description": "Un étudiant oridorien peut apprendre auprès d’un maître d’Orignac, travailler à Pontelier, étudier à Orélys ou demander une mobilité vers Skalor et le royaume elfique de Freya.",
+  "introduction": "Un étudiant oridorien peut apprendre auprès d’un maître d’Orignac, travailler à Pontelier, étudier à Orélys ou demander une mobilité vers Skalor et le royaume elfique de Freya.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Un étudiant oridorien peut apprendre auprès d’un maître d’Orignac, travailler à Pontelier, étudier à Orélys ou demander une mobilité vers Skalor et le royaume elfique de Freya."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "Le dispositif proposé reprend les principes de CB3.2 : reconnaissance des compétences acquises, formation continue, bourses, logements et transport. Les établissements partenaires définissent des conventions précisant durée, admission, financement, langue d’enseignement et responsabilités. Le carnet de parcours documente les compétences sans garantir un emploi, un diplôme ou un rang magique."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "L’enveloppe de simulation ÉCO-004 prévoit 170 M UM pour bourses, logements et mobilité et 360 M UM pour universités et recherche dans les dépenses éducatives. Ces montants ne sont pas des crédits individuels ni des barèmes définitifs. Alice, Championne d’Orin à l’époque des Chroniques selon décision du créateur, peut devenir une interlocutrice majeure à Skalor ; les circonstances historiques de son engagement restent à écrire."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-ECO-004-EDUCATION",
+    "ORI-ECO-006-FREYA",
+    "ORI-ECO-007-TEMPS-LIBRE",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et lecteurs",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

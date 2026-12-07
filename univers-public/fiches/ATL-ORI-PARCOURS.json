@@ -14,6 +14,10 @@
     {
       "title": "Passer du lieu à la séance",
       "body": "Les dossiers sur l’hospitalité, les habitants et les parcours d’aventure aident à choisir qui accueille les voyageurs et ce qui peut les retenir sur place. Le déroulement de la rencontre appartient à votre table."
+    },
+    {
+      "title": "Explorer le royaume par ses grands dossiers",
+      "body": "Le grand dossier du Saint Royaume permet de retrouver histoire, institutions, économie, universités et aventures, en complément du parcours géographique. Les cinq régions et leurs localités conservent leurs fiches et adresses."
     }
   ],
   "links": [
@@ -23,13 +27,15 @@
     "ORI-REG-004",
     "ORI-REG-005",
     "ATL-ORG-001",
-    "LORE-ORI-PARCOURS"
+    "LORE-ORI-PARCOURS",
+    "ORI-FIN-001-ROYAUME",
+    "ORI-FIN-001-AVENTURES"
   ],
   "art": {
     "src": "./media/atlas/orignac-vignes.webp",
     "alt": "Vignobles en terrasses et toits de pierre à Orignac."
   },
-  "provenance": "Guide de lecture des cinq fiches régionales d’Orinor et du dossier de parcours.",
+  "provenance": "Guide de lecture des cinq fiches régionales d’Orinor et du dossier de parcours. ; complément ORINOR-FIN-001.",
   "geographie": {
     "territoire": "orinor",
     "nomTerritoire": "Saint Royaume d’Orinor",

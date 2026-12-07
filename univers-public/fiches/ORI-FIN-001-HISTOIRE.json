@@ -1,0 +1,43 @@
+{
+  "id": "ORI-FIN-001-HISTOIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Orinor — de Duchaine aux Chroniques",
+  "description": "Orinor n’est pas un royaume créé à partir de rien. Il hérite d’un vieux pays, Duchaine, dont les habitants ont transformé le régime et choisi un nouveau nom et un souverain.",
+  "introduction": "Orinor n’est pas un royaume créé à partir de rien. Il hérite d’un vieux pays, Duchaine, dont les habitants ont transformé le régime et choisi un nouveau nom et un souverain.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Orinor n’est pas un royaume créé à partir de rien. Il hérite d’un vieux pays, Duchaine, dont les habitants ont transformé le régime et choisi un nouveau nom et un souverain."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "CB38 P30001–30100 : Sariel Varn raconte la chute du système d’exactions de Duchaine et la reconstruction. Les maisons nobles ont connu des parcours différents ; la noblesse ne donne pas de droit automatique à reprendre le pouvoir. Les assemblées ont placé le royaume sous l’autorité d’Orin en son absence. CB38–39 documentent la délégation Sariel Varn, Oren Dast, Dalen Mir et Yse Korr, ainsi que leurs préoccupations : finances, infrastructures, sécurité et capacité à contredire le souverain."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Les cinq siècles suivants sont une synthèse de lore, pas une suite de scènes jouées : reconstruction et consolidation des droits ; développement régional et infrastructures ; essor de l’industrie magique, du savoir et des transports ; approfondissement des échanges des Deux Couronnes ; prospérité contemporaine, institutions et diversité culturelle. Les périodes se recouvrent et leurs dates, générations de dirigeants, crises et réalisations individuelles restent à préciser. Le nom historique de la capitale demeure inconnu ; Orélys est la capitale des Chroniques."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-CIT-000",
+    "ATL-ORELYS-001-72E5B24716",
+    "ATL-ORELYS-003-1A51F03D55",
+    "ORI-ECO-001-MONARCHIES",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-FIN-001-MEMOIRE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée réunie dans un espace institutionnel",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ORI-FIN-001-BASSINS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les sciences appliquées des Bassins",
+  "description": "Pontelier et les Bassins de la Reprise relient recherche, industrie, métiers et soins. Les ateliers sont des lieux de conception autant que de production.",
+  "introduction": "Pontelier et les Bassins de la Reprise relient recherche, industrie, métiers et soins. Les ateliers sont des lieux de conception autant que de production.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Pontelier et les Bassins de la Reprise relient recherche, industrie, métiers et soins. Les ateliers sont des lieux de conception autant que de production."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "L’Institut des Arts et Mécaniques Magiques est un centre régional de recherche appliquée, essais et prototypage. L’École des Arts Mécaniques et l’Institut Cendreval des Arts du Soin complètent ce paysage sans fusion. La coordination universitaire proposée soutient ingénierie, maintenance, ferroviaire, biomagie et formation professionnelle. La Division Médecine de l’Interuniversité dirigée par Torven reste distincte des instituts terrestres."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Un artisan peut tester un régulateur avec des mécaniciens et runistes, puis faire valider sa sécurité avant production. Les licences et contributions sont réglées par contrat. Les ateliers de Skalor et Forgeciel sont des partenaires naturels, sans exclusivité. Les pouvoirs médicaux, diplômes et profils 5d6 restent ceux des référentiels existants."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-REG-004",
+    "ORI-CIT-005",
+    "ATL-BASSINS-001-498A11F5EA",
+    "ATL-BASSINS-001-DF12C94FA5",
+    "ATL-BASSINS-008-A37F5B27A2",
+    "ATL-BASSINS-009-75CB39129E",
+    "ORI-ECO-004-MAGIE",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Paysage de ville fluviale",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}
