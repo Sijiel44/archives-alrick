@@ -1,0 +1,38 @@
+{
+  "id": "ORI-ECO-004-IMPOT-REVENU",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La contribution progressive sur les revenus",
+  "description": "Un modèle fiscal protecteur des revenus modestes.",
+  "introduction": "Un modèle fiscal protecteur des revenus modestes.",
+  "sections": [
+    {
+      "title": "Barème proposé",
+      "body": "Taux marginaux mensuels sur brut : 0 % jusqu’à 1 500 UM ; 10 % de 1 500 à 3 500 ; 20 % de 3 500 à 6 000 ; 30 % au-delà. Calcul annuel de référence sur 12 mois comptables ; régularisation des rémunérations irrégulières à définir."
+    },
+    {
+      "title": "Raccord salarial",
+      "body": "Avec contribution salariale de 4 %, 1 250 UM bruts donnent 1 200 disponibles. À 4 000 bruts : 300 d’impôt, 160 de contribution sociale, 3 540 disponibles. Aucune nouvelle déduction sur les budgets nets du lot 003."
+    },
+    {
+      "title": "Équité",
+      "body": "Les revenus non salariaux demandent des bases spécifiques ; éviter doubles comptes avec impôt sur bénéfices et prélèvements déjà opérés. Les taux restent des hypothèses."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-SALAIRES"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

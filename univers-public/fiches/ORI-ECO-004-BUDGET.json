@@ -1,0 +1,38 @@
+{
+  "id": "ORI-ECO-004-BUDGET",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le budget public consolidé d’Orinor",
+  "description": "Services publics, investissements et solde national.",
+  "introduction": "Services publics, investissements et solde national.",
+  "sections": [
+    {
+      "title": "Dépenses (Md UM)",
+      "body": "Santé 2,65 ; retraites et protection sociale 2,35 ; éducation et universités 2,10 ; infrastructures et transports 1,65 ; défense et sécurité 0,90 ; justice 0,50 ; administration 0,50 ; économie et innovation 0,40 ; culture, sport et loisirs 0,35 ; imprévus 0,20. Total 11,60. Ce budget réunit national, régions et communes après élimination des transferts internes."
+    },
+    {
+      "title": "Équilibre",
+      "body": "Recettes 13,018099 Md ; solde 1,418099 Md. Recettes ordinaires seules 11,818099 ; solde 0,218099. Le budget courant peut donc être financé sans transfert d’Orin ni prélèvement patrimonial dans ce scénario. Dépenses par habitant 5 272,73 UM/an. Les coûts unitaires des services, charges d’intérêt et engagements hors bilan restent à mesurer."
+    },
+    {
+      "title": "Décisions",
+      "body": "Le gouvernement prépare et le Grand Conseil vote selon la Constitution ; la Couronne intervient dans ses compétences. Les comptes publiés distinguent fonctionnement, investissement, entretien, amortissement et dette."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-TRESOR"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

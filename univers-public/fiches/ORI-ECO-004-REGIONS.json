@@ -1,0 +1,43 @@
+{
+  "id": "ORI-ECO-004-REGIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les six territoires économiques d’Orinor",
+  "description": "Répartition territoriale de la production.",
+  "introduction": "Répartition territoriale de la production.",
+  "sections": [
+    {
+      "title": "Scénario régional",
+      "body": "Orélys 28 % (18,48 Md) ; Orignac 14 % (9,24) ; Côtes lumineuses 15 % (9,90) ; Hautes Terres brumeuses 9 % (5,94) ; Bassins de la Reprise 22 % (14,52) ; Marches des Passages 12 % (7,92). Total 66 Md. Les territoires ne sont pas classés par qualité de vie : coûts locaux, patrimoine, services publics et revenus des ménages comptent aussi."
+    },
+    {
+      "title": "Complémentarité",
+      "body": "Orignac nourrit et transforme ; les Côtes vendent plaisance, hospitalité et navigation ; les Brumes associent thermalisme, nature, agriculture et montagne ; les Bassins produisent machines et infrastructures ; les Marches réunissent recherche, magie et enseignement ; Orélys coordonne finance, services, culture et commerce. Les flux internes ne sont pas de nouvelles exportations."
+    },
+    {
+      "title": "En jeu",
+      "body": "Les compagnies peuvent exploiter plusieurs marchés régionaux et bâtir leurs propres chaînes de fournisseurs."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-REG-001",
+    "ORI-REG-002",
+    "ORI-REG-003",
+    "ORI-REG-004",
+    "ORI-REG-005",
+    "ORI-CIT-000"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

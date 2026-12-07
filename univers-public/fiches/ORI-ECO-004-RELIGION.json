@@ -1,0 +1,39 @@
+{
+  "id": "ORI-ECO-004-RELIGION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Économie des sanctuaires, pèlerinages et hospitalité",
+  "description": "Le rayonnement religieux comme activité culturelle et économique.",
+  "introduction": "Le rayonnement religieux comme activité culturelle et économique.",
+  "sections": [
+    {
+      "title": "Pluralité et liberté",
+      "body": "Orinor est un Saint Royaume, mais aucune foi n’est nécessaire pour étudier, travailler, commercer ou être citoyen. Les sanctuaires de diverses traditions attirent voyageurs, étudiants et pèlerins ; ils soutiennent l’accueil, l’art, les bibliothèques, les refuges et les artisans."
+    },
+    {
+      "title": "Circuits financiers",
+      "body": "Une part proposée de 1,2 Md UM de valeur ajoutée touristique est liée aux visites religieuses et patrimoniales, comprise dans les 6,5 Md du tourisme. Les offrandes et dons sont des transferts, non une production à eux seuls. Les institutions dépensent ou investissent une partie de leurs fonds dans les services et entreprises locales ; leurs comptes restent distincts du Trésor."
+    },
+    {
+      "title": "En jeu",
+      "body": "Organiser une grande veillée, accueillir des pèlerins, restaurer une œuvre, négocier le financement d’un refuge ou enquêter sur les comptes d’une fondation. Aucune quête n’impose une croyance."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-CONTRIBUTION",
+    "ORI-REG-005"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

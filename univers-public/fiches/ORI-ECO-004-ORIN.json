@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-004-ORIN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le soutien financier d’Orin au royaume",
+  "description": "Dotations, licences et contributions distinctes.",
+  "introduction": "Dotations, licences et contributions distinctes.",
+  "sections": [
+    {
+      "title": "Dons fondateurs",
+      "body": "L’importance des apports initiaux d’Orin constitue une décision du créateur. Les infrastructures, dotations et actifs transmis sont distingués du patrimoine qu’Orin conserve. Le montant, la date et la forme exacts des apports historiques restent à sourcer."
+    },
+    {
+      "title": "Part annuelle de ressources privées",
+      "body": "Scénario : Orin transfère 10 % de 4,5 Md UM de droits nets admissibles qui lui reviennent personnellement (450 M) et 5 % de 3 Md de contributions dont les donateurs ont accepté cette affectation (150 M), soit 600 M/an pour Orinor. Les bases sont des hypothèses illustratives à l’échelle de ses activités, pas une mesure établie de sa fortune. Aucun prélèvement sur les parts de Brégan ni double taxation des sommes."
+    },
+    {
+      "title": "Règles",
+      "body": "L’affectation est transparente et consentie ; les dons affectés autrement sont exclus. La Contribution de Reconnaissance reste volontaire, révocable et non nécessaire à l’usage de la magie. Les ressources reçues sont comptabilisées comme transferts, non comme production nationale. Une partie finance les investissements, la recherche ou les réserves publiques."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-LICENCES",
+    "ORI-ECO-001-CONTRIBUTION",
+    "ORI-ECO-001-FONDS-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

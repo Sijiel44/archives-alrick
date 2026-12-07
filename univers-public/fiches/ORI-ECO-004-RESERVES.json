@@ -1,0 +1,39 @@
+{
+  "id": "ORI-ECO-004-RESERVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le patrimoine public et les grandes réserves",
+  "description": "La force financière accumulée sur cinq siècles.",
+  "introduction": "La force financière accumulée sur cinq siècles.",
+  "sections": [
+    {
+      "title": "Fondation",
+      "body": "Le créateur établit qu’Orin a apporté des ressources très importantes à la fondation et au développement d’Orinor. Aucun montant historique précis n’a été retrouvé : l’accumulation sur cinq siècles est du lore contemporain, pas une scène inventée."
+    },
+    {
+      "title": "Scénario de patrimoine financier brut",
+      "body": "34 Md UM d’actifs financiers publics : 10 Md de trésorerie et réserves liquides, soit environ 10,34 mois de dépenses annuelles ; 24 Md de placements de long terme. Ces actifs ne comprennent pas bâtiments, routes, patrimoine privé d’Orin, dépôts des clients de la banque ou réserves monétaires communes. Dette et engagements doivent être déduits avant d’établir le patrimoine net."
+    },
+    {
+      "title": "Gestion",
+      "body": "Distribution de référence de 0,6 Md/an, soit 2,5 % du fonds de 24 Md ; elle n’est ni garantie ni un rendement certain. Réinvestir une partie des excédents ; conserver les réserves lors des crises, contrôler liquidités, risques et conflits d’intérêts. Ne pas confondre vente d’un actif et recette ordinaire."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-TRESOR",
+    "ORI-ECO-001-FONDS-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

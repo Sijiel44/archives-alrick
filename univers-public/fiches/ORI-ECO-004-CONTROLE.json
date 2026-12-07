@@ -1,0 +1,38 @@
+{
+  "id": "ORI-ECO-004-CONTROLE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Contrôle des finances, dette et résilience",
+  "description": "Le rôle des institutions et des réserves.",
+  "introduction": "Le rôle des institutions et des réserves.",
+  "sections": [
+    {
+      "title": "Contrôle",
+      "body": "La Chambre des Comptes examine comptes et marchés, y compris les transferts privés acceptés par le royaume. Déclaration des intérêts, audits des compagnies publiques, distinction entre bénéfice distribuable et subventions, publication d’indicateurs régionaux. Les secrets de sécurité légalement protégés ne dispensent pas d’audit indépendant."
+    },
+    {
+      "title": "Crises",
+      "body": "Le budget ordinaire a une marge de 218 M UM ; l’excédent global de référence 1,418 Md dépend en partie de flux variables. Tester baisse de salaires et consommation, chute des profits, dons moindres et catastrophe. Les 10 Md liquides ne sont pas une autorisation de dépense permanente."
+    },
+    {
+      "title": "Dette",
+      "body": "Les emprunts à long terme peuvent financer des infrastructures durables selon capacité de remboursement et budget voté. Le stock de dette et les engagements de retraite ne sont pas encore calibrés ; ne pas déclarer le royaume sans dette. L’amortissement du principal et les intérêts doivent être isolés des dépenses courantes lorsque détaillés."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-TRESOR"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

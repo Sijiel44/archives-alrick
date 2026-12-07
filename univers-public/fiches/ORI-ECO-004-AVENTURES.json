@@ -1,0 +1,46 @@
+{
+  "id": "ORI-ECO-004-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Les aventures de la prospérité",
+  "description": "Des situations économiques ouvertes pour les personnages.",
+  "introduction": "Des situations économiques ouvertes pour les personnages.",
+  "sections": [
+    {
+      "title": "Les rails de la montagne",
+      "body": "Un domaine des Brumes veut ouvrir une liaison saisonnière. Les PJ rencontrent habitants, ingénieurs et guides, évaluent les secours et négocient le financement. Issues : liaison adaptée, expérimentation ou projet différé."
+    },
+    {
+      "title": "Une licence pour tous",
+      "body": "Un atelier veut diffuser un équipement magique à prix raisonnable. Les PJ travaillent avec concepteurs, banque et usagers ; ils comparent licence, entretien et accessibilité. Aucune réussite mécanique automatique."
+    },
+    {
+      "title": "Le pèlerinage des deux rives",
+      "body": "Une fête religieuse attire plus de visiteurs que prévu. Les PJ coordonnent l’accueil et la protection des habitants, des sanctuaires et des ressources ; aucune croyance exigée."
+    },
+    {
+      "title": "La réserve et la tempête",
+      "body": "Une région subit une crise. Les PJ documentent les besoins et les coûts pour les autorités, protègent les personnes et contrôlent les marchés ; la décision budgétaire reste institutionnelle."
+    },
+    {
+      "title": "La monnaie des voyageurs",
+      "body": "Une délégation étudie l’accord commercial des Deux Couronnes. Les PJ peuvent examiner contrats, mesures, traductions et coûts ; aucun royaume n’est forcé d’adhérer."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-AVENTURE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

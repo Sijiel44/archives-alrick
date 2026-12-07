@@ -1,0 +1,69 @@
+{
+  "id": "ORI-ECO-004-RAPPORT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Orinor — Rapport général économique et financier",
+  "description": "Portrait d’une économie prospère, diversifiée et ouverte sur les Deux Couronnes.",
+  "introduction": "Dossier de référence de l’économie oridorienne à l’époque des Chroniques.",
+  "sections": [
+    {
+      "title": "Le modèle de prospérité",
+      "body": "Cinq siècles de développement ont fait d’Orinor un royaume de 2,2 millions d’habitants (hypothèse démographique de travail), doté de transports modernes, d’une production arcanique, d’une industrie de luxe, d’une forte activité touristique et religieuse, et de services accessibles. Sa richesse est aussi celle du temps libre, des compétences et des possibilités offertes aux habitants. Les deux royaumes sont indépendants et coopèrent étroitement."
+    },
+    {
+      "title": "Repères annuels — scénario de référence",
+      "body": "PIB aux prix du marché : 66 milliards UM ; valeur ajoutée aux prix de base : 63 milliards ; impôts nets sur produits : 3 milliards. PIB par habitant : 30 000 UM. Un million d’équivalents temps plein salariés, revenu moyen disponible de 2 355 UM/mois, masse salariale brute 31,323 milliards. Recettes publiques consolidées : 13,018 milliards ; dépenses : 11,600 ; excédent : 1,418. Patrimoine financier public brut de référence : 34 milliards (10 de trésorerie mobilisable, 24 de placements de long terme). La dette et les engagements de retraite doivent être mesurés avant de parler de patrimoine net. Aucune conversion monétaire réelle."
+    },
+    {
+      "title": "Une économie de production et de services",
+      "body": "Le rail, le transport maritime, la magie, l’enseignement et l’industrie génèrent des services et des produits vendus aux habitants et aux étrangers. Les visiteurs financent l’hospitalité, les activités culturelles et religieuses, le ski, la gastronomie et la plaisance. Les exportations sont une composante des ventes, pas une seconde valeur ajoutée."
+    },
+    {
+      "title": "Finances indépendantes",
+      "body": "Les taxes ordinaires, les cotisations et les revenus d’actifs publics financent les dépenses récurrentes. Les transferts consentis d’Orin et le prélèvement prudent sur le fonds public renforcent les investissements et les réserves. Les bénéfices bancaires réinvestis dans des prêts ou du capital ne sont pas des recettes du Trésor. Le royaume peut fonctionner sans don annuel exceptionnel."
+    },
+    {
+      "title": "Lire et jouer",
+      "body": "Ouvrir les dossiers associés pour les assiettes, les institutions, les filières, les régions et les cas de jeu. Les simulateurs servent à comparer des hypothèses : les chiffres ne sont pas un barème 5d6 ni une obligation pour les tables."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-PRODUCTION",
+    "ORI-ECO-004-REGIONS",
+    "ORI-ECO-004-REVENUS",
+    "ORI-ECO-004-TRANSPORTS",
+    "ORI-ECO-004-MAGIE",
+    "ORI-ECO-004-TOURISME",
+    "ORI-ECO-004-SKI",
+    "ORI-ECO-004-LUXE",
+    "ORI-ECO-004-RELIGION",
+    "ORI-ECO-004-TVA",
+    "ORI-ECO-004-IMPOT-REVENU",
+    "ORI-ECO-004-COTISATIONS",
+    "ORI-ECO-004-ENTREPRISES",
+    "ORI-ECO-004-RECETTES",
+    "ORI-ECO-004-BUDGET",
+    "ORI-ECO-004-PEREQUATION",
+    "ORI-ECO-004-SERVICES",
+    "ORI-ECO-004-RESERVES",
+    "ORI-ECO-004-ORIN",
+    "ORI-ECO-004-BANQUE",
+    "ORI-ECO-004-MONNAIE",
+    "ORI-ECO-004-CONTROLE",
+    "ORI-ECO-004-AVENTURES",
+    "ORI-ECO-001-FEUILLE-ROUTE",
+    "ATL-ORI-PARCOURS"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

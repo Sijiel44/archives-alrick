@@ -1,0 +1,38 @@
+{
+  "id": "ORI-ECO-004-COTISATIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les contributions sociales du travail",
+  "description": "Financement contributif de la protection sociale.",
+  "introduction": "Financement contributif de la protection sociale.",
+  "sections": [
+    {
+      "title": "Barème",
+      "body": "4 % du brut salarié et 10 % employeur dans le scénario. Masse brute de 31,323 Md : 1,253 Md de contribution salariale et 3,132 Md employeur. Le coût total employeur comprend le brut et cette cotisation ; les retenues fiscales ne s’ajoutent pas au coût brut."
+    },
+    {
+      "title": "Usage",
+      "body": "Financer les soins et la protection sociale avec les autres recettes ordinaires selon budget voté. Les droits à la retraite ne reposent pas uniquement sur l’âge : durée d’activité, pénibilité, capacités et peuples à longévité différente sont pris en compte."
+    },
+    {
+      "title": "Limites",
+      "body": "Les cotisations des indépendants, régimes de pension et prestations précises sont à calibrer."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-FISCALITE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

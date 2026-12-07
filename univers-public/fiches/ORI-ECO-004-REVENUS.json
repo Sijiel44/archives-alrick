@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-004-REVENUS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Revenus, qualification et niveau de vie",
+  "description": "Raccord entre salaires disponibles et financement public.",
+  "introduction": "Raccord entre salaires disponibles et financement public.",
+  "sections": [
+    {
+      "title": "Modèle salarial",
+      "body": "Parts ETP et revenus nets mensuels : 20 % à 1 300 UM, 25 % à 1 600, 25 % à 2 200, 17 % à 3 000, 10 % à 4 400, 3 % à 6 500. Moyenne 2 355 UM. Les fourchettes de qualification d’ÉCONOMIE-003 sont conservées ; cette distribution n’est pas un recensement."
+    },
+    {
+      "title": "Du net au brut",
+      "body": "Brut recalculé pour chaque groupe à partir du barème progressif et des 4 % de contribution salariale. Total net annuel 28,260 Md ; brut 31,323 Md ; retenues 3,063 Md ; coût employeur 34,455 Md. Les indépendants, le patrimoine et les prestations suivent des comptes séparés."
+    },
+    {
+      "title": "Vivre et choisir",
+      "body": "Les quatre budgets déjà publiés restent inchangés : 1 200/1 020, 1 600/1 420, 3 000/2 500, 6 500/4 420 UM (revenus disponibles/dépenses finales mensuelles). La prospérité n’efface ni accidents ni difficultés de logement."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-SALAIRES",
+    "ORI-ECO-003-BUDGET-MODESTE",
+    "ORI-ECO-003-BUDGET-FAMILLE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

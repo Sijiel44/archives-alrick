@@ -1,0 +1,39 @@
+{
+  "id": "ORI-ECO-004-BANQUE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La banque d’Orin et le réinvestissement territorial",
+  "description": "Un réseau bancaire qui soutient les économies locales.",
+  "introduction": "Un réseau bancaire qui soutient les économies locales.",
+  "sections": [
+    {
+      "title": "Orientation du créateur",
+      "body": "Une part importante des bénéfices de la branche d’Orinor est réinvestie dans l’économie oridorienne via la banque ; même logique pour la branche des Montagnes de l’Aube. Le réseau finance ateliers, logements, agriculture, transports et recherche selon des critères de viabilité. Les deux directions tiennent des comptes territoriaux."
+    },
+    {
+      "title": "Scénario de distribution",
+      "body": "Après impôts, provisions et exigences de liquidité, exemple de bénéfice distribuable de 800 M UM pour Orinor : 60 % (480 M) conservés pour renforcer les fonds propres et financer de nouveaux projets locaux, 25 % (200 M) conservés pour la solidité du réseau, 15 % (120 M) distribués aux propriétaires selon leurs droits. Pourcentages et bénéfice sont proposés. Les mêmes principes peuvent s’appliquer aux Montagnes sans supposer le même montant."
+    },
+    {
+      "title": "Comptabilité et risque",
+      "body": "Le crédit, les remboursements de principal et dépôts ne sont pas du profit. Une participation est un investissement, non un don fiscal. Le réinvestissement peut soutenir davantage de prêts dans les limites prudentielles ; pas de multiplicateur automatique. La banque privée n’est ni Trésor ni autorité monétaire. Aucun bénéfice retenu ne figure dans les recettes publiques du scénario."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-BANQUE",
+    "ORI-ECO-001-REINVESTISSEMENT"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ORI-ECO-004-TRANSPORTS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "L’industrie des transports et des grandes voies",
+  "description": "Transport commercial, infrastructure et économie du voyage.",
+  "introduction": "Transport commercial, infrastructure et économie du voyage.",
+  "sections": [
+    {
+      "title": "Un secteur productif",
+      "body": "Les trains, les ports, les chantiers, les ateliers de maintenance, le fret, les services de réservation et les compagnies de voyageurs génèrent emplois et recettes. La valeur ajoutée du secteur transport est estimée à 6,6 Md UM, distincte de la fabrication des véhicules classée en industrie. Les billets et fret sont des ventes, les coûts d’énergie et de maintenance sont des consommations intermédiaires."
+    },
+    {
+      "title": "Financement",
+      "body": "Les compagnies publiques, coopératives et privées facturent leurs services. Les bénéfices publics distribués au Trésor sont calculés après exploitation, entretien, amortissement et réserve. Une liaison isolée peut recevoir une subvention explicite ; la subvention n’est pas un bénéfice économique supplémentaire. L’enveloppe de dividendes de 550 M concerne plusieurs actifs publics, sans imputer tout au rail."
+    },
+    {
+      "title": "Les Deux Couronnes",
+      "body": "Horaires et standards compatibles facilitent les échanges et les voyages. Une route internationale est négociée, non présumée universelle. En jeu : préparer une ligne saisonnière, transporter une œuvre de Skalor, auditer une gare ou sauver un service local."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-REG-004",
+    "ORI-ECO-003-TRANSPORTS"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

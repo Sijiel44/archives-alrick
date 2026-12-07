@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-004-MONNAIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La monnaie commune et le pôle commercial continental",
+  "description": "De l’accord des Deux Couronnes à une coopération élargie.",
+  "introduction": "De l’accord des Deux Couronnes à une coopération élargie.",
+  "sections": [
+    {
+      "title": "Fondements historiques",
+      "body": "CB3.9 pp.166–167 : Oren, Sariel, Torgarl et Orin discutent mêmes standards et monnaie commune, trésors séparés, émission partagée et droit de sortie. Le dialogue est une négociation, pas la mise en circulation attestée à cette date."
+    },
+    {
+      "title": "Cinq siècles plus tard",
+      "body": "La monnaie commune d’Orinor et des Montagnes de l’Aube est un choix de continuité confirmé. Elle facilite contrats, commerce, transport et formation. Des partenaires volontaires peuvent rejoindre une zone de paiement ou adhérer à l’accord monétaire après négociation ; aucune liste d’adhésions étrangères n’est arrêtée. Le royaume elfique de Freya est un partenaire possible sans obligation d’adopter cette monnaie."
+    },
+    {
+      "title": "Gouvernance",
+      "body": "Normes communes d’émission, authentification, contrôle et mécanismes de règlement. Les deux Trésors restent indépendants ; le déficit d’un royaume ne peut être financé librement par création monétaire commune. Les actifs du fonds oridorien ne sont pas les réserves de l’autorité monétaire. UM reste provisoire, sans conversion vers anciennes pièces."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-MONNAIE",
+    "ORI-ECO-001-ALLIANCE",
+    "ORI-ECO-003-MONNAIE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ORI-ECO-004-TOURISME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Tourisme, hospitalité et art de vivre",
+  "description": "Une grande industrie du voyage, des loisirs et de la culture.",
+  "introduction": "Une grande industrie du voyage, des loisirs et de la culture.",
+  "sections": [
+    {
+      "title": "Économie du séjour",
+      "body": "Scénario : 6,5 Md UM de valeur ajoutée touristique et d’hospitalité, dont 1,2 liée aux séjours religieux et patrimoniaux. Hébergement, guides, restauration, thermalisme, festivals, excursions et services de loisirs composent ce secteur. Les trajets sont déjà classés dans les transports ; les achats de luxe dans la filière correspondante."
+    },
+    {
+      "title": "Six expériences",
+      "body": "Orélys attire par ses arts, son patrimoine et ses institutions ; Orignac par les terroirs ; les Côtes par la mer et les yachts ; les Brumes par les bains et la montagne ; les Bassins par les attractions et l’innovation ; les Marches par les savoirs et la magie."
+    },
+    {
+      "title": "Une industrie pour les habitants",
+      "body": "Les destinations offrent des prestations de différents prix et des séjours hors saison. Les communes préservent accès résidentiel, logement, ressources et emplois durables. En jeu : organiser un festival, créer une auberge ou répartir les bénéfices d’un itinéraire."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-LOISIRS",
+    "ORI-ECO-003-LOISIRS"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

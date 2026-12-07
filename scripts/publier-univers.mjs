@@ -113,5 +113,12 @@ edit('contribuer.html',/<p class="lead">Un personnage, un lieu ou une créature 
 
 for (const file of ['orinor-lecture.mjs','atlas-territoires.mjs','atlas-orinor-retour.mjs']) pending.set(file,readFileSync(join(root,'publication',file),'utf8'));
 pending.set('atlas-orinor.html','<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orinor · Atlas des Chroniques</title><script type="module" src="./atlas-orinor-retour.mjs"></script><main><h1>Orinor</h1><a href="./bibliotheque.html?category=atlas&amp;territoire=orinor#recherche">Ouvrir Orinor dans l’Atlas des Chroniques</a></main></html>\n');
+// Économie d'Orinor : monter les outils uniquement dans le rapport central, sans modifier le lecteur des autres fiches.
+if (rows.some(row=>row.id==='ORI-ECO-004-RAPPORT')) {
+  for (const file of ['orinor-economie-model.mjs','orinor-economie-ui.mjs']) pending.set(file,readFileSync(join(root,'publication',file),'utf8'));
+  edit('app.mjs', '  if (entry.links.length) {', "  if (entry.id === 'ORI-ECO-004-RAPPORT') mountOrinorEconomy(article);\n  if (entry.links.length) {");
+  const app = pending.get('app.mjs') ?? read('app.mjs');
+  if (!app.includes("import {mountOrinorEconomy} from './orinor-economie-ui.mjs';")) pending.set('app.mjs',"import {mountOrinorEconomy} from './orinor-economie-ui.mjs';\n"+app);
+}
 for (const [name, content] of pending) writeFileSync(join(dist,name),content);
 console.log(rows.length+' fiche(s) GitHub intégrée(s), '+entries.length+' notices dans le catalogue.');

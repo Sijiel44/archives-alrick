@@ -1,0 +1,39 @@
+{
+  "id": "ORI-ECO-004-TVA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La taxe sur la valeur ajoutée",
+  "description": "Un prélèvement simple sur la consommation finale.",
+  "introduction": "Un prélèvement simple sur la consommation finale.",
+  "sections": [
+    {
+      "title": "Barème de simulation",
+      "body": "Taux 0 % pour essentiels admissibles, 5 % pour culture, livres et certains services de mobilité, 15 % général, 20 % luxe précisément défini. Les prix déjà publiés dans ÉCONOMIE-003 sont finaux : TVA incluse = prix × taux/(100+taux). Les biens exonérés sans droit à déduction ne sont pas automatiquement assimilés au taux zéro."
+    },
+    {
+      "title": "Recettes de référence",
+      "body": "Consommation finale taxable ou à taux zéro de 34 Md UM TTC : 9 à 0 %, 6 à 5 %, 16 à 15 %, 3 à 20 %. TVA calculée 2,872671 Md. Le reste de la consommation nationale, les services hors champ et importations/exportations exigent une comptabilité plus détaillée. Déductions professionnelles et remboursements évitent la taxation cumulative."
+    },
+    {
+      "title": "En jeu",
+      "body": "Un commerçant affiche le prix final et conserve ses factures. Les petits ateliers peuvent bénéficier de déclarations simplifiées sans présumer d’un seuil légal définitif."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-FISCALITE",
+    "ORI-ECO-003-FISCALITE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et balance de laiton, illustration d’ambiance existante",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; crédits des médias du Site."
+  },
+  "provenance": "Créations des Chroniques à +500 ans, mandat d’Alexandre du 6 décembre 2026. Continuité : ORI-ECO-001 à 003, CB37 paragraphes 20901–21000 (montagne), CB38 paragraphes 09901–10000 (licences), CB3.8 échanges 157–158 (rail et tourisme), CB3.9 pp. 166–167 (monnaie). Les chiffres sont des hypothèses de simulation, non des mesures historiques.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}
