@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-COMPAGNIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Fonder une compagnie d’aventuriers",
+  "description": "Une compagnie peut devenir un groupe durable doté d’un nom, d’une maison, de partenaires et d’une réputation. Sa vocation peut être exploration, secours, recherche, commerce ou artisanat plutôt que guerre.",
+  "introduction": "Une compagnie peut devenir un groupe durable doté d’un nom, d’une maison, de partenaires et d’une réputation. Sa vocation peut être exploration, secours, recherche, commerce ou artisanat plutôt que guerre.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Une compagnie peut devenir un groupe durable doté d’un nom, d’une maison, de partenaires et d’une réputation. Sa vocation peut être exploration, secours, recherche, commerce ou artisanat plutôt que guerre."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Établir une charte : associés, responsabilités, propriété, répartition des gains, caisse commune, conditions d’entrée et départ, résolution des différends. Une compagnie n’obtient pas automatiquement des droits de guilde ni de souveraineté. Séparer fortune des PJ et caisse de la compagnie."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : quatre associés apportent chacun 500 UM, caisse 2 000. Après un contrat de groupe de 960 et 540 de frais, caisse 2 420 avant distribution et autres charges. Décider ensemble de la part conservée pour les projets."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-007-CONTRATS",
+    "ORI-ECO-005-ENTREPRENDRE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

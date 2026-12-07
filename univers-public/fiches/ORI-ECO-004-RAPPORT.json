@@ -26,6 +26,10 @@
     {
       "title": "Lire le rapport",
       "body": "Les dossiers associés détaillent chaque secteur, les institutions et les hypothèses. Les montants en UM ne constituent pas des barèmes de jeu définitifs. L’extension de la zone monétaire et la conversion des monnaies historiques restent à approfondir dans ÉCONOMIE-006. Les projets de propriété et de crédit relèvent du lot 005. Aucun nouveau fait joué n’est attribué à Orin."
+    },
+    {
+      "title": "Suite du grand dossier",
+      "body": "Les trois dossiers complémentaires traitent de la création d’entreprise et du patrimoine, du commerce international et des applications au jeu. Ils prolongent les hypothèses des lots 001 à 004, avec des exemples chiffrés et des aventures ouvertes."
     }
   ],
   "links": [
@@ -55,7 +59,10 @@
     "ORI-ECO-004-SKI",
     "ORI-ECO-004-RELIGION",
     "ORI-ECO-004-MONNAIE",
-    "ORI-ECO-004-STABILITE"
+    "ORI-ECO-004-STABILITE",
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-007-DOSSIER"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",

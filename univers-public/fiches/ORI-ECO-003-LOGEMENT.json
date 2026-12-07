@@ -10,11 +10,17 @@
     {
       "title": "Description",
       "body": "Hypothèses mensuelles hors eau/énergie : chambre ou colocation 200–350 UM ; petit logement rural ou régional 350–500 ; appartement simple Orélys 550–750 ; logement familial régional 650–950 ; logement familial Orélys 850–1 300 ; villa de prestige 2 500 et plus. Les conditions dépendent de l'état, de l'accès et de la taille, sans imposer un prix régional uniforme. Achat indicatif : petit logement régional 45 000–80 000, logement familial 85 000–160 000, villa 250 000 et plus ; aucun marché de biens disponible garanti. Les baux, dépôts, frais, assurance, entretien et crédit feront l'objet d'ÉCONOMIE-005. Les exemples de budgets sont des locataires, aucun remboursement de prêt n'y est caché."
+    },
+    {
+      "title": "Acquisition et location",
+      "body": "Les repères de logement sont conservés. Les fiches immobilier, baux et crédit détaillent les frais et conditions à étudier."
     }
   ],
   "links": [
     "ATL-ORI-PARCOURS",
-    "ORI-ECO-001-ALLIANCE"
+    "ORI-ECO-001-ALLIANCE",
+    "ORI-ECO-005-IMMOBILIER",
+    "ORI-ECO-005-BAUX"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",

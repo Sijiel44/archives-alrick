@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-005-INVESTIR",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Investissements productifs et financement régional",
+  "description": "Une partie importante des bénéfices distribuables des agences de la Banque d’Orin est réinvestie dans leur royaume, après provisions, fonds propres et liquidité. Les investissements prennent la forme de prêts, parts, cofinancements ou accompagnements selon les projets.",
+  "introduction": "Une partie importante des bénéfices distribuables des agences de la Banque d’Orin est réinvestie dans leur royaume, après provisions, fonds propres et liquidité. Les investissements prennent la forme de prêts, parts, cofinancements ou accompagnements selon les projets.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Une partie importante des bénéfices distribuables des agences de la Banque d’Orin est réinvestie dans leur royaume, après provisions, fonds propres et liquidité. Les investissements prennent la forme de prêts, parts, cofinancements ou accompagnements selon les projets."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Le principe territorial confirmé ne signifie pas que tout projet local obtient un crédit. Les décisions prennent en compte risque, utilité, rendement, accès aux services et diversification. Les fonds privés d’Orin, les dépenses publiques et les capitaux bancaires restent distincts. Un investissement est une acquisition ou dépense productive ; il ne constitue pas une seconde recette publique."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : des aventuriers cherchent à reprendre une manufacture, développer une route ou acquérir un bateau. Ils peuvent réunir des fonds propres, des partenaires et des contrats plutôt que compter sur un bienfaiteur divin."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-BANQUE",
+    "ORI-ECO-004-ORIN",
+    "ORI-ECO-005-ENTREPRENDRE"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Cité de rivière et espaces d’échanges",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

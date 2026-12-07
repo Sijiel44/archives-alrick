@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-BUDGET-PJ",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Gérer les dépenses d’un personnage",
+  "description": "Le budget d’un aventurier comprend un lieu de vie, alimentation, entretien, soins, déplacements, loisirs et réserve. Le personnage n’a pas besoin d’une comptabilité quotidienne si elle ne sert pas la table.",
+  "introduction": "Le budget d’un aventurier comprend un lieu de vie, alimentation, entretien, soins, déplacements, loisirs et réserve. Le personnage n’a pas besoin d’une comptabilité quotidienne si elle ne sert pas la table.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Le budget d’un aventurier comprend un lieu de vie, alimentation, entretien, soins, déplacements, loisirs et réserve. Le personnage n’a pas besoin d’une comptabilité quotidienne si elle ne sert pas la table."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Repère du lot 003 : vie ordinaire modeste 1 020 UM/mois, soit 34 UM par jour sur 30 jours comptables ; journée de voyage avec auberge et repas 40–75 UM, hors transport interrégional. Ne pas facturer en plus tous les jours d’un budget mensuel déjà réglé. Les dépenses de jeu historiques restent dans leurs propres unités tant que la conversion est inconnue."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : revenu mensuel 1 600 UM et dépenses 1 420 = 180 de marge. Si une mission apporte 240 et exige 135 de frais supplémentaires non déjà inclus, marge 285. Le MJ peut regrouper les dépenses par période."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-AVENTURE",
+    "ORI-ECO-003-BUDGET-CAPITAL"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

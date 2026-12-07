@@ -10,11 +10,16 @@
     {
       "title": "Description",
       "body": "Le financement est une option, pas une condition de la prospérité. Exemple Familia : prix 10 000 UM, apport 2 000, principal 8 000 sur 48 mois. Hors intérêts et frais, amortissement du principal 166,67 UM/mois. Coût de fonctionnement hypothétique 65 UM/mois. Coût mensuel additionnel 231,67, marge du foyer à 500 ramenée à 268,33 si aucun poste transport existant n'est réduit. L'apport demande une épargne préalable ; ne pas confondre exemple sans intérêts et offre réelle de la Banque d'Orin. Taux, garanties, durée, coût total et impayés à traiter dans ÉCONOMIE-005. Les ménages modestes privilégient transports publics, cycles, location ou seconde main selon choix."
+    },
+    {
+      "title": "Crédit avec intérêts",
+      "body": "Le dossier ÉCONOMIE-005 propose des exemples à annuité fixe, avec taux hypothétique de 4 % et coût total. L’exemple initial hors intérêts reste une comparaison, pas une offre de prêt."
     }
   ],
   "links": [
     "ATL-ORI-PARCOURS",
-    "ORI-ECO-001-ALLIANCE"
+    "ORI-ECO-001-ALLIANCE",
+    "ORI-ECO-005-CREDIT"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",

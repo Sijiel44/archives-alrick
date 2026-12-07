@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-005-ENTREPRENDRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Fonder une entreprise en Orinor",
+  "description": "À Bréval, un couple de producteurs veut transformer ses fruits ; à Pontelier, des mécaniciens imaginent un atelier de réparation. L’entreprise naît d’un besoin, d’un savoir-faire et de clients, pas seulement d’un titre ou d’une autorisation royale.",
+  "introduction": "À Bréval, un couple de producteurs veut transformer ses fruits ; à Pontelier, des mécaniciens imaginent un atelier de réparation. L’entreprise naît d’un besoin, d’un savoir-faire et de clients, pas seulement d’un titre ou d’une autorisation royale.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "À Bréval, un couple de producteurs veut transformer ses fruits ; à Pontelier, des mécaniciens imaginent un atelier de réparation. L’entreprise naît d’un besoin, d’un savoir-faire et de clients, pas seulement d’un titre ou d’une autorisation royale."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Parcours proposé : définir l’activité, recenser les qualifications, trouver un local, établir les apports et les dépenses, inscrire l’activité auprès de l’administration compétente, puis vérifier sécurité, assurances et contrats. Une entreprise individuelle et une société distincte sont deux formes envisageables ; responsabilité, formalités et capital légal ne sont pas encore arrêtés. Une guilde peut conseiller sans détenir un monopole universel."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : rencontrer un mentor, négocier un bail, tester un produit, obtenir les premières commandes. La réussite n’est jamais garantie par la seule inscription."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-ENTREPRISES",
+    "ORI-ECO-002-METIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

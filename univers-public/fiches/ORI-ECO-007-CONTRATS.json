@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-CONTRATS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Contrats de guilde et rémunération des missions",
+  "description": "Une mission peut protéger un convoi, résoudre un problème technique, négocier un accord, retrouver un ouvrage ou aider une communauté. Le contrat doit rendre l’objectif et la rémunération intelligibles.",
+  "introduction": "Une mission peut protéger un convoi, résoudre un problème technique, négocier un accord, retrouver un ouvrage ou aider une communauté. Le contrat doit rendre l’objectif et la rémunération intelligibles.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Une mission peut protéger un convoi, résoudre un problème technique, négocier un accord, retrouver un ouvrage ou aider une communauté. Le contrat doit rendre l’objectif et la rémunération intelligibles."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Repères déjà proposés par PJ : tâche locale 30–80 UM, mission de plusieurs jours 150–400, contrat spécialisé 400–1 000 et davantage selon durée et risque. Distinguer acompte, remboursement de frais, rémunération, bonus et conditions de rupture. Aucune récompense garantie par niveau ni aucun barème officiel de guilde."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : 4 PJ, 240 UM chacun pour trois jours, 45 UM par jour et par PJ de frais non remboursés : 960 reçus, 540 de frais, 420 restants au groupe avant autres dépenses. Ne pas multiplier une rémunération collective une seconde fois."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-AVENTURE",
+    "ORI-ECO-007-BUDGET-PJ"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

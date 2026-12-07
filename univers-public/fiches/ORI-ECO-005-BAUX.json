@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-005-BAUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Louer un logement, un atelier ou un domaine",
+  "description": "Un bail permet de disposer d’un lieu sans immobiliser tout son capital. Il rend possible un premier logement étudiant, un atelier en ville ou une exploitation agricole de plusieurs générations.",
+  "introduction": "Un bail permet de disposer d’un lieu sans immobiliser tout son capital. Il rend possible un premier logement étudiant, un atelier en ville ou une exploitation agricole de plusieurs générations.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Un bail permet de disposer d’un lieu sans immobiliser tout son capital. Il rend possible un premier logement étudiant, un atelier en ville ou une exploitation agricole de plusieurs générations."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Le contrat indique les parties, le bien, l’usage autorisé, le loyer, la durée, les charges, le dépôt éventuel, l’entretien et les conditions de résiliation. Les règles définitives des dépôts et recours restent à établir. Le bail commercial distingue les travaux du locataire et ceux du propriétaire ; ne pas présumer qu’un contrat résidentiel autorise une forge."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple de simulation : loyer d’atelier 800 UM, dépôt convenu 800 et aménagement 2 400 : 4 000 UM à la remise des clés, dont le dépôt reste récupérable sous conditions. Les loyers suivants et consommations sont distincts."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-IMMOBILIER",
+    "ORI-ECO-005-ENTREPRENDRE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

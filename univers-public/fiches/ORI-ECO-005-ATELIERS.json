@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-005-ATELIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Ateliers, manufactures et compagnies",
+  "description": "La prospérité des Bassins repose autant sur les réparateurs, petites équipes et fabricants spécialisés que sur les grandes manufactures. À Clairseuil, les ateliers runiques coopèrent avec les chercheurs ; sur les Côtes, les chantiers de plaisance travaillent avec de nombreux sous-traitants.",
+  "introduction": "La prospérité des Bassins repose autant sur les réparateurs, petites équipes et fabricants spécialisés que sur les grandes manufactures. À Clairseuil, les ateliers runiques coopèrent avec les chercheurs ; sur les Côtes, les chantiers de plaisance travaillent avec de nombreux sous-traitants.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "La prospérité des Bassins repose autant sur les réparateurs, petites équipes et fabricants spécialisés que sur les grandes manufactures. À Clairseuil, les ateliers runiques coopèrent avec les chercheurs ; sur les Côtes, les chantiers de plaisance travaillent avec de nombreux sous-traitants."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Un atelier fabrique ou répare en petites séries ; une manufacture coordonne plusieurs postes ; une compagnie organise un service ou un réseau. Ces catégories décrivent des activités, non des statuts juridiques imposés. Séparer ventes hors TVA, consommations, rémunérations, entretien, amortissements et profit. Un dispositif du premier Cercle peut être facile à utiliser sans être facile à fabriquer."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple mensuel d’atelier : ventes HT 12 000, achats 4 200, coût employeur 4 000, loyer et services 1 200, amortissements 600 : résultat avant impôt 2 000, impôt indicatif 300, résultat 1 700 UM. Aucun salaire du propriétaire inclus sauf s’il est comptabilisé dans le coût employeur."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-MAGIE",
+    "ORI-ECO-004-ENTREPRISES",
+    "ORI-REG-004"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Cité de rivière et espaces d’échanges",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

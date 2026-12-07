@@ -14,11 +14,16 @@
     {
       "title": "Continuité",
       "body": "Simulation originale, compagnies d'Orélys et ÉCONOMIE-002 métiers."
+    },
+    {
+      "title": "Applications à la table",
+      "body": "Le dossier 007 propose des budgets de PJ, métiers, contrats, compagnies et expéditions. Aucun prix historique ou profil 5d6 n’est modifié."
     }
   ],
   "links": [
     "ATL-ORI-PARCOURS",
-    "ORI-ECO-001-ALLIANCE"
+    "ORI-ECO-001-ALLIANCE",
+    "ORI-ECO-007-DOSSIER"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",

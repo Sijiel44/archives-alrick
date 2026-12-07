@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-006-CONTRATS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les contrats internationaux et la protection des échanges",
+  "description": "Un commerce stable suppose des contrats lisibles par des peuples différents. Les juristes, interprètes, courtiers, transporteurs et banques sécurisent les transactions sans éliminer les risques.",
+  "introduction": "Un commerce stable suppose des contrats lisibles par des peuples différents. Les juristes, interprètes, courtiers, transporteurs et banques sécurisent les transactions sans éliminer les risques.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Un commerce stable suppose des contrats lisibles par des peuples différents. Les juristes, interprètes, courtiers, transporteurs et banques sécurisent les transactions sans éliminer les risques."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Préciser parties, monnaie, prix HT et taxes dues, quantité, livraison, assurance, responsabilité, paiement, droit applicable et règlement des différends. Les douanes et formalités varient selon accord ; ne pas appliquer automatiquement les règles d’Orinor à l’étranger. Les qualifications et normes compatibles facilitent les échanges."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : commande HT 2 000 UM, transport 200, assurance 50, droits éventuels 0 dans une hypothèse d’origine préférentielle, coût livré hors taxes récupérables 2 250. Prix de revente HT 2 600 : marge brute 350 avant frais fixes et impôt."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-006-DEUX-COURONNES",
+    "ORI-ECO-005-COMPTES"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

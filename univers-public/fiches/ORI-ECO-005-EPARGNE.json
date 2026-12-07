@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-005-EPARGNE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Épargne, patrimoine et transmission",
+  "description": "Le patrimoine peut comprendre argent disponible, logement, terres, atelier, parts d’entreprise, objets et dettes. Un patrimoine important n’est pas nécessairement liquide. Les foyers modestes peuvent constituer une réserve avant de financer leurs projets.",
+  "introduction": "Le patrimoine peut comprendre argent disponible, logement, terres, atelier, parts d’entreprise, objets et dettes. Un patrimoine important n’est pas nécessairement liquide. Les foyers modestes peuvent constituer une réserve avant de financer leurs projets.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Le patrimoine peut comprendre argent disponible, logement, terres, atelier, parts d’entreprise, objets et dettes. Un patrimoine important n’est pas nécessairement liquide. Les foyers modestes peuvent constituer une réserve avant de financer leurs projets."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Valeur nette = actifs moins dettes. Exemple : 100 000 UM de logement, 12 000 d’épargne, 10 000 d’outils, dette 80 000 : valeur nette 42 000. Les rendements et prix futurs ne sont pas garantis. Distinguer argent disponible, fonds de l’entreprise et biens personnels. La transmission respecte les droits des personnes et les règles du royaume à préciser ; aucun impôt successoral arbitrairement fixé."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : testament, donation, association d’héritiers et partage d’un atelier peuvent devenir des histoires de confiance, sans faire du patrimoine le seul objectif."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-IMMOBILIER",
+    "ORI-ECO-005-CREDIT"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

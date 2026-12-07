@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-006-PARTENAIRES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les futurs partenaires du grand pôle continental",
+  "description": "L’espace continental a vocation à se développer par des alliances commerciales volontaires. Les Nahrim et les autres territoires historiques peuvent devenir des partenaires adaptés à leurs productions et à leurs institutions ; leur statut ne se déduit pas de leur proximité avec Orin.",
+  "introduction": "L’espace continental a vocation à se développer par des alliances commerciales volontaires. Les Nahrim et les autres territoires historiques peuvent devenir des partenaires adaptés à leurs productions et à leurs institutions ; leur statut ne se déduit pas de leur proximité avec Orin.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "L’espace continental a vocation à se développer par des alliances commerciales volontaires. Les Nahrim et les autres territoires historiques peuvent devenir des partenaires adaptés à leurs productions et à leurs institutions ; leur statut ne se déduit pas de leur proximité avec Orin."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Les accords peuvent porter sur accès aux marchés, protection des voyageurs, investissement, formation, normes et règlement des paiements. La Confédération et Sélénor sont évoquées comme exemples d’axes dans CB3.9, non comme membres déjà ratifiés. Les futures fiches de royaumes préciseront les accords réellement retenus."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Le développement d’un partenaire n’est pas une annexion économique. Un territoire peut conserver sa monnaie et conclure un traité commercial. En jeu, une délégation peut choisir de signer, renégocier ou refuser un accord."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-006-MONNAIE",
+    "ORI-ECO-001-ALLIANCE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

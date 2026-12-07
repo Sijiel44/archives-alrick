@@ -1,0 +1,50 @@
+{
+  "id": "ORI-ECO-005-DOSSIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Entreprises et patrimoine d’Orinor",
+  "description": "Un guide des activités économiques, de la création d’un atelier à la constitution d’un patrimoine, dans un royaume où les habitants disposent d’un niveau de vie élevé.",
+  "introduction": "Un guide des activités économiques, de la création d’un atelier à la constitution d’un patrimoine, dans un royaume où les habitants disposent d’un niveau de vie élevé.",
+  "sections": [
+    {
+      "title": "Le dossier",
+      "body": "Un guide des activités économiques, de la création d’un atelier à la constitution d’un patrimoine, dans un royaume où les habitants disposent d’un niveau de vie élevé."
+    },
+    {
+      "title": "Comment le lire",
+      "body": "Fonder une entreprise en Orinor ; Ateliers, manufactures et compagnies ; Coopératives et entreprises de famille ; Tenir les comptes d’un commerce ; Recruter, rémunérer et former ; Le marché immobilier et les demeures ; Louer un logement, un atelier ou un domaine ; Crédit, financement et coût des emprunts ; Épargne, patrimoine et transmission ; Assurances, réserves et difficultés des entreprises ; Investissements productifs et financement régional. Les dossiers associés ouvrent les fiches détaillées."
+    },
+    {
+      "title": "Échelle de jeu",
+      "body": "Les chiffres sont des hypothèses cohérentes avec le niveau de vie et la fiscalité simulés. Les aventures et exemples sont des possibilités de jeu et non des événements historiques. Les fiches existantes gardent leurs codes et leurs données."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-ENTREPRENDRE",
+    "ORI-ECO-005-ATELIERS",
+    "ORI-ECO-005-COOPERATIVES",
+    "ORI-ECO-005-COMPTES",
+    "ORI-ECO-005-EMPLOI",
+    "ORI-ECO-005-IMMOBILIER",
+    "ORI-ECO-005-BAUX",
+    "ORI-ECO-005-CREDIT",
+    "ORI-ECO-005-EPARGNE",
+    "ORI-ECO-005-RISQUES",
+    "ORI-ECO-005-INVESTIR",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-007-DOSSIER"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Cité de rivière et espaces d’échanges",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

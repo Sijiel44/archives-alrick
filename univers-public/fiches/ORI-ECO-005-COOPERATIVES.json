@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-005-COOPERATIVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Coopératives et entreprises de famille",
+  "description": "Les six terroirs d’Orignac illustrent la force du travail en commun. Des exploitations indépendantes peuvent mutualiser un pressoir, une cave, un transport ou une boutique, tout en conservant leurs terres et leur identité.",
+  "introduction": "Les six terroirs d’Orignac illustrent la force du travail en commun. Des exploitations indépendantes peuvent mutualiser un pressoir, une cave, un transport ou une boutique, tout en conservant leurs terres et leur identité.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Les six terroirs d’Orignac illustrent la force du travail en commun. Des exploitations indépendantes peuvent mutualiser un pressoir, une cave, un transport ou une boutique, tout en conservant leurs terres et leur identité."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Une coopérative organise des apports, des droits de vote et des règles de distribution convenus par ses membres ; une entreprise familiale distingue patrimoine, activité et succession. Le partage des bénéfices n’efface ni les rémunérations ni les besoins de trésorerie. Une famille peut transmettre une activité sans imposer à ses enfants de l’exercer."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : une nouvelle récolte exige un équipement partagé ; les joueurs doivent comparer achat commun, location et prestation. Plusieurs solutions sont possibles."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-REG-001",
+    "ORI-ECO-002-ALIMENTATION"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Vignobles et table gourmande dans un panorama pictural d’Orignac",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

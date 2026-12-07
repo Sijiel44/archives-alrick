@@ -1,0 +1,42 @@
+{
+  "id": "ORI-ECO-007-QUETES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les aventures de l’économie oridorienne",
+  "description": "Le royaume offre des aventures autour de ses métiers, institutions et projets. L’issue appartient aux joueurs ; aucune de ces situations n’est un fait joué de L’Odyssée.",
+  "introduction": "Le royaume offre des aventures autour de ses métiers, institutions et projets. L’issue appartient aux joueurs ; aucune de ces situations n’est un fait joué de L’Odyssée.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Le royaume offre des aventures autour de ses métiers, institutions et projets. L’issue appartient aux joueurs ; aucune de ces situations n’est un fait joué de L’Odyssée."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Le pressoir de Bréval : des producteurs veulent mutualiser une installation sans perdre leur autonomie. Les wagons du printemps : une commande de pièces doit être livrée à temps. Le contrat des deux langues : un document de commerce ambigu oppose des partenaires. Le dernier hiver : une station doit adapter ses activités à des conditions difficiles. Un atelier pour deux générations : un maître cherche une succession. La caisse du refuge : un audit doit comprendre des dépenses imprévues sans accuser à tort les responsables."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Chaque amorce comporte un enjeu, des personnes à rencontrer et des résolutions ouvertes : médiation, recherche, création, secours ou retrait. Le MJ fixe la difficulté, les adversaires éventuels et les récompenses selon les profils existants ; aucun secret publié."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-COOPERATIVES",
+    "ORI-ECO-006-TRANSPORTS",
+    "ORI-ECO-004-SKI",
+    "ORI-ECO-007-MJ"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Vignobles et table gourmande dans un panorama pictural d’Orignac",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

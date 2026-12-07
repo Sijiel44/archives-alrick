@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-METIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Exercer un métier entre les aventures",
+  "description": "Un joueur peut conserver une profession, reprendre des études, participer à un chantier ou exercer comme artisan indépendant. Les liens professionnels deviennent des portes d’entrée vers les aventures.",
+  "introduction": "Un joueur peut conserver une profession, reprendre des études, participer à un chantier ou exercer comme artisan indépendant. Les liens professionnels deviennent des portes d’entrée vers les aventures.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Un joueur peut conserver une profession, reprendre des études, participer à un chantier ou exercer comme artisan indépendant. Les liens professionnels deviennent des portes d’entrée vers les aventures."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Entre deux sessions, convenir de la durée, disponibilité, rémunération nette ou chiffre d’affaires, coûts et obligations. Une période d’activité à mi-temps ne fournit pas automatiquement un salaire à temps plein. Les bonus mécaniques, qualifications et conditions de réussite restent ceux du système en vigueur ; aucune règle 5d6 ajoutée."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : un artisan qualifié gagne 2 200 UM net pour un mois complet de travail dans le scénario de référence. Si seule la moitié du mois est rémunérée au prorata, 1 100 UM, sous réserve du contrat."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-TRAVAIL",
+    "ORI-ECO-005-EMPLOI"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Cité de rivière et espaces d’échanges",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}
