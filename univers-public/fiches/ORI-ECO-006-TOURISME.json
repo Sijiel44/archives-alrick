@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-006-TOURISME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les voyageurs et les services internationaux",
+  "description": "Orinor offre des destinations complémentaires : gastronomie à Orignac, plaisance sur les Côtes, thermalisme et ski dans les Hautes Terres, culture à Orélys, merveilles techniques dans les Bassins, savoirs et pèlerinages dans les Marches.",
+  "introduction": "Orinor offre des destinations complémentaires : gastronomie à Orignac, plaisance sur les Côtes, thermalisme et ski dans les Hautes Terres, culture à Orélys, merveilles techniques dans les Bassins, savoirs et pèlerinages dans les Marches.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Orinor offre des destinations complémentaires : gastronomie à Orignac, plaisance sur les Côtes, thermalisme et ski dans les Hautes Terres, culture à Orélys, merveilles techniques dans les Bassins, savoirs et pèlerinages dans les Marches."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Les dépenses des visiteurs étrangers constituent des exportations de services. Elles font travailler hébergement, restauration, transport, guides, artistes et commerces. Distinguer tourisme des résidents, visiteurs étrangers, dons religieux et services commerciaux. L’accès public à un sanctuaire ne présume pas l’accès à une demeure divine."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : un personnage peut voyager, travailler pendant la saison touristique ou ouvrir un service. Une fête internationale peut attirer une clientèle considérable mais impose des coûts de sécurité et de capacité."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-TOURISME",
+    "ORI-ECO-004-SKI",
+    "ORI-ECO-004-RELIGION"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Vue picturale d’un littoral et d’une cité portuaire",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

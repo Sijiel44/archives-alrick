@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-005-CREDIT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Crédit, financement et coût des emprunts",
+  "description": "La Banque d’Orin finance les projets viables avec l’épargne, ses fonds propres et ses ressources de financement, sans confondre les prêts et les dons. Les agences du royaume examinent capacité de remboursement, risques et garanties.",
+  "introduction": "La Banque d’Orin finance les projets viables avec l’épargne, ses fonds propres et ses ressources de financement, sans confondre les prêts et les dons. Les agences du royaume examinent capacité de remboursement, risques et garanties.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "La Banque d’Orin finance les projets viables avec l’épargne, ses fonds propres et ses ressources de financement, sans confondre les prêts et les dons. Les agences du royaume examinent capacité de remboursement, risques et garanties."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Simulation d’annuité fixe : principal 8 000 UM, 48 mois, taux nominal annuel hypothétique 4 %, sans frais. Mensualité environ 180,63, intérêts totaux environ 670,24. Ajouter fonctionnement du Familia à 65/mois : coût additionnel 245,63, marge familiale 500 → environ 254,37 si aucun poste remplacé. Le taux n’est pas une offre de la Banque. Taux zéro = principal / durée. Examiner un choc de revenu avant d’emprunter."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Le crédit immobilier de 80 000 UM sur 20 ans à 4 % coûte environ 484,78/mois hors charges ; avec prix 100 000, apport 20 000. Comparer aux loyers existants et garder une réserve. Les crédits ne créent pas gratuitement une richesse nette."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-CREDIT",
+    "ORI-ECO-004-BANQUE",
+    "ORI-ECO-005-IMMOBILIER"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

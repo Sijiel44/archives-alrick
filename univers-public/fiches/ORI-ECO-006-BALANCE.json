@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-006-BALANCE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les échanges extérieurs et la balance commerciale",
+  "description": "La prospérité vient autant de ce que le royaume vend que de sa capacité à acheter des produits, techniques et matières utiles ailleurs. Une importation peut améliorer la production locale ; une exportation n’est pas nécessairement un bénéfice net.",
+  "introduction": "La prospérité vient autant de ce que le royaume vend que de sa capacité à acheter des produits, techniques et matières utiles ailleurs. Une importation peut améliorer la production locale ; une exportation n’est pas nécessairement un bénéfice net.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "La prospérité vient autant de ce que le royaume vend que de sa capacité à acheter des produits, techniques et matières utiles ailleurs. Une importation peut améliorer la production locale ; une exportation n’est pas nécessairement un bénéfice net."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Scénario cohérent avec ÉCO-004 : exportations de biens et services 20 Md UM, importations 10, solde commercial +10 Md. Les dépenses des visiteurs étrangers (4 Md dans la simulation) sont comprises dans les exportations de services, pas ajoutées une deuxième fois. Les transactions de capital, intérêts et transferts relèvent d’autres comptes. Ne pas déduire mécaniquement la variation des réserves du solde commercial."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Ventilation indicative des exportations : arcanotechnologie 6, transport/logistique transfrontaliers hors dépenses visiteurs 3, biens de luxe/terroirs 3, autres biens 2, tourisme étranger 4, autres services 2 (Md UM). Importations : matières/énergie 4, biens intermédiaires 3, consommation 2, services 1. Catégories exclusives à vérifier avec les filières existantes."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-PIB",
+    "ORI-ECO-004-TOURISME"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

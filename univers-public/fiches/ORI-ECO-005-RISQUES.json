@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-005-RISQUES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Assurances, réserves et difficultés des entreprises",
+  "description": "Tempêtes, incendies, défaillances de matériel magique, récoltes faibles et interruptions du transport touchent les entreprises les plus solides. L’assurance mutualise certains risques, mais n’efface pas les exclusions ni la prévention.",
+  "introduction": "Tempêtes, incendies, défaillances de matériel magique, récoltes faibles et interruptions du transport touchent les entreprises les plus solides. L’assurance mutualise certains risques, mais n’efface pas les exclusions ni la prévention.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Tempêtes, incendies, défaillances de matériel magique, récoltes faibles et interruptions du transport touchent les entreprises les plus solides. L’assurance mutualise certains risques, mais n’efface pas les exclusions ni la prévention."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Prévoir réserve de trésorerie, entretien, fournisseurs alternatifs, assurance contractuelle et continuité des opérations. Un contrat indique risques couverts, franchise, plafond et exclusions ; aucun tarif national fixé. L’insolvabilité nécessite négociation, restructuration ou liquidation selon règles à formaliser, avec protection des travailleurs et créanciers."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : un atelier dispose de 6 000 UM, charges fixes 2 000/mois hors commandes ; trois mois sans recettes épuisent cette réserve avant autres frais. En jeu, privilégier les choix de gestion et les conséquences proportionnées plutôt qu’une faillite automatique."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-COMPTES",
+    "ORI-ECO-004-RESERVES"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage de terres hautes et brumeuses",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

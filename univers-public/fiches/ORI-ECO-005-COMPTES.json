@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-005-COMPTES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Tenir les comptes d’un commerce",
+  "description": "Un commerçant prospère peut manquer de liquidités si ses clients paient tard. Les livres de comptes d’Orinor distinguent les ventes, les charges, les stocks, les dettes et la trésorerie.",
+  "introduction": "Un commerçant prospère peut manquer de liquidités si ses clients paient tard. Les livres de comptes d’Orinor distinguent les ventes, les charges, les stocks, les dettes et la trésorerie.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Un commerçant prospère peut manquer de liquidités si ses clients paient tard. Les livres de comptes d’Orinor distinguent les ventes, les charges, les stocks, les dettes et la trésorerie."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Exemple : une boutique vend 8 000 UM HT, consomme 3 000 d’achats et supporte 3 500 de charges dont 200 d’amortissement. Résultat avant impôt 1 500, impôt de simulation 225, bénéfice 1 275. Si 2 000 de ventes ne sont pas encaissées et que les autres flux sont payés, la variation de trésorerie d’exploitation est −525 (1 275 + 200 − 2 000), avant emprunts et investissements. La TVA collectée n’est pas un bénéfice."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Le registre sépare compte de résultat, caisse et bilan. Les joueurs peuvent tenir trois lignes par période : encaissements, décaissements et engagements non réglés ; approfondir seulement quand l’entreprise devient un élément central de la campagne."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-002-COMPTABILITE",
+    "ORI-ECO-004-TVA"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

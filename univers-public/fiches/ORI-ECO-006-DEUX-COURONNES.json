@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-006-DEUX-COURONNES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le marché des Deux Couronnes",
+  "description": "Orinor et les Montagnes de l’Aube forment le noyau d’un espace économique étroitement lié. Le premier apporte notamment arcanotechnologie, tourisme, produits raffinés et services ; le second combine traditions artisanales, ingénierie, ressources, savoirs et nombreuses cités productives.",
+  "introduction": "Orinor et les Montagnes de l’Aube forment le noyau d’un espace économique étroitement lié. Le premier apporte notamment arcanotechnologie, tourisme, produits raffinés et services ; le second combine traditions artisanales, ingénierie, ressources, savoirs et nombreuses cités productives.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Orinor et les Montagnes de l’Aube forment le noyau d’un espace économique étroitement lié. Le premier apporte notamment arcanotechnologie, tourisme, produits raffinés et services ; le second combine traditions artisanales, ingénierie, ressources, savoirs et nombreuses cités productives."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Les accords facilitent paiements, transport, qualifications et contrats. La suppression proposée des droits ordinaires sur les marchandises originaires des deux royaumes ne supprime pas contrôles sanitaires, sécurité, traçabilité ni obligations fiscales internes. Les budgets et gouvernements demeurent indépendants. Ne pas supposer le statut commercial de tous les territoires associés."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : un atelier de Pontelier travaille avec un maître de Skalor ; un producteur d’Orignac expédie une commande vers Valbrume. Les partenaires peuvent régler les litiges sans intervention directe d’Orin."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-ALLIANCE",
+    "ORI-ECO-004-MONNAIE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

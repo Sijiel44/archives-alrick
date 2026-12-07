@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-006-TRANSPORTS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les grands corridors commerciaux",
+  "description": "Ports, rail, voies d’eau, routes et relais forment la géographie du commerce. Le réseau ferroviaire est une activité commerciale en lui-même : fret, passagers, ateliers, maintenance et exportation des techniques. Les axes des Deux Couronnes prolongent les intentions de CB38 P15601–15700.",
+  "introduction": "Ports, rail, voies d’eau, routes et relais forment la géographie du commerce. Le réseau ferroviaire est une activité commerciale en lui-même : fret, passagers, ateliers, maintenance et exportation des techniques. Les axes des Deux Couronnes prolongent les intentions de CB38 P15601–15700.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Ports, rail, voies d’eau, routes et relais forment la géographie du commerce. Le réseau ferroviaire est une activité commerciale en lui-même : fret, passagers, ateliers, maintenance et exportation des techniques. Les axes des Deux Couronnes prolongent les intentions de CB38 P15601–15700."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Les Côtes lumineuses, les Bassins et les ports partenaires se complètent. Les temps de trajet, capacités, tracés et tarifs sont à reprendre dans l’Atlas et les fiches des réseaux : aucun itinéraire maritime ou ferroviaire nouveau n’est déclaré ouvert. Les transporteurs facturent des prestations, supportent coûts et risques et peuvent réinvestir leurs bénéfices."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : négocier un acheminement, protéger des marchandises, choisir un transport rapide mais coûteux ou une route plus lente. Un passage magique n’est pas une infrastructure de transport accessible par défaut."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-TRANSPORTS",
+    "ORI-REG-002",
+    "ORI-REG-004"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Chantiers navals de Valbrume, illustration d’ambiance",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -7,6 +7,7 @@ export const reference=Object.freeze({retenues:3.063116724157112,employeurs:3.13
 export function budget({conso=0,profits=0,salaires=0,extra=0,don=0}={}){const factor=v=>Math.max(0,1+(Number(v)||0)/100);const recettes=(reference.retenues+reference.employeurs)*factor(salaires)+reference.tva*factor(conso)+reference.benefices*factor(profits)+reference.autres;const depenses=reference.depenses+num(extra)/1000;const solde=recettes-depenses;return {recettes,depenses,solde,don:num(don)/1000,reserveLiquideApres:Math.max(0,reference.reserveLiquide+Math.min(0,solde)),moisReserve:reference.reserveLiquide/(depenses/12)}}
 const format=(n,d=2)=>n.toLocaleString('fr-CA',{maximumFractionDigits:d,minimumFractionDigits:d});
 export function ajouterSimulateursOrinor(article,id){
+ ajouterOutilsEconomiques(article,id);
  if(!['ORI-ECO-004-RAPPORT','ORI-ECO-004-TVA','ORI-ECO-004-IMPOT-REVENU','ORI-ECO-004-BUDGET','ORI-ECO-004-STABILITE','ORI-ECO-004-RESERVES'].includes(id))return;
  const n=(tag,txt)=>{const el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;return el};
  const section=n('section');section.className='archive-reader-section';section.append(n('h3','Simulateurs économiques — hypothèses de travail'),n('p','UM provisoire. Les montants ne sont pas des barèmes officiels ; aucun effet automatique sur les fiches de personnage.'));
@@ -15,4 +16,21 @@ export function ajouterSimulateursOrinor(article,id){
  if(['ORI-ECO-004-RAPPORT','ORI-ECO-004-IMPOT-REVENU'].includes(id))create('Salaire brut et coût employeur',[['brut','Brut mensuel (UM)',2500,0,1000000,1]],v=>{const r=salaire(v.brut);return 'Net : '+format(r.net)+' UM · impôt : '+format(r.impot)+' UM · cotisation salarié : '+format(r.social)+' UM · coût employeur : '+format(r.employeur)+' UM'});
  if(['ORI-ECO-004-RAPPORT','ORI-ECO-004-BUDGET','ORI-ECO-004-STABILITE','ORI-ECO-004-RESERVES'].includes(id))create('Budget et réserves',[['conso','Recettes TVA : variation (%)',0,-100,100,1],['profits','Recettes bénéfices : variation (%)',0,-100,100,1],['salaires','Recettes salariales : variation (%)',0,-100,100,1],['extra','Dépenses exceptionnelles (M UM)',0,0,20000,10],['don','Dons affectés hors budget ordinaire (M UM)',650,0,10000,10]],v=>{const r=budget(v);return 'Recettes : '+format(r.recettes,3)+' Md · dépenses : '+format(r.depenses,3)+' Md · solde ordinaire : '+format(r.solde,3)+' Md · dons affectés distincts : '+format(r.don,3)+' Md · réserve liquide après couverture éventuelle du déficit : '+format(r.reserveLiquideApres,3)+' Md · couverture initiale : '+format(r.moisReserve,1)+' mois'});
  article.append(section);
+}
+
+export function credit(principal,taux,duree){const p=num(principal),r=num(taux)/1200,n=Math.max(1,Math.floor(num(duree)));const mensualite=r===0?p/n:p*r/(-Math.expm1(-n*Math.log1p(r)));return {mensualite,total:mensualite*n,interets:Math.max(0,mensualite*n-p)}}
+export function commerce(achat,frais,vente,perte=0){const cout=num(achat)+num(frais),recettes=num(vente)*(1-Math.min(100,num(perte))/100);return {cout,recettes,marge:recettes-cout}}
+export function mission(pj,jours,remuneration,frais,rembourse=false){const n=Math.max(1,Math.floor(num(pj))),depenses=n*num(jours)*num(frais),recompense=n*num(remuneration),recettes=recompense+(rembourse?depenses:0);return {recettes,depenses,solde:recettes-depenses,parPJ:(recettes-depenses)/n}}
+function ajouterOutilsEconomiques(article,id){
+ const creditIds=['ORI-ECO-005-DOSSIER','ORI-ECO-005-CREDIT','ORI-ECO-005-IMMOBILIER','ORI-ECO-007-DOMAINE-PJ'];
+ const tradeIds=['ORI-ECO-006-DOSSIER','ORI-ECO-006-CONTRATS','ORI-ECO-007-COMMERCE-PJ'];
+ const missionIds=['ORI-ECO-007-DOSSIER','ORI-ECO-007-CONTRATS','ORI-ECO-007-COMPAGNIE','ORI-ECO-007-BUDGET-PJ'];
+ if(![...creditIds,...tradeIds,...missionIds].includes(id))return;
+ const n=(tag,txt)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e};
+ const s=n('section');s.className='archive-reader-section';s.append(n('h3','Atelier de simulation'),n('p','UM provisoire. Simulations facultatives, sans modification automatique des fiches de personnage.'));
+ function form(title,fields,calc){const f=n('fieldset');f.append(n('legend',title));const controls={};for(const [key,label,value,min,max,step] of fields){const l=n('label',label+' '),i=n('input');i.type='number';Object.assign(i,{value:String(value),min:String(min),max:String(max),step:String(step)});l.append(i);const p=n('p');p.append(l);f.append(p);controls[key]=i}const o=n('p');o.setAttribute('aria-live','polite');const update=()=>{const v=Object.fromEntries(Object.entries(controls).map(([k,e])=>[k,Math.max(Number(e.min),Math.min(Number(e.max),Number(e.value)||0))]));o.textContent=calc(v)};f.addEventListener('input',update);f.append(o);update();s.append(f)}
+ if(creditIds.includes(id))form('Emprunt à annuités mensuelles fixes',[['p','Principal UM',8000,0,10000000,1],['t','Taux annuel (%)',4,0,30,.1],['d','Durée en mois',48,1,600,1]],v=>{const r=credit(v.p,v.t,v.d);return 'Mensualité '+format(r.mensualite)+' UM · intérêts '+format(r.interets)+' UM · total '+format(r.total)+' UM (hors frais)'});
+ if(tradeIds.includes(id))form('Marge d’un voyage commercial',[['a','Achat HT (UM)',2000,0,10000000,1],['f','Frais (UM)',250,0,10000000,1],['v','Ventes HT prévues (UM)',2600,0,10000000,1],['l','Perte de marchandise (%)',0,0,100,1]],v=>{const r=commerce(v.a,v.f,v.v,v.l);return 'Coût '+format(r.cout)+' · ventes '+format(r.recettes)+' · marge '+format(r.marge)+' UM, avant autres charges et impôt'});
+ if(missionIds.includes(id))form('Contrat d’aventuriers — frais non remboursés',[['n','Nombre de PJ',4,1,100,1],['j','Jours',3,0,365,1],['r','Récompense par PJ (UM)',240,0,1000000,1],['f','Frais par PJ et jour (UM)',45,0,100000,1]],v=>{const r=mission(v.n,v.j,v.r,v.f);return 'Récompense groupe '+format(r.recettes)+' · frais '+format(r.depenses)+' · solde groupe '+format(r.solde)+' · par PJ '+format(r.parPJ)+' UM'});
+ article.append(s)
 }

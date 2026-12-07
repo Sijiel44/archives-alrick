@@ -1,0 +1,49 @@
+{
+  "id": "ORI-ECO-006-DOSSIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le commerce international des Deux Couronnes",
+  "description": "Les flux commerciaux, la monnaie commune ouverte, les transports, la magie, le tourisme et les partenaires de l’espace économique continental.",
+  "introduction": "Les flux commerciaux, la monnaie commune ouverte, les transports, la magie, le tourisme et les partenaires de l’espace économique continental.",
+  "sections": [
+    {
+      "title": "Le dossier",
+      "body": "Les flux commerciaux, la monnaie commune ouverte, les transports, la magie, le tourisme et les partenaires de l’espace économique continental."
+    },
+    {
+      "title": "Comment le lire",
+      "body": "Le marché des Deux Couronnes ; La monnaie commune et son extension ; Les échanges extérieurs et la balance commerciale ; Les grands corridors commerciaux ; Exporter le savoir-faire magique ; Les exportations de prestige et les terroirs ; Les voyageurs et les services internationaux ; Les relations économiques avec le royaume de Freya ; Les contrats internationaux et la protection des échanges ; Les futurs partenaires du grand pôle continental. Les dossiers associés ouvrent les fiches détaillées."
+    },
+    {
+      "title": "Échelle de jeu",
+      "body": "Les chiffres sont des hypothèses cohérentes avec le niveau de vie et la fiscalité simulés. Les aventures et exemples sont des possibilités de jeu et non des événements historiques. Les fiches existantes gardent leurs codes et leurs données."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DEUX-COURONNES",
+    "ORI-ECO-006-MONNAIE",
+    "ORI-ECO-006-BALANCE",
+    "ORI-ECO-006-TRANSPORTS",
+    "ORI-ECO-006-MAGIE",
+    "ORI-ECO-006-LUXE",
+    "ORI-ECO-006-TOURISME",
+    "ORI-ECO-006-FREYA",
+    "ORI-ECO-006-CONTRATS",
+    "ORI-ECO-006-PARTENAIRES",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-007-DOSSIER"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Chantiers navals de Valbrume, illustration d’ambiance",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

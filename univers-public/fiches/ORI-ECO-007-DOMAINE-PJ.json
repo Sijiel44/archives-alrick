@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-007-DOMAINE-PJ",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Acquérir une demeure, un domaine ou un navire",
+  "description": "Un personnage peut vouloir une auberge, une maison de famille, une ferme, un bateau ou un domaine culturel. L’achat crée des relations avec des voisins, artisans, locataires et autorités, pas seulement une case de patrimoine.",
+  "introduction": "Un personnage peut vouloir une auberge, une maison de famille, une ferme, un bateau ou un domaine culturel. L’achat crée des relations avec des voisins, artisans, locataires et autorités, pas seulement une case de patrimoine.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Un personnage peut vouloir une auberge, une maison de famille, une ferme, un bateau ou un domaine culturel. L’achat crée des relations avec des voisins, artisans, locataires et autorités, pas seulement une case de patrimoine."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Se référer aux gammes existantes, puis définir prix, propriété, état, travaux, entretien et personnel. L’emprunt se discute dans le cadre économique proposé, sans conversion automatique des butins. Les véhicules et bâtiments magiques exigent formation et maintenance ; les biens divins ne sont pas librement achetables."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : choisir entre location, copropriété, achat ou exploitation pour le compte d’un propriétaire ; le projet peut être un objectif de campagne à part entière."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-IMMOBILIER",
+    "ORI-ECO-005-CREDIT",
+    "ORI-ECO-003-CREDIT"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Chantiers navals de Valbrume, illustration d’ambiance",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

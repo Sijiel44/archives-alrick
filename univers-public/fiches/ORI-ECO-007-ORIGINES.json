@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-ORIGINES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Une vie avant l’aventure",
+  "description": "Un PJ peut être né dans un foyer de vignerons, dans une famille de mécaniciens des Bassins ou près des quais. L’origine économique enrichit son histoire sans déterminer sa valeur, sa classe ou ses caractéristiques.",
+  "introduction": "Un PJ peut être né dans un foyer de vignerons, dans une famille de mécaniciens des Bassins ou près des quais. L’origine économique enrichit son histoire sans déterminer sa valeur, sa classe ou ses caractéristiques.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Un PJ peut être né dans un foyer de vignerons, dans une famille de mécaniciens des Bassins ou près des quais. L’origine économique enrichit son histoire sans déterminer sa valeur, sa classe ou ses caractéristiques."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Choisir métier ou formation, logement, personnes à charge, contacts, projet personnel et niveau de confort. Les montants du lot 003 sont des repères narratifs ; ne pas ajouter automatiquement d’argent ou d’avantages à une fiche de personnage existante. Le MJ décide du raccord aux ressources initiales du système."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : une ancienne apprentie d’Orélys vit en colocation, connaît une bibliothécaire et économise pour une formation à Skalor. Sa première aventure peut être une mission de recherche plutôt qu’un combat."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-SALAIRES",
+    "ORE009-ACADEMIES-UNIVERSITE"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Vignobles et table gourmande dans un panorama pictural d’Orignac",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-005-IMMOBILIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le marché immobilier et les demeures",
+  "description": "Le patrimoine bâti varie entre appartement en ville, maison régionale, demeure familiale, domaine agricole et villa de prestige. L’implantation, les réseaux, la surface, l’entretien et les droits d’usage comptent autant que la décoration.",
+  "introduction": "Le patrimoine bâti varie entre appartement en ville, maison régionale, demeure familiale, domaine agricole et villa de prestige. L’implantation, les réseaux, la surface, l’entretien et les droits d’usage comptent autant que la décoration.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Le patrimoine bâti varie entre appartement en ville, maison régionale, demeure familiale, domaine agricole et villa de prestige. L’implantation, les réseaux, la surface, l’entretien et les droits d’usage comptent autant que la décoration."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Repères déjà proposés : petit logement régional 45 000–80 000 UM, logement familial 85 000–160 000, villa de prestige dès 250 000 ; loyers de 200–350 pour chambre/colocation à 850–1 300 pour logement familial d’Orélys. Ce ne sont pas des offres garanties. Vérifier titre, servitudes, état, charges, taxes applicables, accès public et risque naturel avant contrat. Aucun accès aux domaines divins par achat d’un bien ordinaire."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : un couple peut choisir un logement familial à 100 000 UM ou louer à 800/mois ; la comparaison inclut entretien, apport, financement, mobilité et durée de résidence, pas seulement mensualité contre loyer."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-LOGEMENT",
+    "ORI-ECO-005-CREDIT"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Vignobles et table gourmande dans un panorama pictural d’Orignac",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-MJ",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le guide économique du maître du jeu",
+  "description": "L’économie doit servir l’histoire, pas transformer chaque table en administration comptable. Un MJ peut jouer avec trois niveaux : narratif, budget simplifié ou gestion approfondie quand le groupe le souhaite.",
+  "introduction": "L’économie doit servir l’histoire, pas transformer chaque table en administration comptable. Un MJ peut jouer avec trois niveaux : narratif, budget simplifié ou gestion approfondie quand le groupe le souhaite.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "L’économie doit servir l’histoire, pas transformer chaque table en administration comptable. Un MJ peut jouer avec trois niveaux : narratif, budget simplifié ou gestion approfondie quand le groupe le souhaite."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Choisir une unité de compte cohérente ; conserver UM comme simulation tant que les anciens prix et monnaies ne sont pas raccordés. Toujours séparer dépenses déjà incluses, frais remboursés, revenus collectifs, profits et argent en caisse. Ne pas imposer une taxe réelle ou une règle économique nouvelle aux fiches existantes. Les tests M01–M05 restent inchangés."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Scène : décider d’un objectif, poser un coût et deux contraintes, écouter le plan des PJ, résoudre par les règles habituelles et enregistrer les conséquences. Les difficultés économiques doivent ouvrir des choix, pas punir automatiquement."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-AVENTURE",
+    "ORI-ECO-007-CONTRATS"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-006-FREYA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les relations économiques avec le royaume de Freya",
+  "description": "Le royaume elfique continental de Freya entretient des liens étroits avec les deux royaumes. Les coopérations universitaires, artistiques et botaniques constituent une base de développement, sans anticiper sa carte ni son économie détaillée.",
+  "introduction": "Le royaume elfique continental de Freya entretient des liens étroits avec les deux royaumes. Les coopérations universitaires, artistiques et botaniques constituent une base de développement, sans anticiper sa carte ni son économie détaillée.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Le royaume elfique continental de Freya entretient des liens étroits avec les deux royaumes. Les coopérations universitaires, artistiques et botaniques constituent une base de développement, sans anticiper sa carte ni son économie détaillée."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Les échanges peuvent concerner recherches du vivant, arts, matériaux, médecine, formation, ouvrages et voyages. Les institutions restent autonomes. Les partenariats commerciaux et monétaires sont des dossiers de négociation : aucune adhésion au système monétaire commun ni taux de douane ne sont supposés."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : un chercheur de Clairseuil part dans le royaume de Freya ; une maison artisanale organise un échange de techniques. L’accueil, les droits locaux et la préservation des savoirs sont à respecter."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORE009-ACADEMIES-UNIVERSITE",
+    "ORI-ECO-006-MONNAIE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Lecteurs consultant des livres et tablettes dans une bibliothèque",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

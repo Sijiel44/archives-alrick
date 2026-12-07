@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-ATELIER-PJ",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Faire grandir un atelier de joueur",
+  "description": "L’aventure économique peut s’étendre sur plusieurs années : apprendre, louer un atelier, recruter un apprenti, présenter une œuvre, développer une clientèle ou exporter un produit.",
+  "introduction": "L’aventure économique peut s’étendre sur plusieurs années : apprendre, louer un atelier, recruter un apprenti, présenter une œuvre, développer une clientèle ou exporter un produit.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "L’aventure économique peut s’étendre sur plusieurs années : apprendre, louer un atelier, recruter un apprenti, présenter une œuvre, développer une clientèle ou exporter un produit."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Progression narrative : projet et contacts ; prototype ; premières commandes ; activité stable ; transmission ou expansion. Le passage d’une étape dépend de décisions de table et des ressources disponibles, pas d’un seuil d’XP nouveau. Utiliser la comptabilité simplifiée ou détaillée selon l’intérêt des joueurs."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : investissement initial 4 000 UM, ventes mensuelles HT 3 000, charges 2 400 dont amortissements 100, bénéfice avant impôt 600, après impôt de simulation 510. Flux d’exploitation 610 si tout est encaissé et payé ; le remboursement initial n’est pas garanti."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-ATELIERS",
+    "ORI-ECO-005-COMPTES"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Cité de rivière et espaces d’échanges",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

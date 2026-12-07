@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-COMMERCE-PJ",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Organiser une expédition commerciale",
+  "description": "Un petit groupe peut acheter des marchandises, organiser leur acheminement et les revendre ou remplir une commande. La richesse des routes réside aussi dans les rencontres : aubergistes, artisans, guides, équipages et familles.",
+  "introduction": "Un petit groupe peut acheter des marchandises, organiser leur acheminement et les revendre ou remplir une commande. La richesse des routes réside aussi dans les rencontres : aubergistes, artisans, guides, équipages et familles.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Un petit groupe peut acheter des marchandises, organiser leur acheminement et les revendre ou remplir une commande. La richesse des routes réside aussi dans les rencontres : aubergistes, artisans, guides, équipages et familles."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Préparer une fiche de voyage : marchandise et coût HT, frais de transport, assurance, stockage, commissions, prix de revente et risques. Le MJ choisit les événements selon le trajet, sans prix mondial fixe. Prendre en compte pertes, temps et immobilisation du capital."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : achat 2 000, frais 250, vente HT 2 600 → marge 350 avant autres charges. Une perte de 15 % du produit vendable donne 2 210 de ventes et −40 de marge. Les joueurs peuvent accepter une marge moindre en échange d’une relation durable."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-006-CONTRATS",
+    "ORI-ECO-006-TRANSPORTS"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Chantiers navals de Valbrume, illustration d’ambiance",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

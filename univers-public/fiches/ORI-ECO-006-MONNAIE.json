@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-006-MONNAIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La monnaie commune et son extension",
+  "description": "Dans CB3.9 p.170–171, Orin propose d’ouvrir la monnaie commune aux alliés commerciaux volontaires. L’unité de compte, la valeur et les standards d’émission doivent être communs, sans tutelle d’un royaume sur les autres.",
+  "introduction": "Dans CB3.9 p.170–171, Orin propose d’ouvrir la monnaie commune aux alliés commerciaux volontaires. L’unité de compte, la valeur et les standards d’émission doivent être communs, sans tutelle d’un royaume sur les autres.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Dans CB3.9 p.170–171, Orin propose d’ouvrir la monnaie commune aux alliés commerciaux volontaires. L’unité de compte, la valeur et les standards d’émission doivent être communs, sans tutelle d’un royaume sur les autres."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "L’extension nécessite un accord : émission, gouvernance, réserves, règlement entre banques, stabilité des paiements, contrôle des risques et procédure d’adhésion ou de retrait. Des partenaires peuvent commercer en monnaie commune sans appartenir formellement à son espace d’émission. Aucun nom définitif, conversion des pièces anciennes ou membre supplémentaire n’est fixé ici."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Les réserves du système monétaire ne sont ni le patrimoine public de 28 Md UM simulé pour Orinor ni les fonds propres de la Banque d’Orin. Le change avec d’autres monnaies reste une variable de scénario."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-MONNAIE",
+    "ORI-ECO-003-MONNAIE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

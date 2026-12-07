@@ -1,0 +1,40 @@
+{
+  "id": "ORI-ECO-007-TEMPS-LIBRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Étudier, voyager et vivre entre les campagnes",
+  "description": "La prospérité d’Orinor permet de consacrer du temps à des projets qui ne rapportent pas immédiatement d’argent : apprendre une langue, étudier les runes, fonder une famille, participer aux Jeux ou prendre des vacances.",
+  "introduction": "La prospérité d’Orinor permet de consacrer du temps à des projets qui ne rapportent pas immédiatement d’argent : apprendre une langue, étudier les runes, fonder une famille, participer aux Jeux ou prendre des vacances.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "La prospérité d’Orinor permet de consacrer du temps à des projets qui ne rapportent pas immédiatement d’argent : apprendre une langue, étudier les runes, fonder une famille, participer aux Jeux ou prendre des vacances."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Le MJ peut proposer un interlude de quelques jours, semaines ou saisons. Chaque joueur précise son projet, ses ressources et ses rencontres. Une bourse, un congé ou un salaire dépend de la situation du personnage. L’activité ne confère pas automatiquement de nouvelles capacités ou de XP."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "Exemple : un PJ part avec une bourse pour un semestre à Skalor ; son logement, transport et enseignement sont précisés par l’accord. Alice peut devenir un mentor récurrent, sans obligation d’intervention divine."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-LOISIRS",
+    "ORE009-ACADEMIES-UNIVERSITE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Lecteurs consultant des livres et tablettes dans une bibliothèque",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

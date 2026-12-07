@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-005-EMPLOI",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Recruter, rémunérer et former",
+  "description": "La qualification est une richesse productive. Les entreprises oridoriennes s’appuient sur les écoles, ateliers d’apprentissage, universités et formations techniques, ainsi que les échanges avec les Montagnes de l’Aube.",
+  "introduction": "La qualification est une richesse productive. Les entreprises oridoriennes s’appuient sur les écoles, ateliers d’apprentissage, universités et formations techniques, ainsi que les échanges avec les Montagnes de l’Aube.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "La qualification est une richesse productive. Les entreprises oridoriennes s’appuient sur les écoles, ateliers d’apprentissage, universités et formations techniques, ainsi que les échanges avec les Montagnes de l’Aube."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Reprendre les revenus nets du lot 003 et le modèle fiscal 004. Pour un salarié à 2 500 UM brut mensuel, net 2 300 et coût employeur 2 750 dans le scénario. Prévoir congés, remplacements, équipements, formation, sécurité et droits de recours. Un essai de travail productif doit être rémunéré ; une bourse n’est pas un salaire."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : le propriétaire d’un atelier peut recruter un compagnon qualifié, financer un apprentissage ou sous-traiter une commande. Les PNJ ont des ambitions et des contraintes, non un simple coût mensuel."
+    }
+  ],
+  "links": [
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-003-TRAVAIL",
+    "ORI-ECO-003-SALAIRES",
+    "ORI-ECO-004-IMPOT-REVENU"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Lecteurs consultant des livres et tablettes dans une bibliothèque",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

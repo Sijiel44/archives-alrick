@@ -1,0 +1,50 @@
+{
+  "id": "ORI-ECO-007-DOSSIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "L’économie au service des aventures",
+  "description": "Des outils et des exemples pour vivre, travailler, voyager, créer une compagnie et bâtir son histoire dans les Chroniques.",
+  "introduction": "Des outils et des exemples pour vivre, travailler, voyager, créer une compagnie et bâtir son histoire dans les Chroniques.",
+  "sections": [
+    {
+      "title": "Le dossier",
+      "body": "Des outils et des exemples pour vivre, travailler, voyager, créer une compagnie et bâtir son histoire dans les Chroniques."
+    },
+    {
+      "title": "Comment le lire",
+      "body": "Une vie avant l’aventure ; Gérer les dépenses d’un personnage ; Exercer un métier entre les aventures ; Contrats de guilde et rémunération des missions ; Fonder une compagnie d’aventuriers ; Faire grandir un atelier de joueur ; Acquérir une demeure, un domaine ou un navire ; Organiser une expédition commerciale ; Étudier, voyager et vivre entre les campagnes ; Le guide économique du maître du jeu ; Les aventures de l’économie oridorienne. Les dossiers associés ouvrent les fiches détaillées."
+    },
+    {
+      "title": "Échelle de jeu",
+      "body": "Les chiffres sont des hypothèses cohérentes avec le niveau de vie et la fiscalité simulés. Les aventures et exemples sont des possibilités de jeu et non des événements historiques. Les fiches existantes gardent leurs codes et leurs données."
+    }
+  ],
+  "links": [
+    "ORI-ECO-007-ORIGINES",
+    "ORI-ECO-007-BUDGET-PJ",
+    "ORI-ECO-007-METIERS",
+    "ORI-ECO-007-CONTRATS",
+    "ORI-ECO-007-COMPAGNIE",
+    "ORI-ECO-007-ATELIER-PJ",
+    "ORI-ECO-007-DOMAINE-PJ",
+    "ORI-ECO-007-COMMERCE-PJ",
+    "ORI-ECO-007-TEMPS-LIBRE",
+    "ORI-ECO-007-MJ",
+    "ORI-ECO-007-QUETES",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-006-DOSSIER"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Lecteurs consultant des livres et tablettes dans une bibliothèque",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

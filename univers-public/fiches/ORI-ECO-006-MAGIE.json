@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-006-MAGIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Exporter le savoir-faire magique",
+  "description": "Les équipements du premier Cercle, les matrices complexes, les dispositifs médicaux et les innovations ferroviaires donnent aux Deux Couronnes une forte identité industrielle. Le savoir-faire circule par les universités, ateliers et licences.",
+  "introduction": "Les équipements du premier Cercle, les matrices complexes, les dispositifs médicaux et les innovations ferroviaires donnent aux Deux Couronnes une forte identité industrielle. Le savoir-faire circule par les universités, ateliers et licences.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Les équipements du premier Cercle, les matrices complexes, les dispositifs médicaux et les innovations ferroviaires donnent aux Deux Couronnes une forte identité industrielle. Le savoir-faire circule par les universités, ateliers et licences."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Les contrats distinguent vente d’un objet, maintenance, formation, licence et fourniture d’énergie ou de consommables. La qualification d’activation ne garantit pas la conception. Prévoir sécurité, responsabilité, documentation et réparabilité. Les exportations ne donnent pas automatiquement accès aux secrets du MJ, aux inventions divines uniques ou à des capacités de jeu."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : une institution étrangère sollicite un prototype. Les joueurs peuvent constituer une équipe, négocier les conditions de licence et organiser des essais avec les spécialistes."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-MAGIE",
+    "ORI-ECO-001-LICENCES",
+    "ORI-ECO-001-CERCLE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Lieu d’étude et de savoirs",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

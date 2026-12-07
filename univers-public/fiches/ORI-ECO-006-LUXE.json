@@ -1,0 +1,41 @@
+{
+  "id": "ORI-ECO-006-LUXE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les exportations de prestige et les terroirs",
+  "description": "Vins, fromages, textiles, artisanat précieux, objets d’art, meubles, embarcations de plaisance et produits de spécialité diffusent la réputation d’Orinor. Les producteurs d’Orignac et les chantiers des Côtes bénéficient des réseaux de commerce et du tourisme.",
+  "introduction": "Vins, fromages, textiles, artisanat précieux, objets d’art, meubles, embarcations de plaisance et produits de spécialité diffusent la réputation d’Orinor. Les producteurs d’Orignac et les chantiers des Côtes bénéficient des réseaux de commerce et du tourisme.",
+  "sections": [
+    {
+      "title": "Dans le royaume",
+      "body": "Vins, fromages, textiles, artisanat précieux, objets d’art, meubles, embarcations de plaisance et produits de spécialité diffusent la réputation d’Orinor. Les producteurs d’Orignac et les chantiers des Côtes bénéficient des réseaux de commerce et du tourisme."
+    },
+    {
+      "title": "Fonctionnement",
+      "body": "Une appellation protège une origine et un savoir-faire selon conditions définies ; elle ne garantit pas un prix. La valeur d’un produit tient à la qualité, la traçabilité, la distribution, le service et la rareté. Les taxes sur le luxe du lot 004 concernent la consommation intérieure définie, non toute exportation de haute qualité."
+    },
+    {
+      "title": "Exemple et possibilités de jeu",
+      "body": "En jeu : retrouver les producteurs d’une cuvée, défendre une provenance contestée ou organiser une exposition dans une cité étrangère. Ne pas substituer des marques inventées aux maisons déjà fichées."
+    }
+  ],
+  "links": [
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-002-LUXE",
+    "ORI-ECO-002-CIRCUIT-LUXE",
+    "ORI-REG-001"
+  ],
+  "art": {
+    "src": "./media/atlas/orignac-vignes.webp",
+    "alt": "Vignobles et table gourmande dans un panorama pictural d’Orignac",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques ; provenance dans les crédits du média."
+  },
+  "provenance": "Époque des Chroniques, cinq siècles après L’Odyssée ; création éditoriale du 6 décembre 2026, ÉCONOMIE-001 à 004 et orientations du créateur. Repères numériques de simulation en UM, pas de barèmes officiels ni de conversion historique. Continuité : CB37, CB38 P15601–15700, CB3.9 p.170–171 pour les orientations historiques déjà vérifiées dans le lot 004 ; aucune nouvelle scène attribuée à Orin.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}
