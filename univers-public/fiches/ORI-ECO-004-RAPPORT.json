@@ -1,0 +1,71 @@
+{
+  "id": "ORI-ECO-004-RAPPORT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Orinor — Grand rapport économique des Deux Couronnes",
+  "description": "Encyclopédie économique : richesse, fiscalité, finances publiques, industrie magique, transports, tourisme et patrimoine financier.",
+  "introduction": "Encyclopédie économique : richesse, fiscalité, finances publiques, industrie magique, transports, tourisme et patrimoine financier.",
+  "sections": [
+    {
+      "title": "Une puissance prospère",
+      "body": "Orinor et les Montagnes de l’Aube sont des économies complémentaires, liées par le commerce, les infrastructures, l’ingénierie magique, le savoir et une monnaie commune ouverte aux partenaires volontaires. Orinor dispose de ressources considérables accumulées depuis sa fondation ; l’objectif est un haut niveau de vie accessible aux habitants, pas une simple concentration patrimoniale."
+    },
+    {
+      "title": "Chiffres de référence (simulation)",
+      "body": "Population 2,2 millions ; PIB 66 Md UM, 30 000 UM/habitant ; un million d’ETP salariés ; revenu net salarié moyen 2 355 UM/mois. Masse salariale brute 31,323 Md UM ; nette 28,260 ; retenues 3,063 ; employeurs 3,132 ; TVA 3,122 ; bénéfices 1,575 ; autres 1,050. Recettes 11,943 ; dépenses 11,200 ; solde 0,743 Md UM. Réserves financières proposées 28 Md (8 liquides, 20 investis). Les apports privés d’Orin sont distincts ; scénario affecté additionnel 0,65 Md, non nécessaire à l’équilibre courant."
+    },
+    {
+      "title": "Fiscalité et pouvoir d’achat",
+      "body": "TVA 0/5/15/20 %, revenu progressif 0/10/20/30 %, salarié 4 %, employeur 10 %, bénéfices 15 %. Les paniers du lot 003 sont déjà finaux. Les quatre budgets de ménages restent inchangés. Les simulateurs permettent de vérifier prix, rémunérations et résistance budgétaire."
+    },
+    {
+      "title": "Patrimoine et moteurs de croissance",
+      "body": "Le transport est une industrie rentable lorsque ses revenus couvrent ses coûts ; la magie et le luxe exportent des produits à forte valeur ajoutée ; le tourisme inclut montagne, plaisance, gastronomie et pèlerinages. La banque réinvestit majoritairement les bénéfices distribuables locaux dans chaque royaume, après prudence financière. Les offrandes et licences demeurent distinctes des impôts ; seuls les transferts effectivement consentis et reçus deviennent des recettes publiques."
+    },
+    {
+      "title": "Lire le rapport",
+      "body": "Les dossiers associés détaillent chaque secteur, les institutions et les hypothèses. Les montants en UM ne constituent pas des barèmes de jeu définitifs. L’extension de la zone monétaire et la conversion des monnaies historiques restent à approfondir dans ÉCONOMIE-006. Les projets de propriété et de crédit relèvent du lot 005. Aucun nouveau fait joué n’est attribué à Orin."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RICHESSE",
+    "ORI-ECO-004-PIB",
+    "ORI-ECO-004-REGIONS",
+    "ORI-ECO-004-REVENUS",
+    "ORI-ECO-004-FISCALITE",
+    "ORI-ECO-004-TVA",
+    "ORI-ECO-004-IMPOT-REVENU",
+    "ORI-ECO-004-SOCIAL",
+    "ORI-ECO-004-ENTREPRISES",
+    "ORI-ECO-004-BUDGET",
+    "ORI-ECO-004-REGIONS-FINANCES",
+    "ORI-ECO-004-SANTE",
+    "ORI-ECO-004-EDUCATION",
+    "ORI-ECO-004-INFRASTRUCTURES",
+    "ORI-ECO-004-SECURITE",
+    "ORI-ECO-004-RESERVES",
+    "ORI-ECO-004-DETTE",
+    "ORI-ECO-004-CONTROLE",
+    "ORI-ECO-004-ORIN",
+    "ORI-ECO-004-BANQUE",
+    "ORI-ECO-004-TRANSPORTS",
+    "ORI-ECO-004-MAGIE",
+    "ORI-ECO-004-TOURISME",
+    "ORI-ECO-004-SKI",
+    "ORI-ECO-004-RELIGION",
+    "ORI-ECO-004-MONNAIE",
+    "ORI-ECO-004-STABILITE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

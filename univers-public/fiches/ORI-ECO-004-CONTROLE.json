@@ -1,0 +1,35 @@
+{
+  "id": "ORI-ECO-004-CONTROLE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La Chambre des Comptes et la transparence",
+  "description": "La Chambre des Comptes contrôle le Trésor, les collectivités, les subventions, les marchés publics et les comptes des opérateurs publics. Elle publie des conclusions compréhensibles et respecte les droits de recours. Elle distingue erreurs, risques et infractions établies.",
+  "introduction": "La Chambre des Comptes contrôle le Trésor, les collectivités, les subventions, les marchés publics et les comptes des opérateurs publics. Elle publie des conclusions compréhensibles et respecte les droits de recours. Elle distingue erreurs, risques et infractions établies.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "La Chambre des Comptes contrôle le Trésor, les collectivités, les subventions, les marchés publics et les comptes des opérateurs publics. Elle publie des conclusions compréhensibles et respecte les droits de recours. Elle distingue erreurs, risques et infractions établies."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Elle vérifie également les conventions entre le Trésor et les fonds privés d’Orin, sans revendiquer la propriété des comptes privés. Le contrôle des investissements de la banque suit ses propres règles prudentielles. Une aventure peut commencer par un chantier dont les coûts dépassent les prévisions, sans présumer de fraude."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-TRESOR",
+    "ORI-ECO-004-BUDGET"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

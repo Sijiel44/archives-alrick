@@ -1,0 +1,35 @@
+{
+  "id": "ORI-ECO-004-IMPOT-REVENU",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "L’impôt progressif sur les revenus",
+  "description": "Barème mensuel brut simulé : 0 % jusqu’à 1 500 UM ; 10 % sur les 2 000 suivants ; 20 % sur les 2 500 suivants ; 30 % au-delà de 6 000. Chaque tranche ne frappe que le montant qui y entre. Régularisation annuelle proposée ; modalités pour indépendants et revenus du capital à définir.",
+  "introduction": "Barème mensuel brut simulé : 0 % jusqu’à 1 500 UM ; 10 % sur les 2 000 suivants ; 20 % sur les 2 500 suivants ; 30 % au-delà de 6 000. Chaque tranche ne frappe que le montant qui y entre. Régularisation annuelle proposée ; modalités pour indépendants et revenus du capital à définir.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Barème mensuel brut simulé : 0 % jusqu’à 1 500 UM ; 10 % sur les 2 000 suivants ; 20 % sur les 2 500 suivants ; 30 % au-delà de 6 000. Chaque tranche ne frappe que le montant qui y entre. Régularisation annuelle proposée ; modalités pour indépendants et revenus du capital à définir."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "À 2 500 UM brut : impôt 100, contribution sociale 100, net 2 300 ; à 1 250 brut, net 1 200. La moyenne de la grille du lot 003 est préservée par inversion du net. Pas de crédit fiscal ou prestations supplémentaires implicites."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-REVENUS",
+    "ORI-ECO-004-SOCIAL"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

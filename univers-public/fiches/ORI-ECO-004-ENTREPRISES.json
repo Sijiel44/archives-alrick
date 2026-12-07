@@ -1,0 +1,35 @@
+{
+  "id": "ORI-ECO-004-ENTREPRISES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La fiscalité des entreprises",
+  "description": "Taux de travail de 15 % sur les bénéfices imposables après dépenses admissibles, avec comptabilité lisible, amortissements et report encadré des pertes. Déclarations simplifiées pour petits ateliers, sans exemption automatique des obligations de sécurité ou du droit du travail.",
+  "introduction": "Taux de travail de 15 % sur les bénéfices imposables après dépenses admissibles, avec comptabilité lisible, amortissements et report encadré des pertes. Déclarations simplifiées pour petits ateliers, sans exemption automatique des obligations de sécurité ou du droit du travail.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Taux de travail de 15 % sur les bénéfices imposables après dépenses admissibles, avec comptabilité lisible, amortissements et report encadré des pertes. Déclarations simplifiées pour petits ateliers, sans exemption automatique des obligations de sécurité ou du droit du travail."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Exemple : ventes 1 000 000, coûts admissibles 850 000, bénéfice 150 000, impôt 22 500 UM. Assiette nationale illustrative 10,5 Md → 1,575 Md. Les bénéfices de la banque sont privés après impôt ; le crédit bancaire n’est ni recette publique ni production nouvelle."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-FISCALITE",
+    "ORI-ECO-004-BANQUE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

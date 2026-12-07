@@ -1,0 +1,35 @@
+{
+  "id": "ORI-ECO-004-FISCALITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La fiscalité d’Orinor — cadre général",
+  "description": "La Contribution commune finance les services, les infrastructures et la solidarité. Les droits de recours, la transparence des assiettes et la simplicité administrative prévalent. La Contribution de Reconnaissance et les redevances contractuelles d’Orin ne sont pas des impôts.",
+  "introduction": "La Contribution commune finance les services, les infrastructures et la solidarité. Les droits de recours, la transparence des assiettes et la simplicité administrative prévalent. La Contribution de Reconnaissance et les redevances contractuelles d’Orin ne sont pas des impôts.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "La Contribution commune finance les services, les infrastructures et la solidarité. Les droits de recours, la transparence des assiettes et la simplicité administrative prévalent. La Contribution de Reconnaissance et les redevances contractuelles d’Orin ne sont pas des impôts."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Barème de travail : TVA 0/5/15/20 %, impôt marginal des revenus 0/10/20/30 %, contributions sociales 4 % salarié et 10 % employeur, bénéfices imposables 15 %. Ne pas présenter ces taux comme votés dans l’Odyssée. Les choix définitifs dépendent du coût réel des services et de l’incidence sur les ménages."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-FISCALITE",
+    "ORI-ECO-003-FISCALITE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}
