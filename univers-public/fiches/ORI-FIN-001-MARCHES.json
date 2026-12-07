@@ -1,0 +1,46 @@
+{
+  "id": "ORI-FIN-001-MARCHES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Clairseuil et les réseaux de recherche magique",
+  "description": "Clairseuil constitue l’un des grands pôles du savoir d’Orinor. Le Cercle académique fédère des maîtres et facultés autonomes ; la Grande École des Arts Magiques développe les enseignements du Collège des Cercles.",
+  "introduction": "Clairseuil constitue l’un des grands pôles du savoir d’Orinor. Le Cercle académique fédère des maîtres et facultés autonomes ; la Grande École des Arts Magiques développe les enseignements du Collège des Cercles.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Clairseuil constitue l’un des grands pôles du savoir d’Orinor. Le Cercle académique fédère des maîtres et facultés autonomes ; la Grande École des Arts Magiques développe les enseignements du Collège des Cercles."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "La fiche existante distingue Ysara Norel pour le Cercle académique, Édrane Valis au Collège et Aëliane Veyr proposée pour la direction du grand campus. L’Institut des Traditions Magiques et l’Observatoire des Passages complètent le paysage. Les îles universitaires relèvent de l’Espace sur demande, et non de Clairseuil ; la rectification publique MAR003 confirme l’île magique avec bibliothèque et l’île de l’Interuniversité dirigée par Níðor. Torven dirige la division médicale. Alice est partenaire et non propriétaire de tous les fonds."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Les correspondances et le Passage des Deux Écoles obéissent aux droits d’accès établis. Un étudiant de Clairseuil peut solliciter un séjour ou un laboratoire partagé ; aucun Cercle, admission divine ni accès privé automatique. CB43 p.464–465 documente les quatre fonctions projetées, pas quatre îles construites ; CB44 p.512–513 décrit le réseau autonome. La fiche de rectification prime pour l’état contemporain."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORI-REG-005",
+    "ORI-CIT-002",
+    "ATL-MARCHES-001-482964F2B9",
+    "ATL-MARCHES-003-DD25DF65D9",
+    "ATL-MARCHES-002-FCD0DE6493",
+    "ATL-MARCHES-001-BD42E912FE",
+    "ATL-MARCHES-004-4480EDFBE4",
+    "ATL-MARCHES-003-DD442696B2",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Lieu de recherche et de transmission",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

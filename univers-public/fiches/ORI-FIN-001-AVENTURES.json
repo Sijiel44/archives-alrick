@@ -1,0 +1,45 @@
+{
+  "id": "ORI-FIN-001-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Six portes d’entrée dans Orinor",
+  "description": "Le royaume offre des aventures de proximité ou des campagnes de plusieurs saisons. Les dossiers régionaux déjà publiés sont les sources principales des lieux, personnes et activités.",
+  "introduction": "Le royaume offre des aventures de proximité ou des campagnes de plusieurs saisons. Les dossiers régionaux déjà publiés sont les sources principales des lieux, personnes et activités.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Le royaume offre des aventures de proximité ou des campagnes de plusieurs saisons. Les dossiers régionaux déjà publiés sont les sources principales des lieux, personnes et activités."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "Orélys : un groupe apporte une proposition devant une commission, cherche les pièces d’un dossier ou rejoint une école. Orignac : une coopérative doit décider d’un investissement ou protéger un terroir. Côtes : un équipage prépare un voyage et arbitre les risques d’une commande. Hautes Terres : des guides et chercheurs étudient un itinéraire ou adaptent un domaine de montagne. Bassins : des artisans et habitants collaborent à une invention ou une restauration. Marches : une équipe accompagne des étudiants ou enquête sur un phénomène en respectant les limites d’accès."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "Chaque amorce est une situation non jouée, avec enjeux et décisions ouvertes. Le MJ utilise les fiches régionales et les règles 5d6 existantes pour les rencontres, et les repères économiques facultatifs pour les frais et contrats. Ne pas créer d’obligation de combattre, ni promettre une récompense ou un accès divin."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ATL-ORI-PARCOURS",
+    "ORI-REG-001",
+    "ORI-REG-002",
+    "ORI-REG-003",
+    "ORI-REG-004",
+    "ORI-REG-005",
+    "ORI-ECO-007-QUETES",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché et échanges fluviaux",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

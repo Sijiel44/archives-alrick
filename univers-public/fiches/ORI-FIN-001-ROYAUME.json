@@ -1,0 +1,69 @@
+{
+  "id": "ORI-FIN-001-ROYAUME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Orinor — Le grand dossier du Saint Royaume",
+  "description": "Une porte d’entrée encyclopédique vers les cinq régions et Orélys, la mémoire de Duchaine, les institutions, l’économie et la vie des habitants.",
+  "introduction": "Une porte d’entrée encyclopédique vers les cinq régions et Orélys, la mémoire de Duchaine, les institutions, l’économie et la vie des habitants.",
+  "sections": [
+    {
+      "title": "Six territoires, un royaume",
+      "body": "Orélys accueille la capitale constitutionnelle ; Orignac et ses terroirs, les Côtes lumineuses, les Hautes Terres brumeuses, les Bassins de la Reprise et les Marches des Passages constituent les cinq grandes régions. Les dossiers Atlas et les localités existantes restent les références géographiques. Aucun nom de capitale historique n’est inventé."
+    },
+    {
+      "title": "Histoire, souveraineté et société",
+      "body": "Le royaume hérite de Duchaine et du choix des assemblées de se placer sous l’autorité d’Orin. Les Chroniques décrivent cinq siècles d’évolution, une monarchie constitutionnelle, un souverain actif, des élus et une justice indépendante. Les habitants disposent de droits indépendants de leur foi ; la Maison divine et l’État sont distincts."
+    },
+    {
+      "title": "Prospérité et transmission",
+      "body": "Les sept dossiers économiques couvrent les fondations, filières, niveau de vie, fiscalité, entreprises, commerce et applications au jeu. Le rapport économique relie les simulations sans transformer les hypothèses UM en barèmes officiels. Le réseau universitaire réunit les établissements déjà décrits, et développe la mobilité avec les Montagnes et Freya."
+    },
+    {
+      "title": "Commencer une aventure",
+      "body": "Choisir une région, un métier, un lieu de vie et un projet : études, famille, voyage, artisanat, secours, recherche, entreprise ou service public. Les fiches liées permettent de partir du royaume vers ses villes, ses habitants et ses aventures. Les quêtes sont des possibilités, non des événements déjà accomplis."
+    },
+    {
+      "title": "Continuité",
+      "body": "Première grande version encyclopédique. Les dates précises, paramètres fiscaux définitifs, institutions électorales encore ouvertes, monnaie et certaines données de transport restent à approfondir sans rouvrir toutes les régions. Le monde continue à évoluer avec les joueurs et les futurs développements des royaumes."
+    }
+  ],
+  "links": [
+    "ATL-ORI-PARCOURS",
+    "ORI-CIT-000",
+    "ORI-REG-001",
+    "ORI-REG-002",
+    "ORI-REG-003",
+    "ORI-REG-004",
+    "ORI-REG-005",
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-005-DOSSIER",
+    "ORI-ECO-006-DOSSIER",
+    "ORI-ECO-007-DOSSIER",
+    "ORI-FIN-001-UNIVERSITES",
+    "ORI-FIN-001-ORIGNAC",
+    "ORI-FIN-001-COTES",
+    "ORI-FIN-001-BRUMES",
+    "ORI-FIN-001-BASSINS",
+    "ORI-FIN-001-MARCHES",
+    "ORI-FIN-001-MOBILITE",
+    "ORI-FIN-001-JEUX",
+    "ORI-FIN-001-HISTOIRE",
+    "ORI-FIN-001-MEMOIRE",
+    "ORI-FIN-001-INSTITUTIONS",
+    "ORI-FIN-001-VIE",
+    "ORI-FIN-001-AVENTURES",
+    "ORI-FIN-001-COOPERATION"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée réunie dans un espace institutionnel",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

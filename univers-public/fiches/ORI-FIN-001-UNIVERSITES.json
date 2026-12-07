@@ -1,0 +1,48 @@
+{
+  "id": "ORI-FIN-001-UNIVERSITES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le réseau universitaire royal d’Orinor",
+  "description": "Les établissements d’Orinor forment un réseau de coopération et non une université unique. Le savoir circule entre la capitale, les cinq régions, les Montagnes de l’Aube et le royaume de Freya.",
+  "introduction": "Les établissements d’Orinor forment un réseau de coopération et non une université unique. Le savoir circule entre la capitale, les cinq régions, les Montagnes de l’Aube et le royaume de Freya.",
+  "sections": [
+    {
+      "title": "Présentation",
+      "body": "Les établissements d’Orinor forment un réseau de coopération et non une université unique. Le savoir circule entre la capitale, les cinq régions, les Montagnes de l’Aube et le royaume de Freya."
+    },
+    {
+      "title": "Institutions et histoire",
+      "body": "À Orélys, l’Université royale et sa rectrice Lyséa Amandel coordonnent certaines formations civiques. Clairseuil réunit le Cercle académique, la Grande École des Arts Magiques et les archives. Les écoles des Côtes, des Hautes Terres et des Bassins conservent leurs directions. Orignac développe un pôle agronomique réparti dans les terroirs. Une convention commune organise les passerelles, les bibliothèques, les stages et les échanges, sans imposer de programme unique."
+    },
+    {
+      "title": "Transmission et possibilités de jeu",
+      "body": "CB3.2 prévoit au moins sept grands pôles à terme pour les Montagnes de l’Aube, des spécialités non exclusives, bourses et compétitions. Le réseau oridorien est un développement des Chroniques inspiré de ces principes, non une réalisation attribuée à cette séance. Le conseil de coopération proposé réunit établissements, artisans et étudiants ; il n'a pas autorité sur les îles divines. Les études restent ouvertes indépendamment de la foi, avec qualifications selon la discipline."
+    }
+  ],
+  "links": [
+    "ORI-FIN-001-ROYAUME",
+    "ORE009-ACADEMIES-UNIVERSITE",
+    "ATL-MARCHES-001-482964F2B9",
+    "ATL-MARCHES-003-DD25DF65D9",
+    "ATL-MARCHES-004-4480EDFBE4",
+    "ORI-FIN-001-ORIGNAC",
+    "ORI-FIN-001-COTES",
+    "ORI-FIN-001-BRUMES",
+    "ORI-FIN-001-BASSINS",
+    "ORI-FIN-001-MARCHES",
+    "ORI-FIN-001-MOBILITE",
+    "ORI-FIN-001-JEUX"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et lecteurs",
+    "credit": "Illustration d’ambiance publique existante, Site Chroniques."
+  },
+  "provenance": "Création des Chroniques, environ cinq siècles après L’Odyssée ; clôture éditoriale du royaume, décisions du créateur et sources publiques existantes consultées le 6 décembre 2026. CB3.2 (réseau et compétitions), CB38 P30001–30100 (Duchaine), CB39 P04572–06381, P09060–12437 et P18247–18851 (délégation), CB43 p.464–465 et CB44 p.512–513 (interuniversité), rectification publique MAR003. Les phases contemporaines ne sont pas des faits joués. Références détaillées dans les fiches liées.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

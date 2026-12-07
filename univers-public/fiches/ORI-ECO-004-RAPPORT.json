@@ -30,6 +30,10 @@
     {
       "title": "Suite du grand dossier",
       "body": "Les trois dossiers complémentaires traitent de la création d’entreprise et du patrimoine, du commerce international et des applications au jeu. Ils prolongent les hypothèses des lots 001 à 004, avec des exemples chiffrés et des aventures ouvertes."
+    },
+    {
+      "title": "La place de l’économie dans le royaume",
+      "body": "Le grand dossier du Saint Royaume relie cette synthèse aux régions, à l’histoire, aux institutions et au réseau universitaire. Les hypothèses numériques demeurent identiques."
     }
   ],
   "links": [
@@ -62,14 +66,16 @@
     "ORI-ECO-004-STABILITE",
     "ORI-ECO-005-DOSSIER",
     "ORI-ECO-006-DOSSIER",
-    "ORI-ECO-007-DOSSIER"
+    "ORI-ECO-007-DOSSIER",
+    "ORI-FIN-001-ROYAUME",
+    "ORI-FIN-001-UNIVERSITES"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",
     "alt": "Marché fluvial, péniches au confluent et balance de laiton",
     "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance. ; complément ORINOR-FIN-001.",
   "geographie": {
     "territoire": "orinor",
     "nomTerritoire": "Saint Royaume d’Orinor",
