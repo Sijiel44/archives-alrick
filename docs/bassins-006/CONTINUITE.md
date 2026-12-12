@@ -1,0 +1,5 @@
+# Continuité et questions ouvertes
+
+Population régionale 340 000 inchangée. Ce lot approfondit la personnalité BAS005-ELYSTRAN, le groupe BAS003-ORFEVRE-DIVIN, la magie BAS005-TISSAGE-GESTES et la formation BAS005-VOIE-OEUVRE, sans créer de doublons. Trois Orfèvres supplémentaires sont des créations singulières de nature consciente indéterminée, pas trois nouveaux PNJ conscients. MON-005 fournit des domaines de réflexion, pas une preuve d'âme ou de création de conscience. La fiche individuelle de Kagen n'a pas été obtenue ; ne pas extrapoler au-delà de MON-005. Pas de nouveau siège, ascension ou titre chevaleresque.
+
+Les Veirak, anciennement Veyrac (alias technique), restent les héritiers du développement du monorail d'Orin et Brégan (PROJ-CB38-TRANSPORT-GUIDE ; correction #210). Les nouvelles œuvres et activités ne fondent pas de ligne, horaire ou réseau supplémentaire. L'Azur des Couronnes garde son état de projet de prestige. Les personnages et lieux de ce lot élargissent la vie ordinaire des villages sans nouveaux découpages. Les quatre enrichissements doivent conserver leur code et leur adresse lors de publication.
