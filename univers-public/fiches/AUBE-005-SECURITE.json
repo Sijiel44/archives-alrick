@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-005-SECURITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Torngard — sécurité civile, justice et secours",
+  "description": "La stabilité de la capitale repose sur des services compétents et des droits effectifs.",
+  "introduction": "La stabilité de la capitale repose sur des services compétents et des droits effectifs.",
+  "sections": [
+    {
+      "title": "La protection des habitants",
+      "body": "Les gardes civiles assurent les missions prévues par leurs compétences ; les secours interviennent pour accidents, incendies et événements de montagne. La protection des institutions nationales et la défense territoriale relèvent de responsabilités distinctes. Aucun grade ni effectif n’est fixé."
+    },
+    {
+      "title": "Justice et recours",
+      "body": "Les autorités judiciaires examinent les faits, compétences et procédures. Les habitants peuvent contester une décision ou demander protection. Le Palais et les Conseils ne remplacent pas les juges ; les agents n’obtiennent pas des droits supplémentaires en raison de leur origine ou de leur foi."
+    },
+    {
+      "title": "Prévention",
+      "body": "La ville développe normes des ateliers, circulation des foules, maintenance des ouvrages et formation aux secours. Les technologies magiques nécessitent contrôle, personnel qualifié et entretien. Les plans opérationnels détaillés restent aux institutions compétentes."
+    },
+    {
+      "title": "À la table",
+      "body": "Les PJ peuvent porter assistance lors d’un accident, aider à orienter les voyageurs ou témoigner dans une enquête. Une mission de guilde ne confère pas un pouvoir de police ; les décisions de justice restent aux autorités."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-002-SECURITE",
+    "AUBE-002-JUSTICE",
+    "AUBE-005-SERVICES"
+  ],
+  "art": {
+    "src": "./media/frontieres/dernier-secours.webp",
+    "alt": "Illustration d’entraide et de secours",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-COEUR"
+  }
+}

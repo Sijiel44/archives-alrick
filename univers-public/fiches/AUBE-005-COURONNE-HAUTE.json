@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-005-COURONNE-HAUTE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Couronne Haute — quartier des institutions",
+  "description": "Le quartier où se rencontrent les institutions du royaume et les demandes des habitants.",
+  "introduction": "Le quartier où se rencontrent les institutions du royaume et les demandes des habitants.",
+  "sections": [
+    {
+      "title": "Le visage du quartier",
+      "body": "Des cours publiques, salles de réunion, bureaux et galeries de circulation forment un ensemble institutionnel contemporain. La pierre travaillée et les boiseries donnent aux bâtiments un caractère chaleureux ; les entrées et services sont adaptés aux différents usagers. Le Palais et les Conseils demeurent distincts."
+    },
+    {
+      "title": "Maison des Dossiers Ouverts",
+      "body": "Le carnet existant situe ce service de consultation civique dans le quartier. Il aide à consulter comptes rendus, pétitions, décisions et recours accessibles. Les dossiers protégés demeurent confidentiels ; l’établissement n’est pas l’intégralité des archives royales. Elda Porte-Papier et Neris Veille-encre y ont leurs attaches."
+    },
+    {
+      "title": "La journée d’un habitant",
+      "body": "Un artisan vient demander l’état d’un contrat ; une délégation cherche à savoir quelle autorité peut répondre à son village ; un étudiant assiste à une séance publique. Les personnels orientent les demandes, sans donner de faveur ni de décision à la place de l’autorité compétente."
+    },
+    {
+      "title": "À la table",
+      "body": "La pétition d’hier, issue du carnet existant, demande d’examiner une date incohérente. Les joueurs peuvent vérifier les copies et protéger les témoins. Aucun accès aux quartiers privés du Palais n’est requis."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-PALAIS",
+    "AUBE-005-CONSEILS",
+    "AUBE-005-PERSONNES-CIVIQUES",
+    "AUBE-002-SAISINE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée et délibérations, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-COEUR"
+  }
+}

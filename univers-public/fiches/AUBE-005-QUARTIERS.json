@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-005-QUARTIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Torngard — les six quartiers historiques de lecture",
+  "description": "Une ville organisée autour de six secteurs déjà présents dans GEO-008 et le carnet de terrain.",
+  "introduction": "Une ville organisée autour de six secteurs déjà présents dans GEO-008 et le carnet de terrain.",
+  "sections": [
+    {
+      "title": "Couronne Haute et Halles de l’Aube",
+      "body": "La première concentre fonctions gouvernementales et audiences ; les secondes réunissent commerces, fournisseurs et restauration. Leurs limites physiques restent à cartographier. Les lieux associés sont Maison des Dossiers Ouverts et Auberge du Coq et de la Boussole."
+    },
+    {
+      "title": "Veillées et Porte des Ambassades",
+      "body": "Les salles de rencontre, théâtres et maisons d’accueil prolongent l’héritage des Veillées. Les délégations, hôtelleries, traducteurs et écoles de protocole animent la Porte des Ambassades. Les adresses existantes sont le Théâtre des Langues Partagées et l’École des Messagers Clairs."
+    },
+    {
+      "title": "Faubourgs et Jardin",
+      "body": "Les Faubourgs des Métiers accueillent familles, ateliers et Chambre des Approvisionnements. Le Jardin de la Racine est attesté ; le Pavillon des Veilles est un complément contemporain, non un bâtiment visité par Orin."
+    },
+    {
+      "title": "Une carte à venir",
+      "body": "Les six secteurs fournissent des repères de jeu. Le schéma historique est relationnel, sans nord ni échelle. La croissance de la capitale peut ajouter des quartiers résidentiels, infrastructures et établissements sans déplacer les repères anciens. Aucun périmètre cadastral ou nombre d’habitants n’est encore fixé."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-COURONNE-HAUTE",
+    "AUBE-005-HALLES",
+    "AUBE-005-VEILLEES",
+    "AUBE-005-AMBASSADES",
+    "AUBE-005-FAUBOURGS",
+    "AUBE-005-RACINE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités, ambiance de montagne",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

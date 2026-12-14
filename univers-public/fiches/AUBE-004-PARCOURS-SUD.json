@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-004-PARCOURS-SUD",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Voyager dans le Sud — des terroirs aux grands ports",
+  "description": "Découvrir la constellation de Bordeciel par ses métiers, son alimentation et ses savoirs.",
+  "introduction": "Découvrir la constellation de Bordeciel par ses métiers, son alimentation et ses savoirs.",
+  "sections": [
+    {
+      "title": "Les circuits",
+      "body": "Une étude des filières alimentaires associe Entre-Rives et Rochemoisson ; une étude du vivant relie Mérien et Elenrith ; une étude industrielle et commerciale compare Kharven, Riveclaire et Valbrume. Bordeciel propose des services et formations transversales sans être un passage obligatoire."
+    },
+    {
+      "title": "Les étapes rurales",
+      "body": "Belle-Rive, Saulerive, Coteaux de Mirabelle, Hautes-Herbes et Beauchemin sont les localités déjà nommées dans les sources. Les voyageurs peuvent rencontrer producteurs, enseignants et transporteurs, en respectant les droits d’usage des terres."
+    },
+    {
+      "title": "Les réseaux",
+      "body": "Le rail, les voies fluviales et maritimes, les chemins locaux et les itinéraires de repli seront étudiés à partir de la carte physique. La proximité économique n’établit ni une liaison directe ni une frontière politique."
+    },
+    {
+      "title": "Scène à jouer",
+      "body": "Une compagnie organise un salon des produits et inventions. Les PJ choisissent fournisseurs, hébergement et transport, puis négocient l’accueil d’exposants de plusieurs régions."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-SUD",
+    "AUBE-004-CIRCULATION",
+    "AUBE-004-BORDECIEL",
+    "AUBE-004-VALBRUME",
+    "AUBE-004-ENTRE-RIVES",
+    "AUBE-004-MERIEN",
+    "AUBE-004-KHARVEN",
+    "AUBE-004-RIVECLAIRE",
+    "AUBE-004-ROCHEMOISSON",
+    "AUBE-004-ELENRITH"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Paysage du Mérien, ambiance rurale",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Complément AUBE-004 du 13 décembre 2026 : GEO-001, atlas-schema-regional, Atlas V02 v1.5 et v1.8, continuité V06, dossier AUBE-004. Les parcours sont des circuits thématiques, non des routes confirmées ; les étapes de jeu sont des créations contemporaines.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-SUD"
+  }
+}

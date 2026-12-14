@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-005-HISTOIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Torngard — cinq siècles de vie politique",
+  "description": "Du transfert de la capitale à la grande ville des Conseils et des peuples.",
+  "introduction": "Du transfert de la capitale à la grande ville des Conseils et des peuples.",
+  "sections": [
+    {
+      "title": "L’héritage dynastique",
+      "body": "Torngard est le siège de la Couronne à l’époque de L’Odyssée. L’Atlas historique associe son ascension au règne de Torgarl ; la date et la procédure du transfert depuis Aldhammar restent inconnues. Aldhammar demeure le lieu de naissance d’Orin et l’ancienne capitale. CB42, échanges 95–96, distingue explicitement le projet de résidence d’Orin à Aldhammar du siège politique de Torngard."
+    },
+    {
+      "title": "Le Grand Colloque",
+      "body": "Les débats de CB32 et leurs suites construisent les quatre voies de représentation. Le Colloque s’achève pendant l’absence d’Orin, conserve des commissions et établit un mécanisme de révision. Les durées rapportées dans CB36 demandent encore un raccord chronologique précis ; aucun anniversaire exact n’est fixé."
+    },
+    {
+      "title": "Les cinq siècles suivants",
+      "body": "Le développement contemporain se lit en quatre phases thématiques : consolidation des institutions, extension des services et des quartiers, croissance des échanges entre les constellations, puis maturité multiculturelle. Ces phases se recouvrent ; aucune dynastie ni date de règne nouvelle n’est affirmée."
+    },
+    {
+      "title": "La mémoire vivante",
+      "body": "Le patrimoine politique est conservé dans des archives, places et salles de délibération. Les habitants peuvent discuter des choix historiques plutôt que célébrer un récit unique. Les Veillées et le Jardin de la Racine restent des repères de la capitale."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "REG-MDA-002",
+    "AUBE-002-REVISION",
+    "AUBE-005-VEILLEES",
+    "AUBE-005-RACINE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités, ambiance de montagne",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

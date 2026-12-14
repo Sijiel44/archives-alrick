@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-005-VEILLEES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Quartier des Veillées — les cultures en partage",
+  "description": "Le quartier culturel hérite de rencontres réellement organisées durant le Grand Colloque et ses suites.",
+  "introduction": "Le quartier culturel hérite de rencontres réellement organisées durant le Grand Colloque et ses suites.",
+  "sections": [
+    {
+      "title": "La première Veillée",
+      "body": "CB32 p.490–497 et 595–659 documente la Veillée nahrim. Les participants décident de ce qu’ils partagent ; leurs traditions ne sont pas réduites à une seule voix."
+    },
+    {
+      "title": "Les Sept-Foyers et le Mérien",
+      "body": "Dans le récit rétrospectif CB36, Vaëra et les autres racontent une Veillée des Sept-Foyers où les Orcs amènent familles, conteurs, anciens, tanneurs et cuisiniers. La Veillée mérienne propose des parcours, objets, jeux et récits, avec des interprétations différentes. Ces événements ont eu lieu en l’absence d’Orin ; ils lui sont racontés à son retour, et il ne faut pas en faire un participant."
+    },
+    {
+      "title": "Le théâtre et les places",
+      "body": "Le Théâtre des Langues Partagées est le lieu déjà proposé dans le carnet. Les Chroniques prolongent ces rencontres par ateliers, concerts, cuisine, expositions et débats volontaires. Lysanne des Veillées organise des événements sans parler au nom de toutes les communautés."
+    },
+    {
+      "title": "Une fête toujours vivante",
+      "body": "Les Veillées ne sont pas une compétition entre peuples ni la reconstitution obligatoire du Colloque. Les habitants choisissent les thèmes, peuvent refuser une participation et sont rémunérés lorsqu’un travail est commandé. Les calendriers précis restent ouverts."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-CULTURE",
+    "AUBE-005-PERSONNES-CIVIQUES",
+    "AUBE-005-CHANTEMARCHES",
+    "CULT-MDA-001"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Traditions et ouvrages des Montagnes",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-COEUR"
+  }
+}

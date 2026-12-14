@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-005-COURTIL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Courtil-d’Aube — les potagers de la capitale",
+  "description": "Un dossier de bassin rural complémentaire du village existant, sans changer son code village-courtil-daube.",
+  "introduction": "Un dossier de bassin rural complémentaire du village existant, sans changer son code village-courtil-daube.",
+  "sections": [
+    {
+      "title": "Les habitants et les métiers",
+      "body": "Les potagers, moulins, conserves et petites exploitations alimentent le commerce de proximité. Sivane Main-de-Terre, maraîchère humaine, défend les ouvriers agricoles ; Keldan Moulin-Doux, meunier nain, tient à la réputation de ses apprentis."
+    },
+    {
+      "title": "Le Beurre d’Aube",
+      "body": "L’auberge et ses repas de ferme accueillent travailleurs, fournisseurs et voyageurs. Le développement contemporain propose des ateliers de transformation, un espace de livraison partagé et des jardins d’apprentissage ; aucune adresse ni trajet précis n’est fixé."
+    },
+    {
+      "title": "L’économie du village",
+      "body": "Les producteurs peuvent mutualiser stockage et distribution vers les Halles de Torngard, selon contrats. Les commandes publiques exigent un responsable identifié. La prospérité permet de financer entretien, formation et services, sans rendre les exploitations invulnérables."
+    },
+    {
+      "title": "Quêtes existantes",
+      "body": "La commande annulée, le grand bois du moulin et la garde des greniers sont conservés. Un contrat de guilde peut porter sur les réserves, l’observation des traces et la protection des denrées ; un monstre n’est qu’une possibilité de scène, pas une présence imposée."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-HALLES",
+    "AUBE-005-COMMERCE",
+    "AUBE-005-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Paysage du Mérien, ambiance rurale",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

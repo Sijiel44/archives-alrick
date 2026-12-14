@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-005-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Torngard — contrats et aventures de proximité",
+  "description": "Un carnet de départ pour des aventures civiles, artisanales et culturelles de bas niveau.",
+  "introduction": "Un carnet de départ pour des aventures civiles, artisanales et culturelles de bas niveau.",
+  "sections": [
+    {
+      "title": "Cinq histoires déjà créées",
+      "body": "Les signatures de la Veillée, La commande qui n’existe plus, La fête sans spectacle, La pétition d’hier et Le contrat sans destinataire restent les cinq quêtes urbaines des carnets. Les deux villages conservent quatre quêtes et deux contrats facultatifs."
+    },
+    {
+      "title": "Trois nouvelles missions",
+      "body": "Les lampes de la cour : Odrik sollicite un relevé des besoins d’éclairage d’une place ; les PJ comparent usages, maintenance et confort. Le premier stage : Ilyane cherche des témoignages sur un droit de passage rural ; les PJ organisent des rencontres volontaires. Les chambres de la délégation : Maëra doit accueillir des visiteurs aux besoins différents ; les PJ recherchent des solutions d’hébergement et de transport."
+    },
+    {
+      "title": "Des récompenses utiles",
+      "body": "Rémunération négociée selon durée et frais, invitation à un atelier, cours de langue, formation de métier, recommandation auprès d’un maître ou remboursement du transport. Les avantages restent des propositions de récompense, sans bonus 5d6 ni tarif obligatoire."
+    },
+    {
+      "title": "Conduire la partie",
+      "body": "Chaque mission comporte un besoin, des interlocuteurs et une décision ouverte. Les autorités locales restent responsables des décisions publiques. Les PJ peuvent réussir par étude, négociation, création ou secours. Les scènes n’ont pas été jouées dans L’Odyssée et ne présument aucune rencontre avec Orin."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-PERSONNES-CIVIQUES",
+    "AUBE-005-PERSONNES-METIERS",
+    "AUBE-005-COURTIL",
+    "AUBE-005-CHANTEMARCHES"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs et chemins",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-COEUR"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-005-CONSEILS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les maisons des Conseils de Torngard",
+  "description": "Les quatre Conseils et leur coordination nationale disposent d’espaces de travail et de délibération.",
+  "introduction": "Les quatre Conseils et leur coordination nationale disposent d’espaces de travail et de délibération.",
+  "sections": [
+    {
+      "title": "Quatre fonctions",
+      "body": "Terres : aménagement et compétences territoriales. Communes : besoins des villes et villages. Métiers et Savoirs : formation, travail et techniques. Peuples et Chartes : engagements et représentations. Le Grand Conseil traite les sujets transversaux, sans revoter toute décision locale."
+    },
+    {
+      "title": "Des espaces partagés",
+      "body": "Le développement urbain propose des salles adaptées à des délégations de tailles variables, bureaux de commission, espaces de consultation et services de traduction. Les différentes institutions peuvent utiliser des locaux proches sans que la proximité implique subordination. Le nombre, la forme et les sièges exacts restent ouverts."
+    },
+    {
+      "title": "Le droit de participer",
+      "body": "Une demande peut remonter par une commune, un métier ou une communauté. Les agents de l’administration commune exécutent les décisions valides et conservent les traces. Une audience ouverte ne rend pas tous les dossiers publics."
+    },
+    {
+      "title": "À la table",
+      "body": "Une vallée souhaite relier deux services de transport. Les PJ aident à constituer le dossier, estimer entretien et besoins, puis présenter les éléments aux autorités concernées. La solution n’est pas imposée par la Couronne."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-002-TERRES",
+    "AUBE-002-COMMUNES",
+    "AUBE-002-METIERS",
+    "AUBE-002-PEUPLES",
+    "AUBE-002-GRAND-CONSEIL",
+    "AUBE-005-COURONNE-HAUTE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée et délibérations, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-COEUR"
+  }
+}

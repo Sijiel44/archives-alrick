@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-005-FAUBOURGS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Faubourgs des Métiers",
+  "description": "La capitale des institutions est aussi une ville de travailleurs, de familles et d’entrepreneurs.",
+  "introduction": "La capitale des institutions est aussi une ville de travailleurs, de familles et d’entrepreneurs.",
+  "sections": [
+    {
+      "title": "Habiter et produire",
+      "body": "Ateliers, logements, chantiers, cafés, jardins de proximité et dépôts structurent le secteur. Les activités bruyantes ou dangereuses sont organisées avec des protections et des espaces adaptés. La ville valorise le métier et la transmission sans imposer une profession en fonction du peuple."
+    },
+    {
+      "title": "La Chambre des Approvisionnements",
+      "body": "Association de fournisseurs déjà proposée dans le carnet. Elle facilite les échanges de commandes et délais de paiement, sans monopole ni autorité judiciaire. Alven Deux-Mesures contrôle des achats de petits ateliers ; Marnic peut être un interlocuteur commercial."
+    },
+    {
+      "title": "Formation et développement",
+      "body": "Des parcours d’apprentissage relient les établissements de Torngard aux savoir-faire de Skalor, Forgeciel et des autres cités. Les petites entreprises peuvent coopérer sur des contrats plus importants, financer leurs équipements et maintenir une réserve de trésorerie."
+    },
+    {
+      "title": "À la table",
+      "body": "La commande qui n’existe plus et le contrat sans destinataire mettent en jeu les anciens mandats et les fournisseurs. Les PJ peuvent trouver un bénéficiaire légal, proposer un rachat ou organiser une restitution."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-COMMERCE",
+    "AUBE-005-PERSONNES-METIERS",
+    "AUBE-003-TRAVAIL"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Traditions et ouvrages des Montagnes",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-COEUR"
+  }
+}
