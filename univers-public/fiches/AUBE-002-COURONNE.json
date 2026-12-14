@@ -1,0 +1,40 @@
+{
+  "id": "AUBE-002-COURONNE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La Couronne des Montagnes de l’Aube",
+  "description": "La monarchie constitue le point d’unité d’un royaume de peuples, de cités et de chartes. Elle n’est pas propriétaire de la population ni de toutes les terres. Torngard accueille ses institutions ; Aldhammar conserve la mémoire dynastique.",
+  "introduction": "La monarchie constitue le point d’unité d’un royaume de peuples, de cités et de chartes. Elle n’est pas propriétaire de la population ni de toutes les terres. Torngard accueille ses institutions ; Aldhammar conserve la mémoire dynastique.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "La monarchie constitue le point d’unité d’un royaume de peuples, de cités et de chartes. Elle n’est pas propriétaire de la population ni de toutes les terres. Torngard accueille ses institutions ; Aldhammar conserve la mémoire dynastique."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "Héritage : le Grand Colloque maintient les compétences réservées au souverain et distingue la Couronne comme autorité administrative de l’autorité compétente pour décider. Les agents exécutent les décisions valides. Le modèle des Chroniques conserve une Couronne active : représentation extérieure, continuité des institutions, protection du royaume et arbitrage dans les limites des chartes. La liste précise des prérogatives, les conditions de renvoi et de succession restent à établir après examen des sources."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "Une audience peut opposer deux intérêts légitimes, par exemple sécurité d’un col et circulation des marchandises. Le souverain ne remplace pas systématiquement les autorités locales ni le juge. Le nom du titulaire à l’époque des Chroniques n’est pas fixé dans cette fiche."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "REG-MDA-002",
+    "AUBE-002-GRAND-CONSEIL",
+    "AUBE-002-JUSTICE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Grandes Cités",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}
