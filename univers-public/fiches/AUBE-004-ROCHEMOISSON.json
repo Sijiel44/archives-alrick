@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-ROCHEMOISSON",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Rochemoisson — le grenier des plaines",
+  "description": "Agriculture, élevage et réserves alimentaires de grande capacité.",
+  "introduction": "Agriculture, élevage et réserves alimentaires de grande capacité.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Rochemoisson est identifiée comme cité fortifiée et grenier agricole des plaines méridionales. Torgalville apparaît comme un ancien nom de projet possible, non une seconde cité."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Son bassin comprend exploitations, marchés et établissements de conservation à développer. Les fortifications protègent une ville habitée, non un ensemble d’entrepôts sans vie. Les travailleurs agricoles, techniciens, familles et entrepreneurs bénéficient des services du réseau."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Céréales, élevage, transformation, stockage, semences et réserves constituent sa spécialité. Une partie des capacités peut participer aux réserves stratégiques du royaume selon contrat et gouvernance. Le stockage, l’eau et la diversité des cultures doivent être pris en compte."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Un groupe accompagne une étude sur la conservation des récoltes et propose des débouchés aux producteurs. Les quantités de stocks et les besoins alimentaires seront calculés après démographie."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-SUD",
+    "ATL-SUD-001",
+    "AUBE-004-ENTRE-RIVES",
+    "AUBE-004-RESSOURCES"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Paysage méridional du Mérien, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-SUD"
+  }
+}

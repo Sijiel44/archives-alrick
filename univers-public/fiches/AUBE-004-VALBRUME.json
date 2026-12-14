@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-VALBRUME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le bassin maritime et fluvial de Valbrume",
+  "description": "Chantiers, navigation et échanges avec l’arrière-pays.",
+  "introduction": "Chantiers, navigation et échanges avec l’arrière-pays.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Valbrume relie le grand système fluvial aux échanges maritimes. La relation avec les eaux de Dornaël est documentée, sans connaître la totalité du tracé du cours d’eau ni ses distances."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Ancienne grande cité des traditions artisanales, devenue un pôle de la constellation méridionale. L’histoire du duché d’Édric et de Maëlya, le Grand Banc, les jardins et les établissements navals demandent leur propre enrichissement ; aucun descendant ou titulaire contemporain n’est fixé ici."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Construction navale, ports, pilotage, transport, commerce, langues et tourisme soutiennent les activités. Les échanges avec Dornaël concernent qualité des eaux, usages et flux ; ceux avec Entre-Rives concernent productions et ravitaillement. Le rail et les ports s’articulent par services logistiques."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Les joueurs accompagnent une commande de chantier ou une mission de conservation du patrimoine. L’Hirondelle de Sören et La Flèche de Valbrume d’Édric restent des navires distincts dans les futurs dossiers."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-SUD",
+    "REG-VAL-001",
+    "CULT-VAL-001",
+    "AUBE-004-EAUX"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Chantiers de Valbrume, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-SUD"
+  }
+}

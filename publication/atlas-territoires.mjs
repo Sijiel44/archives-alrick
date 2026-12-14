@@ -3,6 +3,160 @@ import { orinorEntries, orinorRegions } from './orinor-atlas-data.mjs';
 import { fichesPubliques } from './univers-public.mjs';
 
 const geography = new Map(fichesPubliques.filter(f=>f.geographie).map(f=>[f.id,f.geographie]));
+// AUBE-004: rattachements de lecture, pas des frontières politiques.
+const aubeLegacy = {
+  "GEO-001": [
+    null,
+    "guide"
+  ],
+  "REG-MDA-001": [
+    null,
+    "guide"
+  ],
+  "REG-MDA-002": [
+    "AUBE-004-COEUR",
+    "guide"
+  ],
+  "REG-MDA-003": [
+    "AUBE-004-COEUR",
+    "guide"
+  ],
+  "REG-MDA-004": [
+    "AUBE-004-COEUR",
+    "guide"
+  ],
+  "ATL-SUD-001": [
+    "AUBE-004-SUD",
+    "guide"
+  ],
+  "ATL-NOR-001": [
+    "AUBE-004-NORD",
+    "guide"
+  ],
+  "REG-MER-001": [
+    "AUBE-004-SUD",
+    "guide"
+  ],
+  "REG-RIV-001": [
+    "AUBE-004-SUD",
+    "city"
+  ],
+  "REG-VAL-001": [
+    "AUBE-004-SUD",
+    "city"
+  ],
+  "GEO-CB1-VALBRUME": [
+    "AUBE-004-SUD",
+    "city"
+  ],
+  "GEO-CB2-ENTRE-RIVES": [
+    "AUBE-004-SUD",
+    "locality"
+  ],
+  "GEO-021": [
+    "AUBE-004-SUD",
+    "guide"
+  ],
+  "CULT-MDA-001": [
+    "AUBE-004-COEUR",
+    "lore"
+  ],
+  "CULT-VAL-001": [
+    "AUBE-004-SUD",
+    "lore"
+  ],
+  "CULT-MER-001": [
+    "AUBE-004-SUD",
+    "lore"
+  ],
+  "GEO-007": [
+    "AUBE-004-COEUR",
+    "city"
+  ],
+  "GEO-008": [
+    "AUBE-004-COEUR",
+    "city"
+  ],
+  "GEO-009": [
+    "AUBE-004-COEUR",
+    "city"
+  ],
+  "GEO-010": [
+    "AUBE-004-COEUR",
+    "city"
+  ],
+  "GEO-011": [
+    "AUBE-004-COEUR",
+    "city"
+  ],
+  "GEO-012": [
+    "AUBE-004-COEUR",
+    "city"
+  ],
+  "GEO-013": [
+    "AUBE-004-COEUR",
+    "city"
+  ],
+  "village-banc-de-roche": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-brumecaille": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-chantemarches": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-clair-reflet": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-courtil-daube": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-degel-court": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-garde-ponts": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-haut-soufflet": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-mousselune": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-perron-vieux": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-pied-des-cendres": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-quatre-bornes": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-rive-cendre": [
+    "AUBE-004-COEUR",
+    "locality"
+  ],
+  "village-trois-foyers": [
+    "AUBE-004-COEUR",
+    "locality"
+  ]
+};
+for (const [id,[region,type]] of Object.entries(aubeLegacy)) {
+  if (!geography.has(id)) geography.set(id,{territoire:'montagnes-de-laube',nomTerritoire:'Royaume des Montagnes de l’Aube',region:region||undefined,type});
+}
 const territories = new Map([['orinor','Saint Royaume d’Orinor']]);
 for (const geo of geography.values()) territories.set(geo.territoire,geo.nomTerritoire);
 const places = new Map(orinorEntries.map(entry => [entry.id, entry]));

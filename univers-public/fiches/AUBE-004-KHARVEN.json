@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-KHARVEN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Kharven — la Cité des Rouages",
+  "description": "Contreforts, industrie mécanique et production ferroviaire.",
+  "introduction": "Contreforts, industrie mécanique et production ferroviaire.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Kharven est le pôle industriel des contreforts dans la constellation de Bordeciel. Les sources l’associent aux machines, rails, locomotives et production en série. Aucun emplacement exact de gisement, atelier ou gare n’est encore fixé."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Dans les Chroniques, une cité productive peut accueillir ingénieurs, mécaniciens, familles ouvrières, fournisseurs et étudiants. Le développement urbain prévoit des quartiers mixtes, écoles professionnelles et services, distincts des emprises industrielles. Les acteurs et institutions nommés seront créés dans le lot local."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "La ville transforme matériaux et composants en machines réparables, outils et équipements de transport. Les liens avec Forgeciel et Skalor permettent la spécialisation sans dépendance exclusive. Les installations demandent entretien, sûreté, ressources et gestion des déchets."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Une commande de machine entraîne des échanges entre plusieurs cités ; les PJ peuvent choisir une solution fiable, réparable et adaptée aux besoins de l’utilisateur."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-SUD",
+    "ATL-SUD-001",
+    "AUBE-002-PROSPERITE",
+    "AUBE-003-TRAVAIL"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-SUD"
+  }
+}

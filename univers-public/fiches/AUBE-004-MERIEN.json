@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-004-MERIEN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le réseau territorial du Mérien",
+  "description": "Lisières, communautés forestières et institutions du vivant.",
+  "introduction": "Lisières, communautés forestières et institutions du vivant.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Le Mérien constitue un ensemble de lisières, villages, marchés, écoles et communautés, pas une métropole unique. Sa diversité géographique et ses relations avec Entre-Rives et les Nahrim précèdent le projet de Bordeciel."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "La demande d’intégration a reçu une acceptation politique dans la campagne ; sa formalisation finale et ses compétences contemporaines restent à vérifier. Le réseau mérien garde ses propres représentants et pratiques locales. Les Nahrim ne constituent pas une autorité unique imposée à l’ensemble du Mérien."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Foresterie, cultures adaptées, savoirs du vivant, artisanat et échanges de terroirs permettent une économie locale prospère. Les écoles et institutions peuvent coopérer avec Elenrith et Entre-Rives. Les projets d’infrastructure respectent les usages des eaux, terres et communautés."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Des villages souhaitent mettre en commun un service de formation ou une réserve de semences. Les PJ consultent les représentants réels plutôt que supposer une décision uniforme du Mérien."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-SUD",
+    "REG-MER-001",
+    "CULT-MER-001",
+    "PEU-NAH-001",
+    "AUBE-002-STATUTS"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Paysage méridional du Mérien, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-SUD"
+  }
+}

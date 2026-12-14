@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-004-CIRCULATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les grandes circulations des trois ensembles",
+  "description": "Les voies de communication sont une infrastructure de prospérité et de résilience.",
+  "introduction": "Les voies de communication sont une infrastructure de prospérité et de résilience.",
+  "sections": [
+    {
+      "title": "Repères",
+      "body": "Les voies de communication sont une infrastructure de prospérité et de résilience."
+    },
+    {
+      "title": "Fondements documentaires",
+      "body": "Les Sept Cités sont le pivot entre les constellations. Les axes historiques comprennent cols orientaux, caravanes, navigations fluviales et maritimes et premiers projets ferroviaires. CB38 et CB43 distinguent démonstration et déploiement. Les réseaux périphériques prévus évitent qu’un seul pôle concentre toute la circulation."
+    },
+    {
+      "title": "Organisation contemporaine",
+      "body": "Les Chroniques peuvent développer lignes commerciales, fret, voyageurs, relais, ports et routes de secours sur cette base. Le réseau réel devra suivre les reliefs et les eaux. Les gares, distances, capacités, horaires, prix et étapes d’ouverture ne sont pas encore établis pour l’ensemble du royaume. Un passage magique n’est pas une voie ordinaire accessible sans conditions."
+    },
+    {
+      "title": "À la table",
+      "body": "En jeu, le groupe peut choisir entre transport, itinéraire de repli et séjour local. Les futures fiches proposeront des coûts et durées cohérents avec la carte et les règles, sans convertir arbitrairement les UM d’Orinor."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-COEUR",
+    "AUBE-004-SUD",
+    "AUBE-004-NORD",
+    "AUBE-004-KELDRUN",
+    "AUBE-004-SEPT-PONTS",
+    "AUBE-004-KHARVEN",
+    "AUBE-002-SECURITE"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Paysage de la Grande Échine, illustration d’ambiance et non carte",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide"
+  }
+}

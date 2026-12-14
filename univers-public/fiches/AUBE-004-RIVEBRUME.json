@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-RIVEBRUME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Rivebrume — les portes du littoral nordique",
+  "description": "Ports, villages côtiers, pêche et construction navale.",
+  "introduction": "Ports, villages côtiers, pêche et construction navale.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Les sources associent le pôle à des ports et villages côtiers préexistants. Les Humains des Caps-Froids, Kobolds des Brisants et autres populations littorales figurent parmi les communautés concernées."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Les ports et communes conservent leurs usages et représentations ; les écoles de navigation et secours peuvent soutenir la mobilité des familles. Les lieux de mouillage, quartiers, îles éventuelles et juridictions restent à définir sans tracer un littoral arbitraire."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Pêche, salaisons, huiles, cordages, chantier naval, commerce côtier et sauvetage en mer forment une chaîne de valeur. Les recherches de météorologie et d’océanographie pratique prolongent l’orientation universitaire historique."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Un équipage cherche une solution de transport pendant une saison difficile. Les joueurs peuvent travailler avec les marins, artisans et secours sans transformer chaque voyage en catastrophe."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-NORD",
+    "ATL-NOR-001",
+    "AUBE-003-NORD-ROUTES",
+    "AUBE-003-NORD-ENTRELACS"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Chantiers de Valbrume, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-NORD"
+  }
+}

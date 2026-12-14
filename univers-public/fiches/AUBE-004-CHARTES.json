@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-CHARTES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Atlas politique — territoires à charte et alliances",
+  "description": "Un territoire peut appartenir au royaume, lui être associé ou simplement coopérer avec lui.",
+  "introduction": "Un territoire peut appartenir au royaume, lui être associé ou simplement coopérer avec lui.",
+  "sections": [
+    {
+      "title": "Repères",
+      "body": "Un territoire peut appartenir au royaume, lui être associé ou simplement coopérer avec lui."
+    },
+    {
+      "title": "Fondements documentaires",
+      "body": "L’état historique distingue Taagral et les Sept-Foyers (entrée votée), Mérien et Serravol (acceptation politique ; formalisation à recouper), Skeldvik et Khar-Dumek (ratifications ultérieures), Riveclaire (intégration après sortie négociée), la Ligue des Trois-Fleuves (association extérieure) et Lethrienne (alliance extérieure). Les chartes locales et les évolutions sur cinq siècles nécessitent une étude propre."
+    },
+    {
+      "title": "Organisation contemporaine",
+      "body": "Un bassin de vie, un réseau commercial et une circonscription politique ne sont pas synonymes. Le jarl de Skeldvik, les Trois Bannières de Khar-Dumek, le conseil civil de Serravol et Saryth doivent conserver leurs compétences documentées. Aucun découpage territorial arbitraire n’est attribué à ces territoires ; Orinor et Freya sont des royaumes distincts."
+    },
+    {
+      "title": "À la table",
+      "body": "Le Val des Hautes-Ailes bénéficie d’un pacte protégeant son cœur libre ; il n’est pas une province ordinaire. Une mission diplomatique peut négocier un service commun sans changer la souveraineté. Les futures cartes politiques n’afficheront une frontière qu’après recoupement."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-002-STATUTS",
+    "AUBE-002-CHARTES",
+    "REG-LIG-001",
+    "REG-RIV-001",
+    "AUBE-004-HAUTES-AILES"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Délibération institutionnelle, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide"
+  }
+}

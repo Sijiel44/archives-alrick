@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-004-BORDECIEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le bassin coordinateur de Bordeciel",
+  "description": "Grand pôle méridional, urbanisme, recherche et services.",
+  "introduction": "Grand pôle méridional, urbanisme, recherche et services.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Les sources présentent Bordeciel comme une capitale régionale planifiée, avec avenues, parcs, canaux, gares, espaces universitaires et techniques. CB36 la décrit encore comme chantier habité et utile, non achevé."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Dans les Chroniques, son bassin coordonne les services régionaux et accueille des institutions de recherche, formation, médecine, administration et échanges. L’Arbre-Monde architectural constitue un élément urbain distinct d’Yggdrasil lui-même ; aucune graine divine n’est assimilée à une centrale énergétique."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "La cité soutient la coopération entre les pôles méridionaux sans aspirer leurs institutions ni leurs ressources. Les réseaux de secours et de transport prévoient des itinéraires périphériques et des capacités distribuées. L’agglomération, les quartiers et la population seront dimensionnés dans son lot."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Une équipe aide des quartiers à choisir l’emplacement d’un équipement universitaire ou d’un marché régional. Les décisions reposent sur les usages, non sur la symétrie d’un plan."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-SUD",
+    "ATL-SUD-001",
+    "AUBE-003-EDUCATION"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Paysage méridional du Mérien, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-SUD"
+  }
+}

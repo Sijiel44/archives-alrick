@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-SYLVEHAUTE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Sylvehaute — le pays des forêts du Nord",
+  "description": "Réseau forestier, savoirs du vivant et médecine.",
+  "introduction": "Réseau forestier, savoirs du vivant et médecine.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Sylvehaute est un pôle construit autour de communautés forestières, dont Ursari boréaux, Trolls des Mousses-Grises et Elfes de Brume-Pâle. Il ne faut pas supposer une métropole occupant toute la forêt."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "La coordination régionale relie villages, métiers, enseignement et protection du vivant. Les communautés disposent de traditions et responsabilités distinctes. Le futur Institut du Vivant septentrional constitue une orientation historique de formation et recherche."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Bois durable, résines, champignons, plantes médicinales, miel, fruits et produits vétérinaires soutiennent des filières de transformation. La gestion des migrations animales et les prélèvements nécessitent des études, conventions et limites."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Des artisans et chercheurs cherchent un matériau renouvelable. Les joueurs peuvent aider à définir un usage compatible avec la forêt et ses habitants."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-NORD",
+    "ATL-NOR-001",
+    "AUBE-003-NORD-MILIEUX",
+    "AUBE-003-NORD-ENTRELACS"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-NORD"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-004-NORD",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Nord — la constellation d’Aubegrise",
+  "description": "Six pôles complémentaires réunissant des milieux et communautés particulièrement divers.",
+  "introduction": "Six pôles complémentaires réunissant des milieux et communautés particulièrement divers.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Le réseau nordique associe hautes terres, forêts, vallées froides, côte et carrefours. Aubegrise coordonne ; Taagral fabrique et reconstruit ; Rivebrume ouvre sur la mer ; Sylvehaute relie les savoirs du vivant ; Froides-Rives nourrit ; Sept-Ponts facilite la circulation."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "La constellation est une organisation territoriale de coopération et non un ensemble de six forteresses. Ses habitants appartiennent à de nombreuses communautés. Le projet ancien Keldrune est remplacé par Taagral ; le nom des Jötnar de Keldrune reste valable. Les communautés et leur représentation ne sont pas automatiquement déduites des regroupements de l’Atlas."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Les écoles, soins, marchés, réserves, secours, logements et réseaux doivent fonctionner en temps normal. Les données de CB35 et CB36 décrivent des projets et débuts de chantiers, pas des villes toutes achevées. Le développement contemporain sur cinq siècles reste distinct de cet état historique."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Le lecteur retrouve les dossiers de chaque pôle, ainsi que les fiches historiques associées. Ce découpage sert de première grille de navigation et d’étude administrative. La carte détaillée des circonscriptions, leurs populations et leurs limites seront définies dans les lots locaux."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-AUBEGRISE",
+    "AUBE-004-TAAGRAL",
+    "AUBE-004-RIVEBRUME",
+    "AUBE-004-SYLVEHAUTE",
+    "AUBE-004-FROIDES-RIVES",
+    "AUBE-004-SEPT-PONTS",
+    "ATL-NOR-001",
+    "AUBE-003-NORD",
+    "AUBE-004-CHARTES",
+    "AUBE-004-CIRCULATION"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "region"
+  }
+}

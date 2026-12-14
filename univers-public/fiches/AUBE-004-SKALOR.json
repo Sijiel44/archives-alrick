@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-SKALOR",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le bassin des Bâtisseurs de Skalor",
+  "description": "Savoirs, artisanat supérieur et ouvrages durables.",
+  "introduction": "Savoirs, artisanat supérieur et ouvrages durables.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Skalor occupe un bassin au sud-ouest du cœur historique, associé à des métiers de pierre et de construction. Banc-de-Roche et Garde-Ponts sont les deux villages candidats déjà documentés."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "La cité articule maîtres artisans, apprentis, institutions de savoir et communauté urbaine. Le Hall des Pierres et la Maison des Échos sont à distinguer. Le développement universitaire prévu avec Alice repose sur histoire, runes, droit, administration et artisanat ; ses relations avec Bordeciel n’effacent pas son autonomie."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Le bassin associe ateliers, écoles, ouvrages de franchissement, entretien et recherche. L’arrière-pays contribue aux ressources, à l’alimentation et aux compétences. La desserte ferroviaire et les chantiers futurs devront être dimensionnés sans transformer tous les villages en quartiers urbains."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Les personnages suivent le parcours d’un ouvrage, de la matière première à sa mise en service. Alice reste la grande figure de référence à développer dans le lot de Skalor."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-COEUR",
+    "REG-MDA-003",
+    "AUBE-002-METIERS",
+    "AUBE-003-EDUCATION"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

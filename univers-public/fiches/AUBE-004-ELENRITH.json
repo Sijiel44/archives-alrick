@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-ELENRITH",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Elenrith — la Cité des Ramures",
+  "description": "Lisières elfiques, arts, botanique et architecture vivante.",
+  "introduction": "Lisières elfiques, arts, botanique et architecture vivante.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Elenrith est décrite comme cité des lisières elfiques et du Mérien. Son emplacement exact, les limites de forêt et les techniques de son architecture vivante restent à documenter."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "La cité accueille des traditions elfiques, des échanges artistiques et des métiers spécialisés, sans que son identité implique une population exclusivement elfique ou l’autorité du royaume de Freya. Les communautés et leur représentation sont à développer localement."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Botanique, médecine, textiles fins, arts et diplomatie culturelle permettent des échanges avec Mérien, Bordeciel et les établissements de Freya selon accords. La gestion du vivant limite les constructions et ressources exploitables ; aucune capacité magique générale n’est attribuée à ses habitants."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Un projet architectural doit concilier croissance végétale, accès public et besoins de plusieurs familles. Les personnages peuvent rencontrer les artistes, botanistes et représentants concernés."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-SUD",
+    "ATL-SUD-001",
+    "PEU-ELF-001",
+    "AUBE-004-MERIEN"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Paysage méridional du Mérien, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-SUD"
+  }
+}

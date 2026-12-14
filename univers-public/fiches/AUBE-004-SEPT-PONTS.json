@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-SEPT-PONTS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Sept-Ponts — le carrefour des routes",
+  "description": "Transit, génie civil, entrepôts et secours.",
+  "introduction": "Transit, génie civil, entrepôts et secours.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Le pôle est issu d’un ancien carrefour de ponts, relais et marchés progressivement urbanisé. Les axes sont fluviaux et terrestres ; le nombre et la localisation exacte des ponts ne sont pas déduits du nom."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Voyageurs, transporteurs, familles, artisans et services de secours participent à la vie du carrefour. Les administrations doivent organiser accès, circulation et hébergement sans transformer la cité en simple lieu de passage. L’École supérieure des Routes et du Génie civil prolonge les orientations historiques."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Transit, entrepôts, réparation, animaux de trait, messagerie, cartographie et secours soutiennent les activités. Les itinéraires de repli et la maintenance réduisent les interruptions ; les droits de passage et tracés exacts restent à documenter."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Une commune souhaite garantir la continuité d’un pont ou d’un relais. Les PJ évaluent les besoins et proposent une solution avec les usagers, artisans et autorités."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-NORD",
+    "ATL-NOR-001",
+    "AUBE-004-CIRCULATION",
+    "AUBE-002-METIERS"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Paysage fluvial, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-NORD"
+  }
+}

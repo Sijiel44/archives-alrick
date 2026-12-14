@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-004-ATLAS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Montagnes de l’Aube — grand atlas territorial",
+  "description": "Parcours administratif et géographique des Sept Cités, des constellations méridionale et septentrionale et des territoires à charte.",
+  "introduction": "Parcours administratif et géographique des Sept Cités, des constellations méridionale et septentrionale et des territoires à charte.",
+  "sections": [
+    {
+      "title": "Trois grands ensembles",
+      "body": "Le cœur historique des Sept Cités forme le pivot entre le Sud de Bordeciel et le Nord d’Aubegrise. Le dossier distingue sept bassins anciens, huit pôles méridionaux dont le Mérien régional et six pôles septentrionaux. Ce sont des ensembles de lecture et de coordination ; ils ne fixent pas une division constitutionnelle en trois provinces."
+    },
+    {
+      "title": "L’identité de chaque territoire",
+      "body": "Les bassins rassemblent villes, communes, activités, services et paysages. Les fiches existantes des Sept Cités, villages et dossiers régionaux sont conservées sous leurs identifiants. Les nouveaux dossiers précisent les relations entre ces lieux sans prétendre que chaque limite administrative est ratifiée."
+    },
+    {
+      "title": "Lire la géographie",
+      "body": "Les cartes futures commencent par le relief et les eaux, puis les lieux habités, activités, communications et chartes. Les projets de l’Odyssée sont distingués de leur évolution contemporaine. Les distances, frontières, superficies et populations restent ouvertes ; les images existantes illustrent des ambiances, pas des cartes approuvées."
+    },
+    {
+      "title": "Prospérité, institutions et aventures",
+      "body": "Le royaume est une grande puissance de transformation, d’industrie magique, de savoirs et de commerce. Les bassins de vie permettent de développer ses institutions, logements, services et aventures sans réduire les communautés à leurs métiers. La prochaine étape détaillera Torngard, puis les autres cités."
+    }
+  ],
+  "links": [
+    "AUBE-004-COEUR",
+    "AUBE-004-SUD",
+    "AUBE-004-NORD",
+    "AUBE-004-CHARTES",
+    "AUBE-004-HAUTES-AILES",
+    "AUBE-004-EAUX",
+    "AUBE-004-CIRCULATION",
+    "AUBE-004-RESSOURCES",
+    "AUBE-004-DIMENSIONS",
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-003-SOCIETE",
+    "REG-MDA-001",
+    "ATL-PRO-001"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Paysage de la Grande Échine, illustration d’ambiance et non carte",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-ENTRE-RIVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le pays des Terres et des Terroirs d’Entre-Rives",
+  "description": "Pont, villages, agriculture de qualité et rencontres culturelles.",
+  "introduction": "Pont, villages, agriculture de qualité et rencontres culturelles.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "La région d’Entre-Rives associe vallées cultivées, villages, voies de passage et marchés. Belle-Rive, Saulerive, Coteaux de Mirabelle, Hautes-Herbes et Beauchemin sont les localités retrouvées dans l’index de continuité."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Belle-Rive porte des petites exploitations et produits de terroir ; Saulerive céréales et meunerie ; Coteaux de Mirabelle vergers, miel et boissons ; Hautes-Herbes élevage et laitages ; Beauchemin relais, bois et charronnage. Ces fonctions ne définissent pas les frontières ni des monopoles de production."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "L’École des Terres et des Terroirs relie savoir agricole, gastronomie et transmission. Les échanges avec les Nahrim et le Mérien valorisent l’eau, les sols et les traditions locales. Les villages conservent une vie civique propre ; les grands marchés ne remplacent pas leurs commerces."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Un groupe effectue une tournée des producteurs et participe à une fête de terroir. Le développement détaillé reprendra les lieux existants, sans créer de doublon du GEO-CB2-ENTRE-RIVES."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-SUD",
+    "REG-MER-001",
+    "CULT-MER-001",
+    "AUBE-004-MERIEN"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Paysage méridional du Mérien, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-SUD"
+  }
+}
