@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-TOURISME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Aldhammar — tourisme, gastronomie et art de vivre",
+  "description": "Une destination de patrimoine, de confort et de culture au cœur des montagnes.",
+  "introduction": "Une destination de patrimoine, de confort et de culture au cœur des montagnes.",
+  "sections": [
+    {
+      "title": "Les séjours",
+      "body": "Les visiteurs découvrent terrasses, musées, ateliers, galeries autorisées et salles historiques ouvertes. Les guides distinguent histoire attestée et traditions locales. Les résidences privées et galeries scellées ne font pas partie des circuits ordinaires."
+    },
+    {
+      "title": "Les tables et hébergements",
+      "body": "Restaurants de produits du royaume, cafés, auberges et maisons d’hôtes offrent des séjours à différents budgets. Les marchés réunissent spécialités naines et produits des autres peuples. Les Marches Claires restent une adresse accessible aux habitants et voyageurs."
+    },
+    {
+      "title": "Les Journées des Ouvrages Retrouvés",
+      "body": "Fête contemporaine proposée : démonstrations de métiers, expositions de restaurations, repas communs, récits de familles et rencontres avec les apprentis. Elle valorise les ouvriers et conservateurs autant que les grandes maisons. Date et durée restent ouvertes."
+    },
+    {
+      "title": "Une économie qui profite aux habitants",
+      "body": "Les recettes de visites, hôtellerie et commerce soutiennent emplois et entretien. Les autorités et associations suivent les nuisances, logements et accès. La prospérité ne repose pas sur l’éviction des familles ni sur l’obligation de pratiquer un culte."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-TERRASSES",
+    "AUBE-007-MUSEES",
+    "AUBE-007-LUXE",
+    "AUBE-007-LOGIS"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

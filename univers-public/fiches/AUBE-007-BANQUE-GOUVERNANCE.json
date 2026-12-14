@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-007-BANQUE-GOUVERNANCE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Gouvernance bancaire, contrôle et indépendance",
+  "description": "Une institution puissante dont la stabilité repose sur des responsabilités clairement séparées.",
+  "introduction": "Une institution puissante dont la stabilité repose sur des responsabilités clairement séparées.",
+  "sections": [
+    {
+      "title": "Le principe historique",
+      "body": "ECON-CB37-BANQUE-TRESOR, CB37 P16590–16649, distingue capital bancaire et Trésor. Lorsqu’un responsable public participe à une décision concernant sa banque, la récusation est prévue. Aucun marché réservé, garantie implicite du royaume ou privilège d’accès aux informations publiques confidentielles ne découle de sa fonction."
+    },
+    {
+      "title": "Organisation contemporaine",
+      "body": "Direction générale pour la stratégie ; conseil pour surveillance et mandats ; comité des risques pour suivi des expositions ; audit distinct des équipes commerciales ; directions locales pour les décisions autorisées. La composition, les droits de propriété et les pouvoirs chiffrés restent ouverts. Les maisons anciennes d’Aldhammar ne contrôlent pas la banque par leur seul prestige."
+    },
+    {
+      "title": "Prudence et transparence",
+      "body": "Les dépôts sont des engagements à honorer, pas un patrimoine libre à dépenser. Les fonds propres absorbent les pertes, les provisions anticipent les risques identifiés et la liquidité permet les paiements. La banque publie des comptes agrégés et protège les données de ses clients. Les garanties précises et régimes de supervision seront définis avec le lot monétaire."
+    },
+    {
+      "title": "En jeu",
+      "body": "Un conseiller a un intérêt dans une entreprise candidate à un prêt ; il déclare son lien et ne participe pas à la décision. Les PJ peuvent aider à réunir un dossier ou apporter des preuves, sans obtenir un verdict automatique."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-REINVEST",
+    "AUBE-007-MONNAIE",
+    "AUBE-007-PERSONNES-FINANCE",
+    "AUBE-002-FINANCES",
+    "AUBE-002-JUSTICE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée et institutions — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

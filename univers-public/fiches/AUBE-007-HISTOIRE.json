@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-HISTOIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Aldhammar — cinq siècles de renaissance",
+  "description": "Ancienne capitale des Montagnes de l’Aube, devenue grand centre financier et patrimonial sans perdre sa vie propre.",
+  "introduction": "Ancienne capitale des Montagnes de l’Aube, devenue grand centre financier et patrimonial sans perdre sa vie propre.",
+  "sections": [
+    {
+      "title": "La capitale ancienne",
+      "body": "Aldhammar est la ville de l’enfance d’Orin, ancienne capitale dynastique et lieu de mémoire particulièrement associé à Harald. GEO-011 distingue ses trois strates : Ville Haute, Ville de Pierre et Ville Profonde. Le transfert de la Couronne à Torngard entraîne le départ d’administrations, de fournisseurs et de familles, mais les ateliers, guildes et habitants demeurent. La date précise de ce transfert n’est pas connue."
+    },
+    {
+      "title": "Le retour à un usage vivant",
+      "body": "CB42 et A42-02 attestent la remise en usage d’espaces du vieux palais, des réparations magiques ponctuelles et la préparation d’une restauration pluriannuelle confiée aux compétences locales. Sigrun Pierreval accepte les premières démarches ; Dagna Veine-de-Pierre est recommandée, sans acceptation attestée dans ces passages. CB37 discute parallèlement l’implantation du siège de la banque à Aldhammar."
+    },
+    {
+      "title": "Cinq siècles d’évolution",
+      "body": "Le récit contemporain organise quatre phases thématiques, sans dater artificiellement leur début : réhabilitation des quartiers habités et du palais ; installation et croissance du réseau bancaire ; développement de l’expertise financière et des métiers patrimoniaux ; ouverture à un tourisme culturel et à une économie de services prospère. Ces phases se chevauchent et ne sont pas des événements joués."
+    },
+    {
+      "title": "Une ville qui regarde vers l’avenir",
+      "body": "La conservation de la pierre noire, des salles historiques et des traditions naines coexiste avec logements confortables, écoles, entreprises, transports et espaces publics. Torngard reste capitale politique. Un jeune PJ peut choisir Aldhammar pour apprendre la gestion, restaurer une œuvre ou créer une entreprise."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-PALAIS",
+    "AUBE-007-BANQUE",
+    "AUBE-007-QUARTIERS",
+    "AUBE-007-PATRIMOINE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-007-PERRON-VIEUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Perron-Vieux — la mémoire des pierres",
+  "description": "Complément du village existant, spécialisé dans le réemploi et la restauration.",
+  "introduction": "Complément du village existant, spécialisé dans le réemploi et la restauration.",
+  "sections": [
+    {
+      "title": "Le village du carnet",
+      "body": "Les cours de taille, bancs de travail et ateliers préparent des blocs légalement récupérés. Le Banc du Tailleur accueille les compagnons. Les habitants documentent la provenance des pierres et leur usage précédent."
+    },
+    {
+      "title": "Les habitants",
+      "body": "Edva Pierre-Écrite, tailleuse naine, refuse de livrer une pièce historique sans preuve de provenance. Marek des Éclats, charretier nain, cherche à nourrir sa famille et doit réparer une roue avant un transport urgent. Leurs choix demeurent autonomes."
+    },
+    {
+      "title": "Développement contemporain",
+      "body": "Le village peut développer ateliers de réemploi, formations de taille, conservation d’éléments architecturaux et transport de matériaux. Les projets alimentent les chantiers d’Aldhammar selon contrats. L’emplacement et les routes restent à préciser."
+    },
+    {
+      "title": "Aventures existantes",
+      "body": "La marque effacée, Le mur au murmure et La forge oubliée sont conservés. Les joueurs étudient les documents, protègent les travailleurs et traitent un risque constaté ; une créature éventuelle dépend du scénario du MJ."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-FORGES",
+    "AUBE-007-RESTAURATION",
+    "AUBE-007-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Relief montagneux — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

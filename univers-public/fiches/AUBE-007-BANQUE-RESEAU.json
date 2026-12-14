@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-007-BANQUE-RESEAU",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le réseau des grandes branches de la Banque d’Orin",
+  "description": "Une institution continentale distribuée entre les pôles de compétences.",
+  "introduction": "Une institution continentale distribuée entre les pôles de compétences.",
+  "sections": [
+    {
+      "title": "Les branches issues de CB37",
+      "body": "Aldhammar : siège général et coordination. Skalor : analyse, expertise et innovation. Forgeciel : industrie lourde. Entre-Rives : commerce et filières alimentaires. Valbrume : activités maritimes. Le Nord : développement territorial. Ce sont les spécialisations historiques envisagées, retenues comme fondements contemporains."
+    },
+    {
+      "title": "Le réseau des Chroniques",
+      "body": "Orélys conserve la direction autonome d’Orinor déjà décrite. Les agences et partenaires des autres bassins complètent la desserte ; aucune filiale précise dans un royaume encore non développé n’est affirmée. La spécialisation ne crée pas un monopole : une petite entreprise peut être accompagnée près de chez elle."
+    },
+    {
+      "title": "Traitement d’un projet",
+      "body": "Le conseiller local identifie besoin, budget et capacité de remboursement ; une branche experte étudie les questions techniques ; l’instance compétente décide selon ses pouvoirs. Les succursales locales restent responsables du suivi des clients. Les fonctions de contrôle vérifient les risques et conflits d’intérêts."
+    },
+    {
+      "title": "À la table",
+      "body": "Une manufacture de Skalor souhaite exporter ses produits via Valbrume. Plusieurs spécialistes peuvent intervenir sans transformer le projet en financement gratuit ou en obligation de voyager jusqu’au siège."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-ENTREPRISES",
+    "AUBE-007-BANQUE-REINVEST",
+    "AUBE-007-ACADEMIE",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-004-FORGECIEL",
+    "AUBE-004-VALBRUME",
+    "ORI-ECO-001-BANQUE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Échanges marchands — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

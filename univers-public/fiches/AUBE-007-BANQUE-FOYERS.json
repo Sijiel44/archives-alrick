@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-007-BANQUE-FOYERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Épargne, logements et services bancaires des habitants",
+  "description": "Une grande banque utile aux foyers, aux travailleurs et aux petits entrepreneurs.",
+  "introduction": "Une grande banque utile aux foyers, aux travailleurs et aux petits entrepreneurs.",
+  "sections": [
+    {
+      "title": "Les services du quotidien",
+      "body": "Comptes de paiement, épargne, règlement de factures, transferts entre régions et accompagnement des projets. Les services physiques et les supports de paiement adaptés restent à détailler avec le système monétaire. Les personnes ne sont pas sélectionnées sur leur peuple ou leur religion."
+    },
+    {
+      "title": "Habiter et entreprendre",
+      "body": "Un foyer peut préparer une rénovation, acheter un logement ou financer un équipement. Le conseiller distingue revenu, dépenses régulières, épargne disponible et capacité de remboursement. Les prêts ne sont pas des dons. Les programmes sociaux et crédits publics restent distincts des produits commerciaux."
+    },
+    {
+      "title": "Protéger les clients",
+      "body": "Les conditions sont expliquées en langage accessible, les documents traduits lorsque nécessaire et les comptes protégés. Une difficulté de paiement peut mener à une révision des conditions selon contrat, sans effacement automatique des dettes. Les mécanismes de garantie des dépôts, taux et durées restent ouverts."
+    },
+    {
+      "title": "À la table",
+      "body": "Un groupe économise pour un atelier ou demande un financement d’équipement. Le MJ peut utiliser un budget simplifié, sans appliquer un taux réel ni inventer un rendement garanti. Un accès à une formation financière peut constituer une récompense."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-GOUVERNANCE",
+    "AUBE-007-LOGIS",
+    "AUBE-007-ACADEMIE",
+    "AUBE-003-NIVEAU-VIE",
+    "AUBE-003-LOGEMENT"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Échanges marchands — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

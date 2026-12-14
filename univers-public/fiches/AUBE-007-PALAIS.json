@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-PALAIS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le vieux Palais royal d’Aldhammar",
+  "description": "Résidence historique d’Orin, lieu de mémoire et de vie familiale, distinct du palais de Torngard et du Palais divin.",
+  "introduction": "Résidence historique d’Orin, lieu de mémoire et de vie familiale, distinct du palais de Torngard et du Palais divin.",
+  "sections": [
+    {
+      "title": "Un palais remis en usage",
+      "body": "A42-02 (CB42 P20026–21841) établit que des espaces sont rendus utilisables par nettoyage et réparations magiques. Orin prépare une restauration avec les artisans de la ville. Le patrimoine comprend pierre noire, gemmes et grandes salles ; la modernisation envisage chauffage, lumière, cuisines, appartements, accessibilité et réception. Le projet n’est pas entièrement réalisé à cette date."
+    },
+    {
+      "title": "Le palais contemporain",
+      "body": "Dans les Chroniques, le vieux palais est restauré et entretenu sur le long terme. Il comporte des salles historiques visitables sur autorisation, un ensemble de réception, des ateliers de conservation et des espaces réservés à la vie résidentielle. La résidence historique d’Orin demeure distincte des parties ouvertes aux visiteurs. Aucun calendrier de présence, plan intérieur privé ou accès magique n’est publié."
+    },
+    {
+      "title": "Une économie locale",
+      "body": "Restaurateurs, tailleurs, ébénistes, verriers, cuisiniers, personnels d’entretien et jardiniers participent aux activités. Les dépenses d’une résidence, les crédits publics de conservation et les recettes éventuelles des visites sont comptabilisés séparément. L’ancien palais ne devient ni siège bancaire ni seconde administration royale."
+    },
+    {
+      "title": "Visiter sans envahir",
+      "body": "Les visiteurs peuvent s’informer sur les salles publiques et leurs œuvres, suivre un guide ou consulter les catalogues du patrimoine. Un accueil au palais ne donne aucun droit aux appartements privés. Une quête peut concerner le relevé d’une ancienne frise ou une commande de restauration."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-HISTOIRE",
+    "AUBE-007-RESTAURATION",
+    "AUBE-007-PATRIMOINE",
+    "AUBE-007-MEMOIRE-FAMILLES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Traditions et travail de la pierre — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

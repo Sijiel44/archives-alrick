@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-ECOLE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "L’École des Pierres-Temps",
+  "description": "Un établissement de formation à l’histoire, la taille et la restauration.",
+  "introduction": "Un établissement de formation à l’histoire, la taille et la restauration.",
+  "sections": [
+    {
+      "title": "L’école du carnet",
+      "body": "L’adresse existante enseigne dessins, relevés, inscriptions et taille. Elle ne confond pas mémoire familiale et preuve historique. Les apprentis étudient ouvrages anciens et matériaux avant de proposer une intervention."
+    },
+    {
+      "title": "Les parcours contemporains",
+      "body": "Taille et assemblage, restauration du bois et métal, conservation documentaire, dessin architectural, histoire urbaine et diagnostic de patrimoine. Les exercices pratiques se font sur des matériaux et sites autorisés. La Cour des Marteaux Retrouvés et la Maison des Archives Murmurées sont partenaires."
+    },
+    {
+      "title": "Transmission et mobilité",
+      "body": "Les élèves peuvent suivre des cours à Skalor, travailler en atelier ou effectuer un stage dans les villages. Les formations rémunérées lorsqu’elles sont productives et les bourses facilitent l’accès. Aucun titre de maître n’est acheté ni donné automatiquement."
+    },
+    {
+      "title": "À la table",
+      "body": "Un PJ apprend à identifier une marque de chantier ou prépare un projet de restauration. Les compétences 5d6 restent celles des règles existantes, et les certifications détaillées restent à élaborer."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-RESTAURATION",
+    "AUBE-007-FORGES",
+    "AUBE-007-ARCHIVES",
+    "AUBE-007-ACADEMIE"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Traditions et travail de la pierre — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

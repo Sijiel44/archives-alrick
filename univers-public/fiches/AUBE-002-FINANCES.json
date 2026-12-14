@@ -18,13 +18,20 @@
     {
       "title": "Dans les Chroniques et à la table",
       "body": "Un pont est officiellement financé, mais ses coûts d’entretien ont été omis. Les PJ peuvent préparer un audit, proposer un calendrier de travaux et rechercher les financements compétents. Aucun PIB, taux fiscal ou budget chiffré n’est encore fixé pour les Montagnes."
+    },
+    {
+      "title": "Le siège bancaire d’Aldhammar",
+      "body": "La Banque d’Orin dispose d’un dossier distinct du Trésor, avec réseau territorial, gouvernance et réinvestissement. Le financement des projets ne constitue pas automatiquement une recette publique."
     }
   ],
   "links": [
     "AUBE-002-INSTITUTIONS",
     "AUBE-002-ADMINISTRATION",
     "AUBE-002-PROSPERITE",
-    "AUBE-002-REVISION"
+    "AUBE-002-REVISION",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-GOUVERNANCE",
+    "AUBE-007-BANQUE-REINVEST"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",

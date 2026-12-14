@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-007-MEMOIRE-FAMILLES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Les familles anciennes et les nouvelles générations",
+  "description": "L’identité dynastique coexiste avec une société multiculturelle et ouverte.",
+  "introduction": "L’identité dynastique coexiste avec une société multiculturelle et ouverte.",
+  "sections": [
+    {
+      "title": "Les maisons historiques",
+      "body": "Les anciennes familles conservent traditions, récits et parfois patrimoines, mais ne disposent pas automatiquement du pouvoir politique, bancaire ou judiciaire. Les filiations et droits de succession nécessitent des sources ou une création contemporaine clairement identifiée."
+    },
+    {
+      "title": "La mémoire de Harald et d’Orin",
+      "body": "Aldhammar occupe une place singulière dans la mémoire de Harald et dans l’enfance d’Orin. Le patrimoine public peut évoquer leur histoire sans rendre publiques les relations, scènes et biens privés de la campagne. Aucun descendant ou souverain contemporain n’est inventé à partir de ces liens."
+    },
+    {
+      "title": "Une ville multiculturelle",
+      "body": "Les familles naines, humaines, elfes, alfes, gnomes et autres habitants partagent écoles, ateliers, services et espaces publics. Les foyers de sang mêlé participent naturellement à la vie des quartiers. La diversité des traditions ne fixe ni profession ni droits civiques."
+    },
+    {
+      "title": "À la table",
+      "body": "Un PJ peut appartenir à une famille d’artisans installée depuis longtemps ou à une famille arrivée avec les métiers financiers. Son histoire peut être construite autour du travail, des relations et des souvenirs, sans prétendre à une lignée royale."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-CLANS",
+    "AUBE-007-PATRIMOINE",
+    "AUBE-007-PERSONNES-PATRIMOINE",
+    "AUBE-003-METISSAGE",
+    "AUBE-003-FAMILLES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et mémoire — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

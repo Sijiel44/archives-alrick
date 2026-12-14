@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-LOGIS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Logis de la Vieille Cour",
+  "description": "Un quartier résidentiel reconstruit autour des anciens services de la Cour.",
+  "introduction": "Un quartier résidentiel reconstruit autour des anciens services de la Cour.",
+  "sections": [
+    {
+      "title": "Habiter l’histoire",
+      "body": "Les maisons anciennes, appartements, cours et anciennes dépendances retrouvent des usages résidentiels, artisanaux ou d’hébergement. Les bâtiments ne sont pas tous des biens royaux. Les reconversions distinguent les droits des propriétaires, locataires et institutions de conservation."
+    },
+    {
+      "title": "Une rénovation utile",
+      "body": "Isolation, lumière, cuisines, ventilation, accessibilité, espaces de rencontre et équipements communs améliorent le confort. Les familles modestes et les travailleurs doivent pouvoir rester dans les quartiers. Les financements publics et bancaires obéissent à leurs règles respectives."
+    },
+    {
+      "title": "Des habitants variés",
+      "body": "Employés de banque, restaurateurs, guides, étudiants, retraités et familles vivent dans ces logis. Des logements adaptés aux différents peuples complètent les maisons historiques. Les règles de location et les montants restent à calibrer."
+    },
+    {
+      "title": "À la table",
+      "body": "Un immeuble ancien doit être adapté à de nouveaux besoins sans dégrader son patrimoine. Les PJ peuvent aider à réunir devis, usages et solutions d’hébergement temporaire."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-QUARTIERS",
+    "AUBE-007-CLANS",
+    "AUBE-007-BANQUE-FOYERS",
+    "AUBE-007-SERVICES"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

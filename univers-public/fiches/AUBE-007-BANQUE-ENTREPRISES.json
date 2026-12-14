@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-007-BANQUE-ENTREPRISES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Financer l’industrie, les métiers et les grandes entreprises",
+  "description": "Une banque d’investissement capable d’accompagner les chaînes de transformation du royaume.",
+  "introduction": "Une banque d’investissement capable d’accompagner les chaînes de transformation du royaume.",
+  "sections": [
+    {
+      "title": "Les besoins financés",
+      "body": "Une manufacture doit financer matières, salaires, équipements, stocks et maintenance avant ses recettes. Une entreprise exportatrice doit organiser livraison, paiement et risques contractuels. Les ateliers artisanaux, coopératives et chercheurs ont aussi besoin de capitaux adaptés à leurs cycles."
+    },
+    {
+      "title": "Des instruments distincts",
+      "body": "Le prêt prévoit remboursement et conditions ; une participation expose l’investisseur au résultat de l’entreprise ; une garantie couvre un engagement défini ; une aide publique suit son propre cadre. La banque ne cumule pas automatiquement tous ces rôles. Les contrats définissent les droits et obligations de chaque partie."
+    },
+    {
+      "title": "Les branches expertes",
+      "body": "Forgeciel analyse les besoins industriels, Skalor les innovations et ouvrages, Valbrume les projets navals, Entre-Rives les filières alimentaires et le Nord les projets territoriaux. Les projets magiques doivent documenter qualification, sécurité, essais, maintenance et marché. Les licences d’Orin ne dispensent pas de cette évaluation."
+    },
+    {
+      "title": "À la table",
+      "body": "Les PJ préparent un dossier de manufacture ou de compagnie : produit, clients, investissements, fonds de roulement, risques et remboursement. Un refus peut inviter à revoir le projet. Aucune subvention, licence ou bénéfice n’est garanti."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-RESEAU",
+    "AUBE-007-BANQUE-REINVEST",
+    "AUBE-007-ACADEMIE",
+    "AUBE-006-ARTISANAT",
+    "AUBE-004-RESSOURCES"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Échanges marchands — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

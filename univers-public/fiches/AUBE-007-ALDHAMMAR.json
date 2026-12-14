@@ -1,0 +1,85 @@
+{
+  "id": "AUBE-007-ALDHAMMAR",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Aldhammar — la mémoire qui finance l’avenir",
+  "description": "Grand dossier de l’ancienne capitale dynastique, du siège général de la Banque d’Orin et du patrimoine vivant des Montagnes.",
+  "introduction": "Grand dossier de l’ancienne capitale dynastique, du siège général de la Banque d’Orin et du patrimoine vivant des Montagnes.",
+  "sections": [
+    {
+      "title": "Une cité à trois niveaux",
+      "body": "Ville Haute, Ville de Pierre et Ville Profonde structurent une ancienne capitale habitée. Six quartiers historiques de lecture et leurs adresses sont conservés. Les Comptes et les Ouvrages forment un secteur financier contemporain à cartographier."
+    },
+    {
+      "title": "Un patrimoine vivant",
+      "body": "Le palais de l’enfance d’Orin retrouve une fonction résidentielle et patrimoniale, distincte du palais de Torngard et de son Palais divin. Les sources attestent des préparatifs et de la remise en usage d’espaces ; la restauration contemporaine sur cinq siècles appartient au lore des Chroniques."
+    },
+    {
+      "title": "Le cœur financier du continent",
+      "body": "Le siège général de la Banque d’Orin coordonne un réseau de branches spécialisées, dont Orélys possède sa direction territoriale. Les bénéfices distribuables sont majoritairement réinvestis localement après prudence. Banque, Trésor, autorité monétaire et fortune d’Orin restent distincts."
+    },
+    {
+      "title": "Les métiers et les habitants",
+      "body": "Restauration, joaillerie, arts du bois, reliure, finance, tourisme, formation et services soutiennent une société prospère. L’Académie des Comptes et du Patrimoine complète l’enseignement de Skalor et de Torngard. Les familles anciennes et nouvelles générations partagent la ville."
+    },
+    {
+      "title": "Commencer une histoire",
+      "body": "Les habitants des carnets, les deux villages et leurs missions sont conservés. De nouvelles figures financières, artisanales et éducatives offrent des portes d’entrée pour les PJ. Les budgets, taux, chiffres de population, carte et titulaires non documentés restent ouverts."
+    }
+  ],
+  "links": [
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-HISTOIRE",
+    "AUBE-007-PALAIS",
+    "AUBE-007-RESTAURATION",
+    "AUBE-007-QUARTIERS",
+    "AUBE-007-TERRASSES",
+    "AUBE-007-COEUR-PIERRE",
+    "AUBE-007-FORGES",
+    "AUBE-007-CLANS",
+    "AUBE-007-PROFONDEURS",
+    "AUBE-007-LOGIS",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-RESEAU",
+    "AUBE-007-BANQUE-GOUVERNANCE",
+    "AUBE-007-BANQUE-REINVEST",
+    "AUBE-007-BANQUE-FOYERS",
+    "AUBE-007-BANQUE-ENTREPRISES",
+    "AUBE-007-MONNAIE",
+    "AUBE-007-QUARTIER-FINANCIER",
+    "AUBE-007-ACADEMIE",
+    "AUBE-007-ARCHIVES",
+    "AUBE-007-MUSEES",
+    "AUBE-007-PATRIMOINE",
+    "AUBE-007-ECOLE",
+    "AUBE-007-LUXE",
+    "AUBE-007-TOURISME",
+    "AUBE-007-MEMOIRE-FAMILLES",
+    "AUBE-007-RELIGIONS",
+    "AUBE-007-SERVICES",
+    "AUBE-007-PERSONNES-PATRIMOINE",
+    "AUBE-007-PERSONNES-FINANCE",
+    "AUBE-007-PERRON-VIEUX",
+    "AUBE-007-TROIS-FOYERS",
+    "AUBE-007-AVENTURES",
+    "AUBE-004-COEUR",
+    "AUBE-004-PARCOURS-COEUR",
+    "REG-MDA-002",
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-003-SOCIETE",
+    "ORI-ECO-001-BANQUE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

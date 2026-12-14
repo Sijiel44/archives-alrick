@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-007-TROIS-FOYERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Trois-Foyers — les familles des galeries",
+  "description": "Complément du village existant, dédié aux métiers miniers autorisés et à l’entraide.",
+  "introduction": "Complément du village existant, dédié aux métiers miniers autorisés et à l’entraide.",
+  "sections": [
+    {
+      "title": "La vie quotidienne",
+      "body": "Trois foyers communs inspirent le nom du village. Les Trois Fumées accueille repas, réunions ouvrières et visiteurs. Les métiers comprennent entretien, outillage, ravitaillement et logements liés aux galeries accessibles."
+    },
+    {
+      "title": "Les habitants",
+      "body": "Sila Trois-Chaises, aubergiste humaine, conserve des plaintes non envoyées et défend les familles. Bremm Corne-de-Mine, inspecteur nain, regrette un contrôle trop rapide et souhaite améliorer la sécurité."
+    },
+    {
+      "title": "Développement contemporain",
+      "body": "Le village peut accueillir formation professionnelle, petits ateliers, logements confortables et services de secours. Les recettes des activités productives et les financements viables soutiennent la qualité de vie. Les galeries fermées restent fermées jusqu’aux autorisations requises."
+    },
+    {
+      "title": "Aventures existantes",
+      "body": "Les poutres du voisin, L’appel de la galerie et Le puits des échos demeurent disponibles. Les PJ écoutent familles et ouvriers, aident les secours et documentent les risques. Aucun monstre n’est imposé."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-PROFONDEURS",
+    "AUBE-007-SERVICES",
+    "AUBE-007-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Relief montagneux — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

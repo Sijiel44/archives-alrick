@@ -18,6 +18,10 @@
     {
       "title": "Vie quotidienne et possibilités de jeu",
       "body": "Campus vivant, bibliothèques, ateliers, logements, rencontres et recherches. Coopération avec Orélys, Freya, Bordeciel et les autres pôles sans subordination. Níðor et Torven gardent leurs fonctions distinctes. Les diplômes, durées et effets de jeu ne sont pas fixés."
+    },
+    {
+      "title": "Coopération avec Aldhammar",
+      "body": "L’Académie des Comptes et du Patrimoine est un établissement contemporain partenaire pour l’économie appliquée, l’audit et la gestion du patrimoine. Elle ne dépend pas administrativement de Skalor."
     }
   ],
   "links": [
@@ -30,7 +34,8 @@
     "AUBE-006-MOBILITE",
     "AUBE-006-JEUX",
     "AUBE-006-PERSONNES-UNIVERSITE",
-    "AUBE-006-ALICE"
+    "AUBE-006-ALICE",
+    "AUBE-007-ACADEMIE"
   ],
   "art": {
     "src": "./media/archives/savoirs-entrecroises.webp",

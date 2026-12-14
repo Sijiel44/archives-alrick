@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-007-ACADEMIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "L’Académie des Comptes et du Patrimoine",
+  "description": "Un établissement supérieur d’économie appliquée, de comptabilité et de conservation.",
+  "introduction": "Un établissement supérieur d’économie appliquée, de comptabilité et de conservation.",
+  "sections": [
+    {
+      "title": "Le rôle de l’académie",
+      "body": "Création contemporaine complémentaire des universités de Skalor, Torngard et Orélys. Elle forme comptables, analystes, conseillers, experts du patrimoine et gestionnaires d’entreprises. Elle ne relève pas exclusivement de la Banque d’Orin et ses diplômes ne garantissent pas un emploi."
+    },
+    {
+      "title": "Six domaines",
+      "body": "Comptabilité et audit ; finance et investissement ; gestion des entreprises et coopératives ; droit des contrats et conformité ; économie monétaire et commerce continental ; économie du patrimoine et conservation. Les cursus associent théorie, exercices, stages et étude de projets réels accessibles."
+    },
+    {
+      "title": "Les partenaires",
+      "body": "La Banque peut accueillir des stagiaires selon convention, les communes et entreprises proposent des dossiers, l’École des Pierres-Temps enseigne les métiers patrimoniaux, la Maison des Échos et l’Université de Skalor soutiennent la recherche. Les informations des clients ne deviennent pas des supports de cours sans autorisation."
+    },
+    {
+      "title": "À la table",
+      "body": "Les joueurs peuvent suivre une formation de gestion, obtenir une bourse, étudier la viabilité d’une entreprise ou participer à une étude du patrimoine. Les durées, tarifs, diplômes et bénéfices 5d6 restent ouverts."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-GOUVERNANCE",
+    "AUBE-007-ECOLE",
+    "AUBE-007-PERSONNES-FINANCE",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-005-UNIVERSITE",
+    "ORI-FIN-001-UNIVERSITES"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Savoirs et recherche — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

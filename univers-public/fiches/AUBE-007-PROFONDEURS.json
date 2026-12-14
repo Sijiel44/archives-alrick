@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-PROFONDEURS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Ville Profonde et les Portes Scellées",
+  "description": "Un patrimoine souterrain dont la connaissance et l’accès demeurent distincts.",
+  "introduction": "Un patrimoine souterrain dont la connaissance et l’accès demeurent distincts.",
+  "sections": [
+    {
+      "title": "Le milieu",
+      "body": "GEO-011 mentionne des galeries plus anciennes que le royaume et certains secteurs fermés. Les inscriptions et traditions ne prouvent ni civilisation nommée, ni Faille active, ni présence de créature. Les sites de mémoire et espaces d’usage courant sont distingués."
+    },
+    {
+      "title": "Le Poste des Lampes Sûres",
+      "body": "Adresse existante des guides de profondeur. Les équipes évaluent accès, air, stabilité et autorisations, et organisent la protection des visiteurs et travailleurs. Tirven Roche-Écrite connaît le métier ; Osselie Pierre-Lente intervient sur les restaurations. Leur présence ne donne pas accès à tous les secteurs."
+    },
+    {
+      "title": "Conserver et étudier",
+      "body": "La ville peut documenter les galeries accessibles et confier des études à des spécialistes, en respectant sites funéraires, droits des familles et sécurité. Les circuits touristiques ne comprennent que des espaces autorisés. Aucun tracé caché ni emplacement privé n’est publié."
+    },
+    {
+      "title": "À la table",
+      "body": "Les lampes sous la ville et Le couloir sans air peuvent conduire à reporter une visite, organiser un secours ou étudier un relevé. L’exploration n’est pas obligatoire et une fermeture peut constituer la meilleure décision."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-ARCHIVES",
+    "AUBE-007-MUSEES",
+    "AUBE-007-SERVICES",
+    "AUBE-007-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Relief montagneux — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

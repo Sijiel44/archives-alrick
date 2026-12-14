@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-QUARTIER-FINANCIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le quartier des Comptes et des Ouvrages",
+  "description": "Un quartier financier contemporain, ouvert aux habitants et aux entreprises.",
+  "introduction": "Un quartier financier contemporain, ouvert aux habitants et aux entreprises.",
+  "sections": [
+    {
+      "title": "Un secteur supplémentaire",
+      "body": "La création contemporaine rassemble le siège de la Banque, des services de règlement, cabinets d’expertise, sociétés de comptabilité, lieux de formation et espaces de rencontre des entrepreneurs. Son implantation exacte dans les strates de la ville reste à cartographier. Il ne remplace pas les six quartiers historiques."
+    },
+    {
+      "title": "Les institutions publiques de rencontre",
+      "body": "La Grande Salle des Comptes accueille les services publics de réception des clients et les conférences du réseau ; la Maison des Contrats propose des conseils professionnels indépendants ; la Halle des Projets accueille présentations d’entreprises et rencontres de partenaires. Ces lieux sont de nouvelles créations des Chroniques, sans prétendre qu’Orin les a visités."
+    },
+    {
+      "title": "Une architecture qui inspire confiance",
+      "body": "Pierre noire, bois clair, cuivre et verrières rappellent le patrimoine de la ville. Les espaces d’accueil disposent de comptoirs adaptés, salles de consultation, jardins et cafés. Les fonctions privées et zones de conservation ne sont pas incluses dans les visites publiques. Aucun plan de sécurité ou d’accès interne n’est fourni."
+    },
+    {
+      "title": "À la table",
+      "body": "Un PJ peut présenter une entreprise, solliciter un expert ou suivre une conférence. Un salon d’investissement devient un lieu de rencontres, négociations et opportunités, sans promesse de succès."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-ACADEMIE",
+    "AUBE-007-LUXE",
+    "AUBE-007-PERSONNES-FINANCE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}
