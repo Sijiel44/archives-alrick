@@ -22,6 +22,10 @@
     {
       "title": "Coopération avec Aldhammar",
       "body": "L’Académie des Comptes et du Patrimoine est un établissement contemporain partenaire pour l’économie appliquée, l’audit et la gestion du patrimoine. Elle ne dépend pas administrativement de Skalor."
+    },
+    {
+      "title": "Coopération scientifique avec Forgeciel",
+      "body": "Les chercheurs et étudiants peuvent coopérer avec le grand Institut et l’École supérieure de conception industrielle, établissements autonomes et complémentaires."
     }
   ],
   "links": [
@@ -35,7 +39,9 @@
     "AUBE-006-JEUX",
     "AUBE-006-PERSONNES-UNIVERSITE",
     "AUBE-006-ALICE",
-    "AUBE-007-ACADEMIE"
+    "AUBE-007-ACADEMIE",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-ECOLE"
   ],
   "art": {
     "src": "./media/archives/savoirs-entrecroises.webp",

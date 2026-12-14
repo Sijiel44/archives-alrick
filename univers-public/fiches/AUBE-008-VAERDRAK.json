@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-008-VAERDRAK",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Vaerdrak — mémoire, recherche et liberté draconique",
+  "description": "Un dragon ancien dont l’influence dépasse la seule société draconique.",
+  "introduction": "Un dragon ancien dont l’influence dépasse la seule société draconique.",
+  "sections": [
+    {
+      "title": "L’héritage d’IMP-07",
+      "body": "Vieil ami de Torgarl, interlocuteur d’Orin, Vaerdrak est associé à la recherche, à la joaillerie et à la cohérence universitaire. CB3.5 échange 065 illustre son refus des titres imposés. Son intérêt pour les autres peuples n’abolit pas sa liberté."
+    },
+    {
+      "title": "La figure des Chroniques",
+      "body": "Création contemporaine : Vaerdrak est une référence majeure de la coopération draconique, pouvant intervenir à Forgeciel et dans les réseaux universitaires selon ses choix. Il n’est ni directeur obligatoire de l’Institut ni souverain de tous les dragons. Son lieu de résidence exact, son apparence et sa situation à chaque époque ne sont pas déduits."
+    },
+    {
+      "title": "La personnalité",
+      "body": "Ancien, curieux, attentif, volontiers ironique ; il apprécie une idée nouvelle qui résiste à la discussion. Il peut refuser une sollicitation ou reconnaître ignorer une invention récente. Ses relations ne lui donnent pas un accès universel aux savoirs."
+    },
+    {
+      "title": "Rencontres de jeu",
+      "body": "Un PJ présente une technique de joaillerie ou une question d’histoire des métiers. Vaerdrak peut choisir de discuter, de recommander un spécialiste ou de revenir plus tard. Aucun accès privé, capacité de combat ou don automatique."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-DRAGONS",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-NIDS",
+    "AUBE-003-DRAGONS",
+    "AUBE-004-HAUTES-AILES"
+  ],
+  "art": {
+    "src": "./media/regions/vael-sur.webp",
+    "alt": "Illustration d’ambiance publique : Vaerdrak — mémoire, recherche et liberté draconique (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

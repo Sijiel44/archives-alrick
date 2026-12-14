@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-COULEE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Coulée Rouge et la Maison des Gants de Cendre",
+  "description": "Le secteur des métiers thermiques, de la prévention et des secours.",
+  "introduction": "Le secteur des métiers thermiques, de la prévention et des secours.",
+  "sections": [
+    {
+      "title": "Le quartier",
+      "body": "Les équipements les plus chauds sont entretenus par des équipes qualifiées. Les espaces publics restent distincts. Les réseaux de chaleur et ateliers de récupération nécessitent surveillance, entretien et protection des travailleurs."
+    },
+    {
+      "title": "Les Gants de Cendre",
+      "body": "Adresse du carnet, développée en service contemporain de prévention, formation et secours. Kael Ardoise-Vive défend l’arrêt d’une activité dangereuse ; Vaelor Brise-Fumée demande des mesures indépendantes. Les responsabilités des équipes sont distinctes des autorités civiles."
+    },
+    {
+      "title": "La santé au travail",
+      "body": "Prévention des brûlures, fumées, fatigue et autres risques ; soins adaptés et possibilités de signalement. Les procédures précises relèvent des professionnels et des règles existantes. Les familles voisines participent à la consultation."
+    },
+    {
+      "title": "À la table",
+      "body": "La chaleur à la mauvaise porte demande d’entendre habitants et ouvriers avant de décider de réparer, déplacer ou suspendre une production."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-QUARTIERS",
+    "AUBE-008-ENERGIE",
+    "AUBE-008-SERVICES",
+    "AUBE-008-PERSONNES-CARNET"
+  ],
+  "art": {
+    "src": "./media/frontieres/dernier-secours.webp",
+    "alt": "Illustration d’ambiance publique : La Coulée Rouge et la Maison des Gants de Cendre (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

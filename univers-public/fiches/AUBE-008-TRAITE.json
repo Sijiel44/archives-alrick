@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-TRAITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le Traité d’ingénierie magique et ses révisions",
+  "description": "Une tradition documentaire qui garde la trace des réussites, limites et erreurs.",
+  "introduction": "Une tradition documentaire qui garde la trace des réussites, limites et erreurs.",
+  "sections": [
+    {
+      "title": "L’origine",
+      "body": "Atlas V02 XIX §9 : le Traité commence à circuler depuis Forgeciel ; ses futures révisions doivent conserver versions, erreurs, responsabilités et raisons des changements. Le texte n’est pas réécrit ici comme un nouveau grimoire."
+    },
+    {
+      "title": "Les éditions contemporaines",
+      "body": "Les écoles, maîtres et chercheurs utilisent des éditions commentées : description du besoin, conditions d’essai, résultats, limites, entretien et attribution. Une révision ne supprime pas l’historique d’une erreur ; elle précise les conditions dans lesquelles une solution devient fiable."
+    },
+    {
+      "title": "Diffusion et sécurité",
+      "body": "Les principes généraux sont enseignés largement ; les éléments sensibles requièrent formation, contrôle et documentation adaptée. L’accès à un traité ne confère pas un Cercle ni le droit de reproduire une invention protégée."
+    },
+    {
+      "title": "À la table",
+      "body": "Deux éditions semblent contradictoires. Les PJ identifient la version, les conditions et le contexte d’usage. Une conclusion peut recommander une étude supplémentaire plutôt qu’un essai improvisé."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-TABLE",
+    "AUBE-008-LICENCES",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-ECOLE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance publique : Le Traité d’ingénierie magique et ses révisions (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

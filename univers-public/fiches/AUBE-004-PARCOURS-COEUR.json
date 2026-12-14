@@ -30,6 +30,10 @@
     {
       "title": "Découvrir Aldhammar",
       "body": "Le dossier de la Vieille Capitale relie patrimoine, économie, finance, métiers et villages. Les itinéraires restent thématiques, sans distances ni accès privés inventés."
+    },
+    {
+      "title": "Découvrir Forgeciel",
+      "body": "Le parcours industriel peut associer ateliers ouverts, savoirs, thermalisme et patrimoine des métiers, selon accès et conditions réels."
     }
   ],
   "links": [
@@ -48,7 +52,9 @@
     "AUBE-006-AVENTURES",
     "AUBE-007-ALDHAMMAR",
     "AUBE-007-TOURISME",
-    "AUBE-007-AVENTURES"
+    "AUBE-007-AVENTURES",
+    "AUBE-008-FORGECIEL",
+    "AUBE-008-TOURISME"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

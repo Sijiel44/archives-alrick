@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-GRANDES-FORGES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Grandes Forges",
+  "description": "Halles de production, dépôts, ateliers et marché des matériaux.",
+  "introduction": "Halles de production, dépôts, ateliers et marché des matériaux.",
+  "sections": [
+    {
+      "title": "Le quartier",
+      "body": "Les grandes installations sont organisées autour des flux de matériaux et des compétences. Les ateliers indépendants côtoient des manufactures plus vastes. Les visites se limitent aux lieux prévus pour le public."
+    },
+    {
+      "title": "La Halle des Lingots Comptés",
+      "body": "Adresse existante de marché et contrôle de provenance. Elle relie producteurs, transporteurs, acheteurs et contrôleurs. Thorga Cœur-de-Laiton défend des procédés reproductibles et sûrs."
+    },
+    {
+      "title": "La vie professionnelle",
+      "body": "Les équipes disposent de lieux de pause, formation et services. Les commandes tiennent compte du calendrier, du contrôle et de la maintenance. Aucun quota de production n’est fixé."
+    },
+    {
+      "title": "À la table",
+      "body": "Une livraison importante arrive avec des documents contradictoires. Le groupe vérifie les registres et les besoins du client avant de proposer une suite."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-QUARTIERS",
+    "AUBE-008-METAUX",
+    "AUBE-008-QUALITE",
+    "AUBE-008-MANUFACTURES"
+  ],
+  "art": {
+    "src": "./media/regions/chaine-ecarlate.webp",
+    "alt": "Illustration d’ambiance publique : Les Grandes Forges (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

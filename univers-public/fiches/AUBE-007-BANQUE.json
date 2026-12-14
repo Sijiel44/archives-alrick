@@ -22,6 +22,10 @@
     {
       "title": "Une puissance au service du développement",
       "body": "La banque demeure rentable, soutient les entreprises, logements, infrastructures et innovations viables et contribue à la richesse du continent. Elle ne garantit pas tous les investissements, n’impose pas un culte et n’est ni Trésor ni autorité monétaire. Les montants de capital, bilan et taux ne sont pas fixés."
+    },
+    {
+      "title": "Une institution distincte du patrimoine d’Orin",
+      "body": "Les opérations entre la Banque et la Maison des Affaires et du Patrimoine suivent des conventions et contrôles. Le siège général de la Banque ne signifie pas que les avoirs des déposants sont la fortune personnelle d’Orin."
     }
   ],
   "links": [
@@ -36,7 +40,8 @@
     "AUBE-007-QUARTIER-FINANCIER",
     "ORI-ECO-001-BANQUE",
     "ORI-ECO-004-BANQUE",
-    "AUBE-002-FINANCES"
+    "AUBE-002-FINANCES",
+    "AUBE-007-AFFAIRES-ORIN"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",

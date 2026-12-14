@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-008-PERSONNES-INDUSTRIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Les visages de Forgeciel — chercheurs et entrepreneurs",
+  "description": "Neuf nouveaux interlocuteurs des Chroniques, pour une industrie multiculturelle.",
+  "introduction": "Neuf nouveaux interlocuteurs des Chroniques, pour une industrie multiculturelle.",
+  "sections": [
+    {
+      "title": "Edrun Marteau-Clair et Naïra Fil-de-Braise",
+      "body": "Edrun, nain, directeur contemporain de l’Institut, défend les recherches longues ; Naïra, d’ascendance mixte, dirige un laboratoire d’adaptation d’outils et s’intéresse aux besoins des travailleurs. Leurs décisions peuvent diverger."
+    },
+    {
+      "title": "Tessan Cuivre-Fin et Vorga Main-d’Enclume",
+      "body": "Tessan, gnome, maître de précision aux Ateliers du Cuivre Vivant ; Vorga, orque, responsable de production aux Manufactures de la Braise Claire. Ils travaillent à rendre leurs équipements réparables et à former de nouvelles équipes."
+    },
+    {
+      "title": "Éliane Sillage-Chaud et Morven Pierre-d’Air",
+      "body": "Éliane, humaine, dirige la Compagnie des Ouvrages Thermiques et veut des contrats d’entretien réalistes ; Morven, alfe, étudie la ventilation et les habitats. Leurs projets doivent tenir compte des familles."
+    },
+    {
+      "title": "Alyss Fer-de-Verre et Dorrik des Plans",
+      "body": "Alyss, elfe, enseigne conception industrielle et documentation ; Dorrik, nain, coordonne l’accompagnement bancaire des ateliers et doit préserver l’indépendance de ses évaluations."
+    },
+    {
+      "title": "Sarynel des Cimes",
+      "body": "Nouveau dragon libre, intéressé par l’acoustique et l’art du métal, qui peut choisir de participer à des recherches. Son apparence, âge, capacités et liens avec les autres dragons restent à développer. Aucun rôle politique automatique. Les neuf profils sont des créations contemporaines."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-MANUFACTURES",
+    "AUBE-008-ECOLE",
+    "AUBE-008-DRAGONS"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance publique : Les visages de Forgeciel — chercheurs et entrepreneurs (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

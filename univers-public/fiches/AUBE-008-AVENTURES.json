@@ -1,0 +1,57 @@
+{
+  "id": "AUBE-008-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Forgeciel — contrats, apprentissages et projets industriels",
+  "description": "Un carnet de six nouvelles amorces, complémentaire des aventures existantes.",
+  "introduction": "Un carnet de six nouvelles amorces, complémentaire des aventures existantes.",
+  "sections": [
+    {
+      "title": "Le répertoire conservé",
+      "body": "L’alliage de trop, Le nid non négociable, La fumée de nuit, Les lingots sans origine, La chaleur à la mauvaise porte ; quatre quêtes et deux contrats ruraux. Les carnets restent disponibles sous leurs codes."
+    },
+    {
+      "title": "Le premier projet",
+      "body": "Naïra propose une adaptation d’équipement pour un usager ; le groupe documente ses besoins et présente plusieurs options. Récompense : cours de conception ou stage, sans capacité magique automatique."
+    },
+    {
+      "title": "L’atelier de demain",
+      "body": "Vorga cherche une solution de formation et de maintenance pour une nouvelle ligne. Les PJ comparent fournisseurs, compétences et coûts. Récompense : contrat rémunéré ou recommandation."
+    },
+    {
+      "title": "Une idée à la Table",
+      "body": "Edrun reçoit un problème d’atelier et demande un dossier documenté. Les joueurs consultent les personnes concernées, consignent les essais et gardent les droits des contributeurs. Récompense : collaboration ou cours."
+    },
+    {
+      "title": "Les jardins des travailleurs",
+      "body": "Éliane étudie un projet de récupération de chaleur pour un équipement collectif. Les PJ rencontrent familles et techniciens ; un report peut être justifié. Récompense : stage ou honoraires."
+    },
+    {
+      "title": "Un échange des Cimes et Le Salon des Créations",
+      "body": "Almira facilite une rencontre consentie avec Sarynel ; le groupe peut simplement échanger des savoirs. Alyss organise une présentation d’œuvres au Salon ; les PJ accueillent, exposent ou proposent une amélioration. Aucun accord draconique ni succès commercial garanti."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-PERSONNES-CARNET",
+    "AUBE-008-PERSONNES-INDUSTRIE",
+    "AUBE-008-HAUT-SOUFFLET",
+    "AUBE-008-PIED-CENDRES",
+    "AUBE-008-TABLE",
+    "AUBE-008-INSTITUT"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance publique : Forgeciel — contrats, apprentissages et projets industriels (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

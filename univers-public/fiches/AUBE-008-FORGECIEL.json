@@ -1,0 +1,80 @@
+{
+  "id": "AUBE-008-FORGECIEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Forgeciel — la montagne qui crée l’avenir",
+  "description": "Grand dossier de la capitale industrielle et arcanotechnologique des Montagnes de l’Aube.",
+  "introduction": "Grand dossier de la capitale industrielle et arcanotechnologique des Montagnes de l’Aube.",
+  "sections": [
+    {
+      "title": "Une puissance mondiale",
+      "body": "Forgeciel transforme ressources, savoirs et techniques en matériaux, machines, ouvrages et services. Son plateau volcanique, ses traditions naines et ses collaborations draconiques constituent une identité forte. La recherche et la formation soutiennent cette puissance."
+    },
+    {
+      "title": "Les institutions de la création",
+      "body": "La Table collective, le Traité, l’Institut privé, l’École supérieure et les ateliers sont distincts. Les brevets et licences reconnaissent les contributions et financent des travaux selon contrats. Les démonstrations de l’Odyssée ne prouvent pas l’achèvement de tous les projets historiques."
+    },
+    {
+      "title": "Les dragons et les divinités",
+      "body": "Brégan, Orin, Tairin et les autres traditions participent à la culture ; Vaerdrak est une référence de coopération libre, non un dirigeant imposé. Les dragons ne sont pas des ressources industrielles."
+    },
+    {
+      "title": "Une cité de travailleurs et de familles",
+      "body": "Les six quartiers et six établissements des carnets sont préservés. Les logements, bains, santé, loisirs, formation et sécurité accompagnent le haut niveau de vie voulu par le créateur. Les deux villages complètent le bassin."
+    },
+    {
+      "title": "Jouer à Forgeciel",
+      "body": "Les dossiers offrent des interlocuteurs, entreprises et missions de formation, recherche et production. Les effectifs, PIB, tarifs, carte, capacités magiques et règles chiffrées restent ouverts."
+    }
+  ],
+  "links": [
+    "AUBE-008-HISTOIRE",
+    "AUBE-008-BREGAN",
+    "AUBE-008-VAERDRAK",
+    "AUBE-008-DRAGONS",
+    "AUBE-008-TABLE",
+    "AUBE-008-TRAITE",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-ECOLE",
+    "AUBE-008-LICENCES",
+    "AUBE-008-ARCANOTECH",
+    "AUBE-008-METAUX",
+    "AUBE-008-MANUFACTURES",
+    "AUBE-008-ENERGIE",
+    "AUBE-008-QUALITE",
+    "AUBE-008-QUARTIERS",
+    "AUBE-008-GRANDES-FORGES",
+    "AUBE-008-SOUFFLETS",
+    "AUBE-008-NIDS",
+    "AUBE-008-COULEE",
+    "AUBE-008-ALLIAGES",
+    "AUBE-008-BAINS",
+    "AUBE-008-ECONOMIE",
+    "AUBE-008-SERVICES",
+    "AUBE-008-TOURISME",
+    "AUBE-008-RELIGIONS",
+    "AUBE-008-PERSONNES-CARNET",
+    "AUBE-008-PERSONNES-INDUSTRIE",
+    "AUBE-008-HAUT-SOUFFLET",
+    "AUBE-008-PIED-CENDRES",
+    "AUBE-008-AVENTURES",
+    "AUBE-004-FORGECIEL",
+    "AUBE-004-COEUR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-AFFAIRES-ORIN",
+    "REG-MDA-003"
+  ],
+  "art": {
+    "src": "./media/regions/chaine-ecarlate.webp",
+    "alt": "Illustration d’ambiance publique : Forgeciel — la montagne qui crée l’avenir (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

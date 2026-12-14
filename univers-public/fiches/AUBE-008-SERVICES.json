@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-008-SERVICES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Forgeciel — travail, logement, santé et sécurité",
+  "description": "Une grande cité industrielle où les travailleurs et leurs familles vivent dignement.",
+  "introduction": "Une grande cité industrielle où les travailleurs et leurs familles vivent dignement.",
+  "sections": [
+    {
+      "title": "Logements et mobilité",
+      "body": "Les quartiers habités disposent d’espaces de repos, commerces, écoles et accès adaptés à des morphologies variées. Les flux de fret et de voyageurs sont organisés séparément lorsque nécessaire. Les dessertes, tarifs et capacités seront établis dans les dossiers de transport."
+    },
+    {
+      "title": "Santé et protection",
+      "body": "Les services de proximité et médecine spécialisée coopèrent avec les professionnels de santé au travail et les secours. Les équipements sont adaptés aux physiologies, avec consentement et confidentialité. La Maison des Gants de Cendre est un partenaire, pas l’ensemble des soins de la cité."
+    },
+    {
+      "title": "Temps de vie",
+      "body": "Formation continue, congés, loisirs et vie familiale soutiennent l’orientation d’un niveau de vie élevé. La sécurité, le repos et les salaires ne sont pas remplacés par le prestige du métier. Les barèmes restent à calculer."
+    },
+    {
+      "title": "En jeu",
+      "body": "Un PJ peut travailler dans un atelier, faire une formation ou vivre avec sa famille dans un quartier résidentiel. Les besoins quotidiens et les projets civiques deviennent des aventures à part entière."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-QUARTIERS",
+    "AUBE-008-COULEE",
+    "AUBE-008-BAINS",
+    "AUBE-008-ECONOMIE",
+    "AUBE-003-SANTE",
+    "AUBE-003-TRAVAIL",
+    "AUBE-003-LOGEMENT"
+  ],
+  "art": {
+    "src": "./media/frontieres/dernier-secours.webp",
+    "alt": "Illustration d’ambiance publique : Forgeciel — travail, logement, santé et sécurité (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

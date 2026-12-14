@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-TOURISME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Forgeciel — tourisme industriel, bains et arts du métal",
+  "description": "Une destination culturelle qui célèbre l’invention, l’artisanat et les paysages.",
+  "introduction": "Une destination culturelle qui célèbre l’invention, l’artisanat et les paysages.",
+  "sections": [
+    {
+      "title": "Les visites",
+      "body": "Galeries d’œuvres, ateliers ouverts, circuits d’installations autorisées, terrasses et bains. Les visiteurs découvrent les matériaux et les personnes qui les transforment, sans accès aux laboratoires, nids ou équipements dangereux par défaut."
+    },
+    {
+      "title": "Le Salon des Créations Durables",
+      "body": "Nouvelle manifestation contemporaine : démonstrations encadrées, concours d’entretien et d’innovation, rencontres d’apprentis, expositions et commandes. La fête récompense les solutions utiles, non la seule puissance magique. La date et durée restent ouvertes."
+    },
+    {
+      "title": "L’économie culturelle",
+      "body": "Hôtellerie, restauration, guides, arts du métal et produits de qualité soutiennent les entreprises et les familles. Les visiteurs peuvent rencontrer des dragons volontaires selon accords, jamais acheter un droit de visite de leurs habitats."
+    },
+    {
+      "title": "En jeu",
+      "body": "Un atelier invite le groupe à présenter une création, aider des visiteurs ou préparer une exposition. Récompenses possibles : rémunération, cours ou recommandation."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-BAINS",
+    "AUBE-008-TABLE",
+    "AUBE-008-RELIGIONS",
+    "AUBE-008-ECONOMIE"
+  ],
+  "art": {
+    "src": "./media/regions/chaine-ecarlate.webp",
+    "alt": "Illustration d’ambiance publique : Forgeciel — tourisme industriel, bains et arts du métal (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-008-MANUFACTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les grandes manufactures et maisons industrielles",
+  "description": "Des entreprises contemporaines spécialisées dans les produits complexes et les services industriels.",
+  "introduction": "Des entreprises contemporaines spécialisées dans les produits complexes et les services industriels.",
+  "sections": [
+    {
+      "title": "Les Manufactures de la Braise Claire",
+      "body": "Création contemporaine : équipements industriels, pièces de machines et composants. La maison emploie des équipes de conception, production, contrôle et maintenance, sans monopole sur le fer ou le feu."
+    },
+    {
+      "title": "Les Ateliers du Cuivre Vivant",
+      "body": "Création contemporaine : instruments de mesure, composants de précision et équipements d’assistance. Ils travaillent avec les écoles et l’Institut sous licences lorsque nécessaire. Aucun effet magique spécifique n’est déduit du nom."
+    },
+    {
+      "title": "La Compagnie des Ouvrages Thermiques",
+      "body": "Création contemporaine : échangeurs, isolation, ventilation et récupération de chaleur ; elle intervient sur les bâtiments et manufactures selon contrats. La maintenance et les besoins des habitants comptent autant que la production initiale."
+    },
+    {
+      "title": "Les coopérations",
+      "body": "Forgeciel fournit des composants à Kharven et Valbrume, coopère avec Skalor pour les savoirs, et avec Aldhammar pour le financement. Les volumes et marchés effectifs restent à établir. Les entreprises ont leurs propres comptes, dirigeants et risques."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-METAUX",
+    "AUBE-008-ARCANOTECH",
+    "AUBE-008-ENERGIE",
+    "AUBE-008-ECONOMIE",
+    "AUBE-008-PERSONNES-INDUSTRIE",
+    "AUBE-007-BANQUE-ENTREPRISES",
+    "AUBE-004-KHARVEN",
+    "AUBE-004-VALBRUME"
+  ],
+  "art": {
+    "src": "./media/maths/math-link-004-artisan.webp",
+    "alt": "Illustration d’ambiance publique : Les grandes manufactures et maisons industrielles (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

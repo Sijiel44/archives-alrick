@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-BAINS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Bains de Cendre et le Repos des Marteaux",
+  "description": "Un quartier de thermalisme, de repos et de vie culturelle.",
+  "introduction": "Un quartier de thermalisme, de repos et de vie culturelle.",
+  "sections": [
+    {
+      "title": "La vie du quartier",
+      "body": "Bains, établissements de soins, auberges, commerces et promenades offrent aux travailleurs et familles des espaces de détente. Les capacités thermales et leurs sources exactes restent à établir."
+    },
+    {
+      "title": "Le Repos des Marteaux",
+      "body": "Adresse du carnet : bains et lieu de réunion des équipes. Dans les Chroniques, on y discute aussi de repos, horaires, événements de quartier et formation. L’établissement demeure accessible selon ses conditions, sans obligation d’emploi."
+    },
+    {
+      "title": "Tourisme et confort",
+      "body": "Les visiteurs peuvent découvrir les bains, les arts du métal et la gastronomie. Les usages touristiques ne prennent pas automatiquement le pas sur les habitants. La chaleur et les services ont des coûts réels."
+    },
+    {
+      "title": "À la table",
+      "body": "Un groupe prépare une rencontre entre maîtres, apprentis et familles. Une fête, un concours de cuisine ou une présentation d’œuvres peut naître du quartier."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-QUARTIERS",
+    "AUBE-008-ENERGIE",
+    "AUBE-008-TOURISME",
+    "AUBE-008-SERVICES"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance publique : Les Bains de Cendre et le Repos des Marteaux (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

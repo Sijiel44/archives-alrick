@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-008-NIDS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Nids-Hauts et la Terrasse du Pacte",
+  "description": "Des espaces de rencontre libre, à distinguer des habitats et lieux privés des dragons.",
+  "introduction": "Des espaces de rencontre libre, à distinguer des habitats et lieux privés des dragons.",
+  "sections": [
+    {
+      "title": "Le statut",
+      "body": "Le nom de quartier est repris du carnet. Les lieux de résidence draconiques demeurent sous les droits de leurs habitants. Les Nids-Hauts ne sont ni un parc zoologique ni une extension automatique des Hautes-Ailes."
+    },
+    {
+      "title": "La Terrasse du Pacte",
+      "body": "Point de rencontre négocié, accessible selon accords. Almira des Hautes-Ailes facilite les échanges avec les dragons volontaires sans les représenter tous. Les bâtiments et espaces communs sont adaptés aux besoins des participants."
+    },
+    {
+      "title": "La vie culturelle",
+      "body": "Des dialogues sur les arts, la recherche et la mémoire peuvent s’y tenir avec consentement. Les visiteurs n’acquièrent aucun droit sur les œufs ou nids. L’image de Vael-Sur n’est qu’une ambiance draconique."
+    },
+    {
+      "title": "À la table",
+      "body": "Le nid non négociable met en discussion une plateforme industrielle. Les joueurs peuvent trouver un autre emplacement, différer ou renoncer."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-QUARTIERS",
+    "AUBE-008-DRAGONS",
+    "AUBE-008-VAERDRAK"
+  ],
+  "art": {
+    "src": "./media/regions/vael-sur.webp",
+    "alt": "Illustration d’ambiance publique : Les Nids-Hauts et la Terrasse du Pacte (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

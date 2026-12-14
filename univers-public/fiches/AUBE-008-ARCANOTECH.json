@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-008-ARCANOTECH",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "L’industrie magique et les équipements arcanotechniques",
+  "description": "La puissance de Forgeciel repose sur des technologies reproductibles, contrôlées et entretenues.",
+  "introduction": "La puissance de Forgeciel repose sur des technologies reproductibles, contrôlées et entretenues.",
+  "sections": [
+    {
+      "title": "Les démonstrations historiques",
+      "body": "Le Codex et CB38 P16922–18190 décrivent répartition dynamique de charges sur structure viable, mémoire d’états et d’usure, manipulation dans une cavité, portage et assemblages. Les refus de surcharge et limites sont conservés ; aucune matière n’est sans contrainte."
+    },
+    {
+      "title": "Les filières contemporaines",
+      "body": "Équipements d’atelier et de chantier, outils d’assistance, systèmes de contrôle, instruments de mesure, machines de transport et aménagements adaptés. Le modèle de diffusion existant distingue activation ordinaire du premier Cercle et conception spécialisée. Un objet ne peut pas recevoir des capacités nouvelles sans travail de l’atelier Magie."
+    },
+    {
+      "title": "De la conception à l’usage",
+      "body": "Les fabricants étudient les besoins, choisissent les supports, vérifient la viabilité mécanique et magique, forment les utilisateurs et organisent maintenance, énergie et pièces de remplacement. Les innovations doivent être économiquement accessibles, pas dépendre d’un expert extraordinaire pour chaque activation."
+    },
+    {
+      "title": "En jeu",
+      "body": "Un PJ peut suivre une commande, signaler un défaut ou aider une équipe à comparer deux outils autorisés. Aucun prix, coût en mana, puissance, bonus ou règle 5d6 n’est fixé."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-LICENCES",
+    "AUBE-008-MANUFACTURES",
+    "AUBE-008-QUALITE",
+    "AUBE-008-ENERGIE"
+  ],
+  "art": {
+    "src": "./media/univers/archetypes.webp",
+    "alt": "Illustration d’ambiance publique : L’industrie magique et les équipements arcanotechniques (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

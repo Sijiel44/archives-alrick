@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-008-ECOLE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "L’École supérieure de conception industrielle",
+  "description": "Un pôle de formation complémentaire de l’Institut et des manufactures.",
+  "introduction": "Un pôle de formation complémentaire de l’Institut et des manufactures.",
+  "sections": [
+    {
+      "title": "L’héritage de CB38",
+      "body": "La campagne distingue école de conception, fabrication à Forgeciel et institut de recherche. L’école apprend à concevoir ; l’Institut cherche des solutions inédites ; les manufactures produisent et entretiennent. Le titre contemporain est une création du lot."
+    },
+    {
+      "title": "Les cursus",
+      "body": "Dessin et calcul d’ouvrages, métallurgie, mécanique, arcanotechnologie, énergie, sécurité et gestion de production. Les formations associent maquettes, cours, ateliers encadrés et stages. L’Atelier du Septième Essai, adresse du carnet, demeure une école et un lieu de recherche partenaire."
+    },
+    {
+      "title": "Les métiers et la mobilité",
+      "body": "Les étudiants peuvent se former à Skalor, Kharven, Bordeciel ou dans les ateliers du Nord. Les bourses et formations continues ouvrent les cursus aux travailleurs et personnes modestes. Aucun diplôme n’est une maîtrise automatique de la magie."
+    },
+    {
+      "title": "En jeu",
+      "body": "Un cours, un stage ou un projet encadré peut récompenser une mission. Le détail des qualifications, durées, prix et progression relève des ateliers 5d6, économie et magie."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-ALLIAGES",
+    "AUBE-008-TRAITE",
+    "AUBE-008-PERSONNES-INDUSTRIE",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-003-EDUCATION"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance publique : L’École supérieure de conception industrielle (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

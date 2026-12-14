@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-PIED-CENDRES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Pied-des-Cendres — terrasses et petits ateliers",
+  "description": "Le complément du village existant, entre cultures de versant, réparation et convois.",
+  "introduction": "Le complément du village existant, entre cultures de versant, réparation et convois.",
+  "sections": [
+    {
+      "title": "La vie du village",
+      "body": "Les potagers en terrasses et ateliers de réparation coexistent avec les activités de transport. Le Marteau au Repos accueille les familles et les artisans. Les cultures et la circulation des enfants sont prises en compte dans les projets."
+    },
+    {
+      "title": "Les habitants",
+      "body": "Milda Rame-de-Fer, naine ancienne forgeronne et cultivatrice, protège les terres agricoles ; Yerin Épine-Sèche, cartographe gnome, souhaite corriger un premier tracé négligeant les maisons."
+    },
+    {
+      "title": "Le développement contemporain",
+      "body": "Productions alimentaires, outils réparés, hébergement et services de convois permettent une économie diversifiée. La proximité économique n’établit aucune route, mine ou frontière exacte."
+    },
+    {
+      "title": "Les aventures existantes",
+      "body": "La route de minerai, La forge rallumée et Le chariot et les braises restent disponibles. Le groupe écoute les habitants et protège les personnes ; le MJ choisit les risques et créatures éventuelles."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-METAUX",
+    "AUBE-008-ECONOMIE",
+    "AUBE-008-SERVICES",
+    "AUBE-008-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/regions/chaine-ecarlate.webp",
+    "alt": "Illustration d’ambiance publique : Pied-des-Cendres — terrasses et petits ateliers (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -22,6 +22,10 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Un atelier présente une innovation destinée à réduire la pénibilité. Les PJ peuvent participer à l’étude de ses effets sur les métiers et les communes du plateau."
+    },
+    {
+      "title": "Le grand dossier industriel",
+      "body": "AUBE-008 développe la Table, l’Institut, les manufactures, les dragons, les licences, les six quartiers et les villages sans changer GEO-009."
     }
   ],
   "links": [
@@ -29,7 +33,10 @@
     "AUBE-004-COEUR",
     "REG-MDA-003",
     "AUBE-003-DRAGONS",
-    "AUBE-002-PROSPERITE"
+    "AUBE-002-PROSPERITE",
+    "AUBE-008-FORGECIEL",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-DRAGONS"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",
