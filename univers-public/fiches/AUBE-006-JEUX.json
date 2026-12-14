@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-JEUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Les Jeux universitaires de Skalor",
+  "description": "Des rivalités chaleureuses au service de la vie étudiante.",
+  "introduction": "Des rivalités chaleureuses au service de la vie étudiante.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "CB3.2 prévoit explicitement les compétitions, notamment sportives. Les Chroniques proposent débats, histoire, arts, orientation, secours, conception d’ouvrages et défis techniques encadrés."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Les étudiants développent chants, couleurs et traditions. Les échanges avec les autres écoles, Orinor et Freya se font selon conventions. Les catégories d’épreuve tiennent compte des disciplines et besoins, sans attribuer une aptitude obligatoire à un peuple."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Un PJ peut concourir, concevoir du matériel, organiser un accueil ou commenter une épreuve. Aucun résultat, calendrier ou barème 5d6 nouveau n’est imposé."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-006-CAMPUS",
+    "AUBE-006-CEREMONIES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Les Jeux universitaires de Skalor (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

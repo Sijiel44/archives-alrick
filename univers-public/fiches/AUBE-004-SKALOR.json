@@ -22,6 +22,10 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Les personnages suivent le parcours d’un ouvrage, de la matière première à sa mise en service. Alice reste la grande figure de référence à développer dans le lot de Skalor."
+    },
+    {
+      "title": "Le grand dossier de Skalor",
+      "body": "Alice, les Échos, le Hall, l’Œuvre, l’Université et les métiers disposent de dossiers spécialisés. GEO-007 et les villages gardent leurs codes."
     }
   ],
   "links": [
@@ -29,7 +33,10 @@
     "AUBE-004-COEUR",
     "REG-MDA-003",
     "AUBE-002-METIERS",
-    "AUBE-003-EDUCATION"
+    "AUBE-003-EDUCATION",
+    "AUBE-006-SKALOR",
+    "AUBE-006-ALICE",
+    "AUBE-006-UNIVERSITE"
   ],
   "art": {
     "src": "./media/cultures/memoires-vivantes.webp",

@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-ARCHIVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les Recueilleurs et le Registre des Mains",
+  "description": "Des métiers de mémoire au service de la transmission.",
+  "introduction": "Des métiers de mémoire au service de la transmission.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Les Recueilleurs constituent une création contemporaine : bibliothécaires itinérants, copistes et enquêteurs recueillent les témoignages volontaires. Ils documentent lieu, contexte et consentement. Ils ne sont ni une police ni une guilde exclusive."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Le Registre des Mains identifie les contributeurs à une œuvre : maîtres, apprentis, réparateurs et autres personnes. Attribution certaine, tradition et hypothèse restent distinctes. Les restaurateurs documentent leurs interventions ; les copies portent leurs propres références."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Un PJ peut rapporter une carte ou rechercher l’histoire d’un outil. Plusieurs témoins peuvent être nécessaires. Une archive ne devient pas une relique par sa seule ancienneté."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-ECHOS",
+    "AUBE-006-ALICE",
+    "AUBE-006-HALL"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Les Recueilleurs et le Registre des Mains (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

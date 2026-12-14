@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-006-QUARTIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Skalor — quartiers et architecture",
+  "description": "Six secteurs connus, complétés par les Échos et le campus.",
+  "introduction": "Six secteurs connus, complétés par les Échos et le campus.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Hall des Pierres (Galerie des Outils Parlants), Quartier des Maîtres (Maison des Plans Croisés), Ponts-Neufs (École des Charges Justes), Cour des Apprentis (Dernière Équerre), Faubourg des Chantiers (Guilde des Reprises), Jardins des Plans (Esplanade des Épreuves). Les six quartiers et adresses existants sont conservés."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Les Échos et le campus constituent des repères contemporains supplémentaires, pas des circonscriptions légales déjà ratifiées. Les bâtiments associent pierre, bois, espaces de travail, jardins et accès adaptés à différentes morphologies. Les essais dangereux sont séparés des promenades."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Le plan ancien est relationnel, sans nord ni échelle. Les lieux, limites, distances et reliefs locaux restent à cartographier. Les PJ peuvent explorer à partir des ateliers et lieux de rencontre."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-HALL",
+    "AUBE-006-MAITRES",
+    "AUBE-006-PONTS",
+    "AUBE-006-APPRENTIS",
+    "AUBE-006-CHANTIERS",
+    "AUBE-006-JARDINS",
+    "AUBE-006-ECHOS",
+    "AUBE-006-CAMPUS"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance : Skalor — quartiers et architecture (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

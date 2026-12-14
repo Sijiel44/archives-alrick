@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-006-HALL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Hall des Pierres",
+  "description": "La mémoire matérielle des bâtisseurs, de leurs outils et de leurs erreurs.",
+  "introduction": "La mémoire matérielle des bâtisseurs, de leurs outils et de leurs erreurs.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "GEO-007 conserve les maquettes, contrats, outils, techniques, chants de chantier et erreurs collectives. La Galerie des Fondations impossibles demeure une mention à recouper, pas une Faille publique avérée."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "La Galerie des Outils Parlants, adresse du carnet existant, présente outils et récits de leur usage. Les ateliers étudient les réparations et les plans d’entretien. Le Hall coopère avec la Maison des Échos, qui conserve surtout des traces documentaires."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Les PJ peuvent rechercher une attribution, étudier un ouvrage ou présenter une invention. Une consultation n’équivaut pas à une certification technique."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-ECHOS",
+    "AUBE-006-MAITRES",
+    "AUBE-006-ARTISANAT",
+    "AUBE-006-QUARTIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Le Hall des Pierres (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

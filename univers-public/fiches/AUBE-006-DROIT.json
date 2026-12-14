@@ -1,0 +1,41 @@
+{
+  "id": "AUBE-006-DROIT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les facultés de droit et d’administration",
+  "description": "Les sciences des chartes, contrats et institutions.",
+  "introduction": "Les sciences des chartes, contrats et institutions.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Droit public, territorial, commercial, civil et des métiers ; histoire des actes et pluralité des traditions juridiques. Les étudiants analysent des textes et étudient les recours sans devenir automatiquement magistrats."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Administration : budgets, marchés publics, gestion des services, conduite de projets et archives. Le Tribunal des Étudiants est un lieu de simulations, et non une juridiction. Sérène Justeverbe dirige les enseignements juridiques proposés."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Skalor complète Torngard et Orélys par son expertise historique et les contrats d’ouvrages. Les stages et échanges sont conventionnés. Une affaire de deux chartes peut devenir une aventure de recherche."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-006-PERSONNES-UNIVERSITE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Illustration d’ambiance : Les facultés de droit et d’administration (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

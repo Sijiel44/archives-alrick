@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-BANC-ROCHE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Banc-de-Roche — écoles et maquettes",
+  "description": "Complément du village existant, sans nouveau code de localité.",
+  "introduction": "Complément du village existant, sans nouveau code de localité.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Les essais et l’enseignement artisanal structurent le village. Le Compas Fatigué accueille maîtres et apprentis. Mirène Trait-d’Eau, enseignante gnome, reconnaît une erreur ancienne ; Bokar des Bancs, menuisier nain, privilégie les ouvrages réparables."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Les ateliers de maquettes et formations de terrain soutiennent les liens avec Skalor. Les riverains gardent leurs droits et l’autonomie locale. Aucun emplacement ni trajet précis n’est fixé."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Les charges contraires, Le jardin barré et La marque dévorée sont conservés. Les PJ peuvent réussir par mesure, secours ou négociation ; la présence d’une créature reste facultative."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-PONTS",
+    "AUBE-006-ARTISANAT",
+    "AUBE-006-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Illustration d’ambiance : Banc-de-Roche — écoles et maquettes (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}
