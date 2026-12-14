@@ -1,0 +1,75 @@
+{
+  "id": "AUBE-006-SKALOR",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Skalor — la cité des bâtisseurs et des savoirs",
+  "description": "Grand dossier encyclopédique de la capitale intellectuelle et artisanale des Montagnes de l’Aube.",
+  "introduction": "Grand dossier encyclopédique de la capitale intellectuelle et artisanale des Montagnes de l’Aube.",
+  "sections": [
+    {
+      "title": "Histoire et patrimoine",
+      "body": "Ancienne cité des guildes, Skalor appartient aujourd’hui aux Sept Grandes Cités. Son bassin se situe au sud-ouest du cœur historique. Maison des Échos, Hall des Pierres et Œuvre Inachevée sont distincts ; le Dernier Écho inspire les fêtes contemporaines."
+    },
+    {
+      "title": "Alice et la Grande Université",
+      "body": "Alice est Championne d’Orin et grande chancelière de la transmission. Neuf facultés donnent à Skalor une place majeure dans l’histoire, les runes, le droit, l’administration et l’artisanat. La liberté de recherche et l’autonomie des écoles restent centrales. Les échanges avec Orinor et Freya prolongent le réseau historique."
+    },
+    {
+      "title": "Vivre et travailler",
+      "body": "Les six quartiers et adresses des carnets sont préservés. Les Échos et le campus complètent la ville. Les entreprises, logements, fêtes, arts, sports et villages permettent aux joueurs de construire une vie. Les pouvoirs d’Alice, la carte, la démographie et les budgets restent à approfondir."
+    },
+    {
+      "title": "Les aventures",
+      "body": "Les anciens carnets restent accessibles. Six nouvelles amorces permettent de rencontrer les savants, artisans et étudiants, de suivre une formation ou de collaborer avec Alice. Les résolutions appartiennent aux joueurs."
+    }
+  ],
+  "links": [
+    "AUBE-004-SKALOR",
+    "AUBE-006-HISTOIRE",
+    "AUBE-006-ALICE",
+    "AUBE-006-CHAMPIONNE",
+    "AUBE-006-ALICE-JEU",
+    "AUBE-006-ECHOS",
+    "AUBE-006-ARCHIVES",
+    "AUBE-006-HALL",
+    "AUBE-006-OEUVRE",
+    "AUBE-006-CEREMONIES",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-006-DROIT",
+    "AUBE-006-RUNES",
+    "AUBE-006-FACULTES",
+    "AUBE-006-CAMPUS",
+    "AUBE-006-MOBILITE",
+    "AUBE-006-JEUX",
+    "AUBE-006-MAITRES",
+    "AUBE-006-ARTISANAT",
+    "AUBE-006-QUARTIERS",
+    "AUBE-006-PONTS",
+    "AUBE-006-APPRENTIS",
+    "AUBE-006-CHANTIERS",
+    "AUBE-006-JARDINS",
+    "AUBE-006-ECONOMIE",
+    "AUBE-006-PERSONNES-METIERS",
+    "AUBE-006-PERSONNES-UNIVERSITE",
+    "AUBE-006-BANC-ROCHE",
+    "AUBE-006-GARDE-PONTS",
+    "AUBE-006-AVENTURES",
+    "AUBE-004-COEUR",
+    "REG-MDA-003",
+    "AUBE-004-PARCOURS-COEUR",
+    "AUBE-003-EDUCATION"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance : Skalor — la cité des bâtisseurs et des savoirs (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

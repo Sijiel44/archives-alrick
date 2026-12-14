@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-006-ARTISANAT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les ateliers et entreprises de Skalor",
+  "description": "Une économie de transformation, de recherche et de maintenance.",
+  "introduction": "Une économie de transformation, de recherche et de maintenance.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "La Maison des Plans Croisés réunit charpentiers, maçons et mesureurs ; l’École des Charges Justes forme aux essais ; la Guilde des Reprises valorise réparation et entretien. Les trois adresses sont reprises du carnet."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Pierre travaillée, verre, bois, métal, objets runiques selon capacités existantes, ouvrages hydrauliques et restauration constituent des filières. Les ateliers collaborent avec Forgeciel, Dornaël et Kharven ; les qualifications, licences et responsabilités restent distinctes."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "L’entreprise peut financer équipements, apprentissage et recherche, en distinguant recettes, charges, trésorerie et patrimoine. Les chiffres seront établis avec le modèle économique du royaume."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-MAITRES",
+    "AUBE-006-RUNES",
+    "AUBE-006-HALL",
+    "AUBE-006-ECONOMIE"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Les ateliers et entreprises de Skalor (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

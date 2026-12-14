@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-OEUVRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "L’Œuvre Inachevée",
+  "description": "Monument collectif né d’une création d’Alrick et des artisans de Skalor.",
+  "introduction": "Monument collectif né d’une création d’Alrick et des artisans de Skalor.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "CB1 chap. XXX : ensemble suspendu, cercles, cloches, axes de rotation, emplacements de pierres, points d’équilibre. Le cercle central est laissé vide avant la réunion des contributeurs. Garran, Durgan et la vieille souffleuse de verre participent aux discussions. L’œuvre n’est pas destinée à la vente."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Le Dernier Écho atteste la cérémonie et la musique qui rappelle à la ville ses propres gestes. Astrid reçoit le carnet destiné à devenir le premier manuel des gardiens. Le monument contemporain demeure conservé à la Maison des Échos ; les restaurations et apports sont documentés, sans supposer l’intégrité de chaque pièce ancienne."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Les apprentis peuvent présenter une contribution contemporaine et réfléchir à sa conservation. L’œuvre est un symbole public, pas un objet de pouvoir royal ni une source de capacités magiques automatiques."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-ECHOS",
+    "AUBE-006-CEREMONIES",
+    "AUBE-006-HALL"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : L’Œuvre Inachevée (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -22,6 +22,10 @@
     {
       "title": "Une scène à jouer",
       "body": "En jeu : un PJ peut recevoir une bourse, reprendre une formation après une carrière ou accompagner une classe en visite. Alice sera une figure de référence à Skalor et Championne d’Orin à l’époque des Chroniques, conformément à la décision du créateur ; sa cérémonie et ses dons restent à écrire."
+    },
+    {
+      "title": "Skalor et la transmission",
+      "body": "La Grande Université et ses neuf facultés sont développées. Alice est Championne dans les Chroniques ; ses dons et sa cérémonie restent ouverts."
     }
   ],
   "links": [
@@ -30,7 +34,10 @@
     "AUBE-003-TRAVAIL",
     "ATL-SUD-001",
     "ATL-NOR-001",
-    "AUBE-002-METIERS"
+    "AUBE-002-METIERS",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-006-ALICE",
+    "AUBE-006-MOBILITE"
   ],
   "art": {
     "src": "./media/cultures/memoires-vivantes.webp",

@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-006-ALICE-JEU",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Rencontrer Alice — mentor des aventuriers",
+  "description": "Une relation durable, accessible à différents niveaux de jeu.",
+  "introduction": "Une relation durable, accessible à différents niveaux de jeu.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Une première rencontre peut naître d’une consultation, d’une lecture, d’une œuvre ou d’une question. Alice demande d’expliquer le projet et de distinguer ce que le PJ connaît de ce qu’il suppose. Elle respecte une personne ordinaire capable d’argumenter."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "La confiance peut mener à un cours, une recommandation, une recherche commune ou la consultation d’un fonds autorisé. Elle peut aussi naître d’un désaccord argumenté. Alice garde ses responsabilités et son temps ; elle n’est pas un service disponible sans condition."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Trois scènes : Le premier carnet, où elle conseille un jeune voyageur ; Deux témoins, où les PJ comparent des récits contradictoires ; La question sans réponse, où elle avoue ignorer une chose et propose une recherche. Aucun accès divin ou bonus 5d6 automatique."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-ALICE",
+    "AUBE-006-CHAMPIONNE",
+    "AUBE-006-MOBILITE",
+    "AUBE-006-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Rencontrer Alice — mentor des aventuriers (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

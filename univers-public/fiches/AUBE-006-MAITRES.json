@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-MAITRES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le Conseil des Maîtres",
+  "description": "Une tradition de coopération des métiers, compatible avec les institutions communes.",
+  "introduction": "Une tradition de coopération des métiers, compatible avec les institutions communes.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "GEO-007 évoque le Conseil des Maîtres ; ses compétences juridiques précises restent à établir. Il représente les métiers et contribue aux débats techniques, sans absorber la commune ni la justice."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Les maîtres, apprentis, travailleurs, usagers et indépendants participent selon leurs compétences. Le titre de maître ne s’achète pas par la naissance. Maison des Plans Croisés, École des Charges Justes et Guilde des Reprises restent distinctes."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Un chantier exige accord sur qualité, coûts, sécurité et entretien. Les PJ peuvent apporter une étude ou une proposition sans mandat automatique."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-HALL",
+    "AUBE-006-ARTISANAT",
+    "AUBE-006-PERSONNES-METIERS"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Illustration d’ambiance : Le Conseil des Maîtres (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

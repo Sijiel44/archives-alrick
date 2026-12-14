@@ -22,6 +22,10 @@
     {
       "title": "Scène à jouer",
       "body": "Une école souhaite faire découvrir trois métiers à ses élèves. Les PJ rencontrent les maîtres d’atelier et organisent un circuit sûr en fonction des routes réellement disponibles."
+    },
+    {
+      "title": "Étudier et créer à Skalor",
+      "body": "Le dossier propose des étapes de recherche, de formation et d’artisanat sans fixer de trajet chiffré."
     }
   ],
   "links": [
@@ -35,7 +39,9 @@
     "AUBE-004-KELDRUN",
     "AUBE-004-NACRECOMBE",
     "AUBE-004-DORNAEL",
-    "AUBE-005-TORNGARD"
+    "AUBE-005-TORNGARD",
+    "AUBE-006-SKALOR",
+    "AUBE-006-AVENTURES"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

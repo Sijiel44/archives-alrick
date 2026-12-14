@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-CHAMPIONNE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Alice — Championne de la Transmission",
+  "description": "Un engagement fondé sur l’amitié, la connaissance et la liberté.",
+  "introduction": "Un engagement fondé sur l’amitié, la connaissance et la liberté.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "CB43 p.546–547 : Orin lui propose d’être sa première Championne, librement choisie, au service de la connaissance, de la magie, de la transmission et de la Création. IMP-01, complément CB45 : accord de principe, modalités discutées, pas de cérémonie finale attestée. La fiche de campagne garde ses avertissements et sa visibilité."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "À l’époque des Chroniques, le statut est acquis par décision du créateur. La cérémonie se situe dans l’intervalle historique encore à écrire, sans date ni témoins imposés. Le titre de Championne de la Transmission est contemporain. Alice conserve son droit de critique, ses activités et son indépendance ; elle n’est ni souveraine ni propriétaire de tous les fonds."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Ses domaines de vocation sont compréhension, conservation, étude et partage des savoirs. Les pouvoirs réels, coûts, limites, longévité et Ancrages restent à étudier avec l’atelier Magie. Les PJ peuvent être de toute confession et rencontrer Alice sans obtenir automatiquement des dons."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-ALICE",
+    "AUBE-006-ALICE-JEU",
+    "AUBE-006-ECHOS"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Alice — Championne de la Transmission (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

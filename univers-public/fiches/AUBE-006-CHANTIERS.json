@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-CHANTIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Faubourg des Chantiers",
+  "description": "Le quartier des travailleurs et de la réparation.",
+  "introduction": "Le quartier des travailleurs et de la réparation.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Dépôts, ateliers de taille, cours, logements et jardins composent un secteur productif habité. La Guilde des Reprises est une association de réparateurs, sans monopole."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Branna Reprise-Claire réclame une reconnaissance du travail d’entretien. Les familles, manutentionnaires et fournisseurs participent aux projets. Les activités à risque doivent être séparées des lieux de vie."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Une réparation exige des plans fiables, du matériel et des engagements de délai ; les PJ peuvent seconder les artisans."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-QUARTIERS",
+    "AUBE-006-ARTISANAT",
+    "AUBE-006-MAITRES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Le Faubourg des Chantiers (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

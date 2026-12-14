@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-006-PERSONNES-UNIVERSITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Les visages de Skalor — enseignants et conservateurs",
+  "description": "Dix nouveaux interlocuteurs contemporains.",
+  "introduction": "Dix nouveaux interlocuteurs contemporains.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Eldran Pierre-Lettre, nain recteur attaché à l’autonomie ; Sérène Justeverbe, humaine juriste exigeante sur les sources ; Thoren Runeclaire, gnome runiste qui documente les essais ; Mirella Main-d’Or, naine maîtresse des arts artisanaux ; Elyas des Chroniques, elfe historien des voyageurs, distinct d’Elyan Corbeau-Gris."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Nora Belleplume, humaine enseignante de lettres et philosophie ; Beren Hautes-Archives, alfe restaurateur ; Liora Vent-de-Craie, d’ascendance mixte, responsable de l’accueil étudiant ; Darian Rochevive, orque organisateur des épreuves sportives ; Séliane Pont-des-Savoirs, elfe coordinatrice des échanges."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Chaque personne conserve ses choix. Eldran peut contester Alice ; Sérène et Thoren peuvent travailler sur la responsabilité des innovations ; Liora et Darian préparent les rencontres universitaires. Aucun profil 5d6 ni portrait individuel n’est créé."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-006-ALICE",
+    "AUBE-006-DROIT",
+    "AUBE-006-RUNES",
+    "AUBE-006-MOBILITE",
+    "AUBE-006-JEUX"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Les visages de Skalor — enseignants et conservateurs (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

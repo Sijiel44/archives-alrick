@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-006-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Skalor — aventures de savoir et de transmission",
+  "description": "Six nouvelles amorces, en complément des cinq quêtes urbaines, quatre rurales et deux contrats existants.",
+  "introduction": "Six nouvelles amorces, en complément des cinq quêtes urbaines, quatre rurales et deux contrats existants.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Une rune oubliée : Thoren demande une étude d’inscription ; comparer copies et contexte, sans activation obligatoire. Le procès des deux chartes : Sérène invite à comparer deux actes et écouter leurs usagers. Les couleurs de Skalor : Darian et Liora organisent une rencontre universitaire."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Le carnet d’Alrick : Alice demande d’étudier la provenance d’un carnet qui pourrait ne pas être authentique ; le contenu reste au MJ. La commande impossible : Mirella rapproche des ateliers pour une œuvre complexe. Une conversation avec Alice : un PJ présente son projet et peut recevoir une orientation de formation."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Chaque aventure a une issue ouverte. Récompenses possibles : rémunération négociée, cours, stage, bourse, recommandation ou accès autorisé à un fonds. Aucun effet de progression automatique. Les scènes ne sont pas jouées dans l’Odyssée."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-ALICE-JEU",
+    "AUBE-006-PERSONNES-UNIVERSITE",
+    "AUBE-006-PERSONNES-METIERS",
+    "AUBE-006-BANC-ROCHE",
+    "AUBE-006-GARDE-PONTS"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Skalor — aventures de savoir et de transmission (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

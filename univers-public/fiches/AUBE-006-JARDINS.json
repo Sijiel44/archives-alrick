@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-JARDINS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Jardins des Plans",
+  "description": "Promenades, prototypes et démonstrations publiques.",
+  "introduction": "Promenades, prototypes et démonstrations publiques.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "Les plans gravés, prototypes et espaces de repos reprennent le carnet. L’Esplanade des Épreuves présente bancs, rampes et petites maquettes."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Les visiteurs expriment leurs besoins ; les essais à risque restent encadrés. L’aménagement tient compte de la diversité des habitants."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Une famille signale un problème d’accessibilité ; les PJ peuvent comparer des variantes et transmettre leurs observations."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-QUARTIERS",
+    "AUBE-006-CAMPUS",
+    "AUBE-006-ARTISANAT"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Illustration d’ambiance : Les Jardins des Plans (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

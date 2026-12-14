@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-006-CAMPUS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le quartier universitaire et les Jardins d’Alice",
+  "description": "Un quartier vivant, ouvert aux échanges entre étudiants et habitants.",
+  "introduction": "Un quartier vivant, ouvert aux échanges entre étudiants et habitants.",
+  "sections": [
+    {
+      "title": "Fondements et identité",
+      "body": "La Place des Savoirs et le Grand Amphithéâtre accueillent conférences et débats. Les Archives des Chartes et la Cour des Runes sont des lieux spécialisés aux accès distincts. Le Conservatoire des Gestes et la Galerie des Découvertes présentent des travaux et œuvres."
+    },
+    {
+      "title": "À l’époque des Chroniques",
+      "body": "Les Jardins d’Alice rendent hommage à la transmission, sans être la propriété d’Alice ni une extension du Jardin de la Racine. Maison des Universitaires, Résidences des Compagnons, cafés et salles d’étude complètent le campus. Un Grand Stade reste à dimensionner."
+    },
+    {
+      "title": "Vie quotidienne et possibilités de jeu",
+      "body": "Les lieux et appellations sont des créations contemporaines. Le secteur universitaire complète les six quartiers existants sans fixer un plan, une capacité ou un prix de logement."
+    }
+  ],
+  "links": [
+    "AUBE-006-SKALOR",
+    "AUBE-004-SKALOR",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-006-JEUX",
+    "AUBE-006-QUARTIERS"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Le quartier universitaire et les Jardins d’Alice (non représentation exacte)",
+    "credit": "Média public existant du Site Chroniques, non portrait inédit."
+  },
+  "provenance": "Chroniques, cinq siècles après L’Odyssée ; création AUBE-006 du 13 décembre 2026. Sources consultées : GEO-007, carnets de Skalor et villages ; CB1 P00901–01000 et chap. XXX/XXXV ; CB3.2, vie universitaire et rivalités ; export de campagne, retour d’Alice avec la délégation ; CB43 p.546–547 et IMP-01 complément CB45. Les créations contemporaines ne sont pas des faits joués. L’archive IMP-01 conserve sa visibilité et ses avertissements.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}
