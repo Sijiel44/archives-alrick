@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-FROIDES-RIVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Froides-Rives — les vallées nourricières",
+  "description": "Cultures adaptées au froid, élevage et réserves.",
+  "introduction": "Cultures adaptées au froid, élevage et réserves.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Le pôle est décrit comme bourg agricole de vallée devenu centre régional, associé notamment à des Orcs de vallée, Hrímvaar et autres communautés rurales. Les sols et eaux exacts restent à cartographier."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Les exploitations, coopératives, bourgs et écoles peuvent partager équipements et savoirs sans uniformiser leurs pratiques. Les logements et services tiennent compte de l’hiver et des besoins des habitants. L’école agronomique proposée est liée au réseau d’Entre-Rives."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Céréales rustiques, tubercules, élevage, laine, laitages, fermentation, stockage et semences soutiennent la sécurité alimentaire du Nord. Les surplus et réserves exigent transport, entretien et renouvellement."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Des habitants préparent une réserve commune et comparent plusieurs techniques de conservation. Les PJ peuvent aider à concilier qualité, coûts et accès aux produits."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-NORD",
+    "ATL-NOR-001",
+    "AUBE-003-NORD-TAILLES",
+    "AUBE-004-ENTRE-RIVES"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-NORD"
+  }
+}

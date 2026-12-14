@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-TORNGARD",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le bassin de Torngard",
+  "description": "Capitale royale, services civiques et campagne de proximité.",
+  "introduction": "Capitale royale, services civiques et campagne de proximité.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Torngard est la capitale effectivement utilisée. Son bassin associe la grande cité, ses accès montagneux et les communautés qui assurent son approvisionnement ; aucune limite cadastrale n’est établie."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Couronne, Conseils, administration, ambassades, familles, ateliers et villages composent la vie du bassin. Courtil-d’Aube et Chantemarches sont les villages associés dans le portail historique, sans rattachement légal définitif."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Les services centraux attirent étudiants, artisans et délégations. Les infrastructures à étudier sont l’accueil des voyageurs, les marchés alimentaires, la desserte locale et les communications interrégionales. L’enjeu est de protéger la qualité de vie des habitants malgré le rayonnement politique."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Un groupe accompagne une délégation villageoise et découvre les besoins quotidiens de la capitale. Le futur lot AUBE-005 développera ses quartiers et institutions sans recréer GEO-008."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-COEUR",
+    "REG-MDA-002",
+    "AUBE-002-COURONNE",
+    "AUBE-002-COMMUNES"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

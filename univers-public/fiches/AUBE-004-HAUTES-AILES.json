@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-HAUTES-AILES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Val des Hautes-Ailes — territoire libre et protégé",
+  "description": "Un espace draconique dont le statut ne se confond pas avec un bassin administratif ordinaire.",
+  "introduction": "Un espace draconique dont le statut ne se confond pas avec un bassin administratif ordinaire.",
+  "sections": [
+    {
+      "title": "Repères",
+      "body": "Un espace draconique dont le statut ne se confond pas avec un bassin administratif ordinaire."
+    },
+    {
+      "title": "Fondements documentaires",
+      "body": "L’Atlas décrit un territoire entre plusieurs sommets où des dragons vivent librement. Il interdit de déduire une autorité directe du royaume sur le cœur du Val. Le Pacte établit des garanties contre l’asservissement et une procédure d’arbitrage commune."
+    },
+    {
+      "title": "Organisation contemporaine",
+      "body": "Les circulations et échanges autour du Val s’organisent par accord ; les lieux précis de résidence, les itinéraires et droits d’accès ne sont pas fournis. Les dragons ne sont pas une ressource extractive ou un service automatique. Les relations de Forgeciel et de Vaerdrak seront traitées dans le dossier draconique."
+    },
+    {
+      "title": "À la table",
+      "body": "Vael-Sur et le Val des Hautes-Ailes sont distincts. L’image de Vael-Sur ne situe pas le Val. Une aventure peut porter sur la coexistence entre un projet d’aménagement et des habitats, dans le respect du consentement et du pacte."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-003-DRAGONS",
+    "AUBE-002-CHARTES",
+    "REG-DRG-001",
+    "CULT-DRG-001",
+    "AUBE-004-FORGECIEL"
+  ],
+  "art": {
+    "src": "./media/regions/vael-sur.webp",
+    "alt": "Paysage draconique de Vael-Sur, non représentation du Val des Hautes-Ailes",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide"
+  }
+}

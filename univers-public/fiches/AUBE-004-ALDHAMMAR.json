@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-004-ALDHAMMAR",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le bassin d’Aldhammar",
+  "description": "Ancienne capitale, mémoire dynastique et activités financières.",
+  "introduction": "Ancienne capitale, mémoire dynastique et activités financières.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Aldhammar conserve le patrimoine royal et les profondeurs anciennes. Son bassin associe les espaces habités, les sites de mémoire et les villages candidats Perron-Vieux et Trois-Foyers. Les lieux funéraires et galeries n’ont pas tous un accès public."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "La cité n’est pas une seconde capitale politique. Les activités de patrimoine, archives, artisanat et finance constituent des pôles contemporains ; le siège général de la Banque d’Orin appartient au développement bancaire déjà retenu. Les familles et travailleurs ne doivent pas être réduits à des gardiens de tombeaux."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "La réhabilitation des anciens ouvrages, l’entretien des quartiers et les services aux visiteurs soutiennent l’économie. Les transports doivent concilier accès, conservation, sécurité et besoins des résidents. Les réserves bancaires sont distinctes du Trésor."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Une équipe inventorie les besoins d’un quartier ancien avant une restauration. Les habitants peuvent proposer des usages nouveaux pour un bâtiment sans effacer sa mémoire."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-COEUR",
+    "REG-MDA-002",
+    "AUBE-002-FINANCES"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

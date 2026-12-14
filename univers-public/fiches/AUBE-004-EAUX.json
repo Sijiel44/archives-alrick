@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-EAUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Reliefs, eaux et bassins versants",
+  "description": "L’eau constitue l’une des grandes logiques géographiques et économiques du royaume.",
+  "introduction": "L’eau constitue l’une des grandes logiques géographiques et économiques du royaume.",
+  "sections": [
+    {
+      "title": "Repères",
+      "body": "L’eau constitue l’une des grandes logiques géographiques et économiques du royaume."
+    },
+    {
+      "title": "Fondements documentaires",
+      "body": "La relation Dornaël–Valbrume est établie : une partie des hautes eaux rejoint le système fluvial de Valbrume. Nacrecombe possède un lac souterrain ; Riveclaire des marais et canaux ; le Nord comporte des vallées froides et une côte. Aucune connexion hydrologique entre ces systèmes ne doit être inventée sans étude."
+    },
+    {
+      "title": "Organisation contemporaine",
+      "body": "Les cartes futures distingueront crêtes, sources, cours d’eau, réservoirs, résurgences, zones humides et littoraux. L’étude des ressources et des risques précède le tracé des ouvrages. Les usages concernent approvisionnement, irrigation, énergie, industrie, tourisme, navigation et habitats."
+    },
+    {
+      "title": "À la table",
+      "body": "La gestion commune des eaux peut s’appuyer sur des conventions entre territoires. En jeu, les PJ peuvent recueillir des observations et proposer des solutions ; les distances, débits et volumes de stockage restent à mesurer."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-DORNAEL",
+    "AUBE-004-VALBRUME",
+    "AUBE-004-NACRECOMBE",
+    "AUBE-004-RIVECLAIRE",
+    "AUBE-004-FROIDES-RIVES"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Paysage fluvial, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide"
+  }
+}

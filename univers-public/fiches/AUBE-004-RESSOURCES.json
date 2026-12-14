@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-RESSOURCES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Ressources et complémentarité des bassins",
+  "description": "La puissance économique naît de la transformation, des savoirs et de la circulation, non du simple contrôle des ressources.",
+  "introduction": "La puissance économique naît de la transformation, des savoirs et de la circulation, non du simple contrôle des ressources.",
+  "sections": [
+    {
+      "title": "Repères",
+      "body": "La puissance économique naît de la transformation, des savoirs et de la circulation, non du simple contrôle des ressources."
+    },
+    {
+      "title": "Fondements documentaires",
+      "body": "Les hautes vallées offrent eau et relief ; les plateaux et profondeurs soutiennent métallurgie, alchimie et matériaux ; les plaines et vallées froides nourrissent ; les côtes et routes ouvrent les marchés ; les villes de savoir et d’administration coordonnent les activités. Les pôles sont complémentaires, sans monopole ni gisement chiffré inventé."
+    },
+    {
+      "title": "Organisation contemporaine",
+      "body": "Pour dimensionner les filières, il faudra mesurer production locale, flux intermédiaires, énergie, main-d’œuvre, entretien, importations et exportations. Les activités de recherche, formation, santé, culture et tourisme sont également productives. La prospérité doit se traduire par des services et revenus élevés dans les territoires ruraux autant qu’urbains."
+    },
+    {
+      "title": "À la table",
+      "body": "Un projet de transformation peut relier trois bassins. Les joueurs recherchent matériaux, compétences et transport tout en respectant les droits locaux. Le futur dossier économique définira les quantités et la valeur ajoutée, sans appliquer le PIB d’Orinor."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-FORGECIEL",
+    "AUBE-004-KHARVEN",
+    "AUBE-004-ROCHEMOISSON",
+    "AUBE-004-SYLVEHAUTE",
+    "AUBE-002-PROSPERITE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et circulation des marchandises",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide"
+  }
+}

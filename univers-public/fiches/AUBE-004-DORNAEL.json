@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-DORNAEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le bassin des Premières Eaux de Dornaël",
+  "description": "Hautes vallées, glaciers, thermalisme et ingénierie hydraulique.",
+  "introduction": "Hautes vallées, glaciers, thermalisme et ingénierie hydraulique.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Dornaël occupe les hautes vallées où se réunissent glaciers, torrents, sources et résurgences. Une partie de ses eaux alimente le système fluvial de Valbrume. Brumecaille et Clair-Reflet sont les villages candidats ; la carte des bassins versants reste à établir."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "L’eau est un bien commun dans la culture locale : un ouvrage peut être possédé sans permettre l’appropriation absolue du fleuve. Les familles, artisans, cultivateurs, hôteliers et ingénieurs participent à la gestion des usages."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Aqueducs, barrages, moulins, irrigation, thermes et cultures en terrasses structurent les activités. Les domaines de montagne et sports d’hiver sont des prolongements contemporains possibles selon le climat et la sécurité. Les eaux en aval et les besoins des habitants doivent être protégés."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Un conflit d’usage oppose un moulin, des thermes et des exploitations en aval. Les PJ peuvent étudier les besoins et proposer une convention. La relation avec Valbrume sera détaillée dans son dossier."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-COEUR",
+    "REG-MDA-003",
+    "REG-VAL-001",
+    "AUBE-004-EAUX"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Paysage fluvial, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

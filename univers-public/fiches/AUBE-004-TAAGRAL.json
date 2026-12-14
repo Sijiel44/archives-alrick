@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-TAAGRAL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Taagral — la cité des Sept-Foyers",
+  "description": "Reconstruction, industrie robuste et échanges orientaux.",
+  "introduction": "Reconstruction, industrie robuste et échanges orientaux.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Grande cité orque existante, frappée puis reconstruite, Taagral occupe le pôle initialement travaillé sous le nom Keldrune. La Maison des Sept-Foyers appartient à son histoire ; aucun site confidentiel n’est décrit."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Le vote d’entrée dans l’ensemble commun est attesté. Les habitants et leurs institutions civiles participent au développement de la cité ; la reconstruction implique artisans, familles et services, non la simple conversion de la ville en garnison. Les modalités de sa charte contemporaine restent à approfondir."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Métallurgie robuste, cuir, outils, construction, réparation, entrepôts, élevage et logistique de secours constituent ses spécialités. L’École des Sept-Foyers est le projet de formation identifié, distinct d’une preuve de son achèvement à l’époque d’Orin."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Une équipe aide à restaurer un atelier ou à établir une formation de secours. Les scènes doivent valoriser les habitants et les choix locaux, sans faire de Taagral une ville réduite à son passé guerrier."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-NORD",
+    "ATL-NOR-001",
+    "PEU-ORQ-001",
+    "AUBE-002-STATUTS"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-NORD"
+  }
+}

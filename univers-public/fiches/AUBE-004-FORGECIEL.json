@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-FORGECIEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le bassin industriel de Forgeciel",
+  "description": "Plateau volcanique, forge, recherche et coopération draconique.",
+  "introduction": "Plateau volcanique, forge, recherche et coopération draconique.",
+  "sections": [
+    {
+      "title": "Paysages et implantation",
+      "body": "Forgeciel est située sur un haut plateau volcanique. Haut-Soufflet et Pied-des-Cendres sont les villages candidats associés. Les ressources exploitables, limites des zones volcaniques et tracés ne sont pas cartographiés définitivement."
+    },
+    {
+      "title": "Organisation et habitants",
+      "body": "Les ateliers et manufactures constituent le cœur productif. Brégan, Orin et les traditions draconiques jouent un rôle important dans l’histoire culturelle. Les habitants disposent aussi de logements, écoles, services et loisirs : le bassin industriel ne doit pas être un espace exclusivement productif."
+    },
+    {
+      "title": "Activités, réseaux et services",
+      "body": "Transformation des minerais, machines, outils, recherche magique, formation, traitement des déchets et entretien forment une chaîne de valeur. Les aménagements doivent protéger air, eaux, travailleurs et habitants. La coopération avec les dragons repose sur accord et non exploitation."
+    },
+    {
+      "title": "À découvrir dans les Chroniques",
+      "body": "Un atelier présente une innovation destinée à réduire la pénibilité. Les PJ peuvent participer à l’étude de ses effets sur les métiers et les communes du plateau."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-COEUR",
+    "REG-MDA-003",
+    "AUBE-003-DRAGONS",
+    "AUBE-002-PROSPERITE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

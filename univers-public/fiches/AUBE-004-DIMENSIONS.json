@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-004-DIMENSIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Dimensionner les régions — population, services et carte",
+  "description": "La taille du royaume doit être construite à partir de ses agglomérations, campagnes et territoires à charte.",
+  "introduction": "La taille du royaume doit être construite à partir de ses agglomérations, campagnes et territoires à charte.",
+  "sections": [
+    {
+      "title": "Repères",
+      "body": "La taille du royaume doit être construite à partir de ses agglomérations, campagnes et territoires à charte."
+    },
+    {
+      "title": "Fondements documentaires",
+      "body": "Le premier inventaire retient 21 pôles distincts de lecture : 7 anciens, 8 méridionaux dont le Mérien régional, et 6 septentrionaux. Skalor n’est comptée qu’une fois. Ce nombre ne représente ni toutes les cités ni le nombre de provinces ou de territoires souverains. Les quatorze villages candidats ne constituent pas un inventaire rural exhaustif."
+    },
+    {
+      "title": "Organisation contemporaine",
+      "body": "Le futur dimensionnement recensera population urbaine et rurale, foyers, emplois, besoins scolaires et médicaux, surfaces cultivées, capacité des réseaux et budgets. Les résidents des territoires à charte seront comptés une seule fois, et les partenaires extérieurs séparément. Aucun chiffre de population, densité, superficie ou distance n’est fixé ici."
+    },
+    {
+      "title": "À la table",
+      "body": "Le MJ dispose d’un premier guide pour préparer des itinéraires et rattacher les PNJ. Les cartes géographiques approuvées et statistiques viendront après le développement local ; le modèle devra être cohérent avec le niveau de vie et les finances futures."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-COEUR",
+    "AUBE-004-SUD",
+    "AUBE-004-NORD",
+    "AUBE-003-POPULATION",
+    "AUBE-002-FINANCES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide"
+  }
+}
