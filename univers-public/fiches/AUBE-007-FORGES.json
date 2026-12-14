@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-FORGES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Vieilles Forges",
+  "description": "Des ateliers productifs, des œuvres anciennes et une grande tradition de réparation.",
+  "introduction": "Des ateliers productifs, des œuvres anciennes et une grande tradition de réparation.",
+  "sections": [
+    {
+      "title": "Un quartier de travail",
+      "body": "Les anciens fours, outils et ouvrages font partie du patrimoine, mais le quartier n’est pas abandonné aux expositions. Ateliers de restauration, ferronnerie fine, équipements domestiques et pièces de remplacement soutiennent l’économie contemporaine. Forgeciel reste le grand pôle de métallurgie lourde."
+    },
+    {
+      "title": "La Cour des Marteaux Retrouvés",
+      "body": "La guilde d’entretien du carnet associe maîtres et apprentis. Borin Mains-de-Chaux, homonyme distinct de Borin Forgecœur, privilégie les bâtiments habités. Sanna Deux-Restes défend les familles et travailleurs. Osselie Pierre-Lente refuse les ouvertures avant contrôle."
+    },
+    {
+      "title": "Le savoir-faire de qualité",
+      "body": "Les restaurateurs choisissent matériaux compatibles, méthodes réparables, conservation des traces utiles et sécurité des personnes. Les commandes de luxe peuvent soutenir les ateliers, sans évincer les travaux ordinaires. Les équipements nouveaux sont contrôlés."
+    },
+    {
+      "title": "À la table",
+      "body": "Le four qui manque met en tension l’intérêt d’un objet historique et la sécurité des logements. Documenter une pièce ou la déplacer peut être préférable à sa conservation sur place."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-RESTAURATION",
+    "AUBE-007-LUXE",
+    "AUBE-007-PERSONNES-PATRIMOINE",
+    "AUBE-007-QUARTIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Traditions et travail de la pierre — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

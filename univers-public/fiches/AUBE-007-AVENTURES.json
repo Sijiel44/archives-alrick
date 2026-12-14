@@ -1,0 +1,56 @@
+{
+  "id": "AUBE-007-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Aldhammar — contrats, patrimoine et entreprises",
+  "description": "Un carnet de missions pour débuter une vie d’artisan, de chercheur ou d’entrepreneur.",
+  "introduction": "Un carnet de missions pour débuter une vie d’artisan, de chercheur ou d’entrepreneur.",
+  "sections": [
+    {
+      "title": "Les cinq quêtes urbaines existantes",
+      "body": "Le testament des trois pierres, Le four qui manque, Les lampes sous la ville, Le sceau qui revient et Le couloir sans air. Les quatre quêtes rurales et deux contrats de Perron-Vieux et Trois-Foyers restent accessibles. Les résolutions appartiennent aux joueurs."
+    },
+    {
+      "title": "Une première entreprise",
+      "body": "Maëline des Comptes invite un groupe à aider Noma Deux-Encres à préparer son atelier-école. Comparer besoins, commandes, devis, trésorerie et possibilités de financement. Le dossier peut être corrigé ou refusé ; les PJ peuvent aussi proposer un développement progressif. Récompense : cours de gestion ou honoraires négociés."
+    },
+    {
+      "title": "Le prix d’une pierre",
+      "body": "Edva reçoit une commande prestigieuse mais la provenance d’un bloc est contestée. Les PJ consultent copies et artisans, puis proposent une alternative documentée. Récompense : formation de taille ou contrat de transport légal."
+    },
+    {
+      "title": "La salle aux deux usages",
+      "body": "Borin et Sanna demandent l’aide d’une équipe pour concilier conservation et logement dans une ancienne salle. Étudier les besoins, comparer les solutions et entendre les habitants. Récompense : apprentissage de restauration ou participation rémunérée."
+    },
+    {
+      "title": "Les comptes d’un chantier",
+      "body": "Saïra demande un regard extérieur sur les prévisions d’un projet d’équipement ; les PJ séparent recettes, investissement, fonctionnement et maintenance. Aucun accès aux comptes privés sans mandat. Récompense : stage d’expertise ou recommandation professionnelle."
+    },
+    {
+      "title": "Le grand salon des ouvrages",
+      "body": "Delyra et Elvian préparent une rencontre d’artisans, de chercheurs et d’entrepreneurs. Les PJ organisent une présentation, un accueil ou un stand. Ils peuvent rencontrer une future associée, sans garantir une commande. Aucun profil 5d6, rendement ni tarif automatique n’est créé."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-PERSONNES-FINANCE",
+    "AUBE-007-PERSONNES-PATRIMOINE",
+    "AUBE-007-PERRON-VIEUX",
+    "AUBE-007-TROIS-FOYERS",
+    "AUBE-007-ACADEMIE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs et chemins — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -22,13 +22,20 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Une équipe inventorie les besoins d’un quartier ancien avant une restauration. Les habitants peuvent proposer des usages nouveaux pour un bâtiment sans effacer sa mémoire."
+    },
+    {
+      "title": "Le grand dossier de la Vieille Capitale",
+      "body": "AUBE-007 développe le palais ancien, la Banque d’Orin, les trois niveaux, les six quartiers, les métiers et les villages. GEO-011 et les fiches existantes restent sous leurs codes."
     }
   ],
   "links": [
     "AUBE-004-ATLAS",
     "AUBE-004-COEUR",
     "REG-MDA-002",
-    "AUBE-002-FINANCES"
+    "AUBE-002-FINANCES",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-QUARTIERS"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",

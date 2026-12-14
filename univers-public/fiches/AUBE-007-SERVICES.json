@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-007-SERVICES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Aldhammar — logement, transports, santé et sécurité",
+  "description": "Une ville de montagne sûre, confortable et adaptée aux différentes formes d’habitat.",
+  "introduction": "Une ville de montagne sûre, confortable et adaptée aux différentes formes d’habitat.",
+  "sections": [
+    {
+      "title": "Circulations et accès",
+      "body": "Les voies entre strates combinent escaliers, rampes et équipements adaptés aux usages. Les transports de personnes et marchandises sont coordonnés avec les ateliers et services. Le réseau ferroviaire contemporain sera décrit dans son propre dossier ; aucun trajet, horaire ou prix n’est ici inventé."
+    },
+    {
+      "title": "Habiter et se soigner",
+      "body": "Ventilation, éclairage, chauffage, réseaux d’eau, logements et soins tiennent compte du relief et des physiologies. Les services de proximité, établissements de santé et écoles coopèrent avec les institutions régionales. Les noms, capacités et budgets des grands établissements restent à dimensionner."
+    },
+    {
+      "title": "Sécurité et secours",
+      "body": "Gardes civiles, guides autorisés et services de secours protègent habitants et visiteurs. Le Poste des Lampes Sûres intervient selon ses fonctions dans les secteurs de profondeur. Les risques industriels et magiques font l’objet d’études ; les plans privés et accès sensibles ne sont pas publics."
+    },
+    {
+      "title": "Une économie de l’entretien",
+      "body": "Des budgets de maintenance et formations de travailleurs soutiennent la qualité de vie. Le financement d’un ouvrage n’est pas seulement celui de sa construction. Les PJ peuvent aider à documenter un besoin ou accompagner un projet sans recevoir une compétence publique automatique."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-QUARTIERS",
+    "AUBE-007-PROFONDEURS",
+    "AUBE-007-LOGIS",
+    "AUBE-007-BANQUE-FOYERS",
+    "AUBE-003-SANTE",
+    "AUBE-002-SECURITE"
+  ],
+  "art": {
+    "src": "./media/frontieres/dernier-secours.webp",
+    "alt": "Entraide et secours — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

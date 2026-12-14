@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-007-QUARTIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Aldhammar — les trois villes et les six quartiers",
+  "description": "Une cité verticale dont les niveaux historiques demeurent des espaces habités.",
+  "introduction": "Une cité verticale dont les niveaux historiques demeurent des espaces habités.",
+  "sections": [
+    {
+      "title": "Les trois strates",
+      "body": "La Ville Haute accueille marchés, accès et terrasses ; la Ville de Pierre rassemble salles historiques, archives et forges ; la Ville Profonde comprend des galeries plus anciennes, avec des secteurs fermés. Le réseau de circulation s’adapte aux usages sans ouvrir automatiquement les profondeurs."
+    },
+    {
+      "title": "Six repères du carnet",
+      "body": "Ville Haute et Terrasses du Ciel ; Ville de Pierre et Cœur de Pierre ; Vieilles Forges ; Marches des Clans ; Portes Scellées ; Logis de la Vieille Cour. Leurs noms et adresses sont conservés. Le développement financier constitue un secteur contemporain supplémentaire, sans transformer ces six quartiers en nouvelles circonscriptions légales."
+    },
+    {
+      "title": "Architecture et confort",
+      "body": "Pierre sombre, boiseries, métaux polis et éclairage doux prolongent l’identité naine. Ventilation, lumière, isolation, chauffage, accès adaptés et jardins en gradins permettent une qualité de vie élevée. Les transformations sont documentées et les familles associées à la réhabilitation. Les terrasses et rues ne sont pas réservées aux visiteurs fortunés."
+    },
+    {
+      "title": "Lire la ville",
+      "body": "Le schéma existant est relationnel, non une carte topographique. La position précise des niveaux, leur capacité, leurs limites et leurs voies de communication restent à cartographier. Une visite peut commencer aux Terrasses, puis découvrir le Cœur de Pierre ou les forges autorisées."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-TERRASSES",
+    "AUBE-007-COEUR-PIERRE",
+    "AUBE-007-FORGES",
+    "AUBE-007-CLANS",
+    "AUBE-007-PROFONDEURS",
+    "AUBE-007-LOGIS",
+    "AUBE-007-QUARTIER-FINANCIER"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

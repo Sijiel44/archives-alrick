@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-007-PERSONNES-FINANCE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Les visages d’Aldhammar — finance et nouvelles entreprises",
+  "description": "Huit nouveaux interlocuteurs contemporains, de la banque aux ateliers.",
+  "introduction": "Huit nouveaux interlocuteurs contemporains, de la banque aux ateliers.",
+  "sections": [
+    {
+      "title": "Haldren Verre-Sceau",
+      "body": "Nain, directeur général contemporain proposé de la Banque d’Orin. Il valorise la solidité du réseau et refuse les décisions prises pour satisfaire une ancienne maison. Son enjeu : répartir les investissements entre régions sans sacrifier la liquidité. Il ne reçoit pas automatiquement les fonctions historiques d’Édric."
+    },
+    {
+      "title": "Saïra Trois-Balances et Néril Clair-Registre",
+      "body": "Saïra, d’ascendance familiale mixte, dirige les risques et demande des chiffres réalistes ; Néril, alfe, auditeur, défend la séparation des fonds et la confidentialité. Ils peuvent contester des décisions commerciales. Aucun pouvoir public n’est attaché à leur emploi."
+    },
+    {
+      "title": "Maëline des Comptes et Varek Forge-Lien",
+      "body": "Maëline, humaine, accompagne les foyers et petites entreprises ; Varek, orque, analyse les projets industriels et apprécie les projets de maintenance. Ils s’intéressent à des entrepreneurs compétents même modestes, sans leur garantir de prêt."
+    },
+    {
+      "title": "Delyra Pierre-Claire et Elvian Fil-de-Bois",
+      "body": "Delyra, naine, dirige l’Académie des Comptes et du Patrimoine et défend les formations ouvertes. Elvian, elfe, dirige la Maison du Bois Noir et souhaite conserver un atelier de réparation malgré des commandes de luxe."
+    },
+    {
+      "title": "Noma Deux-Encres",
+      "body": "Gnome, relieuse aux Reliures du Cœur. Elle prépare un atelier-école et cherche à financer ses nouveaux équipements sans perdre son indépendance. Les huit profils sont des créations contemporaines, non des descendants déclarés de figures anciennes."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-GOUVERNANCE",
+    "AUBE-007-BANQUE-ENTREPRISES",
+    "AUBE-007-ACADEMIE",
+    "AUBE-007-LUXE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Savoirs et recherche — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

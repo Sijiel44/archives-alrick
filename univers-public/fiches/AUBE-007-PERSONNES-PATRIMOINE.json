@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-007-PERSONNES-PATRIMOINE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Les visages d’Aldhammar — gardiens et artisans",
+  "description": "Sept habitants des carnets existants, enrichis sans les confondre avec les figures historiques.",
+  "introduction": "Sept habitants des carnets existants, enrichis sans les confondre avec les figures historiques.",
+  "sections": [
+    {
+      "title": "Ydrine Sceau-Long et Rudvig des Quatre Encres",
+      "body": "Ydrine restaure les documents et exige une provenance avant d’appuyer une revendication. Rudvig, nain, conserve des copies judiciaires et hésite à accuser un scribe lorsque deux sceaux se ressemblent. Ils coopèrent à la Maison des Archives Murmurées et peuvent diverger sur le moment de publier une conclusion."
+    },
+    {
+      "title": "Borin Mains-de-Chaux et Sanna Deux-Restes",
+      "body": "Borin, maître d’atelier homonyme distinct de Borin Forgecœur, veut sauver les bâtiments réellement habités. Sanna, ancienne ouvrière des forges, défend les familles et la reconnaissance du travail. Ils peuvent proposer une restauration qui change l’usage d’une salle plutôt que la figer."
+    },
+    {
+      "title": "Velda des Marches",
+      "body": "Aubergiste et mémorialiste, elle connaît les récits du quartier et accepte que les souvenirs de famille se contredisent. Elle peut réunir plusieurs témoins pour une enquête, mais ne les oblige pas à parler."
+    },
+    {
+      "title": "Tirven Roche-Écrite et Osselie Pierre-Lente",
+      "body": "Tirven guide les niveaux profonds, refuse une visite mal préparée. Osselie, alfe, conduit des équipes de restauration et refuse les délais qui compromettent les contrôles. Ils peuvent demander de reporter une visite prestigieuse. Aucun n’est automatiquement lié à Orin."
+    },
+    {
+      "title": "Leur rôle en jeu",
+      "body": "Contacts autonomes, employeurs, mentors ou contradicteurs. Ils conservent les motivations et identités du carnet. Les nouveaux portraits et profils 5d6 restent à créer."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-ARCHIVES",
+    "AUBE-007-FORGES",
+    "AUBE-007-PROFONDEURS",
+    "AUBE-007-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et mémoire — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -26,6 +26,10 @@
     {
       "title": "Étudier et créer à Skalor",
       "body": "Le dossier propose des étapes de recherche, de formation et d’artisanat sans fixer de trajet chiffré."
+    },
+    {
+      "title": "Découvrir Aldhammar",
+      "body": "Le dossier de la Vieille Capitale relie patrimoine, économie, finance, métiers et villages. Les itinéraires restent thématiques, sans distances ni accès privés inventés."
     }
   ],
   "links": [
@@ -41,7 +45,10 @@
     "AUBE-004-DORNAEL",
     "AUBE-005-TORNGARD",
     "AUBE-006-SKALOR",
-    "AUBE-006-AVENTURES"
+    "AUBE-006-AVENTURES",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-007-TOURISME",
+    "AUBE-007-AVENTURES"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-ARCHIVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Maison des Archives Murmurées",
+  "description": "Un centre de recherche, de copie et de conservation distinct des fonds royaux privés.",
+  "introduction": "Un centre de recherche, de copie et de conservation distinct des fonds royaux privés.",
+  "sections": [
+    {
+      "title": "Une adresse existante",
+      "body": "Le carnet d’Aldhammar présente un lieu où actes, cartes et témoignages sont comparés. Ydrine Sceau-Long restaure les documents ; Rudvig des Quatre Encres conserve des copies judiciaires anciennes. La Maison ne possède pas les archives dynastiques par sa seule proximité."
+    },
+    {
+      "title": "Les départements contemporains",
+      "body": "Salle des Actes et Chartes, Galerie des Cartes anciennes, Atelier des Reliures, espace des mémoires orales et salle d’étude publique. Les fonds fragiles disposent de copies ; les archives familiales sont déposées selon accord. Les différences entre original, copie et tradition sont indiquées."
+    },
+    {
+      "title": "Le travail de provenance",
+      "body": "La Maison documente la chaîne de conservation et les modifications, sans annoncer de contrefaçon à partir d’une ressemblance de sceaux. Les familles, propriétaires et autorités gardent leurs droits. Elle coopère avec les Échos de Skalor et les services d’archives de Torngard."
+    },
+    {
+      "title": "À la table",
+      "body": "Un acte ancien semble contredire un contrat récent. Les PJ recherchent copies et témoignages, puis transmettent les conclusions à l’autorité compétente. L’accès à un fonds protégé n’est jamais garanti."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-COEUR-PIERRE",
+    "AUBE-007-MUSEES",
+    "AUBE-007-PERSONNES-PATRIMOINE",
+    "AUBE-006-ECHOS"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et mémoire — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

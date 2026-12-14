@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-RESTAURATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La renaissance du palais et des quartiers",
+  "description": "Un chantier historique qui devient une tradition de restauration habitée.",
+  "introduction": "Un chantier historique qui devient une tradition de restauration habitée.",
+  "sections": [
+    {
+      "title": "Sigrun Pierreval",
+      "body": "SEC-65, CB42 P08699–08977 : Naine originaire d’Aldhammar, familière des anciens services du palais, elle accepte les préparatifs sur place et la recherche d’anciens employés. Elle préfère travailler à Aldhammar plutôt que prendre l’intendance du Palais divin. Aucun emploi permanent cinq siècles plus tard n’est déduit de cet accord."
+    },
+    {
+      "title": "Dagna Veine-de-Pierre",
+      "body": "SEC-76, CB42 P21094–21559 : architecte naine du patrimoine recommandée par Astrid, expérimentée dans les maisons historiques, salles de guildes et terrasses. Elle doit pouvoir examiner le chantier, proposer équipe et budget, et éviter les ordres contradictoires. Son acceptation n’est pas attestée dans le passage. Elle est distincte de Dagna Roue-de-Cuivre."
+    },
+    {
+      "title": "La doctrine contemporaine",
+      "body": "Le modèle d’Aldhammar sépare diagnostic, conservation, adaptation des logements et entretien. Une restauration doit d’abord connaître les habitants, les usages, la structure et le propriétaire. Elle peut conserver une façade, améliorer l’intérieur ou documenter un élément impossible à préserver. Les anciens maîtres servent de références historiques sans inventer une lignée ou une survie."
+    },
+    {
+      "title": "Les ateliers d’aujourd’hui",
+      "body": "La Cour des Marteaux Retrouvés et l’École des Pierres-Temps coopèrent avec les restaurateurs contemporains. Les marchés de travaux privilégient la compétence et la qualité de l’entretien. Les PJ peuvent aider à trouver des fournisseurs, consigner l’état d’un ouvrage ou écouter des familles."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-PALAIS",
+    "AUBE-007-FORGES",
+    "AUBE-007-ECOLE",
+    "AUBE-007-PERSONNES-PATRIMOINE"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Traditions et travail de la pierre — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

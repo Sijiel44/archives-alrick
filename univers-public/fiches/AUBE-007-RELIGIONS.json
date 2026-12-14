@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-007-RELIGIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Aldhammar — traditions, cultes et mémoire",
+  "description": "Une grande cité de tradition naine, ouverte à plusieurs formes de spiritualité.",
+  "introduction": "Une grande cité de tradition naine, ouverte à plusieurs formes de spiritualité.",
+  "sections": [
+    {
+      "title": "Les grandes figures",
+      "body": "Brégan et Orin occupent une place importante dans l’identité contemporaine du royaume. Tairin et d’autres divinités des Dix-Huit, ainsi que les traditions des différents peuples, participent à la vie spirituelle. Leurs domaines précis et sanctuaires seront développés avec les fiches religieuses existantes."
+    },
+    {
+      "title": "Lieux et œuvres",
+      "body": "Les pratiques peuvent être présentes dans ateliers, foyers et sanctuaires dédiés. Des artisans financent volontairement des œuvres, formations ou événements ; les fonds religieux sont distincts des comptes bancaires et publics. Le palais ancien n’est pas automatiquement un temple."
+    },
+    {
+      "title": "Mémoire et respect",
+      "body": "Les sites funéraires, souvenirs dynastiques et rites familiaux ont leurs règles propres. Une visite n’exige pas de participer à un rite ; les croyants et non-croyants ont les mêmes droits civiques. Aucun Champion supplémentaire, miracle ou rite obligatoire n’est créé."
+    },
+    {
+      "title": "À la table",
+      "body": "Une fête de métiers peut réunir plusieurs communautés spirituelles. Les PJ peuvent réaliser une œuvre, accueillir des visiteurs ou aider à organiser un repas de voisinage."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-PATRIMOINE",
+    "AUBE-007-FORGES",
+    "AUBE-007-TOURISME",
+    "AUBE-003-RELIGIONS",
+    "AUBE-002-DROITS"
+  ],
+  "art": {
+    "src": "./media/portraits/puissance-bregan-v01.webp",
+    "alt": "Portrait public de Brégan — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

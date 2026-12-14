@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-TERRASSES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Terrasses du Ciel et la Ville Haute",
+  "description": "Marchés, jardins suspendus, hôtellerie et ouvertures sur les montagnes.",
+  "introduction": "Marchés, jardins suspendus, hôtellerie et ouvertures sur les montagnes.",
+  "sections": [
+    {
+      "title": "Le visage du quartier",
+      "body": "La Ville Haute s’ouvre sur les routes et marchés. Les Terrasses du Ciel prolongent le nom proposé dans GEO-011. Jardins en gradins, façades de pierre, salons de thé, échoppes et observatoires offrent un équilibre entre paysage et activités."
+    },
+    {
+      "title": "Les Marches Claires",
+      "body": "L’Auberge des Marches Claires, reprise du carnet, accueille familles, artisans et voyageurs. Velda des Marches y rassemble des mémoires orales, sans confondre souvenirs familiaux et actes de propriété. Des marchés de produits de qualité et ateliers ouverts peuvent compléter la journée."
+    },
+    {
+      "title": "Un quartier habité",
+      "body": "Les habitants disposent de commerces de proximité, logements et lieux de repos. Les équipements tiennent compte du relief, des saisons et des différentes morphologies. Les tarifs hôteliers et la desserte restent à établir."
+    },
+    {
+      "title": "À la table",
+      "body": "Un groupe accompagne des visiteurs ou organise une exposition de produits artisanaux. Les recettes touristiques peuvent soutenir la conservation sans exclure les familles du quartier."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-QUARTIERS",
+    "AUBE-007-TOURISME",
+    "AUBE-007-ECOLE",
+    "AUBE-007-PERSONNES-PATRIMOINE"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Relief montagneux — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

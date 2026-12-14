@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-007-PATRIMOINE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le patrimoine dynastique et les mémoires d’Aldhammar",
+  "description": "Une mémoire commune qui ne se limite pas aux souverains et aux anciennes maisons.",
+  "introduction": "Une mémoire commune qui ne se limite pas aux souverains et aux anciennes maisons.",
+  "sections": [
+    {
+      "title": "L’héritage ancien",
+      "body": "L’Atlas et l’index de continuité associent Aldhammar aux archives, tombeaux, ville profonde et mémoire de Harald. La ville ancienne demeure importante dans l’histoire personnelle d’Orin. Les dates, successions et titulaires des anciens domaines devront être recoupés séparément."
+    },
+    {
+      "title": "Le patrimoine vivant",
+      "body": "Les Chroniques reconnaissent autant les maisons, outils, ateliers et récits populaires que les monuments royaux. Des collections publiques documentent la transition vers Torngard et la reconstruction. Les droits des familles et communautés restent protégés."
+    },
+    {
+      "title": "La conservation",
+      "body": "Un registre patrimonial décrit l’intérêt culturel, état et usages des biens accessibles. Il ne transfère pas automatiquement leur propriété. Les travaux peuvent moderniser un bâtiment habité tout en conservant ses éléments significatifs. Les secteurs fermés conservent leurs règles d’accès."
+    },
+    {
+      "title": "Un rôle pour les joueurs",
+      "body": "Les PJ peuvent créer un circuit culturel, documenter une tradition ou aider à restaurer un objet. Une découverte ne donne aucun droit automatique à vendre un bien ancien ou à revendiquer un titre dynastique."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-HISTOIRE",
+    "AUBE-007-PALAIS",
+    "AUBE-007-MUSEES",
+    "AUBE-007-MEMOIRE-FAMILLES",
+    "AUBE-007-RESTAURATION"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Traditions et travail de la pierre — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

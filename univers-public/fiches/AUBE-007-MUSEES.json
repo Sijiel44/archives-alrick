@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-007-MUSEES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les musées et galeries de la Vieille Capitale",
+  "description": "Un ensemble de lieux culturels qui raconte le royaume par ses œuvres, ses métiers et ses habitants.",
+  "introduction": "Un ensemble de lieux culturels qui raconte le royaume par ses œuvres, ses métiers et ses habitants.",
+  "sections": [
+    {
+      "title": "Musée des Couronnes anciennes",
+      "body": "Création contemporaine : galeries publiques sur l’histoire dynastique, les anciennes institutions et l’évolution urbaine. Les objets exposés sont documentés ; les souvenirs d’Orin ne deviennent pas tous publics et aucun inventaire de biens privés n’est fixé."
+    },
+    {
+      "title": "Galerie des Métaux et des Gemmes",
+      "body": "Ateliers et vitrines consacrés à l’histoire de la taille, de la joaillerie et de la ferronnerie. Les visiteurs découvrent techniques, provenance et travail des artisans. Les pièces prestigieuses sont distinguées des objets ordinaires, dont l’usage raconte aussi la ville."
+    },
+    {
+      "title": "Maison des Vies anciennes",
+      "body": "Exposition contemporaine de logements, mobilier, traditions familiales et récits ouvriers. Des habitants contribuent volontairement aux collections. Les sites funéraires ne sont ni des attractions ordinaires ni des lieux de prélèvement."
+    },
+    {
+      "title": "À la table",
+      "body": "Un conservateur demande une copie, un témoignage ou une enquête de provenance. Les récompenses peuvent prendre la forme d’un stage de restauration, d’une visite d’étude ou d’une recommandation professionnelle."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-007-PATRIMOINE",
+    "AUBE-007-ARCHIVES",
+    "AUBE-007-PALAIS",
+    "AUBE-007-LUXE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et mémoire — illustration d’ambiance, non vue exacte d’Aldhammar",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, non portrait ou carte inédite."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création AUBE-007, 13 décembre 2026, orientations du créateur. GEO-011 (Atlas V02 v1.8, III §412–441, A42-02, A43-06), carnets d’Aldhammar, Perron-Vieux et Trois-Foyers ; CB37 P15001–15100 (siège et réseau bancaire), P16590–16649 (Banque et Trésor), ECON-CB37-BANQUE-TRESOR ; A42-02, CB42 P20026–21841 (remise en usage du palais et préparation des travaux), SEC-65 CB42 P08699–08977 et SEC-76 CB42 P21094–21559 ; ORI-ECO-001-BANQUE/MONNAIE, ORI-ECO-004-BANQUE et ORI-ECO-006-MONNAIE, orientations contemporaines. Les nouveaux établissements, titres, PNJ et évolutions sur cinq siècles sont des créations pour les Chroniques, non des scènes jouées. Les passages privés, plans sensibles et secrets de campagne ne sont pas reproduits.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}
