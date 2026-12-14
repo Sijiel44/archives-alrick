@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-005-COMMERCE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Torngard — économie de la capitale",
+  "description": "Services, commerce continental, métiers, entreprises et institutions économiques.",
+  "introduction": "Services, commerce continental, métiers, entreprises et institutions économiques.",
+  "sections": [
+    {
+      "title": "Une capitale productive",
+      "body": "Torngard concentre services civiques, contrats, commerce, hôtellerie, culture, formation et professions spécialisées. Elle n’est pas la seule capitale économique : Aldhammar conserve le siège bancaire envisagé historiquement, Forgeciel et Kharven la puissance industrielle, Valbrume les métiers maritimes et Skalor les savoirs."
+    },
+    {
+      "title": "Le commerce quotidien",
+      "body": "Les Halles, Faubourgs et fournisseurs des villages lient la capitale à son bassin. Les entreprises gèrent ventes, dépenses, salaires, maintenance et trésorerie. Les marchés publics doivent distinguer le commanditaire compétent, le contrat et le paiement."
+    },
+    {
+      "title": "Financement et richesse",
+      "body": "Les agences bancaires et partenaires peuvent financer des projets viables ; le réinvestissement territorial des bénéfices distribuables ne signifie pas subvention automatique. Les comptes publics, banques et patrimoine privé d’Orin sont distincts. Les prix et revenus seront établis avec la démographie du royaume."
+    },
+    {
+      "title": "À la table",
+      "body": "Une compagnie peut louer un atelier, participer à un appel d’offres ou organiser un salon professionnel. Les institutions garantissent le cadre du contrat, pas la réussite de l’entreprise."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-HALLES",
+    "AUBE-005-FAUBOURGS",
+    "AUBE-002-FINANCES",
+    "AUBE-002-PROSPERITE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché et échanges",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-COEUR"
+  }
+}

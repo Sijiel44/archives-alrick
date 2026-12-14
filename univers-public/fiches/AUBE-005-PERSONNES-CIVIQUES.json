@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-005-PERSONNES-CIVIQUES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Les visages de Torngard — institutions et culture",
+  "description": "Cinq habitants des carnets existants, enrichis pour la vie contemporaine.",
+  "introduction": "Cinq habitants des carnets existants, enrichis pour la vie contemporaine.",
+  "sections": [
+    {
+      "title": "Elda Porte-Papier",
+      "body": "Archiviste des délibérations à la Maison des Dossiers Ouverts. Elle aime les dossiers bien classés, refuse de transformer une idée applaudie en loi et souhaite rendre les archives accessibles aux apprentis. Elle travaille avec Neris, sans être l’archiviste de toutes les institutions."
+    },
+    {
+      "title": "Neris Veille-encre",
+      "body": "Humaine, greffière de pétitions. Elle protège les témoins et explique les démarches avec patience. Une datation incohérente dans une plainte lui donne un enjeu de jeu. Elle ne tranche pas un procès et ne transmet pas de dossier privé sans autorisation."
+    },
+    {
+      "title": "Lysanne des Veillées",
+      "body": "Organisatrice indépendante. Elle préfère une soirée modeste dont les participants sont fiers à un spectacle somptueux imposé. Elle négocie rémunérations, programmes et espaces avec les artistes et les habitants."
+    },
+    {
+      "title": "Hévrin Double-Lettre",
+      "body": "Messager et traducteur lié à l’École des Messagers Clairs. Il vérifie les formulations avant de remettre une lettre sensible. Un accord dont le sens change selon la langue peut le conduire à demander une seconde lecture."
+    },
+    {
+      "title": "Altha du Pavillon",
+      "body": "Jardinière et médiatrice locale. Elle connaît les habitués du Jardin de la Racine, aime les promenades calmes et défend le partage du lieu. Elle ne possède aucun mandat divin. Ces personnes sont des personnages contemporains de jeu, non des connaissances historiques d’Orin."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-COURONNE-HAUTE",
+    "AUBE-005-VEILLEES",
+    "AUBE-005-AMBASSADES",
+    "AUBE-005-RACINE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et transmission des savoirs",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-COEUR"
+  }
+}

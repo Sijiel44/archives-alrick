@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-004-PARCOURS-NORD",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Voyager dans le Nord — cultures, forêts et littoraux",
+  "description": "Découvrir Aubegrise et les cinq pôles septentrionaux à travers les habitants et leurs savoirs.",
+  "introduction": "Découvrir Aubegrise et les cinq pôles septentrionaux à travers les habitants et leurs savoirs.",
+  "sections": [
+    {
+      "title": "Trois circuits thématiques",
+      "body": "Les institutions et la reconstruction associent Aubegrise et Taagral ; les milieux vivants et l’alimentation associent Sylvehaute et Froides-Rives ; les métiers de la circulation associent Sept-Ponts et Rivebrume. Les circuits ne tracent aucun axe de transport officiel."
+    },
+    {
+      "title": "Des rencontres respectueuses",
+      "body": "Le registre historique des vingt-trois communautés aide à préparer les échanges. Les habitants choisissent leurs interlocuteurs, leurs pratiques et les connaissances qu’ils souhaitent transmettre. Les logements et équipements peuvent être adaptés aux différentes morphologies."
+    },
+    {
+      "title": "Préparer les étapes",
+      "body": "Se renseigner sur conditions saisonnières, langues, accès, secours et hébergements. Une forêt, un port ou une grande route ne représente pas toute une communauté. Les capacités des réseaux et les distances restent ouvertes."
+    },
+    {
+      "title": "Scène à jouer",
+      "body": "Des étudiants préparent une exposition sur les savoirs du Nord. Ils travaillent avec des personnes volontaires, rémunèrent les contributions convenues et laissent chaque communauté décider de ce qu’elle veut présenter."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-NORD",
+    "AUBE-003-NORD",
+    "AUBE-004-CIRCULATION",
+    "AUBE-004-AUBEGRISE",
+    "AUBE-004-TAAGRAL",
+    "AUBE-004-RIVEBRUME",
+    "AUBE-004-SYLVEHAUTE",
+    "AUBE-004-FROIDES-RIVES",
+    "AUBE-004-SEPT-PONTS"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage des marches septentrionales",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Complément AUBE-004 du 13 décembre 2026 : GEO-001, atlas-schema-regional, Atlas V02 v1.5 et v1.8, continuité V06, dossier AUBE-004. Les parcours sont des circuits thématiques, non des routes confirmées ; les étapes de jeu sont des créations contemporaines.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-NORD"
+  }
+}

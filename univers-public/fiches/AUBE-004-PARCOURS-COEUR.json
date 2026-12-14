@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-004-PARCOURS-COEUR",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Voyager dans le cœur historique — métiers et patrimoine",
+  "description": "Un circuit de découverte des Sept Cités, pour les étudiants, voyageurs et aventuriers.",
+  "introduction": "Un circuit de découverte des Sept Cités, pour les étudiants, voyageurs et aventuriers.",
+  "sections": [
+    {
+      "title": "Trois voyages possibles",
+      "body": "Le parcours civique relie les mémoires de Torngard et d’Aldhammar ; le parcours des ouvrages compare Skalor, Forgeciel et Dornaël ; le parcours des milieux explore les cols de Keldrun et les profondeurs de Nacrecombe. Ces regroupements sont thématiques, pas une succession de trajets ni un ordre géographique."
+    },
+    {
+      "title": "Les villages et les habitants",
+      "body": "Les quatorze villages associés sont des points d’ancrage économiques et culturels. Les PJ peuvent suivre une commande, une formation ou une tradition de famille plutôt que simplement visiter des monuments. Leurs fiches et codes d’origine restent dans l’Atlas."
+    },
+    {
+      "title": "Préparer le voyage",
+      "body": "Identifier les modes disponibles, les droits d’accès, la saison, les hébergements et les compétences utiles. Un itinéraire vers les profondeurs ou les cols demande une préparation spécifique. Les horaires, tarifs et distances ne sont pas encore établis."
+    },
+    {
+      "title": "Scène à jouer",
+      "body": "Une école souhaite faire découvrir trois métiers à ses élèves. Les PJ rencontrent les maîtres d’atelier et organisent un circuit sûr en fonction des routes réellement disponibles."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-COEUR",
+    "AUBE-004-CIRCULATION",
+    "AUBE-004-TORNGARD",
+    "AUBE-004-ALDHAMMAR",
+    "AUBE-004-SKALOR",
+    "AUBE-004-FORGECIEL",
+    "AUBE-004-KELDRUN",
+    "AUBE-004-NACRECOMBE",
+    "AUBE-004-DORNAEL",
+    "AUBE-005-TORNGARD"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Paysage de la Grande Échine, non carte géographique",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Complément AUBE-004 du 13 décembre 2026 : GEO-001, atlas-schema-regional, Atlas V02 v1.5 et v1.8, continuité V06, dossier AUBE-004. Les parcours sont des circuits thématiques, non des routes confirmées ; les étapes de jeu sont des créations contemporaines.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

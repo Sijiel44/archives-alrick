@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-005-SPIRITUALITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Torngard — cultes, sanctuaires et liberté de conscience",
+  "description": "Une capitale où Brégan, Orin, Tairin et d’autres traditions trouvent leur place sans religion d’État.",
+  "introduction": "Une capitale où Brégan, Orin, Tairin et d’autres traditions trouvent leur place sans religion d’État.",
+  "sections": [
+    {
+      "title": "La diversité spirituelle",
+      "body": "Les habitants peuvent fréquenter plusieurs traditions, pratiquer dans leur foyer ou ne suivre aucun culte. Brégan et Orin ont une importance majeure dans la culture du royaume ; Tairin et les autres puissances conservent leurs domaines. Les cultes ne délivrent pas la citoyenneté ni les droits sociaux."
+    },
+    {
+      "title": "Des lieux distincts",
+      "body": "Les futures fiches de sanctuaires préciseront temples, lieux d’offrandes, officiants et œuvres. Le Jardin de la Racine demeure volontairement non temple : il ne peut pas être renommé sanctuaire exclusif d’Orin. Les domaines divins et le Palais royal sont des institutions séparées."
+    },
+    {
+      "title": "L’économie des cultes",
+      "body": "Les offrandes volontaires peuvent soutenir accueil, artisans, fêtes, soins et œuvres, selon leurs affectations. Les dons ne sont ni impôts ni paiement obligatoire pour accéder à la magie. La ville accueille pèlerins et visiteurs sans privatiser ses espaces publics."
+    },
+    {
+      "title": "À la table",
+      "body": "Une fête réunit plusieurs associations de quartier. Les joueurs peuvent préparer la circulation, le programme artistique et des espaces de repos. Aucun miracle, Champion nouveau ni accès divin n’est attribué automatiquement."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-003-RELIGIONS",
+    "AUBE-005-RACINE",
+    "LORE-D18-06",
+    "LORE-D18-02"
+  ],
+  "art": {
+    "src": "./media/portraits/puissance-bregan-v01.webp",
+    "alt": "Portrait public de Brégan",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-COEUR"
+  }
+}

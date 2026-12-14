@@ -1,0 +1,71 @@
+{
+  "id": "AUBE-005-TORNGARD",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Torngard — la capitale des peuples",
+  "description": "Grand dossier encyclopédique de la capitale royale des Montagnes de l’Aube : histoire, quartiers, institutions, métiers et habitants.",
+  "introduction": "Grand dossier encyclopédique de la capitale royale des Montagnes de l’Aube : histoire, quartiers, institutions, métiers et habitants.",
+  "sections": [
+    {
+      "title": "Une capitale ancienne devenue continentale",
+      "body": "Torngard est le siège de la Couronne, distinct d’Aldhammar et des domaines divins d’Orin. Les Conseils, le Grand Colloque et les Veillées constituent des fondements historiques. Cinq siècles de développement font de la cité un centre politique et culturel majeur."
+    },
+    {
+      "title": "Les six quartiers",
+      "body": "Couronne Haute, Halles de l’Aube, Quartier des Veillées, Porte des Ambassades, Faubourgs des Métiers et Jardin de la Racine sont les repères préexistants. Les six établissements des carnets sont conservés. Les nouveaux détails complètent les quartiers sans créer une nouvelle géographie prétendument attestée."
+    },
+    {
+      "title": "La prospérité vécue",
+      "body": "Diplomatie, études, entreprises, commerce et services publics côtoient marchés, familles, ateliers et vie culturelle. La capitale adapte ses équipements à des habitants variés. Les foyers peuvent étudier, travailler, voyager et se divertir. La foi reste libre."
+    },
+    {
+      "title": "Le bassin de vie",
+      "body": "Courtil-d’Aube et Chantemarches prolongent la capitale par les métiers agricoles et culturels. Leurs codes et premières quêtes restent en place. Les liens sont des associations de travail, non des distances ou frontières homologuées."
+    },
+    {
+      "title": "Commencer une aventure",
+      "body": "Les joueurs trouvent ici des interlocuteurs, des missions de proximité, des parcours d’études et des lieux de rencontre. Les dossiers associés approfondissent chaque domaine. Population, carte exacte, titulaires nationaux et budget sont laissés ouverts jusqu’aux lots correspondants."
+    }
+  ],
+  "links": [
+    "AUBE-004-TORNGARD",
+    "AUBE-004-COEUR",
+    "AUBE-004-PARCOURS-COEUR",
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-003-SOCIETE",
+    "AUBE-005-HISTOIRE",
+    "AUBE-005-QUARTIERS",
+    "AUBE-005-COURONNE-HAUTE",
+    "AUBE-005-PALAIS",
+    "AUBE-005-CONSEILS",
+    "AUBE-005-HALLES",
+    "AUBE-005-VEILLEES",
+    "AUBE-005-AMBASSADES",
+    "AUBE-005-FAUBOURGS",
+    "AUBE-005-RACINE",
+    "AUBE-005-UNIVERSITE",
+    "AUBE-005-SPIRITUALITE",
+    "AUBE-005-COMMERCE",
+    "AUBE-005-CULTURE",
+    "AUBE-005-SERVICES",
+    "AUBE-005-SECURITE",
+    "AUBE-005-PERSONNES-CIVIQUES",
+    "AUBE-005-PERSONNES-METIERS",
+    "AUBE-005-COURTIL",
+    "AUBE-005-CHANTEMARCHES",
+    "AUBE-005-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités, ambiance de montagne",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-COEUR"
+  }
+}

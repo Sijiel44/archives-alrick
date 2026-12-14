@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-005-SERVICES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Torngard — habiter, se déplacer et se soigner",
+  "description": "Des services publics adaptés à la vie d’une grande capitale multiculturelle.",
+  "introduction": "Des services publics adaptés à la vie d’une grande capitale multiculturelle.",
+  "sections": [
+    {
+      "title": "Habitat et urbanisme",
+      "body": "La ville accueille logements familiaux, maisons multigénérationnelles, résidences étudiantes et logements de travailleurs. Les secteurs historiques sont progressivement adaptés : entrées, rampes, comptoirs et services tiennent compte des morphologies et mobilités. Les parcs et jardins contribuent au confort."
+    },
+    {
+      "title": "Circulations",
+      "body": "Les dessertes locales, véhicules, axes ferroviaires et voies de livraison seront définis à partir de la carte et des besoins. Les arrêts, correspondances et tarifs ne sont pas encore cartographiés. Les circuits publics doivent distinguer transports commerciaux et obligations de service."
+    },
+    {
+      "title": "Soins et prévention",
+      "body": "Les dispensaires, établissements hospitaliers et équipes de secours coopèrent avec chercheurs et spécialistes. Les équipements sont adaptés à la diversité physiologique, au consentement et à la confidentialité. Les grands instituts médicaux et leurs directions restent à établir, sans confondre les services avec l’Interuniversité ou Torven."
+    },
+    {
+      "title": "Un service de proximité",
+      "body": "Un foyer doit pouvoir inscrire un enfant à l’école, demander des soins ou signaler un problème de logement. Les guichets orientent selon compétence et proposent des traductions. Les tarifs et budgets restent ouverts jusqu’au modèle économique."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-003-LOGEMENT",
+    "AUBE-003-SANTE",
+    "AUBE-002-ADMINISTRATION",
+    "AUBE-004-CIRCULATION"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Cités, ambiance de montagne",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-COEUR"
+  }
+}

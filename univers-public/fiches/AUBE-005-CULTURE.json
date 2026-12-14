@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-005-CULTURE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Torngard — spectacles, gastronomie et loisirs",
+  "description": "La capitale vit au rythme des marchés, fêtes, salles de spectacle et rencontres de quartier.",
+  "introduction": "La capitale vit au rythme des marchés, fêtes, salles de spectacle et rencontres de quartier.",
+  "sections": [
+    {
+      "title": "La culture au quotidien",
+      "body": "Théâtre, musique, récits, arts de la pierre, bibliothèques et fêtes familiales coexistent. Les Veillées forment un héritage particulier sans définir toutes les manifestations culturelles. Les artistes peuvent transmettre ou réinventer leurs traditions."
+    },
+    {
+      "title": "Gastronomie",
+      "body": "Les produits des fermes proches et des régions alimentent restaurants, marchés, boulangeries et auberges. Des cuisines variées proposent des portions et préparations adaptées aux clients. Le Coq et la Boussole et les auberges des villages fournissent des premiers points de rencontre."
+    },
+    {
+      "title": "Loisirs et vacances",
+      "body": "Les habitants disposent de parcs, salles d’exercice et espaces de promenade. Les compétitions scolaires et artisanales, voyages vers Dornaël ou les littoraux et fêtes de quartier contribuent à la qualité de vie. Les infrastructures sportives nommées et calendriers seront fixés dans les futurs lots."
+    },
+    {
+      "title": "À la table",
+      "body": "Un joueur peut rejoindre une troupe, participer à un concours ou retrouver sa famille autour d’une Table des Voisins. Les quêtes de la fête sans spectacle et du couplet querellé valorisent la liberté de création."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-VEILLEES",
+    "AUBE-005-HALLES",
+    "AUBE-003-HOSPITALITE",
+    "AUBE-003-LOISIRS"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Traditions et ouvrages des Montagnes",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-COEUR"
+  }
+}

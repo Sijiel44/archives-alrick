@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-005-PERSONNES-METIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Les visages de Torngard — marchés et métiers",
+  "description": "Deux habitants déjà créés, auxquels s’ajoutent quatre nouveaux interlocuteurs contemporains.",
+  "introduction": "Deux habitants déjà créés, auxquels s’ajoutent quatre nouveaux interlocuteurs contemporains.",
+  "sections": [
+    {
+      "title": "Marnic des Halles et Alven Deux-Mesures",
+      "body": "Marnic, négociant attentif aux prix, connaît les fournisseurs et les commandes ; il préfère des accords durables aux profits de circonstance. Alven, nain et contrôleur des achats de petits ateliers, examine des paiements mal identifiés et défend la rémunération juste des prestataires. Tous deux proviennent des carnets existants."
+    },
+    {
+      "title": "Ilyane des Trois Encres",
+      "body": "Nouvelle PNJ de sang mêlé nain et humain dans son ascendance familiale, sans mécanique biologique définie. Juriste en formation à la Maison supérieure des Institutions, elle s’intéresse aux droits d’usage et aux contrats locaux. Elle manque de pratique et recherche des maîtres capables de lui expliquer les réalités rurales."
+    },
+    {
+      "title": "Darek Voix-de-Cuivre",
+      "body": "Nouveau PNJ orque, responsable d’un atelier de réparation. Il souhaite transmettre son entreprise à plusieurs apprentis et préfère réparer un équipement plutôt que le remplacer inutilement. Il organise des démonstrations publiques avec les autres métiers."
+    },
+    {
+      "title": "Maëra Pontclair et Odrik Souffle-Long",
+      "body": "Nouvelles créations : Maëra, elfe, coordonne des hébergements de délégations et veut faciliter l’accueil des familles ; Odrik, nain, est technicien d’aménagement des espaces publics, soucieux de rendre les équipements accessibles. Aucun des deux n’occupe un siège national ou n’est lié personnellement à Orin."
+    },
+    {
+      "title": "Les relations",
+      "body": "Marnic et Alven échangent autour des fournisseurs ; Darek peut conseiller Odrik sur les réparations ; Ilyane travaille sur les contrats ; Maëra connaît les besoins des visiteurs. Les relations évoluent selon les choix des joueurs. Les portraits et profils 5d6 individuels restent à créer."
+    }
+  ],
+  "links": [
+    "AUBE-005-TORNGARD",
+    "AUBE-004-TORNGARD",
+    "AUBE-005-FAUBOURGS",
+    "AUBE-005-HALLES",
+    "AUBE-005-UNIVERSITE",
+    "AUBE-005-AMBASSADES"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché et échanges",
+    "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-005 du 13 décembre 2026. Sources consultées : GEO-008 et carnets torngard-carnet-de-terrain, torngard-rencontres-et-quetes-2, village-courtil-daube, village-chantemarches ; INST-CB36-COLLOQUE-TORNGARD (CB36 P11661–12144) ; Atlas V02 v1.4 indexé (CB32 p.490–497, 595–659), brut regroupé V2 CB36 P12501–12600 (Veillées) ; V05 v1.8 §18.6 (Jardin de la Racine) ; CB42 échanges 95–96 (distinction Aldhammar/Torngard). Les créations contemporaines et scènes de jeu ne sont pas des faits joués. Les dates, frontières et titulaires non attestés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-COEUR"
+  }
+}
