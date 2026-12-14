@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-007-AFFAIRES-ORIN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La Maison des Affaires et du Patrimoine d’Orin",
+  "description": "Aldhammar, centre majeur de coordination des intérêts économiques personnels d’Orin à l’échelle du monde.",
+  "introduction": "Aldhammar, centre majeur de coordination des intérêts économiques personnels d’Orin à l’échelle du monde.",
+  "sections": [
+    {
+      "title": "La décision contemporaine",
+      "body": "Le créateur souhaite qu’Aldhammar soit une capitale économique mondiale et un point de gestion des affaires d’Orin. La Maison des Affaires et du Patrimoine est le nom contemporain créé pour cette fonction. Elle coordonne les intérêts économiques mandatés d’Orin dans différents royaumes, sans prétendre absorber l’ensemble de son cabinet personnel ni les administrations divines ou souveraines."
+    },
+    {
+      "title": "Les fonctions",
+      "body": "Suivi des participations et entreprises, revenus contractuels des licences, contrats de propriété intellectuelle, investissements, patrimoine immobilier économique, commandes et mécénat. Les équipes assurent comptabilité, analyse, suivi des engagements et coordination avec les interlocuteurs locaux. Les entreprises restent autonomes selon leurs statuts."
+    },
+    {
+      "title": "Séparer les comptes",
+      "body": "Les affaires d’Orin, la Banque, les dépôts des clients, les fonds de transmission, les comptes des gouvernements et le système monétaire demeurent distincts. Les opérations entre entités suivent les contrats et contrôles ; un financement personnel ne donne pas de droit politique ni de privilège bancaire. Les recettes des inventions communes respectent les droits de Brégan et des autres contributeurs."
+    },
+    {
+      "title": "Un réseau mondial",
+      "body": "Aldhammar coordonne les dossiers économiques ; les directions d’Orinor, les branches industrielles, les institutions de recherche et les partenaires étrangers conservent leurs compétences. Les dividendes et redevances ne sont pas automatiquement des recettes du royaume. Les contributions volontaires ou conventionnelles au développement font l’objet d’affectations séparées."
+    },
+    {
+      "title": "Rayonnement et accès public",
+      "body": "Le quartier financier attire comptables, juristes, négociants, chercheurs et entrepreneurs. Les contacts publics peuvent présenter un projet ou répondre à un appel à coopération. Les comptes personnels, mandats privés, valeurs d’actifs, dirigeants nominatifs et lieux réservés ne sont pas publiés."
+    }
+  ],
+  "links": [
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-007-BANQUE",
+    "AUBE-007-BANQUE-GOUVERNANCE",
+    "AUBE-007-QUARTIER-FINANCIER",
+    "AUBE-007-BANQUE-REINVEST",
+    "AUBE-008-LICENCES",
+    "AUBE-008-INSTITUT",
+    "ORI-ECO-001-LICENCES",
+    "ORI-ECO-001-BANQUE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance publique : La Maison des Affaires et du Patrimoine d’Orin (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Décision explicite du créateur, 13 décembre 2026 : Aldhammar centre mondial et point de gestion économique des affaires d’Orin. CB42, proposition de cabinet personnel par Elwen (p.610–611), distingue affaires privées, divines et souveraines ; ECON-CB37-BANQUE-TRESOR (P16590–16649), ORI-ECO-001-BANQUE et LICENCES, MAG 070. Le nouvel établissement et ses fonctions contemporaines ne sont pas une création jouée dans la campagne.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

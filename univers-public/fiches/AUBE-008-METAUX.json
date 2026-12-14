@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-METAUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les métaux et la transformation des ressources",
+  "description": "Une grande filière de valeur ajoutée, du minerai au produit fini.",
+  "introduction": "Une grande filière de valeur ajoutée, du minerai au produit fini.",
+  "sections": [
+    {
+      "title": "Les ressources connues",
+      "body": "Fer noir, cuivre, argent runique et alliages rares sont associés à Forgeciel par GEO-009. Les gisements exacts, composition, réserves, production et propriétés magiques ne sont pas encore cartographiés ou chiffrés."
+    },
+    {
+      "title": "La chaîne productive",
+      "body": "Approvisionnement local ou importé, tri et préparation, transformation, analyses, fabrication de composants, assemblage, contrôle et maintenance. Chaque étape emploie des personnes qualifiées et génère une valeur ajoutée distincte. Les ventes intermédiaires ne doivent pas être ajoutées intégralement au PIB."
+    },
+    {
+      "title": "L’économie circulaire",
+      "body": "Les chutes, produits réformés et pièces usées sont récupérés selon leur état et provenance. Les matériaux contaminés ou dangereux exigent un traitement approprié. Les ateliers peuvent vendre des services de réparation et remise en état en plus des produits neufs."
+    },
+    {
+      "title": "À la table",
+      "body": "Une commande d’alliage demande des garanties de provenance et de qualité. Les PJ consultent la Halle des Lingots Comptés et plusieurs fournisseurs avant de proposer une solution."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-GRANDES-FORGES",
+    "AUBE-008-QUALITE",
+    "AUBE-008-MANUFACTURES",
+    "AUBE-008-ECONOMIE"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance publique : Les métaux et la transformation des ressources (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

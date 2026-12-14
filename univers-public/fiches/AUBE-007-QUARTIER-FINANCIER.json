@@ -22,6 +22,10 @@
     {
       "title": "À la table",
       "body": "Un PJ peut présenter une entreprise, solliciter un expert ou suivre une conférence. Un salon d’investissement devient un lieu de rencontres, négociations et opportunités, sans promesse de succès."
+    },
+    {
+      "title": "Les affaires économiques d’Orin",
+      "body": "La Maison des Affaires et du Patrimoine constitue un pôle contemporain de coordination mondiale des entreprises, participations, licences et investissements personnels d’Orin. Elle ne possède pas les comptes des clients de la Banque ni ceux des Couronnes."
     }
   ],
   "links": [
@@ -30,7 +34,8 @@
     "AUBE-007-BANQUE",
     "AUBE-007-ACADEMIE",
     "AUBE-007-LUXE",
-    "AUBE-007-PERSONNES-FINANCE"
+    "AUBE-007-PERSONNES-FINANCE",
+    "AUBE-007-AFFAIRES-ORIN"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",

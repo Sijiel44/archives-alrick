@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-QUALITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Contrôle des alliages, traçabilité et responsabilité",
+  "description": "La réputation mondiale de Forgeciel se construit sur le contrôle et la réparabilité.",
+  "introduction": "La réputation mondiale de Forgeciel se construit sur le contrôle et la réparabilité.",
+  "sections": [
+    {
+      "title": "La provenance",
+      "body": "La Halle des Lingots Comptés conserve marques d’atelier, analyses et destinations. Les lots sont identifiés de façon à permettre retrait, correction et recherche de provenance. Les marques ne suffisent pas seules à établir l’origine."
+    },
+    {
+      "title": "Le contrôle",
+      "body": "Les essais portent sur les usages réels, les états à chaud et à froid, les limites et l’entretien. L’Atelier du Septième Essai et les laboratoires documentent également les résultats négatifs. Les certifications ne sont pas attribuées par prestige, foi ou origine."
+    },
+    {
+      "title": "Le suivi",
+      "body": "Une entreprise doit pouvoir traiter un défaut, prévenir ses clients et proposer réparation, remplacement ou autre solution contractuelle. La responsabilité reste à déterminer selon faits, mandat et droit applicable. Les contrôleurs ne dépendent pas uniquement du commanditaire."
+    },
+    {
+      "title": "En jeu",
+      "body": "L’alliage de trop ou Les lingots sans origine peuvent déboucher sur un nouveau test, un retrait ou un dossier de litige. Les joueurs peuvent réussir sans prouver une malveillance."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-METAUX",
+    "AUBE-008-ALLIAGES",
+    "AUBE-008-GRANDES-FORGES",
+    "AUBE-008-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance publique : Contrôle des alliages, traçabilité et responsabilité (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

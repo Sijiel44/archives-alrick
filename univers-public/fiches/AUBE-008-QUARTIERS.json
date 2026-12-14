@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-008-QUARTIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Forgeciel — six quartiers et une cité de familles",
+  "description": "Les six repères urbains existants, approfondis pour les Chroniques.",
+  "introduction": "Les six repères urbains existants, approfondis pour les Chroniques.",
+  "sections": [
+    {
+      "title": "Les secteurs productifs",
+      "body": "Grandes Forges, Plateau des Soufflets et Coulée Rouge accueillent production, logistique et services techniques. Les activités à risque sont distinctes des zones résidentielles et publiques."
+    },
+    {
+      "title": "Les secteurs de coopération",
+      "body": "Nids-Hauts : espaces de rencontre négociés avec les dragons. Cercle des Alliages : recherche, formation et essais. Bains de Cendre : repos, soins, loisirs et vie de quartier."
+    },
+    {
+      "title": "Les six adresses",
+      "body": "Halle des Lingots Comptés, Auberge des Trois Braises, Terrasse du Pacte, Maison des Gants de Cendre, Atelier du Septième Essai et Repos des Marteaux : les noms et fonctions du carnet sont préservés."
+    },
+    {
+      "title": "Un urbanisme vivant",
+      "body": "Des logements confortables, jardins, promenades, commerces, écoles et salles de sport complètent les secteurs. Les plans restent relationnels, sans échelle, distances ni limites officielles."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-GRANDES-FORGES",
+    "AUBE-008-SOUFFLETS",
+    "AUBE-008-NIDS",
+    "AUBE-008-COULEE",
+    "AUBE-008-ALLIAGES",
+    "AUBE-008-BAINS",
+    "AUBE-008-SERVICES"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance publique : Forgeciel — six quartiers et une cité de familles (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

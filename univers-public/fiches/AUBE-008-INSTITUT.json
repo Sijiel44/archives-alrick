@@ -1,0 +1,55 @@
+{
+  "id": "AUBE-008-INSTITUT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le grand Institut de recherche de Forgeciel",
+  "description": "Un institut privé d’ingénierie et de conception, au cœur du développement industriel des Chroniques.",
+  "introduction": "Un institut privé d’ingénierie et de conception, au cœur du développement industriel des Chroniques.",
+  "sections": [
+    {
+      "title": "Le projet historique",
+      "body": "A38-06 et CB38 échanges 187–204 : Orin envisage un institut privé de conception et d’ingénierie, avec terrain extensible, ateliers, laboratoires, essais et collaborations. Les démonstrations sont jouées ; l’implantation définitive et la direction ne sont pas attestées à ce stade."
+    },
+    {
+      "title": "Une institution contemporaine",
+      "body": "Cinq siècles plus tard, le Grand Institut de Forgeciel est un établissement privé de recherche, soutenu par licences, commandes, contrats et financements de projets. Ses équipes cherchent des solutions aux problèmes des ateliers, notamment en adaptant les inventions générales à des métiers particuliers. La direction contemporaine est distincte des fondateurs."
+    },
+    {
+      "title": "Sept domaines de recherche",
+      "body": "Matériaux et alliages ; mécanique et assemblages ; énergie et récupération ; arcanotechnologie ; habitat et équipements adaptés ; transports et ouvrages ; santé et sécurité industrielle. Chaque laboratoire documente conditions, résultats et limites. La recherche fondamentale de Skalor et le centre public de Torngard gardent leurs fonctions propres."
+    },
+    {
+      "title": "De la recherche à la production",
+      "body": "Un prototype est conçu, évalué, testé, documenté et transféré sous accord aux ateliers compétents. Les personnels de production et usagers participent à l’évaluation. Le modèle économique ne dépend pas d’un miracle permanent ni de l’activité personnelle quotidienne d’Orin."
+    },
+    {
+      "title": "À la table",
+      "body": "Les aventuriers peuvent être techniciens, enquêteurs de terrain, stagiaires ou fournisseurs. Ils peuvent rapporter un besoin, proposer une adaptation ou suivre une validation. Les effets magiques et qualifications de jeu restent ceux des règles existantes."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-TABLE",
+    "AUBE-008-TRAITE",
+    "AUBE-008-ECOLE",
+    "AUBE-008-LICENCES",
+    "AUBE-008-ARCANOTECH",
+    "AUBE-008-PERSONNES-INDUSTRIE",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-005-UNIVERSITE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance publique : Le grand Institut de recherche de Forgeciel (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

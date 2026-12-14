@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-ALLIAGES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Cercle des Alliages et l’Atelier du Septième Essai",
+  "description": "Le quartier où recherche, formation et contrôles se rencontrent.",
+  "introduction": "Le quartier où recherche, formation et contrôles se rencontrent.",
+  "sections": [
+    {
+      "title": "Le secteur",
+      "body": "Laboratoires, écoles, bureaux de conception et ateliers expérimentaux côtoient résidences d’étudiants et lieux de lecture. Le grand Institut constitue une institution distincte, dont le campus exact reste à cartographier."
+    },
+    {
+      "title": "L’Atelier du Septième Essai",
+      "body": "Adresse existante : les alliages sont réévalués après refroidissement plutôt qu’admirés à leur première lueur. Sigréna Ligne-de-Fer conserve les échecs annotés ; Sera de la Trempe accompagne la formation."
+    },
+    {
+      "title": "La coopération",
+      "body": "Les maîtres industriels partagent leurs besoins avec les chercheurs ; les écoles organisent des travaux adaptés. Les commandes et brevets définissent la propriété des contributions, sans priver les apprentis de reconnaissance."
+    },
+    {
+      "title": "À la table",
+      "body": "Un essai prometteur contredit un résultat ancien. Les PJ comparent les conditions et préparent une étude complémentaire. Aucune découverte magique n’est imposée."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-QUARTIERS",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-ECOLE",
+    "AUBE-008-QUALITE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance publique : Le Cercle des Alliages et l’Atelier du Septième Essai (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

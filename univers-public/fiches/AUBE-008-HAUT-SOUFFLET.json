@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-HAUT-SOUFFLET",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Haut-Soufflet — métiers de l’air et maintenance",
+  "description": "Le complément du village existant, consacré aux conduits, filtres et travailleurs.",
+  "introduction": "Le complément du village existant, consacré aux conduits, filtres et travailleurs.",
+  "sections": [
+    {
+      "title": "La vie du village",
+      "body": "Les équipes de maintenance entretiennent conduits et filtres des installations autorisées. La Chaussette de Suie accueille travailleurs et voyageurs. Les logements et cuisines disposent d’une ventilation adaptée."
+    },
+    {
+      "title": "Les habitants",
+      "body": "Olrik Gaine-Neuve, réparateur nain, veut des accès sûrs et regrette un ancien contrôle contourné. Héla Vent-Tendre, soignante humaine, défend les enfants et refuse les accusations générales contre les métallurgistes."
+    },
+    {
+      "title": "Le développement contemporain",
+      "body": "Ateliers de maintenance, formation continue, équipements de mesure et services de proximité participent à la prospérité locale. Le village reste distinct de Forgeciel ; ses voies et limites ne sont pas fixées."
+    },
+    {
+      "title": "Les aventures existantes",
+      "body": "Les trois fumées, La suie qui marche et Le filtre dévoré sont conservés. Les créatures éventuelles ne sont pas imposées ; la priorité est la protection des personnes et le diagnostic."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-SOUFFLETS",
+    "AUBE-008-COULEE",
+    "AUBE-008-SERVICES",
+    "AUBE-008-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance publique : Haut-Soufflet — métiers de l’air et maintenance (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-008-LICENCES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Brevets, licences et innovations dérivées",
+  "description": "Le cadre économique de la recherche, des créations d’Orin et de Brégan et des inventions d’ateliers.",
+  "introduction": "Le cadre économique de la recherche, des créations d’Orin et de Brégan et des inventions d’ateliers.",
+  "sections": [
+    {
+      "title": "Les fondements",
+      "body": "MAG 070, CB38 échanges 123–124, 167–174 et 193–200 : le crédit initial revient aux contributeurs ; acheter une machine et déplacer une vis ne suffit pas à s’approprier l’invention. Une amélioration originale peut avoir ses droits propres selon accord."
+    },
+    {
+      "title": "Le régime contemporain",
+      "body": "Licences de production, maintenance, adaptation ou exploitation selon contrats ; attribution des apports, documentation et conditions de qualité. Les éléments simples peuvent être largement diffusés, les cœurs sensibles nécessitent formation et contrôle. Les créateurs restent libres de négocier les inventions qui leur appartiennent."
+    },
+    {
+      "title": "L’économie des licences",
+      "body": "Les recettes financent recherche, rémunérations et projets de transmission selon affectation. Les affaires privées d’Orin peuvent être coordonnées depuis Aldhammar ; celles des autres créateurs restent distinctes. Les dons volontaires, impôts, prix de vente et licences ne sont pas interchangeables. Aucun pourcentage ou durée universelle adopté."
+    },
+    {
+      "title": "À la table",
+      "body": "Deux équipes revendiquent une amélioration. Les PJ comparent versions, contrats et contributions, puis proposent une médiation ou saisissent l’autorité compétente. Aucun droit de copie général n’est accordé."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-TABLE",
+    "AUBE-008-TRAITE",
+    "AUBE-008-ECONOMIE",
+    "ORI-ECO-001-LICENCES",
+    "AUBE-007-AFFAIRES-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance publique : Brevets, licences et innovations dérivées (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

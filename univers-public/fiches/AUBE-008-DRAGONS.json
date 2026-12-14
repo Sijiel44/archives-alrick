@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-008-DRAGONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Les dragons libres et les pactes de Forgeciel",
+  "description": "Une coopération de personnes libres, non un système de domestication industrielle.",
+  "introduction": "Une coopération de personnes libres, non un système de domestication industrielle.",
+  "sections": [
+    {
+      "title": "Le pacte",
+      "body": "GEO-009 décrit des dragons qui choisissent parfois de participer aux feux ou à la protection de lieux, tandis que les habitants protègent leurs nids. Le Pacte des Hautes-Ailes protège leur liberté et prévoit arbitrage ; le cœur du Val n’est pas une province ordinaire."
+    },
+    {
+      "title": "Des accords concrets",
+      "body": "Une coopération peut porter sur un essai, un échange de connaissances, une prestation de chaleur, une œuvre, une étude de matériaux ou un secours consenti. Les engagements précisent durée, contreparties et possibilité de retrait. Un refus ne constitue pas une faute civique."
+    },
+    {
+      "title": "Une société et non une ressource",
+      "body": "Les dragons ont des intérêts, des relations et des projets propres ; certains ne souhaitent aucun rapport avec les forges. La ville prévoit des espaces négociés et des moyens de production indépendants de leur présence. Aucun prélèvement d’œufs ni droit sur les nids."
+    },
+    {
+      "title": "À la table",
+      "body": "Une manufacture doit déplacer un projet gênant un lieu de repos draconique. Les PJ écoutent les personnes concernées et préparent une alternative. Les nouveaux accords ne modifient pas unilatéralement les pactes historiques."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-VAERDRAK",
+    "AUBE-008-NIDS",
+    "AUBE-008-ENERGIE",
+    "AUBE-004-HAUTES-AILES",
+    "AUBE-003-DRAGONS"
+  ],
+  "art": {
+    "src": "./media/regions/vael-sur.webp",
+    "alt": "Illustration d’ambiance publique : Les dragons libres et les pactes de Forgeciel (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

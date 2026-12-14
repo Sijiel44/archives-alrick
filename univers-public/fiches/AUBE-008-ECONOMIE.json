@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-008-ECONOMIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Forgeciel — grande capitale industrielle mondiale",
+  "description": "Une puissance de transformation et d’exportation, créatrice d’emplois qualifiés et de valeur.",
+  "introduction": "Une puissance de transformation et d’exportation, créatrice d’emplois qualifiés et de valeur.",
+  "sections": [
+    {
+      "title": "Une économie diversifiée",
+      "body": "Métallurgie, machines, outils, équipements magiques, ingénierie, recherche, réparation, formation et tourisme constituent des filières complémentaires. Les produits finis et services spécialisés donnent une valeur bien supérieure à l’exportation brute de ressources."
+    },
+    {
+      "title": "Les marchés",
+      "body": "Les réseaux du royaume alimentent Kharven, Skalor, Valbrume, les constellations et Orinor ; les partenaires étrangers peuvent acheter selon contrats et normes communes. Les exportations précises, tarifs, capacités et volumes restent ouverts."
+    },
+    {
+      "title": "Le financement",
+      "body": "La branche industrielle de la Banque d’Orin étudie les investissements selon viabilité ; le patrimoine privé d’Orin peut financer certains projets distinctement. Les bénéfices de la banque réinvestis localement ne sont pas des recettes publiques. Les licences et taxes ne se confondent pas."
+    },
+    {
+      "title": "La prospérité vécue",
+      "body": "Salaires élevés, apprentissages, mobilité sociale, logements, santé, repos et loisirs sont des orientations du créateur. Les données chiffrées seront établies avec la démographie et les budgets des Montagnes. Une usine peut connaître un échec sans rendre le royaume fragile."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-MANUFACTURES",
+    "AUBE-008-METAUX",
+    "AUBE-008-ARCANOTECH",
+    "AUBE-008-TOURISME",
+    "AUBE-008-SERVICES",
+    "AUBE-007-BANQUE",
+    "AUBE-007-AFFAIRES-ORIN",
+    "AUBE-002-PROSPERITE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance publique : Forgeciel — grande capitale industrielle mondiale (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

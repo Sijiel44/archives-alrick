@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-TABLE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Table de l’Union et de la Création",
+  "description": "L’équipement collectif historique où les artisans déposent leurs questions et projets.",
+  "introduction": "L’équipement collectif historique où les artisans déposent leurs questions et projets.",
+  "sections": [
+    {
+      "title": "Le lieu historique",
+      "body": "CB3.4 p.870–875 et Atlas V02 XIX §9 : la Table devient un équipement du grand atelier de Forgeciel. « Table d’Orin » est un surnom populaire, non son titre officiel. Les démonstrations de CB38 prolongent sa fonction."
+    },
+    {
+      "title": "Le fonctionnement contemporain",
+      "body": "Une personne ou un atelier dépose un problème, indique les usages, les essais et les contraintes. Des pairs proposent une étude, une collaboration ou un renvoi vers un établissement compétent. Les résultats et contributions sont documentés, avec protection des informations confidentielles."
+    },
+    {
+      "title": "La propriété des idées",
+      "body": "Déposer une question ne cède pas automatiquement les droits sur une invention. Une commande, un achat de concept ou une amélioration originale fait l’objet d’un accord distinct. Le grand atelier collectif n’est ni l’atelier personnel d’Orin ni l’Institut privé."
+    },
+    {
+      "title": "En jeu",
+      "body": "Un jeune artisan soumet une difficulté d’assemblage ou d’entretien. Le groupe peut observer, rechercher un partenaire et proposer plusieurs solutions ; la Table ne fournit pas de réponse divine automatique."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-TRAITE",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-LICENCES",
+    "AUBE-008-GRANDES-FORGES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance publique : La Table de l’Union et de la Création (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "locality"
+  }
+}

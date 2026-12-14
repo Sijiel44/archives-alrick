@@ -26,6 +26,10 @@
     {
       "title": "Commencer une histoire",
       "body": "Les habitants des carnets, les deux villages et leurs missions sont conservés. De nouvelles figures financières, artisanales et éducatives offrent des portes d’entrée pour les PJ. Les budgets, taux, chiffres de population, carte et titulaires non documentés restent ouverts."
+    },
+    {
+      "title": "Une capitale économique à l’échelle du monde",
+      "body": "Aldhammar accueille également la Maison des Affaires et du Patrimoine d’Orin, qui coordonne ses intérêts économiques mandatés dans les différents royaumes. Cette fonction est distincte du siège bancaire, du Trésor et des institutions divines."
     }
   ],
   "links": [
@@ -68,7 +72,8 @@
     "REG-MDA-002",
     "AUBE-002-INSTITUTIONS",
     "AUBE-003-SOCIETE",
-    "ORI-ECO-001-BANQUE"
+    "ORI-ECO-001-BANQUE",
+    "AUBE-007-AFFAIRES-ORIN"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",

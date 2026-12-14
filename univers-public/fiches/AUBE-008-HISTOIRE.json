@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-HISTOIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Forgeciel — cinq siècles d’innovation",
+  "description": "Un haut plateau volcanique devenu l’un des grands centres industriels du monde.",
+  "introduction": "Un haut plateau volcanique devenu l’un des grands centres industriels du monde.",
+  "sections": [
+    {
+      "title": "Le socle historique",
+      "body": "GEO-009 situe Forgeciel sur un plateau volcanique et atteste la métallurgie lourde, le fer noir, le cuivre, l’argent runique et les relations libres avec des dragons. Les cartes de gisements et de routes restent à établir."
+    },
+    {
+      "title": "Le temps d’Orin et de Brégan",
+      "body": "CB3.4 p.870–875 : la Table de l’Union et de la Création devient un équipement collectif du grand atelier. CB38 relate des démonstrations techniques, puis un projet d’institut privé de conception et d’ingénierie. Ne pas transformer le projet en bâtiment déjà achevé à cette époque."
+    },
+    {
+      "title": "L’ère des Chroniques",
+      "body": "Quatre phases thématiques : diffusion des savoirs, spécialisation des ateliers, industrialisation maîtrisée et rayonnement international. La cité produit des biens complexes et entretient ses réseaux. Aucun calendrier de fondation arbitraire."
+    },
+    {
+      "title": "Une ville habitée",
+      "body": "Les quartiers résidentiels, parcs, bains, écoles et services participent à la réussite de la ville. Les familles et les travailleurs sont autant une source de fierté que les manufactures."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-TABLE",
+    "AUBE-008-INSTITUT",
+    "AUBE-008-QUARTIERS",
+    "AUBE-008-ECONOMIE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance publique : Forgeciel — cinq siècles d’innovation (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

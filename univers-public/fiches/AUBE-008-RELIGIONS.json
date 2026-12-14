@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-008-RELIGIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Forgeciel — les cultes du travail et de la création",
+  "description": "Brégan, Orin, Tairin et les autres traditions dans la vie d’une cité industrielle.",
+  "introduction": "Brégan, Orin, Tairin et les autres traditions dans la vie d’une cité industrielle.",
+  "sections": [
+    {
+      "title": "Des traditions vivantes",
+      "body": "Brégan et Orin sont particulièrement associés à la création et aux métiers de Forgeciel. Tairin et les autres divinités conservent leurs traditions propres ; leur implantation exacte et leurs domaines doivent reprendre les fiches existantes. Les dragons ne constituent pas tous un culte unique."
+    },
+    {
+      "title": "Des lieux de rencontre",
+      "body": "Créations contemporaines : la Maison des Ouvrages Partagés, espace associatif de présentation et de transmission des œuvres ; des sanctuaires autonomes seront détaillés lors du lot religieux. Le grand atelier et la Table ne deviennent pas des temples par leur origine."
+    },
+    {
+      "title": "Économie et liberté",
+      "body": "Offrandes volontaires et mécénat peuvent soutenir écoles, événements et solidarité. Aucun prélèvement religieux obligatoire ni privilège bancaire ou professionnel. Les dons à Orin restent distincts des licences et du Trésor."
+    },
+    {
+      "title": "À la table",
+      "body": "Plusieurs communautés souhaitent présenter leurs traditions au Salon. Les PJ organisent un espace commun et respectent le choix de participer ou non. Aucun Champion supplémentaire ou nouveau rite magique."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-BREGAN",
+    "AUBE-008-TABLE",
+    "AUBE-008-TOURISME",
+    "AUBE-003-RELIGIONS"
+  ],
+  "art": {
+    "src": "./media/portraits/puissance-bregan-v01.webp",
+    "alt": "Illustration d’ambiance publique : Forgeciel — les cultes du travail et de la création (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

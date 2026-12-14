@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-008-BREGAN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Brégan et Orin — les traditions de création",
+  "description": "Deux grandes figures de la recherche, de la création et de la transmission des métiers.",
+  "introduction": "Deux grandes figures de la recherche, de la création et de la transmission des métiers.",
+  "sections": [
+    {
+      "title": "Une coopération attestée",
+      "body": "CB38 et MAG 070 créditent Orin et Brégan selon leurs contributions ; leurs démonstrations à Forgeciel répondent aux problèmes déposés par les artisans. La création ne supprime pas la nécessité d’une structure viable, d’essais et de compétences."
+    },
+    {
+      "title": "La culture contemporaine",
+      "body": "Les ateliers peuvent honorer les deux figures par une œuvre utile, une formation ou un engagement de transmission. Les pratiques de Brégan ne sont pas remplacées par celles d’Orin. Tairin et d’autres traditions restent présents dans la cité."
+    },
+    {
+      "title": "La foi et le métier",
+      "body": "La participation à un culte n’est pas une condition d’embauche, de qualification ou de licence. Les offrandes et œuvres financées volontairement restent distinctes des impôts et de la comptabilité des entreprises."
+    },
+    {
+      "title": "À la table",
+      "body": "Un apprenti souhaite présenter une création à une fête de métiers ; son travail est jugé sur ses qualités et sa capacité à répondre à un besoin. Aucun miracle ou Champion supplémentaire n’est créé ici."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-TABLE",
+    "AUBE-008-RELIGIONS",
+    "AUBE-008-LICENCES",
+    "LORE-D18-06",
+    "PER-CB44-BREGAN-BATISSEURS"
+  ],
+  "art": {
+    "src": "./media/portraits/puissance-bregan-v01.webp",
+    "alt": "Illustration d’ambiance publique : Brégan et Orin — les traditions de création (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

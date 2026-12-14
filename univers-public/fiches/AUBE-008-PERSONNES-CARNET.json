@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-008-PERSONNES-CARNET",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Les visages de Forgeciel — artisans et habitants",
+  "description": "Les sept personnages urbains des carnets, enrichis en gardant leurs identités.",
+  "introduction": "Les sept personnages urbains des carnets, enrichis en gardant leurs identités.",
+  "sections": [
+    {
+      "title": "Thorga Cœur-de-Laiton et Sera de la Trempe",
+      "body": "Thorga, maîtresse de forge, privilégie la reproductibilité et la sécurité ; Sera, formatrice, veut que les apprentis soient reconnus et puissent évoluer. Elles défendent un métier dont la qualité dépend de toute l’équipe."
+    },
+    {
+      "title": "Kael Ardoise-Vive et Orvik Deux-Fourneaux",
+      "body": "Kael, soignant, préfère interrompre une production plutôt que compter des blessés. Orvik, expert en ventilation, veut le temps nécessaire pour étudier un équipement. Ils peuvent contester une commande urgente."
+    },
+    {
+      "title": "Almira des Hautes-Ailes",
+      "body": "Interprète de pacte, elle rappelle le consentement des dragons et facilite les rencontres sans se prétendre représentante de tous. Elle peut proposer un refus ou une autre forme d’échange."
+    },
+    {
+      "title": "Sigréna Ligne-de-Fer et Vaelor Brise-Fumée",
+      "body": "Sigréna, naine responsable d’essais, publie les résultats même si un contrat en souffre. Vaelor, humain inspecteur de l’air, réclame des mesures indépendantes. Ils peuvent demander le retrait d’un lot ou la correction d’un aménagement."
+    },
+    {
+      "title": "En jeu",
+      "body": "Les sept PNJ sont des habitants contemporains autonomes, sans relation jouée inventée avec Orin. Les portraits individuels et profils 5d6 restent à créer."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-GRANDES-FORGES",
+    "AUBE-008-COULEE",
+    "AUBE-008-ALLIAGES",
+    "AUBE-008-NIDS",
+    "AUBE-008-AVENTURES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance publique : Les visages de Forgeciel — artisans et habitants (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

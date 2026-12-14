@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-008-ENERGIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Énergie, chaleur et résilience industrielle",
+  "description": "Une cité volcanique qui transforme son environnement en avantage sans présumer une énergie gratuite.",
+  "introduction": "Une cité volcanique qui transforme son environnement en avantage sans présumer une énergie gratuite.",
+  "sections": [
+    {
+      "title": "Les sources et les besoins",
+      "body": "Le relief volcanique offre un contexte favorable à l’étude de la chaleur. Les installations contemporaines combinent sources autorisées, récupération thermique, réseaux et solutions de secours. Le rendement, la puissance et la disponibilité des ressources restent à mesurer."
+    },
+    {
+      "title": "Les usages",
+      "body": "Chauffage des ateliers, transformation, bains et logements lorsque les réseaux le permettent. La chaleur récupérée ne crée pas automatiquement une source nouvelle ; les coûts comprennent entretien, pertes, équipements et personnel. Les besoins de production et ceux des familles sont coordonnés."
+    },
+    {
+      "title": "Indépendance des dragons",
+      "body": "Une coopération thermique draconique consentie est possible mais ne doit pas être indispensable au chauffage quotidien. Un retrait n’est pas une faute. Les projets s’appuient sur plusieurs sources et solutions de repli."
+    },
+    {
+      "title": "À la table",
+      "body": "Des habitants souhaitent valoriser une chaleur auparavant perdue. Les PJ examinent le besoin, les coûts et les contraintes avec les experts, sans créer une capacité magique illimitée."
+    }
+  ],
+  "links": [
+    "AUBE-008-FORGECIEL",
+    "AUBE-004-FORGECIEL",
+    "AUBE-008-COULEE",
+    "AUBE-008-BAINS",
+    "AUBE-008-DRAGONS",
+    "AUBE-008-MANUFACTURES",
+    "AUBE-008-SERVICES"
+  ],
+  "art": {
+    "src": "./media/regions/chaine-ecarlate.webp",
+    "alt": "Illustration d’ambiance publique : Énergie, chaleur et résilience industrielle (non vue exacte ni portrait inédit)",
+    "credit": "Média existant du Site Chroniques, utilisé comme ambiance."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; AUBE-008, 13 décembre 2026. Sources consultées : GEO-009, Atlas V02 v1.8 III §500–514, XIX §9 (CB3.4 p.870–875), A38-06 (CB38 échanges 187–204, P17625–19697), Codex V04 v1.7 MAG 070 et CB38 échanges 183–190 P16922–18190, Compendium IMP-07 (v1.3), CB3.5 échange 065 ; carnets de Forgeciel, Haut-Soufflet et Pied-des-Cendres ; ORI-ECO-001-LICENCES et dossiers AUBE-007. Les développements des Chroniques sont des créations contemporaines, pas de nouvelles scènes de campagne. Les illustrations publiques existantes sont des ambiances ; Vael-Sur n’est ni le Val des Hautes-Ailes ni Forgeciel.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}
