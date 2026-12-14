@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-003-TRAVAIL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Travail, métiers et mobilité sociale",
+  "description": "L’industrie et l’artisanat sont au cœur de l’identité du royaume. La transformation des matériaux, la qualité des ouvrages et la formation des travailleurs produisent un savoir-faire qui rayonne bien au-delà des frontières.",
+  "introduction": "L’industrie et l’artisanat sont au cœur de l’identité du royaume. La transformation des matériaux, la qualité des ouvrages et la formation des travailleurs produisent un savoir-faire qui rayonne bien au-delà des frontières.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "L’industrie et l’artisanat sont au cœur de l’identité du royaume. La transformation des matériaux, la qualité des ouvrages et la formation des travailleurs produisent un savoir-faire qui rayonne bien au-delà des frontières."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "L’accès à une profession repose sur compétences, formation et exigences utiles. Les employeurs et guildes ne doivent pas transformer une tradition en exclusion d’origine. L’apprentissage combine enseignement, pratique encadrée et rémunération appropriée lorsqu’il est productif. Les normes de sécurité prennent en compte morphologie, outils, environnement et risques magiques. Les temps de repos, congés et protections contre les accidents sont des éléments du futur droit du travail."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "Une carrière peut traverser plusieurs territoires et métiers : mécanicien à Kharven, runiste à Skalor, contremaître à Forgeciel, formateur ailleurs. La banque et les coopératives peuvent financer un projet sans garantir le succès ; les travailleurs conservent leur liberté professionnelle. Les administrations de sécurité recrutent selon exigences communes et adaptations pertinentes, sans postes décoratifs."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "En jeu : un apprenti cherche un maître pour améliorer une technique ; les PJ accompagnent une commande interrégionale et découvrent les personnes qui produisent ses composants. Les compétences et progressions mécaniques restent celles du 5d6 existant."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "AUBE-002-METIERS",
+    "AUBE-003-EDUCATION",
+    "AUBE-003-NIVEAU-VIE",
+    "REG-MDA-003"
+  ],
+  "art": {
+    "src": "./media/cultures/chantiers-de-valbrume.webp",
+    "alt": "Chantiers de Valbrume",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

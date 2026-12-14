@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-003-NIVEAU-VIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Prospérité, classes sociales et niveau de vie",
+  "description": "La richesse des Montagnes de l’Aube s’exprime dans le confort des foyers, la qualité des services et la possibilité de mener une vie choisie. Le royaume est une puissance de transformation et de commerce, pas uniquement une réserve de métaux précieux.",
+  "introduction": "La richesse des Montagnes de l’Aube s’exprime dans le confort des foyers, la qualité des services et la possibilité de mener une vie choisie. Le royaume est une puissance de transformation et de commerce, pas uniquement une réserve de métaux précieux.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "La richesse des Montagnes de l’Aube s’exprime dans le confort des foyers, la qualité des services et la possibilité de mener une vie choisie. Le royaume est une puissance de transformation et de commerce, pas uniquement une réserve de métaux précieux."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "La société comporte des salariés, indépendants, artisans, agriculteurs, enseignants, chercheurs, entrepreneurs, propriétaires et familles vivant de patrimoines. Les niveaux de revenu diffèrent, mais les habitants les plus modestes doivent pouvoir accéder à un logement digne, aux soins, à l’éducation, à la mobilité et à des loisirs ordinaires. Un prestige professionnel ne donne pas davantage de droits civiques. Des difficultés individuelles existent : accidents, pertes de revenu, handicap ou crise d’une entreprise."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "La productivité industrielle et magique, les qualifications et les échanges financent cette prospérité. Les services publics, les mécanismes de solidarité et l’accès au crédit responsable en améliorent la diffusion. Les salaires, prix et cotisations seront calibrés avec le futur modèle économique des Montagnes ; ne pas importer automatiquement les chiffres d’Orinor. Le confort ne se mesure pas de la même manière pour tous les foyers."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "Exemple : une ouvrière qualifiée de Forgeciel peut financer un séjour à Dornaël avec sa famille ; un apprenti obtient une aide au logement pour étudier à Skalor. Ce sont des situations ordinaires proposées, pas des barèmes de prestations."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "AUBE-002-PROSPERITE",
+    "AUBE-002-FINANCES",
+    "AUBE-003-TRAVAIL",
+    "AUBE-003-LOISIRS"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial et échanges",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-003-LOGEMENT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Habiter ensemble — architecture et logements",
+  "description": "Une ville accueillante doit être habitable par des personnes de tailles, mobilités et besoins très différents. Aubegrise a été pensée dès CB3.5 autour de cette question.",
+  "introduction": "Une ville accueillante doit être habitable par des personnes de tailles, mobilités et besoins très différents. Aubegrise a été pensée dès CB3.5 autour de cette question.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "Une ville accueillante doit être habitable par des personnes de tailles, mobilités et besoins très différents. Aubegrise a été pensée dès CB3.5 autour de cette question."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "Le modèle contemporain prévoit des logements de différentes dimensions et des espaces partagés modulables : entrées, seuils, escaliers, rampes, ascenseurs lorsque adaptés, comptoirs de plusieurs hauteurs, assises et sanitaires. Les grandes voies publiques comportent des zones où les personnes de grande taille peuvent circuler sans rendre les petites vulnérables. Des itinéraires adaptés sont signalés ; les quartiers historiques sont progressivement aménagés sans destruction systématique de leur patrimoine."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "Les foyers peuvent choisir logements individuels, maisons multigénérationnelles, résidences étudiantes et habitats adaptés aux milieux souterrains ou maritimes. Les matériaux doivent tenir compte de ventilation, isolation, lumière, humidité, bruit, sécurité et entretien. Les dragons et les très grands peuples nécessitent des aménagements propres et consentis ; aucune dimension universelle n’est fixée avant l’étude des peuples."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "Scène : des habitants conçoivent un équipement de quartier. Les PJ recueillent les besoins des usagers, comparent solutions et coûts, puis défendent un projet durable auprès des communes. La carte précise et les normes dimensionnelles restent ouvertes."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "ATL-NOR-001",
+    "REG-MDA-004",
+    "AUBE-003-FAMILLES",
+    "AUBE-003-SANTE",
+    "AUBE-002-COMMUNES"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage de la constellation septentrionale",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

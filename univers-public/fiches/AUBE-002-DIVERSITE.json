@@ -18,6 +18,10 @@
     {
       "title": "Dans les Chroniques et à la table",
       "body": "La démographie détaillée, les langues, les statuts de famille, les compatibilités biologiques, la longévité et les particularités magiques seront étudiés séparément. Ne pas inventer de pourcentages, ni attribuer une capacité de jeu à une ascendance. Une famille mixte peut constituer une origine ordinaire de personnage."
+    },
+    {
+      "title": "Le dossier social des Chroniques",
+      "body": "Le dossier AUBE-003 développe les familles, le registre des vingt-trois communautés du Nord, l’éducation, le logement, les langues et la vie quotidienne. Les identités et origines ne déterminent pas les droits civiques."
     }
   ],
   "links": [
@@ -25,7 +29,10 @@
     "AUBE-002-DROITS",
     "AUBE-002-PEUPLES",
     "REG-MDA-001",
-    "ATL-NOR-001"
+    "ATL-NOR-001",
+    "AUBE-003-SOCIETE",
+    "AUBE-003-METISSAGE",
+    "AUBE-003-NORD"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",

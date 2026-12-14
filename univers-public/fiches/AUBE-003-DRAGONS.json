@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-003-DRAGONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Les dragons dans la société des Montagnes",
+  "description": "Les dragons libres sont des interlocuteurs, des alliés et des acteurs de l’histoire du royaume. Ils ne sont pas des animaux domestiques, des réserves de matière première ni des outils militaires.",
+  "introduction": "Les dragons libres sont des interlocuteurs, des alliés et des acteurs de l’histoire du royaume. Ils ne sont pas des animaux domestiques, des réserves de matière première ni des outils militaires.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "Les dragons libres sont des interlocuteurs, des alliés et des acteurs de l’histoire du royaume. Ils ne sont pas des animaux domestiques, des réserves de matière première ni des outils militaires."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "L’Atlas confirme le Pacte des Hautes-Ailes : le cœur du Val demeure hors de l’autorité directe du royaume ; aucun prélèvement d’œuf, aucun tribut humain ou nain, entraide contre l’asservissement, rupture non unilatérale et arbitrage par représentants des deux peuples avec un tiers choisi ensemble. Les dragons de Forgeciel et les partenaires historiques illustrent d’autres formes de coopération. Vaerdrak demeure une figure majeure ; Saryth, protectrice de Serravol, possède une fonction reconnue dans la charte historique."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "Dans les Chroniques, coopération scientifique, culturelle, artisanale et défensive s’exerce par accord. Un dragon peut choisir d’enseigner, de négocier, de participer à une recherche ou de se retirer. Les installations communes tiennent compte de l’espace, du consentement, des risques et des responsabilités. Ne pas confondre le Val libre et Vael-Sur ; l’illustration montre un paysage draconique de Vael-Sur uniquement à titre d’ambiance."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "En jeu : un ouvrage gêne une voie de circulation fréquentée par des dragons. Les PJ consultent les habitants et les interlocuteurs draconiques, proposent des adaptations et peuvent demander l’arbitrage prévu. Aucun accès au Val, pouvoir draconique ou service n’est garanti."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "REG-DRG-001",
+    "CULT-DRG-001",
+    "REG-MDA-003",
+    "AUBE-002-CHARTES",
+    "AUBE-002-SECURITE"
+  ],
+  "art": {
+    "src": "./media/regions/vael-sur.webp",
+    "alt": "Paysage d’un domaine draconique de Vael-Sur ; ambiance, non carte du Val des Hautes-Ailes",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

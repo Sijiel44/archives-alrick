@@ -1,0 +1,64 @@
+{
+  "id": "AUBE-003-SOCIETE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les Montagnes de l’Aube — Peuples, familles et société",
+  "description": "Grand dossier social d’une ancienne monarchie naine devenue la plus grande puissance multiculturelle de l’univers.",
+  "introduction": "Grand dossier social d’une ancienne monarchie naine devenue la plus grande puissance multiculturelle de l’univers.",
+  "sections": [
+    {
+      "title": "Une identité commune, de multiples héritages",
+      "body": "Les Sept Cités, les constellations de Bordeciel et d’Aubegrise et les territoires à charte réunissent des populations diverses. Les Montagnes accueillent la plus grande concentration de populations de sang mêlé selon l’orientation du créateur. Le patrimoine nain demeure vivant sans définir à lui seul les droits et la culture de chaque habitant."
+    },
+    {
+      "title": "La prospérité dans la vie quotidienne",
+      "body": "Un haut niveau de vie repose sur des métiers qualifiés, des services accessibles, une industrie de transformation et une culture de la transmission. Les familles peuvent étudier, travailler, voyager, entreprendre et profiter des loisirs. Les différences de revenus et les difficultés individuelles existent, mais la stabilité du royaume permet de les traiter sans réduire chaque aventure à une lutte pour survivre."
+    },
+    {
+      "title": "Citoyenneté, habitat et spiritualité",
+      "body": "Les chartes, les institutions communes et les libertés civiques protègent les différences. Les services et architectures tiennent compte des besoins ; la foi est libre. Brégan, Orin, Tairin, les autres divinités et les dragons occupent une place majeure, sans imposer une allégeance religieuse ou un service aux habitants."
+    },
+    {
+      "title": "Commencer son histoire",
+      "body": "Un joueur peut choisir une famille, un métier, une ville, des relations et un projet. Les dossiers liés fournissent des idées concrètes et des scènes ouvertes. Aucun bonus d’ascendance, revenu initial, tarif, statistique ou profil 5d6 n’est fixé ici."
+    }
+  ],
+  "links": [
+    "AUBE-003-POPULATION",
+    "AUBE-003-HERITAGES",
+    "AUBE-003-NORD",
+    "AUBE-003-METISSAGE",
+    "AUBE-003-FAMILLES",
+    "AUBE-003-CITOYENNETE",
+    "AUBE-003-LANGUES",
+    "AUBE-003-NIVEAU-VIE",
+    "AUBE-003-TRAVAIL",
+    "AUBE-003-LOGEMENT",
+    "AUBE-003-SANTE",
+    "AUBE-003-EDUCATION",
+    "AUBE-003-LOISIRS",
+    "AUBE-003-HOSPITALITE",
+    "AUBE-003-RELIGIONS",
+    "AUBE-003-DRAGONS",
+    "AUBE-003-NORD-TAILLES",
+    "AUBE-003-NORD-ROUTES",
+    "AUBE-003-NORD-MILIEUX",
+    "AUBE-003-NORD-ENTRELACS",
+    "AUBE-002-INSTITUTIONS",
+    "REG-MDA-001",
+    "ATL-NOR-001",
+    "ATL-SUD-001"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration des traditions des Montagnes",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-003-FAMILLES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Familles, unions et transmission",
+  "description": "Les foyers du royaume peuvent être unis par la naissance, le mariage, l’adoption, l’entraide ou les engagements librement choisis. L’accueil d’un nouvel enfant et la transmission des traditions sont des occasions de rencontres entre cultures.",
+  "introduction": "Les foyers du royaume peuvent être unis par la naissance, le mariage, l’adoption, l’entraide ou les engagements librement choisis. L’accueil d’un nouvel enfant et la transmission des traditions sont des occasions de rencontres entre cultures.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "Les foyers du royaume peuvent être unis par la naissance, le mariage, l’adoption, l’entraide ou les engagements librement choisis. L’accueil d’un nouvel enfant et la transmission des traditions sont des occasions de rencontres entre cultures."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "Le modèle social contemporain reconnaît le consentement des adultes, la protection des enfants, la possibilité de choisir sa vie et l’égalité civile des familles. Les mariages religieux et engagements civils sont distincts : une célébration peut réunir plusieurs traditions, mais les droits civils ne dépendent pas de l’approbation d’un culte. Les contrats de patrimoine et les successions nécessitent un cadre commun compatible avec les chartes locales."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "La différence de longévité peut faire coexister des générations de familles humaines et des parents nains ou elfes encore actifs. Les foyers prévoient le logement, l’éducation, les soins et la transmission sans présumer de la biologie des descendants. Les maisons peuvent posséder des espaces individuels et des pièces communes adaptés aux morphologies."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "Scène contemporaine proposée : deux familles préparent une fête d’union et discutent du repas, des langues, des rites et du logement futur. Les PJ peuvent être invités, artisans, musiciens ou médiateurs. Les détails du droit matrimonial, de l’adoption et de la succession restent à consolider avec le lot juridique."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "AUBE-003-METISSAGE",
+    "AUBE-003-LOGEMENT",
+    "AUBE-002-DROITS",
+    "AUBE-003-RELIGIONS"
+  ],
+  "art": {
+    "src": "./media/peuples/humains.webp",
+    "alt": "Illustration des peuples humains",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

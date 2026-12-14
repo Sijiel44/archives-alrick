@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-003-SANTE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Santé, secours et diversité des physiologies",
+  "description": "La diversité des habitants impose une médecine attentive aux besoins réels plutôt qu’une médecine conçue pour un seul peuple. La puissance magique du royaume ne rend pas tous les traitements infaillibles.",
+  "introduction": "La diversité des habitants impose une médecine attentive aux besoins réels plutôt qu’une médecine conçue pour un seul peuple. La puissance magique du royaume ne rend pas tous les traitements infaillibles.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "La diversité des habitants impose une médecine attentive aux besoins réels plutôt qu’une médecine conçue pour un seul peuple. La puissance magique du royaume ne rend pas tous les traitements infaillibles."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "Les établissements de proximité travaillent avec des spécialistes de la médecine, de l’alchimie, de la prévention et des secours. Ils adaptent les équipements, communications, examens et doses aux patients, avec consentement et confidentialité. Les besoins peuvent varier selon physiologie, âge, milieu de vie et pratiques magiques. Un praticien ne déduit pas automatiquement un diagnostic de l’ascendance d’une personne."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "Les spécialités territoriales se complètent : ressources et alchimie de Nacrecombe, eaux et thermalisme de Dornaël, futurs pôles médicaux de Bordeciel et du Nord, formations et recherche. Les installations de Torven et de l’Interuniversité conservent leurs fonctions distinctes. Les modalités précises de prise en charge, financement et capacités magiques relèvent de dossiers spécialisés."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "En jeu : un village prépare l’accueil de nouveaux travailleurs et doit adapter son dispensaire. Les personnages peuvent étudier les besoins, acheminer du matériel et organiser des formations ; aucune guérison automatique n’est promise."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "REG-MDA-004",
+    "REG-MDA-003",
+    "ATL-SUD-001",
+    "AUBE-003-LOGEMENT",
+    "AUBE-003-EDUCATION"
+  ],
+  "art": {
+    "src": "./media/peuples/alfes-souterrains.webp",
+    "alt": "Illustration des Alfes souterrains",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

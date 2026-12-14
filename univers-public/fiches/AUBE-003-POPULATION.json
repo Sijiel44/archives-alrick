@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-003-POPULATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Population et démographie du royaume",
+  "description": "Les Montagnes de l’Aube sont le plus grand foyer multiculturel de l’univers. Les villes historiques, les vallées et les deux constellations ont connu cinq siècles d’accroissement, de mobilité et d’intégration.",
+  "introduction": "Les Montagnes de l’Aube sont le plus grand foyer multiculturel de l’univers. Les villes historiques, les vallées et les deux constellations ont connu cinq siècles d’accroissement, de mobilité et d’intégration.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "Les Montagnes de l’Aube sont le plus grand foyer multiculturel de l’univers. Les villes historiques, les vallées et les deux constellations ont connu cinq siècles d’accroissement, de mobilité et d’intégration."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "Le socle nain demeure particulièrement visible dans les cités anciennes ; la composition des ports, des plaines, des forêts et du Nord est différente. Les trois ensembles territoriaux ne constituent pas trois populations fermées. Des étudiants, ouvriers, artisans et familles circulent entre eux. Les communautés à charte, les voyageurs et les résidents étrangers ne se confondent pas avec les citoyens. La population totale et les parts par peuple seront établies après l’atlas administratif : aucune proportion ni densité n’est encore adoptée."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "Le recensement contemporain distingue résidence, âge ou étape de vie, activité, besoins de logement et accès aux services. Les identités et ascendances sont déclarées librement ; l’ascendance n’est pas un test d’appartenance civique. Les personnes de sang mêlé peuvent se reconnaître dans plusieurs traditions ou dans aucune. Les dragons libres ne sont pas automatiquement des résidents soumis au recensement ordinaire."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "Exemple : une région industrielle doit prévoir de nouvelles écoles et des logements pour les familles arrivantes. Une équipe de PJ aide à recenser les besoins réels sans constituer un registre d’origines obligatoire."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "AUBE-002-DIVERSITE",
+    "REG-MDA-001",
+    "ATL-SUD-001",
+    "ATL-NOR-001"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Grandes Cités",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}
