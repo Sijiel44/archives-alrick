@@ -1,0 +1,41 @@
+{
+  "id": "AUBE-002-PROSPERITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La prospérité comme responsabilité commune",
+  "description": "La puissance économique du royaume est orientée vers la transformation des ressources, l’ingénierie, l’industrie magique et les échanges continentaux. Le niveau de vie élevé doit bénéficier à toutes les catégories de population.",
+  "introduction": "La puissance économique du royaume est orientée vers la transformation des ressources, l’ingénierie, l’industrie magique et les échanges continentaux. Le niveau de vie élevé doit bénéficier à toutes les catégories de population.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "La puissance économique du royaume est orientée vers la transformation des ressources, l’ingénierie, l’industrie magique et les échanges continentaux. Le niveau de vie élevé doit bénéficier à toutes les catégories de population."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "Les filières des Sept Cités et des constellations se complètent. Les réseaux bancaires, ferroviaires et la monnaie commune avec Orinor favorisent les investissements et les échanges. Le réinvestissement territorial majoritaire des bénéfices distribuables des agences bancaires, après exigences de prudence, est une orientation déjà fixée. Les services publics, qualifications, logements, congés et loisirs rendent cette richesse accessible. Les réserves du Trésor, la monnaie commune et les fonds privés restent distincts. Les budgets et salaires d’Orinor ne sont pas transposés automatiquement."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "Les futurs lots détailleront démographie, assiettes fiscales, production, prix, salaires et commerce. Une aventure peut suivre une coopérative, une manufacture ou un projet universitaire ; la richesse nationale ne rend pas la réussite individuelle automatique."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-FINANCES",
+    "AUBE-002-METIERS",
+    "ATL-SUD-001",
+    "REG-MDA-003"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Échanges et activités marchandes",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

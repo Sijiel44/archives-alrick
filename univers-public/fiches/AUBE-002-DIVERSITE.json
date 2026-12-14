@@ -1,0 +1,41 @@
+{
+  "id": "AUBE-002-DIVERSITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les peuples et les familles d’un royaume commun",
+  "description": "À l’époque des Chroniques, les Montagnes de l’Aube forment le plus grand foyer multiculturel de l’univers selon l’orientation du créateur, et accueillent sa plus grande concentration de populations de sang mêlé.",
+  "introduction": "À l’époque des Chroniques, les Montagnes de l’Aube forment le plus grand foyer multiculturel de l’univers selon l’orientation du créateur, et accueillent sa plus grande concentration de populations de sang mêlé.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "À l’époque des Chroniques, les Montagnes de l’Aube forment le plus grand foyer multiculturel de l’univers selon l’orientation du créateur, et accueillent sa plus grande concentration de populations de sang mêlé."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "Le royaume historique accueille notamment Nains, Humains, Elfes, Alfes, Gnomes, Orques et Gobelins. Le recensement politique du Nord distingue vingt-trois ensembles demandant reconnaissance ou représentation ; il n’est ni un recensement de population exhaustive ni une liste biologique d’espèces. La coexistence concerne foyers, métiers, écoles, transports et institutions. Les traditions naines continuent d’imprégner l’architecture, l’artisanat et l’hospitalité, sans déterminer les droits de chacun."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "La démographie détaillée, les langues, les statuts de famille, les compatibilités biologiques, la longévité et les particularités magiques seront étudiés séparément. Ne pas inventer de pourcentages, ni attribuer une capacité de jeu à une ascendance. Une famille mixte peut constituer une origine ordinaire de personnage."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-DROITS",
+    "AUBE-002-PEUPLES",
+    "REG-MDA-001",
+    "ATL-NOR-001"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Grandes Cités",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

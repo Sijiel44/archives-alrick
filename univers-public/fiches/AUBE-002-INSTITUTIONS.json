@@ -1,0 +1,62 @@
+{
+  "id": "AUBE-002-INSTITUTIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les Montagnes de l’Aube — Couronne, Conseils et citoyenneté",
+  "description": "Grand dossier politique et social d’un royaume de tradition naine, devenu une puissance multiculturelle, industrielle et commerciale.",
+  "introduction": "Grand dossier politique et social d’un royaume de tradition naine, devenu une puissance multiculturelle, industrielle et commerciale.",
+  "sections": [
+    {
+      "title": "Une Couronne, plusieurs formes de représentation",
+      "body": "La Couronne assure l’unité ; quatre Conseils représentent les Terres, les Communes, les Métiers et les Savoirs, les Peuples et les Chartes. Le Grand Conseil traite les compétences transversales. L’administration commune exécute les décisions valides de l’autorité compétente. Les modes précis de désignation, mandats et pouvoirs réservés restent à établir."
+    },
+    {
+      "title": "Un royaume de chartes",
+      "body": "Les cités anciennes, territoires intégrés et communautés autonomes conservent leurs institutions selon leurs engagements. Les alliances extérieures ne sont pas des annexions. Les droits de saisine, de critique et de recours rendent les institutions accessibles."
+    },
+    {
+      "title": "Une histoire qui se poursuit",
+      "body": "Le Colloque s’est officiellement achevé pendant l’absence d’Orin. Ses actes et révisions servent de fondement, non de preuve de chaque disposition contemporaine. Cinq siècles de développement permettent une société prospère, sûre, plurielle et ouverte."
+    },
+    {
+      "title": "Explorer les dossiers",
+      "body": "Les fiches associées développent le rôle de chaque institution, les chartes, les droits, la sécurité, la diversité et la responsabilité financière. Les propositions de jeu ne sont pas des événements accomplis. Le prochain chantier social détaillera peuples, familles, démographie et vie quotidienne."
+    }
+  ],
+  "links": [
+    "AUBE-002-COURONNE",
+    "AUBE-002-TERRES",
+    "AUBE-002-COMMUNES",
+    "AUBE-002-METIERS",
+    "AUBE-002-PEUPLES",
+    "AUBE-002-GRAND-CONSEIL",
+    "AUBE-002-SAISINE",
+    "AUBE-002-ADMINISTRATION",
+    "AUBE-002-JUSTICE",
+    "AUBE-002-CHARTES",
+    "AUBE-002-STATUTS",
+    "AUBE-002-FINANCES",
+    "AUBE-002-DROITS",
+    "AUBE-002-SECURITE",
+    "AUBE-002-REVISION",
+    "AUBE-002-DIVERSITE",
+    "AUBE-002-PROSPERITE",
+    "REG-MDA-001",
+    "REG-MDA-002",
+    "ATL-PRO-001",
+    "ATL-SUD-001",
+    "ATL-NOR-001"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée réunie pour délibérer",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

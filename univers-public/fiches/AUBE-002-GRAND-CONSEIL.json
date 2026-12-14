@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-002-GRAND-CONSEIL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le Grand Conseil du Royaume",
+  "description": "Le Grand Conseil réunit les compétences nécessaires lorsque les conséquences d’une décision dépassent réellement un seul des quatre Conseils. Il n’est pas une chambre supérieure chargée de revoter toute décision locale.",
+  "introduction": "Le Grand Conseil réunit les compétences nécessaires lorsque les conséquences d’une décision dépassent réellement un seul des quatre Conseils. Il n’est pas une chambre supérieure chargée de revoter toute décision locale.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "Le Grand Conseil réunit les compétences nécessaires lorsque les conséquences d’une décision dépassent réellement un seul des quatre Conseils. Il n’est pas une chambre supérieure chargée de revoter toute décision locale."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "Le Colloque retient une représentation à plusieurs portes : Terres, Communes, Métiers et Savoirs, Peuples et Chartes. Les sujets fondamentaux appellent les quatre ; des dossiers ordinaires peuvent relever d’une seule autorité avec consultation des autres. Dans les Chroniques, une instruction commune définit l’objet, les personnes concernées, le financement, la compétence et les contrôles. Les divergences sont consignées, la décision motivée, les actes consultables sauf protection légitime. Quorum, pondération, désignation et compétences réservées restent à préciser."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "Exemple : une ligne entre les constellations traverse des communautés à charte et exige des fonds communs. Les Terres examinent l’aménagement, les Communes l’accès, les Métiers les normes et les Peuples les engagements. L’autorité compétente tranche selon les procédures ; la Couronne assure la continuité."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-TERRES",
+    "AUBE-002-COMMUNES",
+    "AUBE-002-METIERS",
+    "AUBE-002-PEUPLES",
+    "AUBE-002-COURONNE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée réunie pour délibérer",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

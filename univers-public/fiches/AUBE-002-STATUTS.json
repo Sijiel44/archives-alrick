@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-002-STATUTS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Territoires intégrés, chartes et alliances",
+  "description": "Les agrandissements historiques du royaume se lisent dans des accords de nature différente. Un partenaire commercial n’est pas nécessairement un territoire de la Couronne.",
+  "introduction": "Les agrandissements historiques du royaume se lisent dans des accords de nature différente. Un partenaire commercial n’est pas nécessairement un territoire de la Couronne.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "Les agrandissements historiques du royaume se lisent dans des accords de nature différente. Un partenaire commercial n’est pas nécessairement un territoire de la Couronne."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "État retrouvé : Taagral et les Sept-Foyers votent leur entrée ; Mérien et Serravol ont une intégration politiquement acceptée dans CB35, avec formalisation à recouper. CB36 confirme Skeldvik ratifié environ quatorze mois après le départ d’Orin, Khar-Dumek ratifié séparément par les Trois Bannières après environ trois ans, Riveclaire intégrée après sortie négociée de la Ligue. La Ligue des Trois-Fleuves reste extérieure avec association renforcée ; Lethrienne demeure indépendante avec alliance approfondie. Le Val des Hautes-Ailes garde son statut draconique protégé. Ces jalons historiques ne prouvent pas chaque changement des cinq siècles suivants."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "Le registre contemporain devra préciser les chartes et leur évolution. Les relations commerciales avec Orinor ou Freya ne constituent pas une incorporation. Les joueurs peuvent préparer une mission diplomatique, une médiation ou un échange culturel sans modifier automatiquement une frontière."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-CHARTES",
+    "REG-MER-001",
+    "REG-RIV-001",
+    "ATL-SUD-001",
+    "ATL-NOR-001"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Paysage des Sept Grandes Cités",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}
