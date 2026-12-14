@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-003-RELIGIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Cultes, liberté de conscience et vie spirituelle",
+  "description": "Les Montagnes de l’Aube constituent un grand foyer religieux où Brégan et Orin occupent une place majeure, aux côtés de Tairin, de plusieurs des Dix-Huit et d’autres traditions.",
+  "introduction": "Les Montagnes de l’Aube constituent un grand foyer religieux où Brégan et Orin occupent une place majeure, aux côtés de Tairin, de plusieurs des Dix-Huit et d’autres traditions.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "Les Montagnes de l’Aube constituent un grand foyer religieux où Brégan et Orin occupent une place majeure, aux côtés de Tairin, de plusieurs des Dix-Huit et d’autres traditions."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "Les ateliers, maisons, sanctuaires, fêtes et œuvres collectives peuvent exprimer la foi. Les traditions de Brégan se manifestent notamment par les métiers et la création ; Orin occupe une place singulière dans la mémoire du royaume. Tairin et les autres puissances conservent leurs domaines et traditions propres, à reprendre dans leurs fiches existantes. Les sanctuaires sont des institutions distinctes de la Couronne, des entreprises et de la Maison divine."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "La liberté de conscience garantit que l’accès à un emploi, aux soins, à l’éducation et à la citoyenneté ne dépend pas de la foi. Les familles peuvent réunir plusieurs traditions ; les cérémonies communes ne doivent pas forcer une pratique religieuse. Les offrandes volontaires, œuvres et dépenses des sanctuaires participent à la vie locale sans se confondre avec l’impôt. L’atlas religieux détaillera les cultes, lieux, officiants, dates et Champions sans divulguer de secrets cosmologiques."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "En jeu : des habitants organisent une fête commune autour de plusieurs sanctuaires. Les PJ peuvent assurer l’accueil, proposer une œuvre, aider un pèlerin ou résoudre un différend d’usage d’une place publique."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "LORE-D18-06",
+    "LORE-D18-02",
+    "CULT-MDA-001",
+    "AUBE-002-DROITS",
+    "AUBE-003-HOSPITALITE"
+  ],
+  "art": {
+    "src": "./media/portraits/puissance-bregan-v01.webp",
+    "alt": "Portrait public de Brégan",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

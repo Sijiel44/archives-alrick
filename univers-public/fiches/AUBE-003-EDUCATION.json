@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-003-EDUCATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Enfance, écoles et transmission tout au long de la vie",
+  "description": "Le réseau du savoir permet de grandir, de se former et de changer de voie à tout âge. Les travaux d’Alice et les débats de CB3.2 constituent un fondement historique essentiel.",
+  "introduction": "Le réseau du savoir permet de grandir, de se former et de changer de voie à tout âge. Les travaux d’Alice et les débats de CB3.2 constituent un fondement historique essentiel.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "Le réseau du savoir permet de grandir, de se former et de changer de voie à tout âge. Les travaux d’Alice et les débats de CB3.2 constituent un fondement historique essentiel."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "Les établissements combinent enseignement fondamental, apprentissage professionnel, écoles spécialisées et universités autonomes. La circulation des élèves, les bourses, la reconnaissance des compétences et la formation continue prolongent les principes du colloque. Les besoins linguistiques, physiologiques et rythmes de développement sont pris en compte ; l’enfant est protégé et n’est pas considéré comme un simple apprenti productif."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "Les familles peuvent transmettre plusieurs traditions, tandis que les écoles enseignent la vie commune, la lecture, le raisonnement, les arts et la compréhension des institutions. Les établissements ne prescrivent pas une foi unique. Skalor conserve son identité de savoirs historiques et runiques ; Bordeciel développe une offre large, Aubegrise un grand pôle du Nord. Le détail des campus et diplômes sera développé dans les dossiers universitaires."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "En jeu : un PJ peut recevoir une bourse, reprendre une formation après une carrière ou accompagner une classe en visite. Alice sera une figure de référence à Skalor et Championne d’Orin à l’époque des Chroniques, conformément à la décision du créateur ; sa cérémonie et ses dons restent à écrire."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "AUBE-003-LANGUES",
+    "AUBE-003-TRAVAIL",
+    "ATL-SUD-001",
+    "ATL-NOR-001",
+    "AUBE-002-METIERS"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque, livres et transmission",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

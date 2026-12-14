@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-003-LANGUES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Langues, noms et identité commune",
+  "description": "Les grandes villes sont des lieux où plusieurs langues se croisent chaque jour. Le royaume protège la transmission des langues locales tout en favorisant une communication commune.",
+  "introduction": "Les grandes villes sont des lieux où plusieurs langues se croisent chaque jour. Le royaume protège la transmission des langues locales tout en favorisant une communication commune.",
+  "sections": [
+    {
+      "title": "Vivre dans les Montagnes",
+      "body": "Les grandes villes sont des lieux où plusieurs langues se croisent chaque jour. Le royaume protège la transmission des langues locales tout en favorisant une communication commune."
+    },
+    {
+      "title": "Organisation et traditions",
+      "body": "Les services communs peuvent utiliser une langue de travail partagée, dont le nom et la généalogie restent à déterminer. Les chartes, contrats importants et consignes de sécurité doivent être accessibles aux personnes concernées. Les traductions sont vérifiées par des professionnels lorsque leurs conséquences juridiques ou techniques sont importantes. Les noms propres et ethnonymes suivent les formes choisies ou acceptées par leurs porteurs."
+    },
+    {
+      "title": "La société contemporaine",
+      "body": "Les établissements scolaires peuvent associer apprentissage de la langue commune et transmission familiale. Les marchés, chansons, récits et mots de métier contribuent à un vocabulaire partagé. Une inscription runique n’est pas nécessairement une langue parlée ; une traduction ne confère pas automatiquement la maîtrise d’une rune magique."
+    },
+    {
+      "title": "Une scène à jouer",
+      "body": "En jeu : des étudiants comparent deux traductions d’un ancien contrat ou un groupe de guides prépare une signalétique de gare. Les joueurs peuvent proposer une médiation ; ne pas créer de pouvoir de traduction universelle."
+    }
+  ],
+  "links": [
+    "AUBE-003-SOCIETE",
+    "AUBE-003-HERITAGES",
+    "AUBE-003-EDUCATION",
+    "AUBE-002-SAISINE",
+    "CULT-VAL-001"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque, livres et transmission",
+    "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}
