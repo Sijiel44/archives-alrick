@@ -16,6 +16,7 @@ import {
   combatProfile, currentHitPoints, historicalCombatProfile, hitPointsAfterDamage, openStudioStore,
 } from './store.mjs';
 import { ADVENTURE_SCENE_LIMIT, CREATION_STATES, CREATION_TYPES, adventureMilestones } from './creations.mjs';
+import { createScenarioUI } from './scenarios-ui.mjs';
 import { createObjectGrantUI } from './objets-mj-ui.mjs';
 import { createAudioUI } from './audio-ui.mjs';
 import { videoForScene } from './video.mjs';
@@ -31,7 +32,7 @@ import { clearProjection, createPlayerProjection, createProjection, loadPresenta
 
 const $ = (id) => document.getElementById(id);
 const campaignViews = ['prepare', 'play', 'quests', 'interludes', 'archive'];
-const views = ['home', ...campaignViews, 'library', 'creations', 'workshop', 'universe', 'backups'];
+const views = ['home', ...campaignViews, 'library', 'scenarios', 'creations', 'workshop', 'universe', 'backups'];
 const sessionDateFormat = new Intl.DateTimeFormat('fr', { dateStyle: 'long', timeZone: 'UTC' });
 const actionDateFormat = new Intl.DateTimeFormat('fr', { dateStyle: 'medium', timeStyle: 'short' });
 const libraryPageSize = 24;
@@ -72,6 +73,7 @@ createMediaCatalogueUI({ canChoose: kind => kind === 'audio' ? audioUI.canAdd() 
   chooseAudio: entry => audioUI.prefill(entry), chooseVideo: entry => sceneVideoUI.prefill(entry), stopAudio: () => audioUI.pause() });
 let draft;
 let createDraft;
+let pendingScenario;
 let quickDraft;
 let linkDraft;
 let preview;
@@ -94,6 +96,34 @@ let campaignMayBeStale = false;
 let workshopDraft;
 let workshopRead = 0;
 let workshopStorageError;
+
+const scenarioUI = createScenarioUI({
+  getCampaign: () => campaign,
+  canWrite: () => Boolean(store && campaign && !busy && !campaignMayBeStale),
+  canCreate: () => Boolean(store && !busy),
+  load: bundle => openAdventureImport(bundle),
+  newCampaign: (bundle, meta) => {
+    if (!store || busy) return;
+    pendingScenario = bundle; navigate('home');
+    $('campaign-name').value = bundle.creations.find(item => item.id === bundle.adventureId).name.slice(0, 120);
+    $('campaign-style').value = meta.format === 'one-shot' ? 'one-shot' : 'campaign';
+    $('starting-level').value = meta.levelMin;
+    $('campaign-description').value = meta.summary;
+    $('campaign-name').scrollIntoView({ block: 'center' }); $('campaign-name').focus();
+    setStatus('Créez la campagne, puis confirmez le chargement du scénario.');
+  },
+  importFile: () => openAdventureImport(),
+  createAdventure: () => openCreation('adventure'),
+  openExisting: entry => {
+    const first = campaign?.scenes.find(scene => scene[ADVENTURE_SCENE_KEY]?.adventureId === entry.id);
+    if (first) focusSceneCard(first.id);
+    else { const resource = campaignEntry(entry.id); if (resource) previewResource(resource); }
+  },
+  openCampaigns: () => navigate('home'),
+  openBackups: () => navigate('backups'),
+  download: downloadFile,
+  readFresh: async () => campaign && store ? store.get(campaign.id) : null,
+});
 
 function node(tag, content, className) {
   const element = document.createElement(tag);
@@ -172,6 +202,7 @@ function revokeProjection() {
 }
 
 function navigate(next, moveFocus = true) {
+  if (next !== 'home' && pendingScenario) pendingScenario = undefined;
   if (!campaign && campaignViews.includes(next)) return;
   if (view === 'play' && next !== 'play') revokeProjection();
   const playPath = location.pathname + location.search;
@@ -189,6 +220,7 @@ function navigate(next, moveFocus = true) {
     else nav.removeAttribute('aria-current');
   }
   if (next === 'library') renderLibrary();
+  if (next === 'scenarios') scenarioUI.render();
   if (next === 'creations') renderCreationDirectory();
   if (next === 'workshop') renderWorkshop();
   if (next === 'universe') renderUniverse();
@@ -1954,6 +1986,7 @@ function render() {
   $('export-context').textContent = campaign ? `Campagne active · ${campaign.name}` : 'Ouvrez une campagne pour l’exporter.';
   renderCampaigns();
   if (view === 'library') renderLibrary();
+  if (view === 'scenarios') scenarioUI.render();
   if (view === 'creations') renderCreationDirectory();
   if (view === 'workshop') renderWorkshop();
   if (campaign) renderPrepare();
@@ -2294,7 +2327,7 @@ function adventureSourceLabel(source) {
   return `${source.reference} · version ${source.version}`;
 }
 
-function openAdventureImport() {
+function openAdventureImport(bundle) {
   if (!campaign || busy) return;
   const form = $('adventure-import-form');
   form.reset();
@@ -2303,6 +2336,10 @@ function openAdventureImport() {
   $('adventure-import-preview').hidden = true;
   $('adventure-import-submit').disabled = true;
   beginEdit(form, undefined, 'import-adventure');
+  if (bundle && typeof bundle === 'object') {
+    try { previewAdventureBundle(readAdventurePackage(JSON.stringify(bundle)), draft); }
+    catch (error) { showError(error, form); }
+  }
 }
 
 function renderAdventureImport(bundle) {
@@ -2335,9 +2372,27 @@ function renderAdventureImport(bundle) {
       node('li', `${titles.get(fromId)} → ${titles.get(toId)}${label ? ` · ${label}` : ''}`)));
     preparation.append(node('h4', 'Embranchements'), links);
   }
+  if (bundle.steps?.length) {
+    const steps = node('ul');
+    for (const step of bundle.steps) steps.append(node('li', `${step.kind === 'clue' ? 'Indice' : 'Objectif'} · ${step.title}`));
+    preparation.append(node('h4', 'Quêtes et indices · à découvrir ou entreprendre'), steps);
+  }
   if (adventure.details.outcomes) preparation.append(node('h4', 'Issues possibles'), node('p', adventure.details.outcomes, 'narrative'));
   preparation.closest('details').open = false;
   $('adventure-import-preview').hidden = false;
+}
+
+function previewAdventureBundle(bundle, attempt) {
+  const status = $('adventure-import-status');
+  renderAdventureImport(bundle);
+  if (importedAdventure(campaign, bundle.source.id)) {
+    status.textContent = 'Cette aventure est déjà importée dans cette campagne.';
+  } else {
+    attempt.adventureBundle = bundle;
+    $('adventure-import-submit').disabled = false;
+    status.textContent = `Scènes · ${bundle.scenes.length} | Fiches liées · ${bundle.creations.length - 1} | Embranchements · ${bundle.links.length} | Indices et objectifs · ${bundle.steps?.length ?? 0}`;
+  }
+  $('adventure-import-name').focus();
 }
 
 async function inspectAdventureImport() {
@@ -2358,15 +2413,7 @@ async function inspectAdventureImport() {
     const text = await file.text();
     if (draft !== attempt || request !== attempt.adventureRequest) return;
     const bundle = readAdventurePackage(text);
-    renderAdventureImport(bundle);
-    if (importedAdventure(campaign, bundle.source.id)) {
-      status.textContent = 'Cette aventure est déjà importée dans cette campagne.';
-    } else {
-      attempt.adventureBundle = bundle;
-      $('adventure-import-submit').disabled = false;
-      status.textContent = `Scènes · ${bundle.scenes.length} | Fiches liées · ${bundle.creations.length - 1} | Embranchements · ${bundle.links.length}`;
-    }
-    $('adventure-import-name').focus();
+    previewAdventureBundle(bundle, attempt);
   } catch (error) {
     if (draft === attempt && request === attempt.adventureRequest) {
       status.textContent = '';
@@ -3430,7 +3477,9 @@ $('create-campaign').addEventListener('submit', (event) => {
   saveCommand(command, { form, onSaved: () => {
     createDraft = undefined;
     form.reset();
-    navigate('prepare');
+    const bundle = pendingScenario; pendingScenario = undefined;
+    if (bundle) { navigate('scenarios'); queueMicrotask(() => openAdventureImport(bundle)); }
+    else navigate('prepare');
   } });
 });
 
@@ -3490,7 +3539,7 @@ $('add-marker').addEventListener('click', () => editMarker());
 $('play-add-marker').addEventListener('click', () => editMarker(undefined, activeScene()?.id));
 $('library-add-marker').addEventListener('click', () => editMarker());
 $('library-add-image').addEventListener('click', () => editLinkedImage());
-for (const id of ['import-adventure', 'library-import-adventure']) $(id).addEventListener('click', openAdventureImport);
+for (const id of ['import-adventure', 'library-import-adventure']) $(id).addEventListener('click', () => openAdventureImport());
 $('adventure-import-file').addEventListener('change', inspectAdventureImport);
 $('adventure-plan-review').addEventListener('click', reviewAdventurePlan);
 $('adventure-plan-revise').addEventListener('click', () => { if (!busy) showAdventureReview(false); });
@@ -4437,6 +4486,7 @@ async function followDiscoveryEntry() {
     prefillWorkshop(publicCreature, Object.fromEntries(parameters));
     return;
   }
+  if (entry === '#scenarios') { history.replaceState(history.state, '', location.pathname + location.search); navigate('scenarios'); return; }
   const route = /^#(rayon|fiche)\/([a-z0-9-]+)$/i.exec(entry);
   if (route || entry === '#univers' || entry === '#atelier') {
     history.replaceState(history.state, '', location.pathname + location.search);
@@ -4532,3 +4582,4 @@ async function init() {
 }
 
 init();
+

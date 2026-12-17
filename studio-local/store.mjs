@@ -345,8 +345,10 @@ function validAdventureSource(source) {
 
 function validateAdventurePackage(bundle) {
   if (bundle?.format !== ADVENTURE_PACKAGE_FORMAT) fail('invalid-adventure', 'Choisissez un fichier d’aventure du Studio.');
-  if (bundle.version !== 1) fail('adventure-version', 'Cette version de fichier d’aventure n’est pas prise en charge.');
-  if (!exactKeys(bundle, ['format', 'version', 'source', 'adventureId', 'creations', 'scenes', 'links']) ||
+  if (![1, 2].includes(bundle.version)) fail('adventure-version', 'Cette version de fichier d’aventure n’est pas prise en charge.');
+  const fields = ['format', 'version', 'source', 'adventureId', 'creations', 'scenes', 'links'];
+  if (bundle.version === 2) fields.push('steps');
+  if (!exactKeys(bundle, fields) ||
       !validAdventureSource(bundle.source) || !isId(bundle.adventureId) || !validAdventureScenes(bundle.scenes) ||
       !Array.isArray(bundle.creations) || bundle.creations.length > 13 || !Array.isArray(bundle.links) || bundle.links.length > 36) {
     fail('invalid-adventure', 'Le fichier d’aventure contient des champs incomplets ou inconnus.');
@@ -369,6 +371,21 @@ function validateAdventurePackage(bundle) {
     fail('foreign-key', 'Une fiche liée manque dans le fichier d’aventure.');
   }
   validateSceneLinks(bundle.links, sceneIds, new Set());
+  if (bundle.version === 2) {
+    const steps = bundle.steps;
+    if (!Array.isArray(steps) || steps.length > 60 ||
+        steps.some(step => !exactKeys(step, QUEST_STEP_FIELDS) || !validQuestStep(step) ||
+          !step.id.startsWith(`quest-step-${prefix}-`))) {
+      fail('invalid-adventure', 'Les indices et objectifs du scénario sont invalides ou dépassent 60 entrées.');
+    }
+    const stepIds = new Set(steps.map(step => step.id));
+    const parents = new Set(bundle.creations.filter(entry => ['quest', 'mission', 'adventure'].includes(entry.kind)).map(entry => entry.id));
+    if (stepIds.size !== steps.length || steps.some(step => stepIds.has(step.questId) ||
+        (step.questId !== null && !parents.has(step.questId)) || step.sceneIds.some(id => !sceneIds.has(id)) ||
+        step.references.some(ref => ref.scope === 'campaign' && !entries.has(ref.id) && !stepIds.has(ref.id)))) {
+      fail('foreign-key', 'Un indice ou objectif renvoie à une fiche ou une scène absente du scénario.');
+    }
+  }
   return true;
 }
 
@@ -1082,12 +1099,13 @@ function planAdventure(campaign, { adventureId, chain, scenes }) {
   campaign.activeSceneId ??= scenes[0].id;
 }
 
-function importAdventure(campaign, { source, adventureId, creations, scenes, links }) {
+function importAdventure(campaign, { source, adventureId, creations, scenes, links, steps = [] }) {
   if (importedAdventure(campaign, source.id)) fail('conflict', 'Cette aventure est déjà importée dans cette campagne.');
   const entries = campaign[CREATIONS_KEY] ??= [];
   entries.push(...creations.map(entry => entry.id === adventureId ? { ...entry, [ADVENTURE_SOURCE_KEY]: source } : entry));
   planAdventure(campaign, { adventureId, chain: false, scenes });
   if (links.length) (campaign[FRESQUE_LINKS_KEY] ??= []).push(...links);
+  if (steps.length) (campaign[QUESTS_KEY] ??= []).push(...steps.map(step => ({ ...step, history: [] })));
 }
 
 function applyCommand(previous, { id, operationId, type, data }, resolveOpposition) {
@@ -1747,3 +1765,4 @@ export async function openStudioStore({ name = DATABASE, injectFailure } = {}) {
 
   return Object.freeze({ list, listRecoverable, diagnoseInventory, get, execute, exportBackup, previewBackup, restoreBackup, close });
 }
+
