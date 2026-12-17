@@ -46,6 +46,10 @@
     {
       "title": "Découvrir Dornaël",
       "body": "Le séjour peut faire découvrir les bains, les lanternes, les formations, les ouvrages ouverts et les villages. Les guides et les services locaux précisent les accès ; aucun itinéraire géographique, horaire ou distance précise n’est présumé."
+    },
+    {
+      "title": "Un premier métier d’aventurier",
+      "body": "Les contrats de montagne permettent de découvrir les métiers, habitants et paysages par des missions courtes. Les chemins réellement accessibles et conditions du temps priment ; la carte n’est pas certifiée par les situations de jeu."
     }
   ],
   "links": [
@@ -75,7 +79,8 @@
     "AUBE-010-ARTS",
     "AUBE-011-DORNAEL",
     "AUBE-011-TOURISME",
-    "AUBE-011-AVENTURES"
+    "AUBE-011-AVENTURES",
+    "AUBE-012-CONTRATS"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-012-P-ILYANE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Ilyane Pas-de-Craie — arpenteuse apprentie",
+  "description": "Elfe curieuse, étudiante et auxiliaire des écoles de maquettes du bassin de Skalor.",
+  "introduction": "Elfe curieuse, étudiante et auxiliaire des écoles de maquettes du bassin de Skalor.",
+  "sections": [
+    {
+      "title": "Identité et métier",
+      "body": "Ilyane partage son temps entre des études et des exercices sur des ouvrages visibles avec les formateurs de Banc-de-Roche. Elle tient des carnets, mais ne délivre ni permis ni certification."
+    },
+    {
+      "title": "Voix et manière d’être",
+      "body": "Vive, parfois trop pressée de conclure : « C’est évident… attends, tourne le croquis, non, je retire ce que j’ai dit. » Elle accepte qu’un PJ moins savant démontre une erreur."
+    },
+    {
+      "title": "Ce qui lui importe",
+      "body": "Elle veut faire de l’ingénierie un savoir compréhensible par les habitants ordinaires et souhaite pouvoir présenter une démonstration solide aux visiteurs."
+    },
+    {
+      "title": "Première rencontre",
+      "body": "Une table de dessins suffit pour Les empreintes de craie. Elle propose de vérifier des descriptions avant une petite sortie et laisse les PJ choisir comment recueillir les témoignages."
+    },
+    {
+      "title": "Le retrouver",
+      "body": "L’atelier et ses professeurs restent accessibles selon conditions. Si la relation se développe, Ilyane peut inviter le groupe à une présentation publique ou demander un nouveau relevé."
+    }
+  ],
+  "links": [
+    "AUBE-012-Q-CRAIE",
+    "AUBE-006-BANC-ROCHE",
+    "AUBE-006-SKALOR",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Ilyane Pas-de-Craie — arpenteuse apprentie",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

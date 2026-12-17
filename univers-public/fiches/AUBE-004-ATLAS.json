@@ -26,6 +26,10 @@
     {
       "title": "Les parcours régionaux",
       "body": "Trois circuits thématiques permettent de découvrir les métiers et paysages des ensembles territoriaux. Ils ne constituent pas des routes tracées ; les étapes doivent être adaptées aux transports réellement disponibles."
+    },
+    {
+      "title": "Prendre un premier contrat dans les Montagnes",
+      "body": "Huit annonces indépendantes et leurs sept commanditaires mettent en scène les chemins et communautés des Sept Cités. Le recueil renvoie aux lieux existants, sans nouvelle route tracée ni annonce d’exploration des régions suivantes."
     }
   ],
   "links": [
@@ -44,7 +48,8 @@
     "ATL-PRO-001",
     "AUBE-004-PARCOURS-COEUR",
     "AUBE-004-PARCOURS-SUD",
-    "AUBE-004-PARCOURS-NORD"
+    "AUBE-004-PARCOURS-NORD",
+    "AUBE-012-CONTRATS"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

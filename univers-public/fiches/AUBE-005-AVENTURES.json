@@ -22,6 +22,10 @@
     {
       "title": "Conduire la partie",
       "body": "Chaque mission comporte un besoin, des interlocuteurs et une décision ouverte. Les autorités locales restent responsables des décisions publiques. Les PJ peuvent réussir par étude, négociation, création ou secours. Les scènes n’ont pas été jouées dans L’Odyssée et ne présument aucune rencontre avec Orin."
+    },
+    {
+      "title": "Contrats de montagne et de villages",
+      "body": "Le recueil complémentaire AUBE-012 propose des missions individuelles de niveaux 1 à 3 indicatifs dans les environs habités du bassin, avec leur commanditaire, choix de résolution et récompenses en argent, cours ou matériel. Les anciens contrats restent disponibles ; aucune issue n’est imposée."
     }
   ],
   "links": [
@@ -30,7 +34,10 @@
     "AUBE-005-PERSONNES-CIVIQUES",
     "AUBE-005-PERSONNES-METIERS",
     "AUBE-005-COURTIL",
-    "AUBE-005-CHANTEMARCHES"
+    "AUBE-005-CHANTEMARCHES",
+    "AUBE-012-CONTRATS",
+    "AUBE-012-Q-LETTRES",
+    "AUBE-012-P-EDRAN"
   ],
   "art": {
     "src": "./media/archives/chemins-et-gens.webp",

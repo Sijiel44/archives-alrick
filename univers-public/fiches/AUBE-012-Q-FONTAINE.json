@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-012-Q-FONTAINE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "La fontaine des bergers",
+  "description": "Dornaël — enquête de proximité sur des besoins d’eau partagés par plusieurs usagers.",
+  "introduction": "Dornaël — enquête de proximité sur des besoins d’eau partagés par plusieurs usagers.",
+  "sections": [
+    {
+      "title": "Contrat et point de départ",
+      "body": "Odrun Verre-de-Pluie, thermier et médiateur des petits usages, reçoit une demande d’habitants autour de Brumecaille. Le point d’eau est un lieu de scénario local, sans raccordement hydrologique certifié. Mission d’initiation, niveaux 1 à 3 indicatifs, aventure indépendante et non jouée. La difficulté reste adaptée au groupe et au moteur 5d6 existant."
+    },
+    {
+      "title": "Annonce de mission",
+      "body": "« Les bergers, marcheurs et familles n’ont pas les mêmes heures. Une fontaine de service fait l’objet de plaintes. Nous devons entendre les trois groupes avant de promettre une dépense. »"
+    },
+    {
+      "title": "Trois scènes possibles",
+      "body": "1. Consulter l’avis du gestionnaire et les témoignages des usagers ; noter les usages sans supposer que l’eau est potable. 2. Observer les créneaux d’affluence et comparer l’accès à des points autorisés, sans ouvrir une conduite ni toucher aux installations. 3. Préparer une synthèse et plusieurs propositions à l’autorité responsable : signalétique, gestion des horaires, consultation ou inspection."
+    },
+    {
+      "title": "Choix et conséquences",
+      "body": "Les positions peuvent être conciliables ou nécessiter une étude plus longue. Réussir consiste à transmettre une demande complète aux personnes compétentes. Aucune dérivation, modification d’ouvrage ou promesse de droit exclusif n’est décidée par les PJ."
+    },
+    {
+      "title": "Récompenses et progression",
+      "body": "Honoraires ou visite encadrée d’atelier, leçon de lecture des relevés et initiation aux institutions des usages de l’eau. Odrun peut faciliter un contact professionnel sans garantir aucune concession."
+    }
+  ],
+  "links": [
+    "AUBE-012-P-ODRUN",
+    "AUBE-011-BRUMECAILLE",
+    "AUBE-011-DROITS",
+    "AUBE-011-CONSEIL",
+    "AUBE-011-DORNAEL",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : La fontaine des bergers",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-012-Q-REFUGE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Le refuge aux deux clefs",
+  "description": "Keldrun — gérer une nuit de refuge avec des voyageurs de besoins différents.",
+  "introduction": "Keldrun — gérer une nuit de refuge avec des voyageurs de besoins différents.",
+  "sections": [
+    {
+      "title": "Contrat et point de départ",
+      "body": "Sovan des Trois Feux est responsable d’un refuge associé au réseau de guides de Dégel-Court. La place exacte du refuge ne constitue pas un ajout cartographique. Mission d’initiation, niveaux 1 à 3 indicatifs, aventure indépendante et non jouée. La difficulté reste adaptée au groupe et au moteur 5d6 existant."
+    },
+    {
+      "title": "Annonce de mission",
+      "body": "« Deux groupes ont réservé la même salle. L’un transporte des fournitures, l’autre doit se reposer. Je voudrais que tout le monde reparte dignement demain, et que personne ne dorme dehors par notre faute. »"
+    },
+    {
+      "title": "Trois scènes possibles",
+      "body": "1. Au refuge, relever les réservations, l’état des salles ouvertes et les besoins exprimés. 2. Faire le tour des choix possibles avec Sovan : déplacer les bagages, réorganiser les espaces autorisés, trouver un relais disponible ou demander un avis au service de guides. 3. Accueillir les voyageurs, présenter un arrangement et noter les retours afin d’éviter que la confusion se répète."
+    },
+    {
+      "title": "Choix et conséquences",
+      "body": "Le groupe peut favoriser les personnes les plus vulnérables sans transformer les transporteurs en antagonistes. Une solution acceptable tient compte du consentement, de la capacité réelle du bâtiment et des accès ouverts. Si aucune place n’est sûre, les services compétents prennent le relais : les PJ relaient et assistent."
+    },
+    {
+      "title": "Récompenses et progression",
+      "body": "Nuit et repas, honoraires ou atelier de préparation d’un séjour de montagne avec Sovan ; possibilité de se faire recommander aux guides de Keldrun."
+    }
+  ],
+  "links": [
+    "AUBE-012-P-SOVAN",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-GUIDES",
+    "AUBE-009-TOURISME",
+    "AUBE-009-SECOURS",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance : Le refuge aux deux clefs",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

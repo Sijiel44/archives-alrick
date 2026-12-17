@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-012-P-SOVAN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Sovan des Trois Feux — gardien de refuge",
+  "description": "Humain originaire des vallées, responsable d’un refuge associé aux guides du bassin de Keldrun.",
+  "introduction": "Humain originaire des vallées, responsable d’un refuge associé aux guides du bassin de Keldrun.",
+  "sections": [
+    {
+      "title": "Identité et métier",
+      "body": "Sovan tient les arrivées, l’entretien ordinaire et les réservations ; il travaille avec les guides et services compétents de Keldrun et de Dégel-Court. Il n’est ni commandant militaire ni propriétaire des voies publiques."
+    },
+    {
+      "title": "Voix et manière d’être",
+      "body": "Voix grave et patience légendaire : « D’abord, assieds-toi. Ensuite, on regarde ce qui est ouvert. » En cas d’imprévu, il demande de l’aide plutôt que de jouer les héros."
+    },
+    {
+      "title": "Ce qui lui importe",
+      "body": "Il tient à offrir un accueil respectueux aux travailleurs et voyageurs, y compris ceux qui n’ont pas réservé un séjour luxueux. Son inquiétude est le manque de places lors des saisons chargées."
+    },
+    {
+      "title": "Première rencontre",
+      "body": "Le refuge aux deux clefs commence à sa table des réservations, dans la salle où les visiteurs s’installent. Il remet les informations permises et veut un arrangement transparent."
+    },
+    {
+      "title": "Le retrouver",
+      "body": "Il peut accueillir le groupe lors de futures tournées, présenter un guide ou organiser un atelier de préparation, selon place et calendrier."
+    }
+  ],
+  "links": [
+    "AUBE-012-Q-REFUGE",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-GUIDES",
+    "AUBE-009-TOURISME",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Sovan des Trois Feux — gardien de refuge",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

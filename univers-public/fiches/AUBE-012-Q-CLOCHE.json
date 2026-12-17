@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-012-Q-CLOCHE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "La cloche sous les herbes",
+  "description": "Aldhammar — retrouver une brebis égarée et comprendre les traces sans affoler le troupeau.",
+  "introduction": "Aldhammar — retrouver une brebis égarée et comprendre les traces sans affoler le troupeau.",
+  "sections": [
+    {
+      "title": "Contrat et point de départ",
+      "body": "Hilde Vent-de-Laine travaille avec des éleveurs des environs habités de Trois-Foyers, dans le bassin d’Aldhammar. Aucun pâturage précis n’est cartographié. Mission d’initiation, niveaux 1 à 3 indicatifs, aventure indépendante et non jouée. La difficulté reste adaptée au groupe et au moteur 5d6 existant."
+    },
+    {
+      "title": "Annonce de mission",
+      "body": "« Une brebis manque à l’appel. J’ai entendu sa clochette mais les voisins ont aussi des bêtes. Trouvez-la, ou dites-moi où chercher sans faire fuir tout le troupeau. »"
+    },
+    {
+      "title": "Trois scènes possibles",
+      "body": "1. Examiner les clôtures et poser des questions aux bergers ; repérer laine, marques au sol ou tintements sans en déduire trop vite un prédateur. 2. Choisir un chemin de recherche praticable ; une clochette tombée, un troupeau voisin ou une brebis cachée peuvent expliquer les indices. 3. Avec Hilde, convenir du retour de l’animal ou d’un point d’observation permettant au berger qualifié de l’approcher."
+    },
+    {
+      "title": "Choix et conséquences",
+      "body": "La confirmation de l’emplacement, même sans capture, suffit à un contrat adapté. Les PJ peuvent aider le voisin lésé si une clôture doit être inspectée. Un Mouton des chaumes bleus peut servir de référence si son élevage local est compatible avec les sources ; sinon choisir un mouton ordinaire. Aucun profil de combat exigé."
+    },
+    {
+      "title": "Récompenses et progression",
+      "body": "Paiement convenu ou vêtement de laine ordinaire, leçon d’observation des animaux domestiques et initiation au soin du matériel d’élevage. Hilde peut recommander le groupe à d’autres bergers."
+    }
+  ],
+  "links": [
+    "AUBE-012-P-HILDE",
+    "AUBE-007-TROIS-FOYERS",
+    "AUBE-007-ALDHAMMAR",
+    "ESP-ER-025",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Illustration d’ambiance : La cloche sous les herbes",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

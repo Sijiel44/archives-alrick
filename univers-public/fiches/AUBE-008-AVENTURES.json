@@ -30,6 +30,10 @@
     {
       "title": "Un échange des Cimes et Le Salon des Créations",
       "body": "Almira facilite une rencontre consentie avec Sarynel ; le groupe peut simplement échanger des savoirs. Alyss organise une présentation d’œuvres au Salon ; les PJ accueillent, exposent ou proposent une amélioration. Aucun accord draconique ni succès commercial garanti."
+    },
+    {
+      "title": "Contrats de montagne et de villages",
+      "body": "Le recueil complémentaire AUBE-012 propose des missions individuelles de niveaux 1 à 3 indicatifs dans les environs habités du bassin, avec leur commanditaire, choix de résolution et récompenses en argent, cours ou matériel. Les anciens contrats restent disponibles ; aucune issue n’est imposée."
     }
   ],
   "links": [
@@ -40,7 +44,10 @@
     "AUBE-008-HAUT-SOUFFLET",
     "AUBE-008-PIED-CENDRES",
     "AUBE-008-TABLE",
-    "AUBE-008-INSTITUT"
+    "AUBE-008-INSTITUT",
+    "AUBE-012-CONTRATS",
+    "AUBE-012-Q-ALPAGE",
+    "AUBE-012-P-DERVIK"
   ],
   "art": {
     "src": "./media/archives/chemins-et-gens.webp",

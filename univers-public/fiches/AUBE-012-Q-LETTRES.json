@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-012-Q-LETTRES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Les lettres au-dessus des arbres",
+  "description": "Torngard — une tournée de courrier de montagne qui devient une première aventure de terrain.",
+  "introduction": "Torngard — une tournée de courrier de montagne qui devient une première aventure de terrain.",
+  "sections": [
+    {
+      "title": "Contrat et point de départ",
+      "body": "Edran Pique-Aube, coursier associé à Chantemarches, cherche deux ou trois aides pour récupérer des courriers dans des lieux habités desservis par les chemins ouverts du bassin de Torngard. Mission d’initiation, niveaux 1 à 3 indicatifs, aventure indépendante et non jouée. La difficulté reste adaptée au groupe et au moteur 5d6 existant."
+    },
+    {
+      "title": "Annonce de mission",
+      "body": "« J’ai des nouvelles de familles et des demandes de marché qui doivent arriver. Le chemin habituel est temporairement fermé. J’ai besoin de gens ponctuels, pas de héros qui traversent une barrière. »"
+    },
+    {
+      "title": "Trois scènes possibles",
+      "body": "1. Au point de départ, comparer les destinataires et les consignes avec Edran, qui remet une liste sans ouvrir les lettres. 2. Au premier relais, une personne âgée n’a pas le même point de rendez-vous que celui du registre ; demander aux habitants et vérifier le message. 3. Au retour, restituer courriers non délivrés et accusés de réception ; une famille propose de transmettre une lettre supplémentaire par accord distinct."
+    },
+    {
+      "title": "Choix et conséquences",
+      "body": "Le groupe peut répartir les visites, négocier un autre rendez-vous ou faire un retour partiel motivé. Un courrier privé ne doit pas être lu pour résoudre la mission. Si la météo ferme un accès, la livraison suivante vaut mieux qu’une mise en danger. Une réussite crée une relation de confiance avec les relais."
+    },
+    {
+      "title": "Récompenses et progression",
+      "body": "Honoraires de course ou repas et hébergement convenus, plus une initiation aux carnets de route, à la lecture des avis locaux et à la préparation de sac avec Edran."
+    }
+  ],
+  "links": [
+    "AUBE-012-P-EDRAN",
+    "AUBE-005-CHANTEMARCHES",
+    "AUBE-005-TORNGARD",
+    "AUBE-005-AVENTURES",
+    "AUBE-004-CIRCULATION",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Illustration d’ambiance : Les lettres au-dessus des arbres",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

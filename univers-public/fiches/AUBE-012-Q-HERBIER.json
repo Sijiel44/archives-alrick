@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-012-Q-HERBIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "L’herbier des ombres",
+  "description": "Nacrecombe — observer les plantes et cultures de milieux différents sans prélèvement abusif.",
+  "introduction": "Nacrecombe — observer les plantes et cultures de milieux différents sans prélèvement abusif.",
+  "sections": [
+    {
+      "title": "Contrat et point de départ",
+      "body": "Nalia Mousseclaire, médiatrice scientifique alfe de Nacrecombe, travaille avec les cultivateurs de Mousselune et les chercheurs du Grand Institut. Elle prépare une exposition de terrain accessible aux visiteurs. Mission d’initiation, niveaux 1 à 3 indicatifs, aventure indépendante et non jouée. La difficulté reste adaptée au groupe et au moteur 5d6 existant."
+    },
+    {
+      "title": "Annonce de mission",
+      "body": "« Les gens mélangent nos jardins sans soleil et les plantes des versants extérieurs. Rapportez des observations et des croquis, pas une plante arrachée. J’ai besoin de savoir ce que vous avez vraiment vu. »"
+    },
+    {
+      "title": "Trois scènes possibles",
+      "body": "1. Choisir avec Nalia des espaces de culture ou d’exposition expressément ouverts ; préparer les questions à poser à leurs responsables. 2. Observer couleurs, supports, lumière et conditions indiquées par les cultivateurs, puis noter ce qu’on ignore. Une plante d’aspect voisin n’est pas nécessairement la même espèce. 3. Classer deux descriptions et demander leur validation avant la présentation publique."
+    },
+    {
+      "title": "Choix et conséquences",
+      "body": "Les PJ peuvent préférer un entretien, un croquis ou une visite de démonstration à une sortie réelle, si l’accès est contraint. Les habitants décident ce qu’ils acceptent de montrer. Aucun spécimen ni effet alchimique inédit n’est inventé, aucun prélèvement sans compétence et permission."
+    },
+    {
+      "title": "Récompenses et progression",
+      "body": "Repas, coût de la sortie ou paiement de travail convenu, initiation à la tenue d’un herbier d’observation et droit de participer à un atelier public du Grand Institut selon disponibilité."
+    }
+  ],
+  "links": [
+    "AUBE-012-P-NALIA",
+    "AUBE-010-MOUSSELUNE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : L’herbier des ombres",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}
