@@ -18,6 +18,10 @@
     {
       "title": "Vie quotidienne et possibilités de jeu",
       "body": "Chaque aventure a une issue ouverte. Récompenses possibles : rémunération négociée, cours, stage, bourse, recommandation ou accès autorisé à un fonds. Aucun effet de progression automatique. Les scènes ne sont pas jouées dans l’Odyssée."
+    },
+    {
+      "title": "Contrats de montagne et de villages",
+      "body": "Le recueil complémentaire AUBE-012 propose des missions individuelles de niveaux 1 à 3 indicatifs dans les environs habités du bassin, avec leur commanditaire, choix de résolution et récompenses en argent, cours ou matériel. Les anciens contrats restent disponibles ; aucune issue n’est imposée."
     }
   ],
   "links": [
@@ -27,7 +31,10 @@
     "AUBE-006-PERSONNES-UNIVERSITE",
     "AUBE-006-PERSONNES-METIERS",
     "AUBE-006-BANC-ROCHE",
-    "AUBE-006-GARDE-PONTS"
+    "AUBE-006-GARDE-PONTS",
+    "AUBE-012-CONTRATS",
+    "AUBE-012-Q-CRAIE",
+    "AUBE-012-P-ILYANE"
   ],
   "art": {
     "src": "./media/archives/chemins-et-gens.webp",

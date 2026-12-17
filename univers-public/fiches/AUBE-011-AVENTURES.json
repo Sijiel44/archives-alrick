@@ -46,6 +46,10 @@
     {
       "title": "Partir vers les villages",
       "body": "Brumecaille et Clair-Reflet proposent chacun deux petites quêtes et un contrat de guilde dans leurs fiches. Les scénarios sont indépendants, non joués ; aucun prix, XP, seuil 5d6, sort ou issue n’est imposé. Le MJ utilise les règles et profils existants et convient de la récompense avec le groupe."
+    },
+    {
+      "title": "Contrats de montagne et de villages",
+      "body": "Le recueil complémentaire AUBE-012 propose des missions individuelles de niveaux 1 à 3 indicatifs dans les environs habités du bassin, avec leur commanditaire, choix de résolution et récompenses en argent, cours ou matériel. Les anciens contrats restent disponibles ; aucune issue n’est imposée."
     }
   ],
   "links": [
@@ -57,7 +61,10 @@
     "AUBE-011-LANTERNES",
     "AUBE-011-METIERS",
     "AUBE-011-DORNAEL",
-    "AUBE-004-DORNAEL"
+    "AUBE-004-DORNAEL",
+    "AUBE-012-CONTRATS",
+    "AUBE-012-Q-FONTAINE",
+    "AUBE-012-P-ODRUN"
   ],
   "art": {
     "src": "./media/archives/chemins-et-gens.webp",

@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-012-Q-CRAIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Les empreintes de craie",
+  "description": "Skalor — petite enquête de terrain entre pierres, mesures et savoirs des bâtisseurs.",
+  "introduction": "Skalor — petite enquête de terrain entre pierres, mesures et savoirs des bâtisseurs.",
+  "sections": [
+    {
+      "title": "Contrat et point de départ",
+      "body": "Ilyane Pas-de-Craie prépare une démonstration pédagogique avec les maîtres de Banc-de-Roche. Elle cherche des relevés d’un secteur public et accessible déjà choisi par les formateurs. Mission d’initiation, niveaux 1 à 3 indicatifs, aventure indépendante et non jouée. La difficulté reste adaptée au groupe et au moteur 5d6 existant."
+    },
+    {
+      "title": "Annonce de mission",
+      "body": "« On me donne deux dessins d’une même pierre et ils ne se ressemblent pas. Aidez-moi à savoir si nous regardons le même ouvrage, ou si nos copies racontent deux choses différentes. »"
+    },
+    {
+      "title": "Trois scènes possibles",
+      "body": "1. Comparer les dessins, dates, signatures et détails reconnaissables sur une table. 2. Sur le chemin accessible, observer les marques visibles et noter échelle, lumière, point de vue sans gratter ni prélever ; le groupe peut demander une ancienne photographie ou un croquis selon les moyens établis. 3. Au retour, présenter deux explications plausibles et distinguer ce qui est observé de ce qui reste incertain."
+    },
+    {
+      "title": "Choix et conséquences",
+      "body": "Des copies inversées, deux pierres ressemblantes ou un ancien ouvrage remplacé sont des options ouvertes. L’enseignante valorise les observations justes plutôt qu’une explication brillante mais infondée. Aucune rune n’est déclarée active à partir d’un dessin."
+    },
+    {
+      "title": "Récompenses et progression",
+      "body": "Rémunération d’assistance, carnet et matériel de dessin ordinaires ou courte initiation à l’arpentage, aux croquis et à la recherche documentaire."
+    }
+  ],
+  "links": [
+    "AUBE-012-P-ILYANE",
+    "AUBE-006-BANC-ROCHE",
+    "AUBE-006-SKALOR",
+    "AUBE-006-AVENTURES",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Les empreintes de craie",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

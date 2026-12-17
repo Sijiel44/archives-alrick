@@ -30,6 +30,10 @@
     {
       "title": "Le grand salon des ouvrages",
       "body": "Delyra et Elvian préparent une rencontre d’artisans, de chercheurs et d’entrepreneurs. Les PJ organisent une présentation, un accueil ou un stand. Ils peuvent rencontrer une future associée, sans garantir une commande. Aucun profil 5d6, rendement ni tarif automatique n’est créé."
+    },
+    {
+      "title": "Contrats de montagne et de villages",
+      "body": "Le recueil complémentaire AUBE-012 propose des missions individuelles de niveaux 1 à 3 indicatifs dans les environs habités du bassin, avec leur commanditaire, choix de résolution et récompenses en argent, cours ou matériel. Les anciens contrats restent disponibles ; aucune issue n’est imposée."
     }
   ],
   "links": [
@@ -39,7 +43,12 @@
     "AUBE-007-PERSONNES-PATRIMOINE",
     "AUBE-007-PERRON-VIEUX",
     "AUBE-007-TROIS-FOYERS",
-    "AUBE-007-ACADEMIE"
+    "AUBE-007-ACADEMIE",
+    "AUBE-012-CONTRATS",
+    "AUBE-012-Q-CLOCHE",
+    "AUBE-012-P-HILDE",
+    "AUBE-012-Q-BELIER",
+    "AUBE-012-P-DERVIK"
   ],
   "art": {
     "src": "./media/archives/chemins-et-gens.webp",

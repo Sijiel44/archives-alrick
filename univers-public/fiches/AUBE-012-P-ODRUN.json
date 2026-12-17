@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-012-P-ODRUN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Odrun Verre-de-Pluie — thermier et médiateur",
+  "description": "Nain, professionnel de l’accueil et interlocuteur des petits usages de l’eau dans le bassin de Dornaël.",
+  "introduction": "Nain, professionnel de l’accueil et interlocuteur des petits usages de l’eau dans le bassin de Dornaël.",
+  "sections": [
+    {
+      "title": "Identité et métier",
+      "body": "Il connaît les familles qui dépendent des bains de proximité, des fontaines de service et des chemins de village. Il consigne et transmet les demandes au Conseil des Sources et aux autorités compétentes ; il ne tranche pas seul les droits d’eau."
+    },
+    {
+      "title": "Voix et manière d’être",
+      "body": "Doucement ironique : « La personne qui parle le plus fort n’a pas toujours le seau le plus vide. Écoutons les autres. » Il prend ses notes dans un registre aux coins arrondis."
+    },
+    {
+      "title": "Ce qui lui importe",
+      "body": "Il cherche à préserver des accès ordinaires compatibles avec les usages des communautés et veut que le rayonnement mondial de Dornaël profite aussi aux villages."
+    },
+    {
+      "title": "Première rencontre",
+      "body": "Pour La fontaine des bergers, il accueille les PJ autour d’une table et fait préciser les différentes demandes. Il rappelle qu’aucune installation ne doit être manipulée sans mandat."
+    },
+    {
+      "title": "Le retrouver",
+      "body": "Il recommande les groupes prudents à des formations ouvertes de Dornaël ; une relation durable peut mener à un contrat de collecte de témoignages ou d’accueil des visiteurs."
+    }
+  ],
+  "links": [
+    "AUBE-012-Q-FONTAINE",
+    "AUBE-011-BRUMECAILLE",
+    "AUBE-011-DROITS",
+    "AUBE-011-CONSEIL",
+    "AUBE-011-THERMES",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Odrun Verre-de-Pluie — thermier et médiateur",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

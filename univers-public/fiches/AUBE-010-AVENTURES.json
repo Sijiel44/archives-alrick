@@ -46,6 +46,10 @@
     {
       "title": "Continuité",
       "body": "La pêche silencieuse, La galerie des deux serments, La récolte bleue, La caisse qui respire et Le rivage aux échos perdus restent ouverts, ainsi que quatre quêtes et deux contrats ruraux. Ces nouvelles amorces n’imposent ni combat ni Faille, et peuvent conduire à une mission spécialisée selon les besoins de la table."
+    },
+    {
+      "title": "Contrats de montagne et de villages",
+      "body": "Le recueil complémentaire AUBE-012 propose des missions individuelles de niveaux 1 à 3 indicatifs dans les environs habités du bassin, avec leur commanditaire, choix de résolution et récompenses en argent, cours ou matériel. Les anciens contrats restent disponibles ; aucune issue n’est imposée."
     }
   ],
   "links": [
@@ -58,7 +62,10 @@
     "AUBE-010-TOURISME",
     "AUBE-010-ENTREPRISES",
     "AUBE-010-NACRECOMBE",
-    "AUBE-004-NACRECOMBE"
+    "AUBE-004-NACRECOMBE",
+    "AUBE-012-CONTRATS",
+    "AUBE-012-Q-HERBIER",
+    "AUBE-012-P-NALIA"
   ],
   "art": {
     "src": "./media/archives/chemins-et-gens.webp",

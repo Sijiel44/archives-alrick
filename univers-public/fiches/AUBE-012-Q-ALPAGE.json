@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-012-Q-ALPAGE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "La caisse du petit alpage",
+  "description": "Forgeciel — un contrat d’artisanat et d’approvisionnement à l’écart des grands ateliers.",
+  "introduction": "Forgeciel — un contrat d’artisanat et d’approvisionnement à l’écart des grands ateliers.",
+  "sections": [
+    {
+      "title": "Contrat et point de départ",
+      "body": "Dervik Main-de-Bois, réparateur qui collabore avec les ateliers de Pied-des-Cendres, prépare une livraison de matériel courant vers un petit établissement d’élevage desservi par un accès autorisé, choisi à la table. Mission d’initiation, niveaux 1 à 3 indicatifs, aventure indépendante et non jouée. La difficulté reste adaptée au groupe et au moteur 5d6 existant."
+    },
+    {
+      "title": "Annonce de mission",
+      "body": "« Les artisans de la ville pensent toujours aux grosses commandes. Les bergers ont besoin de leurs poignées, loquets et outils, eux aussi. Portez la caisse, trouvez à qui appartient chaque pièce et revenez avec le reçu. »"
+    },
+    {
+      "title": "Trois scènes possibles",
+      "body": "1. Compter les objets et vérifier les consignes de transport, puis identifier les marques des destinataires. 2. Sur place, deux commanditaires revendiquent une même pièce ; rechercher un bon de livraison ou demander directement à l’atelier. 3. Avec le responsable local, répartir les fournitures et noter les pièces manquantes ; une réparation simple peut être observée sous supervision."
+    },
+    {
+      "title": "Choix et conséquences",
+      "body": "Livrer le bon matériel et faire constater les erreurs suffit ; il n’est pas nécessaire de bricoler un ouvrage en service. Le groupe peut proposer une nouvelle commande ou retourner un objet inadapté. Les habitants conservent leur droit de refuser une pièce."
+    },
+    {
+      "title": "Récompenses et progression",
+      "body": "Honoraires, boîte d’outils ordinaires ou initiation à l’entretien et à la commande de pièces. Dervik propose un prochain atelier de fabrication s’il a apprécié les méthodes des PJ."
+    }
+  ],
+  "links": [
+    "AUBE-012-P-DERVIK",
+    "AUBE-008-PIED-CENDRES",
+    "AUBE-008-FORGECIEL",
+    "AUBE-008-AVENTURES",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : La caisse du petit alpage",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

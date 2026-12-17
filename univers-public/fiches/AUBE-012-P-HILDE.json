@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-012-P-HILDE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Hilde Vent-de-Laine — bergère des coteaux",
+  "description": "Naine, éleveuse et réparatrice de petits équipements, interlocutrice de familles du bassin d’Aldhammar.",
+  "introduction": "Naine, éleveuse et réparatrice de petits équipements, interlocutrice de familles du bassin d’Aldhammar.",
+  "sections": [
+    {
+      "title": "Identité et métier",
+      "body": "Hilde travaille avec des communautés des environs de Trois-Foyers. Ses journées suivent le troupeau, les conditions du pâturage et les besoins des familles ; elle se fournit chez des artisans indépendants."
+    },
+    {
+      "title": "Voix et manière d’être",
+      "body": "Directe, chaleureuse après les premières minutes : « Une cloche, ce n’est pas une preuve. Une laine sur une branche, pas davantage. Regardons d’abord. » Elle reconnaît volontiers un bon observateur."
+    },
+    {
+      "title": "Ce qui lui importe",
+      "body": "Elle veut que les habitants partagent les accès et que les animaux soient traités correctement, tout en maintenant une activité viable. Elle est inquiète quand les acheteurs font passer les prix avant la qualité du soin."
+    },
+    {
+      "title": "Première rencontre",
+      "body": "Elle propose La cloche sous les herbes et, si des ouvriers de Perron-Vieux l’appellent, Le bélier de la carrière. Elle récompense les groupes qui ne brutalisent pas les animaux."
+    },
+    {
+      "title": "Le retrouver",
+      "body": "Hilde peut transmettre des gestes d’observation sous supervision, faciliter des rencontres avec d’autres éleveurs et accueillir quelques commandes raisonnables."
+    }
+  ],
+  "links": [
+    "AUBE-012-Q-CLOCHE",
+    "AUBE-012-Q-BELIER",
+    "AUBE-007-TROIS-FOYERS",
+    "AUBE-007-PERRON-VIEUX",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Hilde Vent-de-Laine — bergère des coteaux",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

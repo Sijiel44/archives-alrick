@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-012-P-EDRAN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Edran Pique-Aube — coursier des chemins",
+  "description": "Humain d’âge mûr, courrier indépendant lié aux activités d’accueil et de communication du bassin de Torngard.",
+  "introduction": "Humain d’âge mûr, courrier indépendant lié aux activités d’accueil et de communication du bassin de Torngard.",
+  "sections": [
+    {
+      "title": "Identité et métier",
+      "body": "Edran relève les avis de circulation, organise des tournées et connaît les commerçants et familles de Chantemarches. Il n’est pas autorité de poste ni agent de la Couronne. Son manteau a des poches cousues par plusieurs ateliers."
+    },
+    {
+      "title": "Voix et manière d’être",
+      "body": "Précis, souriant, peu impressionné par les vantardises : « Si ton nom est bon mais ta lettre mouillée, la mission n’est pas faite. » Il demande toujours aux nouveaux venus comment ils préviennent un retard."
+    },
+    {
+      "title": "Ce qui lui importe",
+      "body": "Il veut que les petites communautés reçoivent leurs nouvelles et tient au secret des courriers. Il craint que de grandes maisons négligent les courses modestes."
+    },
+    {
+      "title": "Première rencontre",
+      "body": "Il attend près d’une table avec les envois fermés et une liste de destinataires. Il propose Les lettres au-dessus des arbres, et écoute le plan des PJ avant de signer une course."
+    },
+    {
+      "title": "Le retrouver",
+      "body": "Après une mission soigneuse, il accueille le groupe comme une équipe fiable, peut enseigner ses méthodes et faciliter de futurs contrats de transport léger. Aucun privilège automatique."
+    }
+  ],
+  "links": [
+    "AUBE-012-Q-LETTRES",
+    "AUBE-005-CHANTEMARCHES",
+    "AUBE-005-TORNGARD",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Edran Pique-Aube — coursier des chemins",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

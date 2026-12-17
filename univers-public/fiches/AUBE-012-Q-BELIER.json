@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-012-Q-BELIER",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Le bélier de la carrière",
+  "description": "Aldhammar — rencontre de faune potentiellement tendue, dont la meilleure issue peut être l’évitement.",
+  "introduction": "Aldhammar — rencontre de faune potentiellement tendue, dont la meilleure issue peut être l’évitement.",
+  "sections": [
+    {
+      "title": "Contrat et point de départ",
+      "body": "Hilde Vent-de-Laine et Dervik Main-de-Bois ont entendu des ouvriers de Perron-Vieux signaler une présence animale près d’un ancien site de taille de pierre. Le scénario se déroule depuis les abords autorisés, sans entrée dans une ancienne excavation. Mission d’initiation, niveaux 1 à 3 indicatifs, aventure indépendante et non jouée. La difficulté reste adaptée au groupe et au moteur 5d6 existant."
+    },
+    {
+      "title": "Annonce de mission",
+      "body": "« On ne demande pas qu’une bête soit tuée. Les tailleurs veulent savoir si les lieux de travail et le passage public sont sûrs, et à qui signaler le problème. »"
+    },
+    {
+      "title": "Trois scènes possibles",
+      "body": "1. Recueillir des témoignages séparés et observer des indices à distance depuis un accès sûr ; la présence d’un animal reste à vérifier. 2. Si les conditions du milieu documenté le permettent, le MJ peut utiliser le Bélier de la dalle noire (ESP-ER-030, sans profil 5d6) comme référence d’animal défensif ; sinon un animal ordinaire ou le simple bruit d’une autre activité convient. Un animal qui s’agite conduit à se retirer et à prévenir les responsables. 3. Présenter les observations et aider à informer les usagers d’un accès temporairement déconseillé, selon les consignes de l’autorité."
+    },
+    {
+      "title": "Choix et conséquences",
+      "body": "Comparer témoignages, attendre, solliciter un berger ou un spécialiste constituent des issues complètes. Si le MJ introduit un danger, l’éloignement et la protection des personnes priment sur une confrontation. Ne pas forcer de combat, de capture ni de statistique non définie."
+    },
+    {
+      "title": "Récompenses et progression",
+      "body": "Rémunération d’observation, initiation à la lecture d’indices de faune et outil de terrain ordinaire convenu. Une suite possible consiste à aider à restaurer un passage après décision des responsables."
+    }
+  ],
+  "links": [
+    "AUBE-012-P-HILDE",
+    "AUBE-012-P-DERVIK",
+    "ESP-ER-030",
+    "AUBE-007-PERRON-VIEUX",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Illustration d’ambiance : Le bélier de la carrière",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -38,6 +38,10 @@
     {
       "title": "Sept pôles complémentaires, une économie du royaume",
       "body": "Torngard porte le gouvernement et les institutions communes ; Aldhammar, la finance et les affaires internationales, dont celles liées à Orin selon les dossiers publics ; Skalor, le savoir et la recherche ; Forgeciel, l’industrie ; Keldrun, la protection et la logistique ; Nacrecombe, les sciences des profondeurs et du vivant ; Dornaël, l’eau, l’ingénierie runique et les thermes. Chacune conserve des activités diversifiées et échange avec les autres sans monopole absolu."
+    },
+    {
+      "title": "Aventures au-delà des murailles",
+      "body": "Les chemins, alpages, refuges, ouvrages et communautés de proximité disposent de huit contrats d’initiation reliés aux sept métropoles. Chaque mission est accessible depuis son recueil et le dossier d’aventures de son bassin."
     }
   ],
   "links": [
@@ -68,7 +72,8 @@
     "AUBE-008-FORGECIEL",
     "AUBE-011-DORNAEL",
     "AUBE-011-ECONOMIE",
-    "AUBE-011-ECOLE"
+    "AUBE-011-ECOLE",
+    "AUBE-012-CONTRATS"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",

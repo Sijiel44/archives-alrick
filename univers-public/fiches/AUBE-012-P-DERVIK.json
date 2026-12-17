@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-012-P-DERVIK",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Dervik Main-de-Bois — réparateur des petits ouvrages",
+  "description": "Nain, artisan indépendant du bassin de Forgeciel, spécialiste des outils ordinaires et des commandes modestes.",
+  "introduction": "Nain, artisan indépendant du bassin de Forgeciel, spécialiste des outils ordinaires et des commandes modestes.",
+  "sections": [
+    {
+      "title": "Identité et métier",
+      "body": "Il travaille avec les ateliers de Pied-des-Cendres et se rend aux marchés selon les conditions ouvertes. Il répare des manches, pièces et accessoires d’usage courant ; les chantiers complexes appartiennent aux spécialistes qualifiés."
+    },
+    {
+      "title": "Voix et manière d’être",
+      "body": "Posé, drôle d’un humour sec : « Ce n’est pas la taille de la forge qui tient la porte fermée. C’est le bon loquet. » Il juge davantage les résultats qu’une famille de naissance."
+    },
+    {
+      "title": "Ce qui lui importe",
+      "body": "Dervik souhaite maintenir un atelier viable et rendre les petits contrats aussi fiables que les grands. Il refuse la livraison d’une pièce dont il ne connaît pas la destination."
+    },
+    {
+      "title": "Première rencontre",
+      "body": "Il prépare La caisse du petit alpage. Avec Hilde, il peut aussi recevoir un signalement d’ouvriers pour Le bélier de la carrière, sans prétendre savoir capturer l’animal."
+    },
+    {
+      "title": "Le retrouver",
+      "body": "Il offre initiation à l’entretien et rencontres avec fabricants selon disponibilité. Un PJ apprenti peut choisir de revenir travailler à l’atelier, avec les conditions habituelles."
+    }
+  ],
+  "links": [
+    "AUBE-012-Q-ALPAGE",
+    "AUBE-012-Q-BELIER",
+    "AUBE-008-PIED-CENDRES",
+    "AUBE-008-FORGECIEL",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Dervik Main-de-Bois — réparateur des petits ouvrages",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

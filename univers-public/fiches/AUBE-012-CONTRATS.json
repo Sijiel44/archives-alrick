@@ -1,0 +1,64 @@
+{
+  "id": "AUBE-012-CONTRATS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Sur les chemins des Montagnes de l’Aube — huit contrats d’initiation",
+  "description": "Un recueil de petites aventures autour des Sept Cités, pour des aventuriers de niveaux 1 à 3, avec sept nouveaux interlocuteurs récurrents.",
+  "introduction": "Un recueil de petites aventures autour des Sept Cités, pour des aventuriers de niveaux 1 à 3, avec sept nouveaux interlocuteurs récurrents.",
+  "sections": [
+    {
+      "title": "Commencer à l’auberge ou à la guilde",
+      "body": "Ces annonces sont affichables dans un établissement ou une guilde d’aventuriers choisie par le MJ, avec l’accord des commanditaires. Elles peuvent être jouées séparément dans n’importe quel ordre. Le royaume est développé autour de ses cités ; ces contrats donnent la parole à leurs chemins, pâturages, villages et ouvrages de proximité."
+    },
+    {
+      "title": "Découverte du territoire",
+      "body": "Les lettres au-dessus des arbres (Torngard) ; La cloche sous les herbes (Aldhammar) ; Les empreintes de craie (Skalor) ; La caisse du petit alpage (Forgeciel) ; Le refuge aux deux clefs (Keldrun) ; L’herbier des ombres (Nacrecombe) ; La fontaine des bergers (Dornaël) ; Le bélier de la carrière (Perron-Vieux, bassin d’Aldhammar). Les trajets suivent les accès autorisés et ne fixent ni position nouvelle, ni distance, ni relais géographique certain."
+    },
+    {
+      "title": "Choisir ce que les personnages gagnent",
+      "body": "Chaque mission offre un paiement à convenir et une alternative ou un complément : matériel ordinaire, cours, atelier, initiation à la cartographie, activité de terrain supervisée, contact professionnel ou hébergement. Les personnages apprennent réellement dans la fiction ; le gain mécanique en compétence, XP et coût suit les règles de progression officielles, sans automatisme ajouté ici."
+    },
+    {
+      "title": "Préparer les rencontres",
+      "body": "Le MJ adapte la durée, les oppositions et les actions au groupe. Les missions évitent l’obligation de combattre ; l’observation, le dialogue et le repli peuvent être des réussites. Si une créature est proposée, sa présence dépend de son milieu documenté et des profils disponibles ; ne pas inventer de statistiques ou de distribution d’espèce."
+    },
+    {
+      "title": "Des liens qui restent",
+      "body": "Les sept commanditaires ont des fiches individuelles, avec voix, obligations, premier contact et évolutions possibles. Les saisons, refus, conflits et réparations laissent des relations à développer à la table ; aucune issue n’est inscrite au canon de l’Odyssée."
+    }
+  ],
+  "links": [
+    "AUBE-012-Q-LETTRES",
+    "AUBE-012-Q-CLOCHE",
+    "AUBE-012-Q-CRAIE",
+    "AUBE-012-Q-ALPAGE",
+    "AUBE-012-Q-REFUGE",
+    "AUBE-012-Q-HERBIER",
+    "AUBE-012-Q-FONTAINE",
+    "AUBE-012-Q-BELIER",
+    "AUBE-012-P-EDRAN",
+    "AUBE-012-P-HILDE",
+    "AUBE-012-P-ILYANE",
+    "AUBE-012-P-DERVIK",
+    "AUBE-012-P-SOVAN",
+    "AUBE-012-P-NALIA",
+    "AUBE-012-P-ODRUN",
+    "AUBE-004-ATLAS",
+    "AUBE-004-PARCOURS-COEUR",
+    "ATL-ECH-001",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Illustration d’ambiance : Sur les chemins des Montagnes de l’Aube — huit contrats d’initiation",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

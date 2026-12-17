@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-012-P-NALIA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Nalia Mousseclaire — médiatrice des jardins",
+  "description": "Alfe souterraine, médiatrice de cultures et d’observation, associée aux recherches publiques de Nacrecombe.",
+  "introduction": "Alfe souterraine, médiatrice de cultures et d’observation, associée aux recherches publiques de Nacrecombe.",
+  "sections": [
+    {
+      "title": "Identité et métier",
+      "body": "Elle aide cultivateurs et enseignants à présenter les milieux à différents publics. Les traditions des Alfes souterrains éclairent son métier, sans définir les opinions ou capacités de tous les Alfes."
+    },
+    {
+      "title": "Voix et manière d’être",
+      "body": "Chaleureuse et minutieuse : « Quand tu observes, dis-moi d’abord ce que tu vois. Le reste, nous le chercherons ensemble. » Elle s’amuse des croquis maladroits s’ils sont honnêtes."
+    },
+    {
+      "title": "Ce qui lui importe",
+      "body": "Nalia veut transmettre les connaissances sans transformer les milieux fragiles en curiosités à collectionner. Elle demande le consentement des cultivateurs avant toute visite ou reproduction."
+    },
+    {
+      "title": "Première rencontre",
+      "body": "Elle installe des feuilles de dessin et des catalogues publics pour L’herbier des ombres. Elle n’exige aucun prélèvement et peut proposer une visite de démonstration plutôt qu’une sortie."
+    },
+    {
+      "title": "Le retrouver",
+      "body": "Le groupe peut revenir pour une présentation, un échange de dessins, un stage encadré ou une autre mission d’observation soumise aux accès réels."
+    }
+  ],
+  "links": [
+    "AUBE-012-Q-HERBIER",
+    "AUBE-010-MOUSSELUNE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-NACRECOMBE",
+    "PEU-ALF-001",
+    "AUBE-012-CONTRATS",
+    "AUBE-004-COEUR"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Nalia Mousseclaire — médiatrice des jardins",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni portrait officiel, ni lieu exact, ni carte."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-012, 16 décembre 2026. Sources publiques : ATL-ECH-001, AUBE-004-ATLAS/COEUR/CIRCULATION/PARCOURS-COEUR, dossiers AUBE-005 à 011 et fiches de leurs villages, guides et ouvrages ; ESP-ER-030 et ESP-ER-025 pour les options de faune, sans certifier leur répartition locale. Personnages contemporains et amorces originales, non jouées ; aucun événement attribué à Orin.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

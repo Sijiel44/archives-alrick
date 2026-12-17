@@ -42,6 +42,10 @@
     {
       "title": "Continuité",
       "body": "Le sac de secours, Les témoins du vieux col, La route sans tracé, Le tarif qui survit et La balise de trop restent disponibles, ainsi que les quatre quêtes et deux contrats des villages. Les huit scènes nouvelles sont non jouées ; aucune menace, Faille ou cause cachée imposée."
+    },
+    {
+      "title": "Contrats de montagne et de villages",
+      "body": "Le recueil complémentaire AUBE-012 propose des missions individuelles de niveaux 1 à 3 indicatifs dans les environs habités du bassin, avec leur commanditaire, choix de résolution et récompenses en argent, cours ou matériel. Les anciens contrats restent disponibles ; aucune issue n’est imposée."
     }
   ],
   "links": [
@@ -54,7 +58,10 @@
     "AUBE-009-TOURISME",
     "AUBE-009-ENTREPRISES",
     "AUBE-009-KELDRUN",
-    "AUBE-004-KELDRUN"
+    "AUBE-004-KELDRUN",
+    "AUBE-012-CONTRATS",
+    "AUBE-012-Q-REFUGE",
+    "AUBE-012-P-SOVAN"
   ],
   "art": {
     "src": "./media/archives/chemins-et-gens.webp",
