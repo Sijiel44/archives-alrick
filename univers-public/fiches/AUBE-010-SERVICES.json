@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-010-SERVICES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Habiter Nacrecombe — la vie quotidienne sous la roche",
+  "description": "Une ville de familles, d’écoles, de places chauffées, de marchés et de services accessibles.",
+  "introduction": "Une ville de familles, d’écoles, de places chauffées, de marchés et de services accessibles.",
+  "sections": [
+    {
+      "title": "Les quartiers de vie",
+      "body": "Logements ventilés, cuisines, salles communes, lieux de garde, écoles de proximité, soins et boutiques occupent les secteurs habités. Les horaires et lumières des lieux publics facilitent la vie de familles aux rythmes différents, sans assigner la physiologie selon le peuple."
+    },
+    {
+      "title": "Des services compétents",
+      "body": "Agents de maintenance, soignants, gardes civils et équipes de secours des berges coordonnent l’entretien des passages, l’information et les interventions. Les décisions de fermeture s’expliquent aux usagers ; les habitants ne sont pas de simples auxiliaires des laboratoires."
+    },
+    {
+      "title": "Une prospérité partagée",
+      "body": "La demande de logements sur les rives, le coût des produits et les emplois saisonniers peuvent nécessiter arbitrage. Les écoles, ateliers de loisir, jardins publics et bibliothèques accueillent tous les résidents selon leurs droits et capacités."
+    }
+  ],
+  "links": [
+    "AUBE-010-OUVRAGES",
+    "AUBE-010-SOIN",
+    "AUBE-010-QUARTIERS",
+    "AUBE-010-ECONOMIE",
+    "AUBE-010-LANGUES",
+    "AUBE-003-LOGEMENT",
+    "AUBE-003-NIVEAU-VIE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Habiter Nacrecombe — la vie quotidienne sous la roche",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

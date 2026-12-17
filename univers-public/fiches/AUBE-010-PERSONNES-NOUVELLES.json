@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-010-PERSONNES-NOUVELLES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Nacrecombe — neuf nouveaux visages des profondeurs",
+  "description": "Des interlocuteurs contemporains pour les métiers du lac, la science et la vie culturelle.",
+  "introduction": "Des interlocuteurs contemporains pour les métiers du lac, la science et la vie culturelle.",
+  "sections": [
+    {
+      "title": "Elvire Sombre-Verre et Dalmir Écho-Fin",
+      "body": "Elvire, naine, anime le Conseil du Lac et des Galeries ; elle veut rendre les décisions accessibles aux habitants mais ses obligations lui laissent peu de temps. Dalmir, alfe, travaille à l’Observatoire ; il apprécie les observations des pêcheurs et craint que les chercheurs pressés ignorent leur expérience."
+    },
+    {
+      "title": "Ysandre Bel-Éclat et Odrin Veine-Pâle",
+      "body": "Ysandre, humaine, dirige le Grand Institut ; elle défend la publication des résultats reproductibles face aux délais des partenaires. Odrin, nain, enseigne la gemmologie ; il souhaite préserver une zone d’étude malgré l’intérêt des marchands."
+    },
+    {
+      "title": "Nélya des Cuves d’Argent et Tavin Reflet-Double",
+      "body": "Nélya, alfe, enseigne à l’École supérieure d’Alchimie ; elle refuse une démonstration sans provenance claire. Tavin, gnome, travaille au Bureau d’analyse ; ses tableaux précis ne remplacent pas une explication aux familles."
+    },
+    {
+      "title": "Mira Plume-de-Nacre, Alwen Rive-Douce et Briska Fil-de-Lune",
+      "body": "Mira, demi-orque, artisan joaillière à la Maison Verre-de-Nacre, veut former des apprentis aux métiers de restauration. Alwen, alfe, organise des traversées civiles et défend le report d’une excursion quand les conditions l’exigent. Briska, naine, cultivatrice de la Coopérative des Jardins de Brume-Douce, cherche à concilier réserves locales et commandes extérieures."
+    },
+    {
+      "title": "Des individus indépendants",
+      "body": "Aucun de ces neuf personnages n’a rencontré Orin dans les sources, ni n’est son employé ou son descendant. Ils peuvent enseigner, solliciter une mission ou refuser selon leurs obligations ; pas de profil mécanique ou portrait officiel imposé."
+    }
+  ],
+  "links": [
+    "AUBE-010-CONSEIL",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-ALCHIMIE",
+    "AUBE-010-QUALITE",
+    "AUBE-010-ENTREPRISES",
+    "AUBE-010-AVENTURES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — neuf nouveaux visages des profondeurs",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

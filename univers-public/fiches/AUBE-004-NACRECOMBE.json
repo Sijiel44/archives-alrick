@@ -22,6 +22,10 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Une commune discute de la restauration d’une galerie et d’un atelier. Les personnages consultent habitants, chercheurs et artisans sans présumer que le lac peut supporter toute exploitation."
+    },
+    {
+      "title": "Nacrecombe à l’époque des Chroniques",
+      "body": "La cité développe un grand pôle des sciences du vivant, de l’alchimie, des ressources rares, du soin et des arts de la profondeur. Les familles et les écosystèmes restent au centre des choix d’aménagement."
     }
   ],
   "links": [
@@ -29,7 +33,13 @@
     "AUBE-004-COEUR",
     "REG-MDA-004",
     "PEU-ALF-001",
-    "AUBE-003-SANTE"
+    "AUBE-003-SANTE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-ALCHIMIE",
+    "AUBE-010-LAC",
+    "AUBE-010-TOURISME",
+    "AUBE-010-AVENTURES"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",

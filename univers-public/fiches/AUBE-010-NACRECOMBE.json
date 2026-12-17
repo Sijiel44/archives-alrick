@@ -1,0 +1,82 @@
+{
+  "id": "AUBE-010-NACRECOMBE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Nacrecombe — la Cité des Mille Reflets",
+  "description": "Une métropole lumineuse autour d’un immense lac souterrain, capitale internationale des sciences du vivant, de l’alchimie et des ressources rares.",
+  "introduction": "Une métropole lumineuse autour d’un immense lac souterrain, capitale internationale des sciences du vivant, de l’alchimie et des ressources rares.",
+  "sections": [
+    {
+      "title": "La ville sous la montagne",
+      "body": "Le voyageur débouche dans une immense voûte où se déploient terrasses sculptées, passerelles et quartiers suspendus au-dessus de l’eau. La pierre pâle, le métal patiné et les vitrages polis réfléchissent les lanternes bleu-argent et ambre. Les ateliers animés alternent avec des berges silencieuses. Le lac n’est ni une mer sans rivage ni une réserve infinie : son étendue exacte et les réseaux qui l’alimentent ne sont pas mesurés."
+    },
+    {
+      "title": "Le rayonnement mondial",
+      "body": "Nacrecombe reçoit chercheurs, guérisseurs, artisans, étudiants et marchands pour ses sciences cavernicoles, son alchimie, ses cristaux, ses pigments, ses perles et ses cultures spécialisées. Elle complète la finance d’Aldhammar, l’industrie de Forgeciel, les savoirs de Skalor, la logistique de Keldrun et le gouvernement de Torngard. Dornaël conserve sa vocation hydraulique et thermale."
+    },
+    {
+      "title": "Le vivant et la pierre",
+      "body": "Les ressources soutiennent une économie riche : elles ne donnent pas un droit illimité de prélèvement. La science, la conservation, la création artistique et la représentation des habitants dialoguent dans le Conseil du Lac et des Galeries. Nains, Alfes souterrains et autres habitants participent à la vie civique selon leurs compétences et leurs choix."
+    },
+    {
+      "title": "Apprendre, soigner, créer",
+      "body": "Le Grand Institut des Profondeurs, l’École supérieure d’alchimie et la Maison des Soins Nacrés développent des recherches, des formations et services distincts. Nacrecombe est un pôle de référence, non le détenteur unique de toutes les connaissances ou traitements du monde."
+    },
+    {
+      "title": "Une ville de familles et de voyageurs",
+      "body": "Les six quartiers du carnet vivent de leurs habitants, écoles, marchés, jardins, lieux d’art et de culte. Les visiteurs découvrent les quais lumineux, les ateliers et les sorties encadrées. Les familles bénéficient de services adaptés à la vie souterraine ; la prospérité ne supprime pas les débats sur les loyers, les emplois et les accès."
+    }
+  ],
+  "links": [
+    "AUBE-010-MEMOIRE",
+    "AUBE-010-LANGUES",
+    "AUBE-010-CONSEIL",
+    "AUBE-010-CHARTE",
+    "AUBE-010-LAC",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-OUVRAGES",
+    "AUBE-010-NAVIGATION",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-ALCHIMIE",
+    "AUBE-010-SOIN",
+    "AUBE-010-QUALITE",
+    "AUBE-010-CRISTAUX",
+    "AUBE-010-PERLES",
+    "AUBE-010-PIGMENTS",
+    "AUBE-010-CULTURES",
+    "AUBE-010-PECHE",
+    "AUBE-010-ECONOMIE",
+    "AUBE-010-ENTREPRISES",
+    "AUBE-010-SERVICES",
+    "AUBE-010-TOURISME",
+    "AUBE-010-ARTS",
+    "AUBE-010-FETES",
+    "AUBE-010-QUARTIERS",
+    "AUBE-010-MOUSSELUNE",
+    "AUBE-010-RIVE-CENDRE",
+    "AUBE-010-PERSONNES-CARNET",
+    "AUBE-010-PERSONNES-NOUVELLES",
+    "AUBE-010-AVENTURES",
+    "PEU-ALF-001",
+    "PEU-NAI-001",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-008-FORGECIEL",
+    "AUBE-009-KELDRUN",
+    "AUBE-006-SKALOR",
+    "REG-MDA-004",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — la Cité des Mille Reflets",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

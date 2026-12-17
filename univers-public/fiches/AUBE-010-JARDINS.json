@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-JARDINS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Jardins de Champignons et Terrasses Spores-Claires",
+  "description": "Des jardins productifs, espaces de formation et lieux de convivialité, distincts des cultures de recherche fermées.",
+  "introduction": "Des jardins productifs, espaces de formation et lieux de convivialité, distincts des cultures de recherche fermées.",
+  "sections": [
+    {
+      "title": "Les terrasses vivantes",
+      "body": "Les cultivateurs gèrent des espaces de culture aux conditions adaptées, et des jardins d’exposition reçoivent les visiteurs. L’obscurité des espèces qui en ont besoin est préservée ; les places de repas disposent d’une lumière accueillante."
+    },
+    {
+      "title": "Les Terrasses Spores-Claires",
+      "body": "L’adresse du carnet associe production et repas communautaires. Gorren et Hedra disposent de connaissances propres et de relations professionnelles, non d’une autorité sur toutes les cultures souterraines."
+    },
+    {
+      "title": "Une scène",
+      "body": "Une exposition scolaire demande des lots témoins. Les PJ organisent la présentation avec les cultivateurs sans perturber une récolte ou introduire une espèce non attestée."
+    }
+  ],
+  "links": [
+    "AUBE-010-QUARTIERS",
+    "AUBE-010-CULTURES",
+    "AUBE-010-MOUSSELUNE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-PERSONNES-CARNET",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/best-mag-03/atl-mag-jardins-mille-visages.webp",
+    "alt": "Illustration d’ambiance : Les Jardins de Champignons et Terrasses Spores-Claires",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

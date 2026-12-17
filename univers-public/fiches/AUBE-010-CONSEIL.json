@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-CONSEIL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Conseil du Lac et des Galeries",
+  "description": "Une instance civique de coordination des usages du bassin, de la conservation et du développement.",
+  "introduction": "Une instance civique de coordination des usages du bassin, de la conservation et du développement.",
+  "sections": [
+    {
+      "title": "Une table de travail",
+      "body": "Mandat contemporain : recueillir les besoins des quartiers et villages associés, éclairer les décisions sur extraction, transport, eau, recherche et lieux fragiles. Représentants associatifs, scientifiques, artisans, usagers et communautés concernées sont consultés."
+    },
+    {
+      "title": "La décision et le recours",
+      "body": "La composition juridique précise et les compétences des autorités urbaines suivent les institutions existantes. Le Conseil ne décrète pas seul la propriété du lac, la juridiction des sanctuaires ou les droits d’une communauté. Les décisions motivées restent contestables devant les autorités compétentes."
+    },
+    {
+      "title": "Des arbitrages concrets",
+      "body": "Un gisement prometteur peut nécessiter une étude, consultation et limitation des prélèvements. Une fermeture protectrice peut exiger un accès alternatif ou un accompagnement des travailleurs. L’accord n’est ni automatique ni une opposition entre peuples."
+    }
+  ],
+  "links": [
+    "AUBE-010-CHARTE",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-OUVRAGES",
+    "AUBE-010-PERSONNES-NOUVELLES",
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-JUSTICE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Illustration d’ambiance : Conseil du Lac et des Galeries",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

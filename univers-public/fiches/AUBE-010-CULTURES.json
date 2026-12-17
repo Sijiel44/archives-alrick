@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-CULTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les cultures cavernicoles et jardins des profondeurs",
+  "description": "Champignons médicinaux, productions alimentaires et recherches sur la croissance dans les milieux souterrains.",
+  "introduction": "Champignons médicinaux, productions alimentaires et recherches sur la croissance dans les milieux souterrains.",
+  "sections": [
+    {
+      "title": "Des cycles invisibles",
+      "body": "Les cultivateurs observent eau, température, substrat et cycles de croissance. Les cultures diffèrent selon leurs usages alimentaires, médicinaux ou expérimentaux, et les produits inconnus restent hors consommation jusqu’à examen compétent."
+    },
+    {
+      "title": "Réserves et spécialités",
+      "body": "Les ateliers transforment des récoltes autorisées en conserves, ingrédients et lots tracés. Les habitants échangent aussi avec les terroirs de surface, sans prétendre que les jardins cavernicoles nourrissent à eux seuls toute la cité."
+    },
+    {
+      "title": "Lieux d’apprentissage",
+      "body": "Les Terrasses Spores-Claires et Mousselune accueillent apprentis et chercheurs dans les espaces autorisés. Le Grand Institut étudie les méthodes et l’impact ; aucune espèce supplémentaire ni propriété médicinale précise n’est déclarée."
+    }
+  ],
+  "links": [
+    "AUBE-010-JARDINS",
+    "AUBE-010-MOUSSELUNE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-SOIN",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/best-mag-03/atl-mag-jardins-mille-visages.webp",
+    "alt": "Illustration d’ambiance : Les cultures cavernicoles et jardins des profondeurs",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

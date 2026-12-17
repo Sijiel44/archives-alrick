@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-010-OUVRAGES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Nacrecombe — architecture, eau, air et lumière",
+  "description": "L’ingénierie de la cité souterraine repose sur des ouvrages entretenus et des métiers spécialisés.",
+  "introduction": "L’ingénierie de la cité souterraine repose sur des ouvrages entretenus et des métiers spécialisés.",
+  "sections": [
+    {
+      "title": "Construire habitable",
+      "body": "Terrasses de pierre, passages couverts, garde-corps, logements ventilés et espaces publics permettent une vie confortable à différentes hauteurs. Les constructeurs de Skalor et fabricants de Forgeciel peuvent collaborer selon contrats. Aucune hauteur, profondeur ou implantation structurelle n’est chiffrée."
+    },
+    {
+      "title": "Les réseaux communs",
+      "body": "Les équipes surveillent qualité de l’air et de l’eau, éclairage, évacuation et intégrité des ouvrages. La distribution d’eau potable n’est pas assimilée à l’eau brute du lac. L’assainissement protège les habitants, producteurs et milieux naturels."
+    },
+    {
+      "title": "Lumières des profondeurs",
+      "body": "Lanternes entretenues, surfaces réfléchissantes et vitrages apportent une lumière adaptée dans les espaces habités. Des zones fragiles gardent leur obscurité et des horaires adaptés aux organismes ; aucun enchantement ne fonctionne par simple proximité d’un cristal."
+    },
+    {
+      "title": "Une politique de maintenance",
+      "body": "La ville investit dans la sécurité des accès, les services aux enfants et aux personnes à mobilité limitée et des réserves de service. Les ingénieurs, agents de secours et responsables de quartier ont des mandats distincts."
+    }
+  ],
+  "links": [
+    "AUBE-010-SERVICES",
+    "AUBE-010-LAC",
+    "AUBE-010-CHARTE",
+    "AUBE-010-INSTITUT",
+    "AUBE-006-SKALOR",
+    "AUBE-008-FORGECIEL",
+    "AUBE-003-LOGEMENT",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — architecture, eau, air et lumière",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

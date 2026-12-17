@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-QUARTIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les six quartiers de Nacrecombe",
+  "description": "Les six secteurs du carnet sont conservés et développés pour les Chroniques.",
+  "introduction": "Les six secteurs du carnet sont conservés et développés pour les Chroniques.",
+  "sections": [
+    {
+      "title": "Les rives, l’eau et les langues",
+      "body": "Rives de Nacre : vie civique et tourisme ; Port du Lac Noir : transport et métiers lacustres ; Quartier des Alfes : histoire culturelle, formation et logements ouverts à tous les habitants."
+    },
+    {
+      "title": "La matière, les jardins et les mémoires",
+      "body": "Galeries de Cristal : arts minéraux et recherche ; Jardins de Champignons : cultures, apprentissage et conservation ; Sanctuaires des Profondeurs : espaces spirituels de traditions diverses et médiation. Les quartiers ont leurs services ordinaires et ne sont pas réservés à un seul métier."
+    },
+    {
+      "title": "Lire le schéma",
+      "body": "Les noms du carnet servent à explorer la ville à hauteur d’habitant. La ville n’est pas six blocs disposés dans un ordre géographique déterminé ; tracés, limites, distances et cavités protégées doivent être cartographiés séparément."
+    }
+  ],
+  "links": [
+    "AUBE-010-RIVES",
+    "AUBE-010-PORT",
+    "AUBE-010-QUARTIER-ALFES",
+    "AUBE-010-GALERIES",
+    "AUBE-010-JARDINS",
+    "AUBE-010-SANCTUAIRES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance : Les six quartiers de Nacrecombe",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

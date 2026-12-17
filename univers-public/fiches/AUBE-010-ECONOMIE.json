@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-010-ECONOMIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Nacrecombe — l’économie des connaissances et des ressources rares",
+  "description": "Une grande économie à haute valeur ajoutée : alchimie, médecine, science, artisanat de luxe et tourisme de profondeur.",
+  "introduction": "Une grande économie à haute valeur ajoutée : alchimie, médecine, science, artisanat de luxe et tourisme de profondeur.",
+  "sections": [
+    {
+      "title": "La chaîne de valeur",
+      "body": "La ville transforme ressources de caverne, analyses et savoir-faire en services, enseignements, créations, préparations validées et produits spécialisés. La richesse dépend de la qualité et du travail plutôt que de l’extraction maximale. Les marchés locaux, restaurants, transporteurs et petits ateliers participent à la prospérité."
+    },
+    {
+      "title": "Les partenaires",
+      "body": "Aldhammar finance et arbitre les affaires, Forgeciel fournit instruments et matériaux, Skalor forme les spécialistes et Keldrun assure les services de transit. Les entreprises de Nacrecombe peuvent solliciter la Maison des Affaires et du Patrimoine d’Orin pour les seuls contrats relevant de ses intérêts, sans faire d’Orin leur propriétaire par défaut."
+    },
+    {
+      "title": "Les recettes et les responsabilités",
+      "body": "Réserves, entretien du bassin, recherche, santé, logements, restauration écologique et formation nécessitent des budgets et accords explicites. Les recettes de l’activité demeurent distinctes des finances publiques et des patrimoines privés. Pas de PIB, taux, population ni monopole inventé."
+    }
+  ],
+  "links": [
+    "AUBE-010-ENTREPRISES",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-QUALITE",
+    "AUBE-010-TOURISME",
+    "AUBE-010-SERVICES",
+    "AUBE-007-AFFAIRES-ORIN",
+    "AUBE-007-BANQUE",
+    "AUBE-008-ECONOMIE",
+    "AUBE-009-ECONOMIE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — l’économie des connaissances et des ressources rares",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

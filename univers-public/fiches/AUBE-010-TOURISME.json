@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-010-TOURISME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Découvrir Nacrecombe — un séjour sous les étoiles de pierre",
+  "description": "Une destination internationale de paysages souterrains, sciences, arts, gastronomie et navigation douce.",
+  "introduction": "Une destination internationale de paysages souterrains, sciences, arts, gastronomie et navigation douce.",
+  "sections": [
+    {
+      "title": "Une première découverte",
+      "body": "Entrer par les voies reconnues, rencontrer les guides, visiter les terrasses des Rives, les ateliers ouverts, les jardins d’exposition et les collections scientifiques publiques ; terminer par un repas à l’Auberge des Échos Tièdes. Les itinéraires proposés sont thématiques, non un tracé officiel."
+    },
+    {
+      "title": "Les soirées du lac",
+      "body": "Les promenades et traversées encadrées révèlent reflets des lanternes, façades sculptées et musiques de rive. Les zones fragiles et sanctuaires privés ne sont pas ouverts pour satisfaire une demande touristique."
+    },
+    {
+      "title": "Science et culture",
+      "body": "Les élèves et visiteurs internationaux assistent à des conférences, ateliers de taille ou démonstrations validées. Les hôtels, interprètes et guides proposent des séjours adaptés aux besoins. Aucune distance, durée d’accès, tarif ou ligne de transport nouvelle n’est établie."
+    }
+  ],
+  "links": [
+    "AUBE-010-RIVES",
+    "AUBE-010-PORT",
+    "AUBE-010-GALERIES",
+    "AUBE-010-JARDINS",
+    "AUBE-010-ARTS",
+    "AUBE-010-FETES",
+    "AUBE-010-LAC",
+    "AUBE-010-LANGUES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Découvrir Nacrecombe — un séjour sous les étoiles de pierre",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

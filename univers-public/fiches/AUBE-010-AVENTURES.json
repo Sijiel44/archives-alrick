@@ -1,0 +1,75 @@
+{
+  "id": "AUBE-010-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Nacrecombe — neuf nouveaux contrats et apprentissages",
+  "description": "Neuf amorces de bas niveau, avec des récompenses de formation, de matériel ou d’honoraires négociés.",
+  "introduction": "Neuf amorces de bas niveau, avec des récompenses de formation, de matériel ou d’honoraires négociés.",
+  "sections": [
+    {
+      "title": "Le carnet des eaux",
+      "body": "Dalmir demande de comparer des relevés publics auprès de trois usagers du lac ; recueillir les indices et remettre un compte rendu qui distingue observations et rumeurs. Récompense : initiation à l’observation scientifique ou paiement convenu."
+    },
+    {
+      "title": "Les éclats d’une commande",
+      "body": "Odrin reçoit des gemmes au registre incomplet. Les PJ retracent leur provenance et proposent une nouvelle étape d’analyse plutôt que d’accuser un peuple. Récompense : visite spécialisée d’un atelier ou honoraires."
+    },
+    {
+      "title": "Le pigment des écoliers",
+      "body": "Nélya organise une démonstration à l’école et cherche des dossiers d’origine pour des échantillons autorisés. Les joueurs peuvent suspendre un lot problématique. Récompense : séance d’initiation sans nouveau sort automatique."
+    },
+    {
+      "title": "Les perles sans maître",
+      "body": "Mira doit restituer un objet dont le propriétaire n’a pas été identifié. Les PJ recherchent reçus, témoins et consentement pour une restauration. Récompense : cours de restauration ou prestation d’atelier."
+    },
+    {
+      "title": "Les provisions de Mousselune",
+      "body": "Briska et Céline souhaitent répartir une récolte entre réserves et commandes. Les PJ rencontrent les cultivateurs, vérifient les engagements et présentent des compromis. Récompense : repas, contrat ou formation de conservation."
+    },
+    {
+      "title": "L’excursion reportée",
+      "body": "Alwen doit expliquer une modification de sortie aux visiteurs. Les PJ organisent une activité autorisée de remplacement ; le retour des passagers est prioritaire. Récompense : visite guidée ou rémunération."
+    },
+    {
+      "title": "La salle des résultats",
+      "body": "Ysandre prépare des Rencontres des Profondeurs ; deux équipes ont des résultats incompatibles. Les PJ recueillent avec leur accord méthodes et limites, et organisent la présentation des incertitudes. Récompense : bibliothèque publique ou stage."
+    },
+    {
+      "title": "Les lanternes du voisinage",
+      "body": "Elvire reçoit deux demandes incompatibles pour la Nuit des Mille Reflets. Les PJ consultent résidents, artistes et écologues ; une modification d’horaire ou d’emplacement peut suffire. Récompense : honoraires et invitation."
+    },
+    {
+      "title": "La livraison aux soins",
+      "body": "Tavin demande la vérification d’un lot destiné à la Maison des Soins Nacrés ; les PJ documentent la chaîne de réception et orientent les anomalies vers les professionnels. Récompense : cours de traçabilité ou équipement ordinaire négocié."
+    },
+    {
+      "title": "Continuité",
+      "body": "La pêche silencieuse, La galerie des deux serments, La récolte bleue, La caisse qui respire et Le rivage aux échos perdus restent ouverts, ainsi que quatre quêtes et deux contrats ruraux. Ces nouvelles amorces n’imposent ni combat ni Faille, et peuvent conduire à une mission spécialisée selon les besoins de la table."
+    }
+  ],
+  "links": [
+    "AUBE-010-PERSONNES-CARNET",
+    "AUBE-010-PERSONNES-NOUVELLES",
+    "AUBE-010-MOUSSELUNE",
+    "AUBE-010-RIVE-CENDRE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-QUALITE",
+    "AUBE-010-TOURISME",
+    "AUBE-010-ENTREPRISES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — neuf nouveaux contrats et apprentissages",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

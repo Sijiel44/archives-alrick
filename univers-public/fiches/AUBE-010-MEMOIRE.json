@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-MEMOIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Nacrecombe — les mémoires de la pierre et de l’eau",
+  "description": "Un patrimoine pluriel issu de la longue coexistence des Nains et des Alfes souterrains.",
+  "introduction": "Un patrimoine pluriel issu de la longue coexistence des Nains et des Alfes souterrains.",
+  "sections": [
+    {
+      "title": "Le socle historique",
+      "body": "L’Atlas atteste une population alfe importante vivant avec les Nains. La pêche, les matières minérales, les traditions de galerie et la divergence des usages ont façonné le territoire. Les récits n’établissent ni chronologie unique de peuplement, ni bannissement des Alfes, ni guerre fondatrice inventée."
+    },
+    {
+      "title": "La cité contemporaine",
+      "body": "Les familles perpétuent savoir-faire et récits selon leurs liens. Un Nain peut défendre une galerie sacrée et un Alfe diriger un atelier extractif. Les assemblées accueillent les positions individuelles, collectives et professionnelles, sans enfermer les opinions dans l’ascendance."
+    },
+    {
+      "title": "La transmission vivante",
+      "body": "Les jeunes découvrent cartographie des usages, métiers du lac et histoires recueillies avec consentement. Les musées et la Maison des Deux Langues distinguent témoignage, tradition et preuve documentaire."
+    }
+  ],
+  "links": [
+    "PEU-ALF-001",
+    "PEU-NAI-001",
+    "AUBE-003-HERITAGES",
+    "AUBE-010-LANGUES",
+    "AUBE-010-SANCTUAIRES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — les mémoires de la pierre et de l’eau",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

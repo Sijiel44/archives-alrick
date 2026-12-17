@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-010-ENTREPRISES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Les maisons et coopératives de Nacrecombe",
+  "description": "Quatre acteurs contemporains indépendants illustrant la diversité de l’économie de la ville.",
+  "introduction": "Quatre acteurs contemporains indépendants illustrant la diversité de l’économie de la ville.",
+  "sections": [
+    {
+      "title": "Maison Verre-de-Nacre",
+      "body": "Joaillerie et arts décoratifs : taille, restauration et incrustation sur commande. Les artisans coopèrent avec les fournisseurs autorisés et défendent le temps de travail. Ils ne promettent pas une gemme inépuisable."
+    },
+    {
+      "title": "Les Laboratoires d’Ambre-Serein",
+      "body": "Entreprise de recherches et de préparations spécialisées en collaboration contractuelle avec des établissements et le Bureau d’analyse. L’usage de chaque lot dépend de la validation compétente ; aucun remède précis ou résultat thérapeutique n’est inventé."
+    },
+    {
+      "title": "La Coopérative des Jardins de Brume-Douce",
+      "body": "Des cultivateurs mutualisent formation, conservation et distribution. Ils choisissent les projets et gardent leurs droits propres ; Mousselune peut échanger avec eux sans adhésion imposée."
+    },
+    {
+      "title": "Les Traversées d’Argent Calme",
+      "body": "Une compagnie civile de bateliers, accueil et livraison sur les secteurs ouverts. Elle consulte les notices et accepte de différer les visites si les conditions le demandent ; aucun droit exclusif sur le lac."
+    },
+    {
+      "title": "Pour les joueurs",
+      "body": "Dossiers d’échantillons, stages, commandes d’art et contrats de réception donnent des missions accessibles. Les financements et licences sont contractuels ; aucun privilège d’Orin ni engagement de la Banque n’est présumé."
+    }
+  ],
+  "links": [
+    "AUBE-010-ECONOMIE",
+    "AUBE-010-QUALITE",
+    "AUBE-010-PERLES",
+    "AUBE-010-CULTURES",
+    "AUBE-010-NAVIGATION",
+    "AUBE-010-PERSONNES-NOUVELLES",
+    "AUBE-007-BANQUE-ENTREPRISES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Les maisons et coopératives de Nacrecombe",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

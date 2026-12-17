@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-ALCHIMIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "École supérieure d’Alchimie de Nacrecombe",
+  "description": "Une grande école internationale pour les métiers des préparations, des pigments et des matières actives.",
+  "introduction": "Une grande école internationale pour les métiers des préparations, des pigments et des matières actives.",
+  "sections": [
+    {
+      "title": "Les parcours",
+      "body": "Les élèves apprennent observation, méthodes d’analyse, provenance, distinction entre préparation et effet attesté, conservation, traçabilité, responsabilité et culture des ressources. Les cursus de recherche et de fabrication sont distincts des qualifications de soin."
+    },
+    {
+      "title": "Le laboratoire-école",
+      "body": "Les enseignants utilisent produits autorisés et expériences encadrées ; chaque lot possède une origine et des contrôles. La magie n’est pas une preuve en soi, et une formulation n’est pas une guérison garantie. Les travaux spécialisés renvoient au système de magie existant."
+    },
+    {
+      "title": "En jeu",
+      "body": "Un apprentissage peut récompenser un contrat de guilde ; l’élève prépare un dossier, assiste à une démonstration, trie des échantillons sous supervision. Les valeurs et effets mécaniques relèvent des règles M01–M05 existantes, non de ce dossier."
+    }
+  ],
+  "links": [
+    "AUBE-010-INSTITUT",
+    "AUBE-010-SOIN",
+    "AUBE-010-QUALITE",
+    "AUBE-010-PIGMENTS",
+    "AUBE-010-PERSONNES-NOUVELLES",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : École supérieure d’Alchimie de Nacrecombe",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-NAVIGATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La navigation du Lac Noir et les transports de rive",
+  "description": "Embarcations de service, voyageurs, fret et guides des eaux souterraines.",
+  "introduction": "Embarcations de service, voyageurs, fret et guides des eaux souterraines.",
+  "sections": [
+    {
+      "title": "Les pilotes",
+      "body": "Les bateliers connaissent les secteurs reconnus, les conditions affichées et les limites d’accès. Le Comptoir des Cordages soutient leurs métiers et formations, sans détenir de monopole de navigation."
+    },
+    {
+      "title": "Le trafic civil",
+      "body": "Les transports de personnes, de produits frais et de matières délicates sont organisés aux installations autorisées. L’attention aux nuisances et aux bassins de reproduction évite de confondre la capacité d’une barque avec la capacité écologique du lac."
+    },
+    {
+      "title": "Une ville reliée",
+      "body": "Les marchandises peuvent rejoindre les réseaux régionaux reconnus par transbordement ; aucune connexion fluviale à une autre grande cité n’est certifiée. Les prix et horaires se consultent auprès des opérateurs. Les interventions de secours restent prioritaires."
+    }
+  ],
+  "links": [
+    "AUBE-010-PORT",
+    "AUBE-010-LAC",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-RIVE-CENDRE",
+    "AUBE-010-ECONOMIE",
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : La navigation du Lac Noir et les transports de rive",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

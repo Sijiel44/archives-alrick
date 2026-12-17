@@ -22,6 +22,10 @@
     {
       "title": "Une scène à jouer",
       "body": "En jeu : un village prépare l’accueil de nouveaux travailleurs et doit adapter son dispensaire. Les personnages peuvent étudier les besoins, acheminer du matériel et organiser des formations ; aucune guérison automatique n’est promise."
+    },
+    {
+      "title": "Le pôle spécialisé de Nacrecombe",
+      "body": "La Maison des Soins Nacrés et l’École supérieure d’Alchimie contribuent aux soins, à la recherche et à la formation continue selon compétences distinctes, sans monopoliser la médecine du royaume ni promettre des effets non attestés."
     }
   ],
   "links": [
@@ -30,7 +34,11 @@
     "REG-MDA-003",
     "ATL-SUD-001",
     "AUBE-003-LOGEMENT",
-    "AUBE-003-EDUCATION"
+    "AUBE-003-EDUCATION",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-010-SOIN",
+    "AUBE-010-ALCHIMIE",
+    "AUBE-010-QUALITE"
   ],
   "art": {
     "src": "./media/peuples/alfes-souterrains.webp",
