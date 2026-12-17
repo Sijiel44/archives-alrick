@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-CHARTE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Charte des usages vivants des profondeurs",
+  "description": "Des principes contemporains pour partager les espaces souterrains, sans transformer le lac en propriété unique.",
+  "introduction": "Des principes contemporains pour partager les espaces souterrains, sans transformer le lac en propriété unique.",
+  "sections": [
+    {
+      "title": "Les principes",
+      "body": "Distinguer accès commun, installations privées, zones de recherche, exploitation autorisée et sanctuaires reconnus. La valeur d’une cavité ne se réduit ni à son prix ni à une croyance attribuée à tous. Les usages et consentements se vérifient localement."
+    },
+    {
+      "title": "Conditions des travaux",
+      "body": "Les projets exigent dossier de risque, avis des personnes touchées, contrôle des eaux et de l’air, méthode de restauration et responsabilité financière. Les zones précises, tarifs, concessions et sanctions restent soumis aux décisions compétentes ; aucun permis historique n’est inventé."
+    },
+    {
+      "title": "La médiation",
+      "body": "La Chambre des Paroles Basses accueille les personnes volontaires avec interprètes. Les litiges de droits restent justiciables ; un refus motivé peut conduire à une nouvelle étude ou au déplacement d’une activité."
+    }
+  ],
+  "links": [
+    "AUBE-010-CONSEIL",
+    "AUBE-010-SANCTUAIRES",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-CRISTAUX",
+    "AUBE-002-DROITS",
+    "AUBE-002-JUSTICE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Charte des usages vivants des profondeurs",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

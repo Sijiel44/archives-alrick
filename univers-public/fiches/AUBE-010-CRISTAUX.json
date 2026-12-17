@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-CRISTAUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Nacrecombe — cristaux, gemmologie et matières rares",
+  "description": "Une filière de découverte, d’expertise, de taille, de joaillerie et de recherche minérale.",
+  "introduction": "Une filière de découverte, d’expertise, de taille, de joaillerie et de recherche minérale.",
+  "sections": [
+    {
+      "title": "La valeur de la matière",
+      "body": "L’Atlas mentionne des cristaux et ressources utiles en alchimie. Les spécialistes distinguent propriétés observées, qualités esthétiques, résultats expérimentaux et usages proposés. Le nom commercial d’une pierre n’est pas un pouvoir magique attesté."
+    },
+    {
+      "title": "Les métiers de la gemme",
+      "body": "Prospection autorisée, taille, polissage, évaluation, restauration et création de haute joaillerie apportent plus de valeur à des quantités limitées. Les savoirs nains et alfes circulent par apprentissage et contrats, non par aptitudes raciales automatiques."
+    },
+    {
+      "title": "Les galeries à protéger",
+      "body": "Les autorisations précèdent les prélèvements. Des cavités peuvent être étudiées sans exploitation ou être affectées à la conservation et aux usages spirituels. Les exploitants rendent compte de leurs impacts aux autorités compétentes."
+    }
+  ],
+  "links": [
+    "AUBE-010-GALERIES",
+    "AUBE-010-QUALITE",
+    "AUBE-010-CHARTE",
+    "AUBE-010-ECONOMIE",
+    "AUBE-010-INSTITUT",
+    "AUBE-008-METAUX",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — cristaux, gemmologie et matières rares",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

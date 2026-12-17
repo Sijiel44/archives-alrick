@@ -38,6 +38,10 @@
     {
       "title": "Découvrir Keldrun",
       "body": "Le séjour peut associer mémoire publique, marché des caravanes, initiation aux métiers et sports d’hiver encadrés. Il n’est pas un itinéraire géographique validé."
+    },
+    {
+      "title": "Découvrir Nacrecombe",
+      "body": "Le parcours associe les rives, les collections ouvertes, les arts nacrés, les ateliers et les jardins d’exposition. Les visites suivent les conditions d’accès du milieu ; aucun tracé géographique précis n’est imposé."
     }
   ],
   "links": [
@@ -61,7 +65,10 @@
     "AUBE-008-TOURISME",
     "AUBE-009-KELDRUN",
     "AUBE-009-TOURISME",
-    "AUBE-009-SPORTS"
+    "AUBE-009-SPORTS",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-010-TOURISME",
+    "AUBE-010-ARTS"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

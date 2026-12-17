@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-010-RIVE-CENDRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Rive-Cendre — hameau des bateliers et entrepôts de rive",
+  "description": "Un hameau lacustre de transport, conservation et réparation, associé économiquement à Nacrecombe.",
+  "introduction": "Un hameau lacustre de transport, conservation et réparation, associé économiquement à Nacrecombe.",
+  "sections": [
+    {
+      "title": "La vie des quais",
+      "body": "Les habitants se retrouvent à La Barque à l’Abri près des entrepôts secs. Les pilotes et réparateurs organisent les déplacements autorisés et travaillent avec le Port du Lac Noir. Leur emplacement précis, les limites des usages et les connexions restent à cartographier."
+    },
+    {
+      "title": "Deux habitants conservés",
+      "body": "Sémir Rive-Basse, pilote alfe, protège les secteurs fragiles et renonce aux raccourcis non inspectés. Thorla Corde-Molle, réparatrice naine, défend les emplois mais a signé un reçu sans regarder sa cale. Ils conservent leurs intérêts individuels."
+    },
+    {
+      "title": "Missions du village",
+      "body": "Le quai interdit ; La voix sous les voûtes ; La barque sans lanternes. Les indices peuvent conduire à une erreur, une rupture d’équipement, une explication naturelle ou une rencontre préparée. Aucun monstre n’est installé par défaut."
+    }
+  ],
+  "links": [
+    "AUBE-010-NAVIGATION",
+    "AUBE-010-PORT",
+    "AUBE-010-PECHE",
+    "AUBE-010-AVENTURES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : Rive-Cendre — hameau des bateliers et entrepôts de rive",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

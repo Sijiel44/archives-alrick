@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-010-MOUSSELUNE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Mousselune — village des jardins sans soleil",
+  "description": "Un habitat cavernicole de cultures, réserves et conserves, associé économiquement à Nacrecombe.",
+  "introduction": "Un habitat cavernicole de cultures, réserves et conserves, associé économiquement à Nacrecombe.",
+  "sections": [
+    {
+      "title": "La vie locale",
+      "body": "Les cultures sombres, lanternes douces, petites places et ateliers de conservation rythment le village du carnet. La Soupe sans Soleil accueille travailleurs, guides et visiteurs dans les galeries ouvertes. Les habitants vendent leurs productions selon saison et possibilités, et bénéficient des échanges avec le Grand Institut."
+    },
+    {
+      "title": "Deux habitants conservés",
+      "body": "Céline Mousse-Longue, cultivatrice alfe, défend les variétés locales et sait admettre une erreur d’irrigation. Grem Le-Salé, marchand nain, veut constituer une réserve sans priver les autres foyers. Ils peuvent refuser les propositions des PJ."
+    },
+    {
+      "title": "Missions du village",
+      "body": "Le jardin sans pluie ; Les filets déchirés ; Les sacs sous l’eau. Les causes et créatures éventuelles sont choisies par le MJ avant la scène ; les secours humains priment sur la cargaison. La position, les distances et l’accès au village restent ouverts."
+    }
+  ],
+  "links": [
+    "AUBE-010-CULTURES",
+    "AUBE-010-JARDINS",
+    "AUBE-010-ENTREPRISES",
+    "AUBE-010-AVENTURES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/best-mag-03/atl-mag-jardins-mille-visages.webp",
+    "alt": "Illustration d’ambiance : Mousselune — village des jardins sans soleil",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

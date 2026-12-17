@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-PIGMENTS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les pigments des profondeurs et les couleurs de la pierre",
+  "description": "Des matières recherchées par les artistes, artisans, chercheurs et fabricants du monde.",
+  "introduction": "Des matières recherchées par les artistes, artisans, chercheurs et fabricants du monde.",
+  "sections": [
+    {
+      "title": "De la ressource à l’œuvre",
+      "body": "Les pigments attestés proviennent de matières locales étudiées dans les ateliers. La couleur naturelle, sa tenue et ses conditions de conservation sont mesurées ; les noms de nuances décrivent une apparence, pas une capacité surnaturelle."
+    },
+    {
+      "title": "Atelier des Pigments Calmes",
+      "body": "Le lieu du carnet associe petits laboratoires, échantillons autorisés et œuvres en démonstration. Des spécialistes travaillent avec les verriers, peintres, textiles et reliures, notamment à Skalor et Forgeciel."
+    },
+    {
+      "title": "Créations et droits",
+      "body": "Le travail des artistes et chercheurs reçoit attribution et conditions contractuelles. Les produits destinés aux soins, aux matériaux ou à l’art suivent des contrôles distincts. Aucun usage toxique, remède ou recette détaillée n’est proposé."
+    }
+  ],
+  "links": [
+    "AUBE-010-GALERIES",
+    "AUBE-010-QUALITE",
+    "AUBE-010-ALCHIMIE",
+    "AUBE-010-ARTS",
+    "AUBE-006-SKALOR",
+    "AUBE-008-FORGECIEL",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Les pigments des profondeurs et les couleurs de la pierre",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

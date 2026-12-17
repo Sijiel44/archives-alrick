@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-010-QUALITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Bureau d’analyse et des provenances",
+  "description": "Une référence commune pour la qualité des matières, des pigments et des préparations fictives de Nacrecombe.",
+  "introduction": "Une référence commune pour la qualité des matières, des pigments et des préparations fictives de Nacrecombe.",
+  "sections": [
+    {
+      "title": "Une provenance lisible",
+      "body": "Le bureau reçoit des dossiers commerciaux ou scientifiques, vérifie l’origine déclarée, la chaîne de conservation et les résultats d’analyse. Il travaille avec chercheurs, ateliers et organismes compétents ; il ne possède pas tous les gisements ou secrets."
+    },
+    {
+      "title": "Contrôles et désaccords",
+      "body": "Un lot peut être accepté, isolé pour examen ou refusé selon décision des responsables ; les parties peuvent demander contre-analyse et présenter leurs pièces. Le contrôle n’efface pas la responsabilité du producteur."
+    },
+    {
+      "title": "Un outil de commerce",
+      "body": "Les certificats reconnus au titre de conventions facilitent les échanges. Le public peut connaître la provenance et l’usage autorisé sans connaître une formule confidentielle. Aucun certificat universel, effet magique, tarif ou dose réelle n’est inventé."
+    }
+  ],
+  "links": [
+    "AUBE-010-INSTITUT",
+    "AUBE-010-ALCHIMIE",
+    "AUBE-010-ENTREPRISES",
+    "AUBE-010-SOIN",
+    "AUBE-010-PIGMENTS",
+    "AUBE-010-CRISTAUX",
+    "AUBE-008-QUALITE",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Bureau d’analyse et des provenances",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

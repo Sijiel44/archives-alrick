@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-LANGUES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Maison des Deux Langues — comprendre les profondeurs",
+  "description": "École de traduction, centre culturel et lieu de médiation du Quartier des Alfes.",
+  "introduction": "École de traduction, centre culturel et lieu de médiation du Quartier des Alfes.",
+  "sections": [
+    {
+      "title": "Le nom historique du carnet",
+      "body": "Le nom rappelle les échanges entre traditions naines et alfes. Il ne signifie pas que toute la cité parle deux langues seulement, ni que tous les Alfes partagent une langue unique. Les langues précises et leur parenté restent à développer."
+    },
+    {
+      "title": "Les usages de l’école",
+      "body": "Cours pratiques, interprétation professionnelle, bibliothèques orales et écrites, accueil des nouveaux habitants et traduction des notices de sécurité. Nirvella des Échos rappelle la différence entre une traduction utile et la restitution fidèle d’une tradition."
+    },
+    {
+      "title": "À rencontrer",
+      "body": "Maëlen peut accompagner une médiation ; les étudiants peuvent vérifier un document avec son détenteur ou recueillir une expression, mais ne publient pas de récit privé sans autorisation."
+    }
+  ],
+  "links": [
+    "AUBE-010-MEMOIRE",
+    "AUBE-010-QUARTIER-ALFES",
+    "AUBE-010-PERSONNES-CARNET",
+    "AUBE-003-LANGUES",
+    "AUBE-003-EDUCATION",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : La Maison des Deux Langues — comprendre les profondeurs",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-RIVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Rives de Nacre et l’Auberge des Échos Tièdes",
+  "description": "Terrasses, quais publics, marchés, promenades et lieux de convivialité au bord du lac.",
+  "introduction": "Terrasses, quais publics, marchés, promenades et lieux de convivialité au bord du lac.",
+  "sections": [
+    {
+      "title": "Les terrasses habitées",
+      "body": "Les portes des maisons donnent sur placettes, escaliers et commerces ; la pierre et les vitres répercutent la lumière ambrée. Les promenades et quais publics restent distincts des installations de travail et des secteurs protégés."
+    },
+    {
+      "title": "L’Auberge des Échos Tièdes",
+      "body": "Le lieu du carnet sert une cuisine de produits locaux et importés, accueille voyageurs et bateliers. Ses salles basses sont pensées pour les discussions plutôt que le bruit. Les employés peuvent orienter vers les guides et les notices locales."
+    },
+    {
+      "title": "Une scène",
+      "body": "Un artiste veut installer une œuvre pendant la Nuit des Mille Reflets. Les PJ cherchent un lieu accessible, recueillent avis des riverains et négocient les conditions avec les responsables."
+    }
+  ],
+  "links": [
+    "AUBE-010-QUARTIERS",
+    "AUBE-010-LAC",
+    "AUBE-010-TOURISME",
+    "AUBE-010-ARTS",
+    "AUBE-010-FETES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : Les Rives de Nacre et l’Auberge des Échos Tièdes",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-ECOLOGIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Observatoire des eaux et du vivant cavernicole",
+  "description": "Un service de recherche et de suivi des habitats, partenaire des cultivateurs, pêcheurs et autorités.",
+  "introduction": "Un service de recherche et de suivi des habitats, partenaire des cultivateurs, pêcheurs et autorités.",
+  "sections": [
+    {
+      "title": "Suivre les changements",
+      "body": "Équipes de terrain et habitants volontaires consignent observations de l’eau, cycles de croissance, prélèvements et perturbations. Les données comparables sont distinguées des anecdotes. Les chercheurs ne supposent pas une Faille lorsqu’un phénomène a une explication inconnue."
+    },
+    {
+      "title": "Préserver sans exclure",
+      "body": "Des zones de protection peuvent être reconnues par les autorités compétentes, après consultation des usagers et détenteurs de droits. Les professionnels étudient les alternatives, la restauration et les conséquences sur les emplois et approvisionnements."
+    },
+    {
+      "title": "Informer et former",
+      "body": "Le public reçoit des synthèses compréhensibles. Les étudiants et aventuriers participent à des observations encadrées, jamais au prélèvement dans une zone interdite. Aucun nouveau spécimen, habitat biologique précis ou profil 5d6 n’est ajouté."
+    }
+  ],
+  "links": [
+    "AUBE-010-LAC",
+    "AUBE-010-CONSEIL",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-CULTURES",
+    "AUBE-010-PECHE",
+    "AUBE-010-AVENTURES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Observatoire des eaux et du vivant cavernicole",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

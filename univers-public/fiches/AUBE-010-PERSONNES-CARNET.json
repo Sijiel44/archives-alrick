@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-010-PERSONNES-CARNET",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Nacrecombe — les sept visages du carnet",
+  "description": "Sept interlocuteurs urbains antérieurs conservés, avec leurs motivations et professions.",
+  "introduction": "Sept interlocuteurs urbains antérieurs conservés, avec leurs motivations et professions.",
+  "sections": [
+    {
+      "title": "Maëlen, Korrin et Sava",
+      "body": "Maëlen de la Rive-Sombre, médiatrice alfe, refuse la réduction de sa communauté à une seule langue. Korrin Perle-Ronde, pêcheuse et pilote, protège les jeunes poissons et connaît les courants. Sava des Cristaux, alchimiste, demande des résultats reproductibles."
+    },
+    {
+      "title": "Nirvella et Gorren",
+      "body": "Nirvella des Échos, interprète bénévole, signale ce qui ne se traduit pas mot à mot ; Gorren des Joncs, jardinier d’eau souterraine, connaît les cycles de croissance des plantes et champignons de ses installations. Aucun n’est spécialiste universel."
+    },
+    {
+      "title": "Selyr et Hedra",
+      "body": "Selyr des Deux Reflets, pilote alfe, défend les secteurs de reproduction et ne guide qu’avec les moyens appropriés. Hedra Mousse-d’Argent, soigneuse et cultivatrice naine, distingue les effets observés des légendes ; son amorce de rencontre évoque un lot destiné à un hôpital contaminé durant le transport ; la scène et sa cause restent ouvertes."
+    },
+    {
+      "title": "Rencontres et liberté",
+      "body": "Les sept profils urbains et les quatre villageois sont autonomes dans l’époque des Chroniques ; pas de rencontre antérieure avec Orin, mandat religieux ni relation familiale inventée. Les situations du carnet restent non jouées."
+    }
+  ],
+  "links": [
+    "AUBE-010-LANGUES",
+    "AUBE-010-PORT",
+    "AUBE-010-GALERIES",
+    "AUBE-010-JARDINS",
+    "AUBE-010-MOUSSELUNE",
+    "AUBE-010-RIVE-CENDRE",
+    "AUBE-010-AVENTURES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — les sept visages du carnet",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

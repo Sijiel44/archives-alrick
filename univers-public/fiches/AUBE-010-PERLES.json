@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-PERLES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Perles de caverne et arts nacrés",
+  "description": "Une filière de parures, d’objets de prestige et de savoir-faire associés aux perles attestées dans l’Atlas.",
+  "introduction": "Une filière de parures, d’objets de prestige et de savoir-faire associés aux perles attestées dans l’Atlas.",
+  "sections": [
+    {
+      "title": "Préserver la rareté",
+      "body": "Les perles de caverne constituent un produit emblématique. Les cultivateurs, pêcheurs et spécialistes déterminent les conditions d’accès et de renouvellement propres aux sites. Leur formation biologique exacte, leurs volumes et d’éventuelles variétés restent ouverts."
+    },
+    {
+      "title": "Un art de Nacrecombe",
+      "body": "Des ateliers réalisent incrustations, bijoux, couvre-reliures et objets cérémoniels. Les œuvres mêlent reflets laiteux, argent, verre et pierre polie. Le prestige d’un objet vient du travail et de sa provenance, pas d’un enchantement automatiquement acquis."
+    },
+    {
+      "title": "Les débouchés",
+      "body": "Les collectionneurs, architectes et commerçants étrangers peuvent commander des pièces sous contrat, avec certificats appropriés et respect des usages protégés. La production ne justifie pas d’épuiser un site."
+    }
+  ],
+  "links": [
+    "AUBE-010-LAC",
+    "AUBE-010-QUALITE",
+    "AUBE-010-ARTS",
+    "AUBE-010-ENTREPRISES",
+    "AUBE-010-RIVES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Perles de caverne et arts nacrés",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

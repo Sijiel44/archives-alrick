@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-SOIN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Maison des Soins Nacrés",
+  "description": "Un établissement de référence qui rapproche soins, formation et recherche sur les ressources de Nacrecombe.",
+  "introduction": "Un établissement de référence qui rapproche soins, formation et recherche sur les ressources de Nacrecombe.",
+  "sections": [
+    {
+      "title": "Soigner et accueillir",
+      "body": "Les praticiens accueillent les habitants, travailleurs et personnes adressées d’autres régions selon leurs capacités et professions. Ils adaptent l’accueil à chaque patient et coordonnent les services de proximité. Ils n’emploient pas un remède simplement parce qu’il a une origine prestigieuse."
+    },
+    {
+      "title": "Recherche et soins : deux responsabilités",
+      "body": "Les travaux de l’École d’Alchimie et du Grand Institut peuvent éclairer la pratique, mais toute nouvelle préparation nécessite validation appropriée, consentement et traçabilité. Les dossiers personnels restent confidentiels. Aucune guérison, recette ou capacité magique supplémentaire n’est instituée."
+    },
+    {
+      "title": "Rayonnement et formation",
+      "body": "Les résidences de perfectionnement accueillent soigneurs et pharmaciens d’autres établissements. Les compétences thermales de Dornaël et les autres futurs pôles médicaux restent complémentaires. L’établissement ne se substitue pas à la politique de santé du royaume."
+    }
+  ],
+  "links": [
+    "AUBE-010-ALCHIMIE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-QUALITE",
+    "AUBE-010-SERVICES",
+    "AUBE-003-SANTE",
+    "AUBE-004-DORNAEL",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/frontieres/dernier-secours.webp",
+    "alt": "Illustration d’ambiance : Maison des Soins Nacrés",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

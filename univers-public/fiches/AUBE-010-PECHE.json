@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-PECHE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Pêche et métiers des eaux profondes",
+  "description": "Une économie lacustre qui associe alimentation, artisanat et connaissance du milieu.",
+  "introduction": "Une économie lacustre qui associe alimentation, artisanat et connaissance du milieu.",
+  "sections": [
+    {
+      "title": "Les métiers",
+      "body": "Pilotes, pêcheurs, préparateurs alimentaires, inspecteurs et artisans des filets travaillent selon les secteurs et conditions permis. Les poissons profonds sont attestés, mais leur inventaire, saisons et abondance restent à documenter."
+    },
+    {
+      "title": "Les limites",
+      "body": "Les zones de reproduction, la navigation et les prises autorisées doivent être évaluées avec les populations et le suivi des eaux. Les autorités compétentes prennent les mesures de protection nécessaires ; les familles disposent de recours et d’alternatives."
+    },
+    {
+      "title": "À la table",
+      "body": "Korrin Perle-Ronde peut expliquer ses observations et demander aux PJ de consigner des indices. Une baisse de prise n’implique ni créature hostile ni Faille sans preuves."
+    }
+  ],
+  "links": [
+    "AUBE-010-LAC",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-NAVIGATION",
+    "AUBE-010-RIVES",
+    "AUBE-010-RIVE-CENDRE",
+    "AUBE-010-PERSONNES-CARNET",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : Pêche et métiers des eaux profondes",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

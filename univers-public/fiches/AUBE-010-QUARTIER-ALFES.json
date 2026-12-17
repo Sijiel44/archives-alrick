@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-QUARTIER-ALFES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Quartier des Alfes et la Maison des Deux Langues",
+  "description": "Un quartier de mémoire culturelle, d’éducation, de commerces et de logements, ouvert sans ségrégation.",
+  "introduction": "Un quartier de mémoire culturelle, d’éducation, de commerces et de logements, ouvert sans ségrégation.",
+  "sections": [
+    {
+      "title": "Une histoire partagée",
+      "body": "Le secteur conserve de nombreuses associations et familles liées aux cultures alfes, mais ne constitue pas un périmètre ethnique obligatoire. Les installations et commerces accueillent tous les habitants selon leurs usages et conditions."
+    },
+    {
+      "title": "La Maison des Deux Langues",
+      "body": "Le lieu du carnet propose traduction, bibliothèque et rencontres, avec plusieurs langues et traditions. Maëlen de la Rive-Sombre et Nirvella des Échos favorisent des échanges nuancés."
+    },
+    {
+      "title": "Une scène",
+      "body": "Une plaque de mémoire emploie une traduction refusée par son auteur. Les PJ recueillent son accord ou un texte alternatif, sans diffuser des récits privés par défaut."
+    }
+  ],
+  "links": [
+    "AUBE-010-QUARTIERS",
+    "AUBE-010-LANGUES",
+    "AUBE-010-MEMOIRE",
+    "AUBE-010-PERSONNES-CARNET",
+    "PEU-ALF-001",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Le Quartier des Alfes et la Maison des Deux Langues",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

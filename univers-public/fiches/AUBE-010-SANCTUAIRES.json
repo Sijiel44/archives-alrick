@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-SANCTUAIRES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Sanctuaires des Profondeurs et la Chambre des Paroles Basses",
+  "description": "Des espaces spirituels pluriels et un lieu de médiation de traditions différentes.",
+  "introduction": "Des espaces spirituels pluriels et un lieu de médiation de traditions différentes.",
+  "sections": [
+    {
+      "title": "Respecter les cavités et les personnes",
+      "body": "Les valeurs de chaque lieu varient selon histoire, tradition et droits reconnus. Il n’existe pas de religion unique des Alfes ni de sanctuaire alfe obligatoire. Les modalités d’accès et les pratiques appartiennent aux communautés et personnes concernées selon les règles communes."
+    },
+    {
+      "title": "La Chambre des Paroles Basses",
+      "body": "Le lieu de rencontre du carnet offre aux personnes volontaires un espace de discussion, de silence et de traduction. Il ne peut ni valider un culte par décret, ni se substituer aux juridictions en cas de litige."
+    },
+    {
+      "title": "Une scène",
+      "body": "Des artisans souhaitent exposer une copie d’une œuvre issue d’une cavité. Les PJ recherchent les autorités et personnes habilitées, et peuvent conclure qu’aucune exposition n’est appropriée."
+    }
+  ],
+  "links": [
+    "AUBE-010-QUARTIERS",
+    "AUBE-010-MEMOIRE",
+    "AUBE-010-CHARTE",
+    "AUBE-010-LANGUES",
+    "AUBE-003-RELIGIONS",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Les Sanctuaires des Profondeurs et la Chambre des Paroles Basses",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

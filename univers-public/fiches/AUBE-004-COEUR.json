@@ -30,6 +30,10 @@
     {
       "title": "Le pôle oriental",
       "body": "Keldrun organise le passage des biens et voyageurs, entretient sa tradition de défense et développe des savoirs de montagne, des loisirs d’hiver et un grand marché de services."
+    },
+    {
+      "title": "Le pôle des profondeurs",
+      "body": "Nacrecombe rayonne par les sciences souterraines, l’alchimie, les ressources rares et la qualité de vie de ses habitants. Ses institutions développent les connaissances dans le respect des usages vivants."
     }
   ],
   "links": [
@@ -51,7 +55,10 @@
     "AUBE-005-TORNGARD",
     "AUBE-009-KELDRUN",
     "AUBE-009-ECONOMIE",
-    "AUBE-009-TOURISME"
+    "AUBE-009-TOURISME",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-010-ECONOMIE",
+    "AUBE-010-INSTITUT"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",

@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-GALERIES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Galeries de Cristal et l’Atelier des Pigments Calmes",
+  "description": "Un secteur de recherche minérale, d’artisanat fin et d’exploitations autorisées.",
+  "introduction": "Un secteur de recherche minérale, d’artisanat fin et d’exploitations autorisées.",
+  "sections": [
+    {
+      "title": "Les métiers de la pierre",
+      "body": "Les salles publiques accueillent démonstrations de taille, vitrines de matières et expositions. Les ateliers de travail, sites de prélèvement et zones conservées restent séparés ; les accès exacts ne sont pas fixés."
+    },
+    {
+      "title": "L’Atelier des Pigments Calmes",
+      "body": "Le lieu du carnet conserve des échantillons documentés et mène des analyses pour les matériaux artistiques. Sava des Cristaux refuse les conclusions fondées sur les seules rumeurs."
+    },
+    {
+      "title": "Une scène",
+      "body": "Un lot d’échantillons arrive avec des descriptions incohérentes. Les PJ recueillent les pièces autorisées et demandent une contre-analyse ; ils ne déduisent pas de danger magique de la couleur."
+    }
+  ],
+  "links": [
+    "AUBE-010-QUARTIERS",
+    "AUBE-010-PIGMENTS",
+    "AUBE-010-CRISTAUX",
+    "AUBE-010-QUALITE",
+    "AUBE-010-PERSONNES-CARNET",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Les Galeries de Cristal et l’Atelier des Pigments Calmes",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

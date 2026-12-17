@@ -22,6 +22,10 @@
     {
       "title": "Une scène à jouer",
       "body": "Exemple de jeu : un projet de restauration à Nacrecombe confronte les traditions de conservation de deux associations. Les personnages peuvent trouver des solutions communes sans prétendre que tous les Alfes ou tous les Nains pensent de la même façon."
+    },
+    {
+      "title": "La culture de Nacrecombe",
+      "body": "Les mémoires naines et alfes se rencontrent autour de la Maison des Deux Langues, des métiers et des chartes d’usage de la ville. L’appartenance à un peuple ne détermine ni emploi, religion, langue unique ni position sur l’extraction."
     }
   ],
   "links": [
@@ -34,7 +38,10 @@
     "PEU-ORQ-001",
     "PEU-GOB-001",
     "PEU-NAH-001",
-    "CULT-MDA-001"
+    "CULT-MDA-001",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-010-MEMOIRE",
+    "AUBE-010-LANGUES"
   ],
   "art": {
     "src": "./media/peuples/nains.webp",

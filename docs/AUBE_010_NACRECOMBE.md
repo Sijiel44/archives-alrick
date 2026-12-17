@@ -1,0 +1,11 @@
+# AUBE-010 — Nacrecombe, la Cité des Mille Reflets
+
+## Mission et sources
+Prolonger la traversée des Sept Cités après Keldrun (PR #259). Sources publiques consultées : GEO-010, Atlas V02 v1.8 III §528–541 et XXI (via GEO-010), PEU-ALF-001, carnet et rencontres complémentaires de Nacrecombe, fiches de Mousselune et Rive-Cendre, AUBE-003/004 et dossiers urbains AUBE-006 à 009. Préserver les six quartiers et adresses, les deux villages, les sept PNJ urbains et quatre ruraux, les cinq quêtes urbaines préexistantes et quatre quêtes / deux contrats ruraux. Aucune rencontre historique d’Orin, parenté alfe/elfe, anatomie, origine de peuple, religion unique, nouvelle espèce, ressource magique à effet automatique ou connexion hydraulique certaine ne sont inventées.
+
+## Décisions et livrables
+36 nouvelles fiches publiques, cinq enrichissements sous codes existants. Métropole des sciences du vivant, de l’alchimie, de la médecine spécialisée, des matières rares et des arts nacrés. Conseil du Lac et des Galeries, Charte des usages vivants, Observatoire, Grand Institut des Sciences des Profondeurs, École supérieure d’Alchimie, Maison des Soins Nacrés, Bureau d’analyse. Quatre acteurs économiques indépendants ; neuf nouveaux PNJ et neuf amorces de jeu ouvertes. Art, tourisme, logement et services, sans assimiler les cités à une activité unique ni les habitants à leur peuple. La matière, l’attribution des créations, la qualité, les soins et la conservation sont distincts ; pas de recette, diagnostic, dose, sort, capacité ou règle chiffrée. Médias publics existants d’ambiance, pas de nouvelle illustration ni portrait officiel. Aucun plan, itinéraire, surface du lac, effectif, valeur de production ou tarif fixé.
+
+## Recette et intégration
+Dépend de la PR 259 (CI verte sur aa1c917). Reprendre les fiches existantes et la dernière version 67 du Site Chroniques. Contrôler les liens, les images, l’idempotence, le maintien des notices et le vérificateur de l’Atlas ; PR dédiée et CI sur le SHA final. Les archives de campagne et sauvegardes ne changent pas. La publication du Site est indépendante de la fusion de la PR.
+À transmettre à l’atelier Atlas : Dornaël, puis les autres ensembles du royaume ; à l’atelier Quêtes, les amorces et récompenses de formation sans règle supplémentaire.

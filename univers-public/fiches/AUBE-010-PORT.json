@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-010-PORT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Port du Lac Noir et le Comptoir des Cordages",
+  "description": "Quais de travail, abris de barques, entrepôts de rive et lieux d’accueil des bateliers.",
+  "introduction": "Quais de travail, abris de barques, entrepôts de rive et lieux d’accueil des bateliers.",
+  "sections": [
+    {
+      "title": "La ville des pilotes",
+      "body": "Les embarcations autorisées embarquent voyageurs et marchandises ; les quais distinguent zones de service, quais publics et secteurs fermés. Les responsables affichent les conditions d’accès et de circulation."
+    },
+    {
+      "title": "Le Comptoir des Cordages",
+      "body": "La guilde de bateliers du carnet rassemble pilotes, réparateurs et guides. Elle facilite formation, choix de contrats et médiation de terrain sans posséder le lac ni remplacer l’autorité. Korrin et Selyr conservent leur autonomie."
+    },
+    {
+      "title": "Une scène",
+      "body": "Un atelier reçoit une barque à réparer avant une fête. Les PJ aident à vérifier l’état du matériel et à prévenir les passagers d’un éventuel report."
+    }
+  ],
+  "links": [
+    "AUBE-010-QUARTIERS",
+    "AUBE-010-NAVIGATION",
+    "AUBE-010-PECHE",
+    "AUBE-010-RIVE-CENDRE",
+    "AUBE-010-PERSONNES-CARNET",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : Le Port du Lac Noir et le Comptoir des Cordages",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

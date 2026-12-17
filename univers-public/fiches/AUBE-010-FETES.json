@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-FETES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Nacrecombe — la Nuit des Mille Reflets et les tables du lac",
+  "description": "Des rendez-vous artistiques, scientifiques et gourmands, sans calendrier officiel chiffré.",
+  "introduction": "Des rendez-vous artistiques, scientifiques et gourmands, sans calendrier officiel chiffré.",
+  "sections": [
+    {
+      "title": "La Nuit des Mille Reflets",
+      "body": "Une fête contemporaine d’arts de rive : lanternes sur les places habitées, projections de couleur sur des façades autorisées, œuvres et musique. Les espaces fragiles restent obscurs et les participants préservent la circulation des habitants."
+    },
+    {
+      "title": "Les Rencontres des Profondeurs",
+      "body": "Chercheurs, élèves, cultivateurs et artistes présentent des travaux accessibles lors d’un rendez-vous international. Les résultats non confirmés demeurent présentés comme tels ; aucune démonstration n’accorde de diplôme."
+    },
+    {
+      "title": "Les tables du lac",
+      "body": "Cuisines souterraines, poissons autorisés, produits des jardins et denrées en provenance d’autres terroirs se rencontrent autour de fêtes et marchés. Les cuisiniers adaptent leurs menus, sans attribuer une cuisine obligatoire à chacune des origines."
+    }
+  ],
+  "links": [
+    "AUBE-010-ARTS",
+    "AUBE-010-TOURISME",
+    "AUBE-010-CULTURES",
+    "AUBE-010-PECHE",
+    "AUBE-010-INSTITUT",
+    "AUBE-010-RIVES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Nacrecombe — la Nuit des Mille Reflets et les tables du lac",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

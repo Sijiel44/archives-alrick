@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-010-LAC",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le grand lac de Nacrecombe",
+  "description": "L’étendue souterraine qui organise le paysage, la circulation et les ressources du bassin.",
+  "introduction": "L’étendue souterraine qui organise le paysage, la circulation et les ressources du bassin.",
+  "sections": [
+    {
+      "title": "Une lumière sur l’eau",
+      "body": "Le lac attesté par l’Atlas offre des berges habitables, des espaces de navigation reconnus et des zones laissées au repos. L’ambiance lumineuse vient des reflets, des lanternes et des matières polies ; aucune nouvelle propriété magique de l’eau n’est présumée."
+    },
+    {
+      "title": "Un système de bassins",
+      "body": "Courants, renouvellement des eaux, relief sous-marin, variations et zones de reproduction font l’objet de recherches. Leur profondeur, surface, source exacte et connexions avec Dornaël ou d’autres territoires restent inconnues. Les relevés autorisés n’impliquent pas un accès à toute caverne."
+    },
+    {
+      "title": "Les usages",
+      "body": "Pêche, transport, promenades, observation scientifique et activités culturelles cohabitent selon conditions. Le lac demeure un milieu vivant ; les interventions nécessitent évaluation plutôt que promesse de ressources illimitées."
+    }
+  ],
+  "links": [
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-NAVIGATION",
+    "AUBE-010-PECHE",
+    "AUBE-010-PERLES",
+    "AUBE-010-OUVRAGES",
+    "AUBE-010-PORT",
+    "AUBE-010-RIVES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : Le grand lac de Nacrecombe",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

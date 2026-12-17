@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-010-INSTITUT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Grand Institut des Sciences des Profondeurs",
+  "description": "Un centre international de recherche spécialisée : sciences du vivant, géologie, chimie et milieux aquatiques souterrains.",
+  "introduction": "Un centre international de recherche spécialisée : sciences du vivant, géologie, chimie et milieux aquatiques souterrains.",
+  "sections": [
+    {
+      "title": "Les départements",
+      "body": "Sciences des eaux et habitats ; cultures cavernicoles et biologie ; minéralogie et matériaux ; alchimie expérimentale et qualité ; conservation et sciences des usages. Ils travaillent ensemble sans transformer une étude en droit de prélèvement."
+    },
+    {
+      "title": "Les laboratoires et les collections",
+      "body": "Le personnel tient catalogues de provenance, observations, contre-analyses et collections conservées. Les résultats publics peuvent être reproduits par les spécialistes autorisés ; secrets professionnels et données des patients restent protégés."
+    },
+    {
+      "title": "Coopération internationale",
+      "body": "Les étudiants et chercheurs étrangers sont accueillis selon les cursus et conventions. À Skalor, la Grande Université transmet les savoirs généraux ; à Forgeciel, le grand Institut de recherche de Forgeciel développe outils et industrie. Nacrecombe se spécialise dans la matière rare et les milieux vivants."
+    },
+    {
+      "title": "Former et publier",
+      "body": "Bourses, cours, stages et résidences scientifiques sont possibles avec conventions et critères transparents. Les partenaires conservent leurs savoirs et droits. Aucun cercle magique, sort, capacité ou nouvelle règle mécanique ne découle automatiquement du diplôme."
+    }
+  ],
+  "links": [
+    "AUBE-010-ALCHIMIE",
+    "AUBE-010-QUALITE",
+    "AUBE-010-ECOLOGIE",
+    "AUBE-010-CRISTAUX",
+    "AUBE-010-PERSONNES-NOUVELLES",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-008-INSTITUT",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Grand Institut des Sciences des Profondeurs",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

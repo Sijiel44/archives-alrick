@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-010-ARTS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Les arts des Mille Reflets",
+  "description": "Une identité artistique mêlant lumière, matières nacrées, couleur, musique et sculpture.",
+  "introduction": "Une identité artistique mêlant lumière, matières nacrées, couleur, musique et sculpture.",
+  "sections": [
+    {
+      "title": "Des œuvres reconnaissables",
+      "body": "Des artisans associent pierre sculptée, surfaces réfléchissantes, incrustations de perles, pigments et métal. Les intérieurs mêlent argent doux, bleu profond, cuivre chaud et lumières ambrées. Les œuvres sont signées par leurs créateurs et ne définissent pas une apparence biologique des peuples."
+    },
+    {
+      "title": "Les arts sonores",
+      "body": "Musiciens et architectes explorent les résonances des salles autorisées. Les spectacles prennent en compte les voisins et la faune ; les cavités sacrées ou fragiles demeurent régies par leurs conditions d’accès."
+    },
+    {
+      "title": "Transmission",
+      "body": "Les ateliers et expositions ouvrent aux apprentis et marchands ; les collections documentent provenances et contributions. Les fêtes offrent aux habitants des occasions de créer plutôt que d’exhiber leurs traditions contre leur gré."
+    }
+  ],
+  "links": [
+    "AUBE-010-PERLES",
+    "AUBE-010-PIGMENTS",
+    "AUBE-010-CRISTAUX",
+    "AUBE-010-FETES",
+    "AUBE-010-MEMOIRE",
+    "AUBE-006-FACULTES",
+    "AUBE-010-NACRECOMBE",
+    "AUBE-004-NACRECOMBE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Les arts des Mille Reflets",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-010, 16 décembre 2026. Socle public : GEO-010 (Atlas V02 v1.8, III §528–541 et XXI), PEU-ALF-001 (fiche publique des Alfes souterrains), carnet de terrain et rencontres complémentaires de Nacrecombe, villages de Mousselune et Rive-Cendre ; dossiers AUBE-003/004. Les institutions, pratiques et personnages contemporains sont des créations pour les Chroniques, non des scènes d’Orin. Les amorces n’imposent aucune résolution.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}
