@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-011-ECOLE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "École supérieure d’ingénierie hydraulique et runique",
+  "description": "Un établissement de rayonnement mondial consacrant les sciences des eaux, des matériaux et des inscriptions à des ouvrages durables.",
+  "introduction": "Un établissement de rayonnement mondial consacrant les sciences des eaux, des matériaux et des inscriptions à des ouvrages durables.",
+  "sections": [
+    {
+      "title": "Les enseignements",
+      "body": "Hydrologie et mesures ; résistance des matériaux et hydraulique ; conception et entretien des réseaux ; gravure et contrôle runique ; prévention, droit des usages et économie du chantier. Les cursus avancés réunissent artisans, chercheurs et étudiants étrangers."
+    },
+    {
+      "title": "Des laboratoires à l’ouvrage",
+      "body": "Les modèles, pièces d’essai et relevés reproductibles font l’objet d’une revue. Le Clos des Runes accueille l’Atelier de la Goutte Mesurée, partenaire pratique de l’école, qui conserve son identité. Aucun diplôme ne confère automatiquement un sort, un effet ou un niveau."
+    },
+    {
+      "title": "Le réseau des sciences",
+      "body": "Skalor contribue aux savoirs fondamentaux et aux échanges académiques, Forgeciel aux matériaux et pièces, Nacrecombe à la qualité et aux milieux. Des formations de courte durée pour aventuriers enseignent lecture de plans, relevés et prudence."
+    }
+  ],
+  "links": [
+    "AUBE-011-OBSERVATOIRE",
+    "AUBE-011-RUNES",
+    "AUBE-011-CLOS",
+    "AUBE-011-METIERS",
+    "AUBE-006-SKALOR",
+    "AUBE-008-FORGECIEL",
+    "AUBE-010-INSTITUT",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : École supérieure d’ingénierie hydraulique et runique",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

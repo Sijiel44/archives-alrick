@@ -1,0 +1,58 @@
+{
+  "id": "AUBE-011-PERSONNES-CARNET",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Visages de Dornaël — les six figures du carnet",
+  "description": "Six habitants contemporains inspirés des personnages préparatoires, sans les transformer en personnes rencontrées par Orin.",
+  "introduction": "Six habitants contemporains inspirés des personnages préparatoires, sans les transformer en personnes rencontrées par Orin.",
+  "sections": [
+    {
+      "title": "Elyne Vhalor — architecte des eaux",
+      "body": "Ingénieure naine, consultante du Conseil des Sources. « Montrez-moi les deux saisons. » Elle peut sembler froide mais s’inquiète des hameaux aval ; une demande urgente de signature la met face à sa responsabilité."
+    },
+    {
+      "title": "Brokk Serre-Sceau — gardien des vannes",
+      "body": "Ancien technicien, protecteur des équipes de nuit. Il accorde plus de valeur à une conduite inspectée qu’à une rune rassurante. Il peut accueillir un apprenti comme un pair, mais refuse une ouverture non contrôlée."
+    },
+    {
+      "title": "Sélia des Brumes-Chaudes — hôtesse",
+      "body": "Elle accueille aussi bien les princes que les ouvriers. « La ville ne sera pas belle si ceux qui la font vivre doivent partir. » Elle cherche un partage des bénéfices du tourisme et des logements accessibles."
+    },
+    {
+      "title": "Taren Nol-Rune — graveur",
+      "body": "Brillant, impatient, prêt à revenir sur une erreur lorsqu’on l’écoute. Une mesure improbable lui donne une raison de demander de l’aide. Son intérêt est la preuve, pas la fraude automatique."
+    },
+    {
+      "title": "Aurielle des Lanternes — dévote du doute",
+      "body": "Elle voit la magie comme une responsabilité. « Une lumière offerte ne commande personne. » Elle refuse de faire passer son association pour un temple officiel et accueille les non-croyants sans exigence."
+    },
+    {
+      "title": "Hadrik des Basses-Eaux — voisin vigilant",
+      "body": "Porte-parole de fait, connaît les familles et lavoirs. Il ne s’oppose pas par principe aux travaux ; il demande qui en supporte les coûts et comment les voisins pourront continuer à vivre."
+    }
+  ],
+  "links": [
+    "AUBE-011-CONSEIL",
+    "AUBE-011-GARDE",
+    "AUBE-011-BASSIN",
+    "AUBE-011-CLOS",
+    "AUBE-011-LANTERNES",
+    "AUBE-011-BASSES",
+    "AUBE-011-AVENTURES",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Visages de Dornaël — les six figures du carnet",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

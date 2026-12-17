@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-011-ENERGIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La force des eaux — moulins et énergie des ouvrages",
+  "description": "Une économie de mouvement mécanique et de chaleur disponible, adaptée aux conditions locales.",
+  "introduction": "Une économie de mouvement mécanique et de chaleur disponible, adaptée aux conditions locales.",
+  "sections": [
+    {
+      "title": "Au travail",
+      "body": "Les moulins et systèmes de transmission contribuent à moudre, actionner des installations et alléger certaines tâches d’atelier. Les entreprises de mécanique se spécialisent dans leurs pièces et leur entretien. L’eau utilisée doit être rendue compatible avec les autres usages."
+    },
+    {
+      "title": "La chaleur et les bains",
+      "body": "Les établissements gèrent les sources disponibles, l’isolation et les besoins de chauffe selon leurs installations. Des spécialistes examinent la récupération de chaleur lorsque cela est pertinent ; une source chaude ne prouve pas une centrale géothermique."
+    },
+    {
+      "title": "Évaluer avant de construire",
+      "body": "Les projets comparent contraintes du site, service rendu, usages aval et coûts d’entretien. Aucune capacité de production, réseau électrique ou technologie nouvelle n’est présumée."
+    }
+  ],
+  "links": [
+    "AUBE-011-OUVRAGES",
+    "AUBE-011-DARSE",
+    "AUBE-011-ECONOMIE",
+    "AUBE-011-THERMES",
+    "AUBE-008-FORGECIEL",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : La force des eaux — moulins et énergie des ouvrages",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

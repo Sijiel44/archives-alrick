@@ -42,6 +42,10 @@
     {
       "title": "Découvrir Nacrecombe",
       "body": "Le parcours associe les rives, les collections ouvertes, les arts nacrés, les ateliers et les jardins d’exposition. Les visites suivent les conditions d’accès du milieu ; aucun tracé géographique précis n’est imposé."
+    },
+    {
+      "title": "Découvrir Dornaël",
+      "body": "Le séjour peut faire découvrir les bains, les lanternes, les formations, les ouvrages ouverts et les villages. Les guides et les services locaux précisent les accès ; aucun itinéraire géographique, horaire ou distance précise n’est présumé."
     }
   ],
   "links": [
@@ -68,7 +72,10 @@
     "AUBE-009-SPORTS",
     "AUBE-010-NACRECOMBE",
     "AUBE-010-TOURISME",
-    "AUBE-010-ARTS"
+    "AUBE-010-ARTS",
+    "AUBE-011-DORNAEL",
+    "AUBE-011-TOURISME",
+    "AUBE-011-AVENTURES"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-011-QUALITE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Le Bureau des Eaux et des Ouvrages de Dornaël",
+  "description": "Un service de contrôle des installations, de la salubrité et de la publication des inspections.",
+  "introduction": "Un service de contrôle des installations, de la salubrité et de la publication des inspections.",
+  "sections": [
+    {
+      "title": "Des eaux distinctes",
+      "body": "Eau de boisson, de bains, de culture et de travail n’ont pas les mêmes exigences. Les services surveillent et entretiennent les réseaux appropriés, documentent les défauts et informent les usagers."
+    },
+    {
+      "title": "La responsabilité des exploitants",
+      "body": "Les laboratoires et inspecteurs peuvent demander des vérifications indépendantes. Les exploitants corrigent les anomalies et les autorités compétentes déterminent les conditions de reprise. Les rejets d’ateliers, eaux usées et milieux naturels relèvent de mesures distinctes."
+    },
+    {
+      "title": "Un fonctionnement commun",
+      "body": "Le Bureau travaille avec la Garde des Écluses, les thermiers et le Conseil des Sources ; Nacrecombe constitue un partenaire spécialisé possible. Le service ne présume pas la potabilité ou l’effet thérapeutique d’une source parce qu’elle est claire ou magique."
+    }
+  ],
+  "links": [
+    "AUBE-011-DROITS",
+    "AUBE-011-GARDE",
+    "AUBE-011-THERMES",
+    "AUBE-011-SERVICES",
+    "AUBE-010-QUALITE",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Le Bureau des Eaux et des Ouvrages de Dornaël",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

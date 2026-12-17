@@ -22,6 +22,10 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Un conflit d’usage oppose un moulin, des thermes et des exploitations en aval. Les PJ peuvent étudier les besoins et proposer une convention. La relation avec Valbrume sera détaillée dans son dossier."
+    },
+    {
+      "title": "La grande cité contemporaine",
+      "body": "Le dossier complet développe les sept quartiers, l’ingénierie et les runes appliquées, les thermes, les institutions, les villages et les habitants. La cité est un centre mondial de compétences et d’hospitalité ; elle ne possède pas toutes les eaux et n’impose aucune pratique religieuse."
     }
   ],
   "links": [
@@ -29,7 +33,13 @@
     "AUBE-004-COEUR",
     "REG-MDA-003",
     "REG-VAL-001",
-    "AUBE-004-EAUX"
+    "AUBE-004-EAUX",
+    "AUBE-011-DORNAEL",
+    "AUBE-011-ECONOMIE",
+    "AUBE-011-ECOLE",
+    "AUBE-011-QUARTIERS",
+    "AUBE-011-BRUMECAILLE",
+    "AUBE-011-CLAIR-REFLET"
   ],
   "art": {
     "src": "./media/regions/trois-fleuves.webp",

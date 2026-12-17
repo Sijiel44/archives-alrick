@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-011-CLAIR-REFLET",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Clair-Reflet — verre et bains de village",
+  "description": "Village associé de thermalisme de proximité, de verrerie et d’hospitalité.",
+  "introduction": "Village associé de thermalisme de proximité, de verrerie et d’hospitalité.",
+  "sections": [
+    {
+      "title": "Les habitants d’abord",
+      "body": "Des bains modestes et des ateliers de verriers accueillent résidents et visiteurs. À l’auberge Les Trois Serviettes, les voyageurs découvrent les conditions de séjour et les métiers de la vallée, sans privatiser le village."
+    },
+    {
+      "title": "Léora Verre-Doux et Torrik des Bains",
+      "body": "Léora, verrière elfe, refuse qu’une pièce d’atelier soit vendue comme relique magique sans preuve. Torrik, intendant nain, défend la possibilité de bains abordables malgré les coûts d’entretien."
+    },
+    {
+      "title": "Contrats du carnet",
+      "body": "La source réservée : comprendre une réservation exclusive et chercher un accord. Les éclats nocturnes : recueillir les témoignages et examiner les pièces à la lumière du jour. Les visiteurs de la rive : accompagner des visiteurs dans les zones accessibles ; une rencontre de faune dépend du lieu et des profils existants. Les récompenses restent à négocier."
+    }
+  ],
+  "links": [
+    "AUBE-011-THERMES",
+    "AUBE-011-FETES",
+    "AUBE-011-TOURISME",
+    "AUBE-011-DROITS",
+    "AUBE-011-AVENTURES",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Clair-Reflet — verre et bains de village",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

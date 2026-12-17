@@ -26,6 +26,10 @@
     {
       "title": "Le pôle spécialisé de Nacrecombe",
       "body": "La Maison des Soins Nacrés et l’École supérieure d’Alchimie contribuent aux soins, à la recherche et à la formation continue selon compétences distinctes, sans monopoliser la médecine du royaume ni promettre des effets non attestés."
+    },
+    {
+      "title": "Les thermes de Dornaël",
+      "body": "La Maison des Thermes distingue bien-être, accueil et soins dispensés par des professionnels compétents. Elle contribue à la qualité des services et à l’accès des habitants, en complément des spécialités de Nacrecombe. Aucun effet thérapeutique magique inédit n’est promis."
     }
   ],
   "links": [
@@ -38,7 +42,10 @@
     "AUBE-010-NACRECOMBE",
     "AUBE-010-SOIN",
     "AUBE-010-ALCHIMIE",
-    "AUBE-010-QUALITE"
+    "AUBE-010-QUALITE",
+    "AUBE-011-DORNAEL",
+    "AUBE-011-THERMES",
+    "AUBE-011-QUALITE"
   ],
   "art": {
     "src": "./media/peuples/alfes-souterrains.webp",

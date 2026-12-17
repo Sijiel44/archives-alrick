@@ -22,6 +22,10 @@
     {
       "title": "À la table",
       "body": "La gestion commune des eaux peut s’appuyer sur des conventions entre territoires. En jeu, les PJ peuvent recueillir des observations et proposer des solutions ; les distances, débits et volumes de stockage restent à mesurer."
+    },
+    {
+      "title": "Dornaël et la coopération des bassins",
+      "body": "L’Observatoire des Glaciers et des Premières Eaux et le Conseil des Sources organisent étude et dialogue avec les vallées. Le lien attesté concernant une partie des bassins de Valbrume ne certifie pas les autres connexions hydrologiques."
     }
   ],
   "links": [
@@ -30,7 +34,12 @@
     "AUBE-004-VALBRUME",
     "AUBE-004-NACRECOMBE",
     "AUBE-004-RIVECLAIRE",
-    "AUBE-004-FROIDES-RIVES"
+    "AUBE-004-FROIDES-RIVES",
+    "AUBE-011-DORNAEL",
+    "AUBE-011-EAUX",
+    "AUBE-011-VALBRUME",
+    "AUBE-011-DROITS",
+    "AUBE-011-OBSERVATOIRE"
   ],
   "art": {
     "src": "./media/regions/trois-fleuves.webp",

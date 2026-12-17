@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-011-SANCTUAIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Sanctuaire des Premières Eaux",
+  "description": "Le lieu mémoriel et spirituel du quartier du même nom, dédié à la responsabilité envers les eaux et les communautés.",
+  "introduction": "Le lieu mémoriel et spirituel du quartier du même nom, dédié à la responsabilité envers les eaux et les communautés.",
+  "sections": [
+    {
+      "title": "La mémoire des saisons",
+      "body": "Les familles y conservent récits de crues, œuvres, serments familiaux et souvenirs des métiers de secours. Les témoignages demeurent distingués des événements documentés. Les traditions du sanctuaire respectent les différents cultes reconnus et la liberté de conscience."
+    },
+    {
+      "title": "Une place dans la cité",
+      "body": "Le lieu reçoit des visiteurs selon consentement et règles d’accès, organise des moments de transmission et des commémorations. Les droits d’eau se décident dans les institutions compétentes, non par une bénédiction."
+    },
+    {
+      "title": "Un lien, pas une absorption",
+      "body": "Les Lanternes d’Orin peuvent participer à une œuvre de mémoire sur invitation ; le sanctuaire n’est pas une antenne automatique de leur tradition."
+    }
+  ],
+  "links": [
+    "AUBE-011-DROITS",
+    "AUBE-011-LANTERNES",
+    "AUBE-011-FETES",
+    "AUBE-011-QUARTIERS",
+    "AUBE-003-RELIGIONS",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Sanctuaire des Premières Eaux",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -22,6 +22,10 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Les joueurs accompagnent une commande de chantier ou une mission de conservation du patrimoine. L’Hirondelle de Sören et La Flèche de Valbrume d’Édric restent des navires distincts dans les futurs dossiers."
+    },
+    {
+      "title": "Coopérer avec Dornaël",
+      "body": "La Cité des Premières Eaux travaille avec les communautés amont et aval sur les observations, besoins et ouvrages des bassins liés à Valbrume. La rivalité de prestige et d’usage n’efface ni les institutions propres de Valbrume ni son identité maritime."
     }
   ],
   "links": [
@@ -29,7 +33,10 @@
     "AUBE-004-SUD",
     "REG-VAL-001",
     "CULT-VAL-001",
-    "AUBE-004-EAUX"
+    "AUBE-004-EAUX",
+    "AUBE-011-DORNAEL",
+    "AUBE-011-VALBRUME",
+    "AUBE-011-CONSEIL"
   ],
   "art": {
     "src": "./media/cultures/chantiers-de-valbrume.webp",

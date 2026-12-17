@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-011-SERVICES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Vivre à Dornaël — logement, mobilité et services",
+  "description": "Une métropole habitable pour les familles, les travailleurs, les étudiants et les visiteurs.",
+  "introduction": "Une métropole habitable pour les familles, les travailleurs, les étudiants et les visiteurs.",
+  "sections": [
+    {
+      "title": "Une ville à plusieurs niveaux",
+      "body": "Escaliers, passages couverts et itinéraires de service relient les quartiers selon leur implantation. Les travaux d’accessibilité et d’entretien tiennent compte de la mobilité, du gel et de la sécurité des usagers. Aucun plan précis n’est homologué."
+    },
+    {
+      "title": "Les services du quotidien",
+      "body": "Logements, écoles, marchés, lavoirs, dispensaires et lieux de rencontre reçoivent une attention égale aux monuments. Les réseaux d’eau, de chauffage disponible et d’assainissement sont entretenus selon conditions."
+    },
+    {
+      "title": "Habiter une ville recherchée",
+      "body": "Le Conseil écoute les habitants concernés par les rénovations et changements d’usage. Des dispositifs contemporains de logement abordable, d’apprentissage et d’accès aux bains peuvent être mis en place dans le droit commun, sans tarifs ni droits absolus inventés."
+    }
+  ],
+  "links": [
+    "AUBE-011-BASSES",
+    "AUBE-011-TERRASSES",
+    "AUBE-011-THERMES",
+    "AUBE-011-QUALITE",
+    "AUBE-003-LOGEMENT",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Vivre à Dornaël — logement, mobilité et services",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

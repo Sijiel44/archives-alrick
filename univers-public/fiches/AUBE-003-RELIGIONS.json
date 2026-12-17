@@ -22,6 +22,10 @@
     {
       "title": "Une scène à jouer",
       "body": "En jeu : des habitants organisent une fête commune autour de plusieurs sanctuaires. Les PJ peuvent assurer l’accueil, proposer une œuvre, aider un pèlerin ou résoudre un différend d’usage d’une place publique."
+    },
+    {
+      "title": "Une expression locale : les Lanternes d’Orin",
+      "body": "Dornaël accueille une tradition volontaire de dévotion et de création, particulièrement présente chez certains artisans. Elle ne constitue ni un culte obligatoire ni un sanctuaire fondé ou visité par Orin en séance attestée."
     }
   ],
   "links": [
@@ -30,7 +34,10 @@
     "LORE-D18-02",
     "CULT-MDA-001",
     "AUBE-002-DROITS",
-    "AUBE-003-HOSPITALITE"
+    "AUBE-003-HOSPITALITE",
+    "AUBE-011-DORNAEL",
+    "AUBE-011-LANTERNES",
+    "AUBE-011-SANCTUAIRE"
   ],
   "art": {
     "src": "./media/portraits/puissance-bregan-v01.webp",

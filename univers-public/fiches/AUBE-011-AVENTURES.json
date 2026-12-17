@@ -1,0 +1,74 @@
+{
+  "id": "AUBE-011-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Dornaël — missions et contrats des Premières Eaux",
+  "description": "Des aventures indépendantes de bas niveau : enquêtes, culture, apprentissage, logistique et médiation.",
+  "introduction": "Des aventures indépendantes de bas niveau : enquêtes, culture, apprentissage, logistique et médiation.",
+  "sections": [
+    {
+      "title": "Le niveau impossible / Le relevé des deux hivers",
+      "body": "Taren et Irméa disposent de relevés discordants. Vérifier dates, copies, témoins et conditions de mesure ; présenter ce qui est sûr, sans manipulation d’un ouvrage en service. Récompense possible : cours de lecture des relevés et prêt d’instruments."
+    },
+    {
+      "title": "Le droit des vallées / La vanne aux deux maîtres",
+      "body": "Une demande d’usage et deux versions d’un accord soulèvent un différend. Consulter les habitants, identifier les documents et préparer une audience. Récompense possible : rémunération de recherche ou initiation à la lecture des contrats."
+    },
+    {
+      "title": "La nuit du dégel / La crue des lumières",
+      "body": "Les niveaux deviennent préoccupants pendant une veillée. Transmettre les alertes et aider les agents à informer les visiteurs et à guider les personnes vers les accès ouverts. Récompense possible : hébergement et atelier de prévention."
+    },
+    {
+      "title": "Le bain et la source / Le lavoir en sursis",
+      "body": "Sélia et Hadrik cherchent à maintenir des services de proximité pendant des changements d’usage. Enquêter sur les besoins et les alternatives accessibles ; laisser les usagers et autorités choisir. Récompense : accès à une formation d’accueil ou à des services convenus."
+    },
+    {
+      "title": "Les lanternes sous la glace / La lumière que personne n’a bénie",
+      "body": "Véla veut retrouver l’origine des pièces exposées ; Aurielle souhaite que personne ne prétende à une bénédiction sans preuve. Interroger les commanditaires, consulter les quittances, proposer une présentation honnête. Récompense : initiation à la verrerie ou lanterne artisanale ordinaire."
+    },
+    {
+      "title": "Le lot des Résurgences",
+      "body": "Dagram attend des pièces dont les étiquettes se sont séparées. Comparer les registres et lots hors service, contacter les fournisseurs et organiser la livraison. Récompense : outils ordinaires ou apprentissage de mécanique."
+    },
+    {
+      "title": "Les pas sur l’aqueduc / Le convoi du dégel",
+      "body": "Un itinéraire est fermé et un groupe de voyageurs attend. Retrouver guide et avis officiel, proposer une solution autorisée, aider avec les bagages. Récompense : carte de service non officielle, frais et initiation à l’orientation."
+    },
+    {
+      "title": "Le bleu des pigments / Le serment des apprentis",
+      "body": "Un atelier cherche à expliquer un changement de couleur sans accuser un élève. Observer sans toucher les substances, recueillir et transmettre les faits ; une contre-analyse appartient aux professionnels. Récompense : cours de qualité ou stage encadré."
+    },
+    {
+      "title": "La source oubliée / La rumeur d’une lanterne divine",
+      "body": "Deux amorces distinctes : une étude de bassin rencontre des usages locaux non consignés ; une veillée fait naître des interprétations divergentes. Écouter, documenter, distinguer preuve et croyance. Récompense : frais, accès encadré aux archives et reconnaissance locale."
+    },
+    {
+      "title": "Partir vers les villages",
+      "body": "Brumecaille et Clair-Reflet proposent chacun deux petites quêtes et un contrat de guilde dans leurs fiches. Les scénarios sont indépendants, non joués ; aucun prix, XP, seuil 5d6, sort ou issue n’est imposé. Le MJ utilise les règles et profils existants et convient de la récompense avec le groupe."
+    }
+  ],
+  "links": [
+    "AUBE-011-BRUMECAILLE",
+    "AUBE-011-CLAIR-REFLET",
+    "AUBE-011-PERSONNES-CARNET",
+    "AUBE-011-PERSONNES-NOUVELLES",
+    "AUBE-011-GARDE",
+    "AUBE-011-LANTERNES",
+    "AUBE-011-METIERS",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Dornaël — missions et contrats des Premières Eaux",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

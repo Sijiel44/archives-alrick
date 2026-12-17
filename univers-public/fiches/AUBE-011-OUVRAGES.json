@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-011-OUVRAGES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les grands ouvrages hydrauliques de Dornaël",
+  "description": "Captages, aqueducs, réservoirs, écluses et réseaux de service forment un patrimoine technique en activité.",
+  "introduction": "Captages, aqueducs, réservoirs, écluses et réseaux de service forment un patrimoine technique en activité.",
+  "sections": [
+    {
+      "title": "Les cinq ensembles",
+      "body": "La Source-Haute rassemble les captages surveillés ; les aqueducs aériens traversent des dénivelés ; les retenues de crise amortissent les variations ; la Darse des Résurgences abrite moulins et vannes ; les Basses-Eaux accueillent services et exutoires. Ce sont des ensembles d’usage, non un tracé certifié."
+    },
+    {
+      "title": "Construire et entretenir",
+      "body": "Plans, accès pour contrôle, matériaux remplaçables et essais sur maquette précèdent l’ouverture. Les bureaux d’ouvrage enregistrent défauts et responsables. Les contrats de maintenance financent les métiers autant que les grandes constructions."
+    },
+    {
+      "title": "Sécurité du public",
+      "body": "Les ouvrages sensibles possèdent des procédures locales et des accès autorisés ; les spécialistes contrôlent avant remise en service. Les interventions dangereuses restent aux équipes qualifiées ; une rune n’exonère jamais du contrôle physique."
+    }
+  ],
+  "links": [
+    "AUBE-011-EAUX",
+    "AUBE-011-GARDE",
+    "AUBE-011-ENERGIE",
+    "AUBE-011-RUNES",
+    "AUBE-011-QUALITE",
+    "AUBE-011-METIERS",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Les grands ouvrages hydrauliques de Dornaël",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-011-VALBRUME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Dornaël et Valbrume — les eaux de la montagne et de la mer",
+  "description": "Deux pôles complémentaires liés par une partie des eaux et par des intérêts économiques parfois divergents.",
+  "introduction": "Deux pôles complémentaires liés par une partie des eaux et par des intérêts économiques parfois divergents.",
+  "sections": [
+    {
+      "title": "Une relation attestée",
+      "body": "L’Atlas indique qu’une partie des bassins de Dornaël nourrit le système fluvial de Valbrume. Le débit, les réservoirs et les décisions amont peuvent donc affecter des usages aval ; toutes les eaux de Valbrume ne sont pas attribuées à Dornaël."
+    },
+    {
+      "title": "La coopération contemporaine",
+      "body": "La Chambre des Deux Bassins accueille des délégations et échanges de relevés. Dornaël apporte expertise de montagne ; Valbrume connaît ses ports, fleuves, navires et métiers riverains. Les décisions restent prises par les autorités compétentes avec les communautés affectées."
+    },
+    {
+      "title": "Rivalités constructives",
+      "body": "Un projet de retenue, une saison touristique ou une demande industrielle peuvent susciter des désaccords. La transparence des coûts, la consultation et des accords révisables valent mieux qu’une prétendue propriété de l’eau. Pas de traité historique ni de nouvelle guerre inventés."
+    }
+  ],
+  "links": [
+    "AUBE-011-DROITS",
+    "AUBE-011-CONSEIL",
+    "AUBE-011-SOURCE-HAUTE",
+    "AUBE-004-VALBRUME",
+    "REG-VAL-001",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Dornaël et Valbrume — les eaux de la montagne et de la mer",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}
