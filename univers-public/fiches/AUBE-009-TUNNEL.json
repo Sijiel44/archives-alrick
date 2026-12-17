@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-009-TUNNEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le passage commercial distinct — dossier d’aménagement",
+  "description": "Une ambition historique et un sujet d’aménagement toujours distinct de la carte des routes effectivement ouvertes.",
+  "introduction": "Une ambition historique et un sujet d’aménagement toujours distinct de la carte des routes effectivement ouvertes.",
+  "sections": [
+    {
+      "title": "Le dossier de Sigrun",
+      "body": "Dans A39-06 et CB42, un tunnel distinct et des bastions sont envisagés. Il s’agit d’un projet, pas de la description d’un ouvrage achevé."
+    },
+    {
+      "title": "L’époque des Chroniques",
+      "body": "La cité sépare les espaces de traitement, les horaires et procédures des activités civiles et de défense autant que possible, avec les infrastructures établies. Un passage entièrement distinct peut être examiné pour répondre aux besoins de capacité. Son tracé, sa date de mise en service et même sa réalisation définitive ne sont pas fixés dans ce lot."
+    },
+    {
+      "title": "À instruire avant toute ouverture",
+      "body": "Études de terrain, environnement, financement des travaux, droits d’usage, consentements, entretien et secours doivent être documentés. En jeu, les PJ peuvent contribuer à la consultation ou aux relevés autorisés ; ils ne vendent pas de droits de passage inexistants."
+    }
+  ],
+  "links": [
+    "AUBE-009-SIGRUN",
+    "AUBE-009-CONSEIL",
+    "AUBE-009-DOUANES",
+    "AUBE-009-LOGISTIQUE",
+    "PER-CB42-SIGRUN-VAREK",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Illustration d’ambiance : Le passage commercial distinct — dossier d’aménagement",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

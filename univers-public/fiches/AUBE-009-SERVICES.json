@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-009-SERVICES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Keldrun — les services et la vie quotidienne",
+  "description": "Vivre, étudier et élever une famille dans une grande cité de haute montagne.",
+  "introduction": "Vivre, étudier et élever une famille dans une grande cité de haute montagne.",
+  "sections": [
+    {
+      "title": "La ville habitée",
+      "body": "Les marchés alimentaires, écoles, cabinets de soins, ateliers de réparation, bibliothèques et logements desservis par des cheminements entretenus sont indispensables. Les espaces publics restent accueillants aux personnes qui ne travaillent ni dans la défense ni dans le transport."
+    },
+    {
+      "title": "Le confort en hiver",
+      "body": "Les maisons et établissements prévoient protection contre le vent, chaleur, accès à l’eau et entretien. Les crèches, écoles et services de proximité adaptent leur organisation aux conditions difficiles. Les autorités appliquent les mêmes droits aux habitants quels que soient leurs métiers."
+    },
+    {
+      "title": "Loisirs et santé",
+      "body": "Les salles de sport, promenades, cafés et maisons communes accompagnent les équipements de secours et de santé. Les professionnels qualifiés prennent en charge les accidents ; des loisirs ne doivent pas isoler les quartiers habités."
+    }
+  ],
+  "links": [
+    "AUBE-009-VETERANS",
+    "AUBE-009-TOURISME",
+    "AUBE-009-SPORTS",
+    "AUBE-009-SECOURS",
+    "AUBE-009-ECONOMIE",
+    "AUBE-003-SOCIETE",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Keldrun — les services et la vie quotidienne",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

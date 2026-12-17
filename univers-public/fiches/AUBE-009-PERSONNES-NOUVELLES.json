@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-009-PERSONNES-NOUVELLES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Keldrun — nouveaux visages des cimes",
+  "description": "Huit nouveaux interlocuteurs indépendants, liés à la ville contemporaine.",
+  "introduction": "Huit nouveaux interlocuteurs indépendants, liés à la ville contemporaine.",
+  "sections": [
+    {
+      "title": "Maëra Vire-Crête et Dorian Trois-Reçus",
+      "body": "Maëra, humaine, coordonne le Conseil des Passages ; elle publie les décisions même quand elles sont impopulaires. Dorian, nain, responsable de l’accueil administratif, veut rendre les notices compréhensibles et supporte mal les raccourcis procéduraux. Leur coopération n’est pas un lien familial."
+    },
+    {
+      "title": "Seldrik Givrethane et Méline Haut-Ruban",
+      "body": "Seldrik, nain, enseigne la responsabilité du commandement à l’Académie ; il préfère une erreur reconnue à un élève brillant et dissimulateur. Méline, elfe, coordonne les secours civils ; elle refuse les sorties sans information suffisante et travaille avec Sibra."
+    },
+    {
+      "title": "Varkel Main-d’Étape et Noëlie Courte-Luge",
+      "body": "Varkel, orque, dirige les Messageries du Vent-Clair ; il souhaite stabiliser les emplois saisonniers. Noëlie, gnome, met au point des équipements de glisse aux Ateliers du Pas-Sûr et veut que les apprentis puissent réparer leurs propres outils."
+    },
+    {
+      "title": "Tessa Brin-de-Laine et Korrak Veille-Neige",
+      "body": "Tessa, humaine, anime la Coopérative des Greniers du Col et compare les besoins des villages avec les capacités disponibles. Korrak, gobelin, éducateur sportif, défend l’accès aux loisirs des enfants et accueille les visiteurs sans garantie de compétition."
+    },
+    {
+      "title": "Leur liberté",
+      "body": "Chaque interlocuteur peut recruter, former, refuser ou orienter les PJ selon ses moyens. Aucun n’est descendant, agent ou allié d’Orin par défaut. Aucun profil mécanique ni portrait officiel n’est fixé."
+    }
+  ],
+  "links": [
+    "AUBE-009-CONSEIL",
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-SECOURS",
+    "AUBE-009-SPORTS",
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-AVENTURES",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Keldrun — nouveaux visages des cimes",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

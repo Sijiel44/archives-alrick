@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-009-FETES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Keldrun — fêtes, marchés et rencontres des cimes",
+  "description": "Un calendrier vivant, sans date précise imposée au calendrier du monde.",
+  "introduction": "Un calendrier vivant, sans date précise imposée au calendrier du monde.",
+  "sections": [
+    {
+      "title": "Veillée des Passages",
+      "body": "Les habitants échangent recettes, récits de voyage et objets de métier. Des familles venues d’autres régions présentent leurs traditions si elles le souhaitent. Le programme ne dépend pas de l’appartenance à un culte."
+    },
+    {
+      "title": "Jeux des Hautes-Cimes",
+      "body": "Les écoles et clubs accueillent des rencontres sportives ; des guides garantissent les conditions de pratique et peuvent interrompre une activité. Une victoire ne confère pas de pouvoir particulier."
+    },
+    {
+      "title": "Les Noms Rendus",
+      "body": "La commémoration de la protection des personnes, distincte des fêtes commerciales et sportives, accueille les récits et corrections des familles. Aucun hommage public ne contraint à révéler une histoire intime."
+    }
+  ],
+  "links": [
+    "AUBE-009-HISTOIRE",
+    "AUBE-009-SPORTS",
+    "AUBE-009-MARCHE",
+    "AUBE-009-VETERANS",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Keldrun — fêtes, marchés et rencontres des cimes",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

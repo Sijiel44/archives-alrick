@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-009-QUARTIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les six quartiers de Keldrun",
+  "description": "Une lecture des secteurs du carnet de terrain, prolongée dans les Chroniques.",
+  "introduction": "Une lecture des secteurs du carnet de terrain, prolongée dans les Chroniques.",
+  "sections": [
+    {
+      "title": "Les quartiers hauts",
+      "body": "Citadelle du Col : mémoire et défense ; Douanes Hautes : documents et recours ; Marché des Caravanes : commerce et cultures venues d’ailleurs. Les noms sont conservés sans tracer de frontière ni d’ordre géographique."
+    },
+    {
+      "title": "Les quartiers de vie",
+      "body": "Faubourg des Éleveurs : bêtes de bât et métiers ; Quartier des Vétérans : foyers, mémoire et soins ; Relais-Bas : transit, repos et réparations. Chacun accueille logements, familles et métiers divers."
+    },
+    {
+      "title": "Se déplacer",
+      "body": "Les centres de service sont identifiables pour les voyageurs. Les chemins publics, zones fermées et moyens de déplacement dépendent du service et de la saison. Le schéma antérieur n’est pas une carte."
+    }
+  ],
+  "links": [
+    "AUBE-009-CITADELLE",
+    "AUBE-009-QUARTIER-DOUANES",
+    "AUBE-009-MARCHE",
+    "AUBE-009-FAUBOURG",
+    "AUBE-009-VETERANS",
+    "AUBE-009-RELAIS-BAS",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance : Les six quartiers de Keldrun",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

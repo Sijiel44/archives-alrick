@@ -1,0 +1,74 @@
+{
+  "id": "AUBE-009-KELDRUN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Keldrun — la Porte de l’Est",
+  "description": "Une métropole des passages, du secours alpin, de la défense et du commerce international.",
+  "introduction": "Une métropole des passages, du secours alpin, de la défense et du commerce international.",
+  "sections": [
+    {
+      "title": "La cité des portes ouvertes",
+      "body": "Keldrun surveille les grands cols orientaux. Ses remparts de granit, ses toits pentus et les halles couvertes forment une ville où l’on entend autant les sabots et les roues que les cloches de veille. Des familles de toutes origines s’y installent pour les écoles, les métiers, les marchés et la qualité des services."
+    },
+    {
+      "title": "Une grande capitale logistique",
+      "body": "Aldhammar finance et arbitre les affaires, Forgeciel conçoit et produit, Skalor transmet les savoirs, Torngard gouverne ; Keldrun organise le mouvement des biens, des personnes et les services qui permettent de franchir les montagnes. Elle n’est ni la capitale politique ni une place exclusivement militaire."
+    },
+    {
+      "title": "Un pouvoir au service du passage",
+      "body": "Gardes civiles, douanes, défense, secours et transporteurs coopèrent sans confondre leurs mandats. Les décisions de fermeture sont motivées, les recours accessibles et les protections accordées sans distinction collective."
+    },
+    {
+      "title": "Une ville que l’on visite pour elle-même",
+      "body": "Les sports d’hiver, les refuges, les marchés étrangers, les promenades au pied des fortifications et les écoles de montagne donnent à Keldrun une renommée internationale. Le visiteur peut étudier sans s’enrôler et profiter de la montagne sans compromettre les voies de secours."
+    },
+    {
+      "title": "Un passé qui n’est pas un programme",
+      "body": "Les projets historiques de Sigrun Varek ne sont pas considérés comme achevés par simple écoulement du temps. Les quartiers et institutions développés ici appartiennent à l’époque des Chroniques ; les routes exactes et l’implantation du tunnel restent ouvertes."
+    }
+  ],
+  "links": [
+    "AUBE-009-HISTOIRE",
+    "AUBE-009-HARALD",
+    "AUBE-009-SIGRUN",
+    "AUBE-009-CONSEIL",
+    "AUBE-009-DEFENSE",
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-DOUANES",
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-009-COMMERCE",
+    "AUBE-009-TUNNEL",
+    "AUBE-009-ECONOMIE",
+    "AUBE-009-SECOURS",
+    "AUBE-009-GUIDES",
+    "AUBE-009-SERVICES",
+    "AUBE-009-TOURISME",
+    "AUBE-009-SPORTS",
+    "AUBE-009-FETES",
+    "AUBE-009-QUARTIERS",
+    "AUBE-009-QUATRE-BORNES",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-PERSONNES-CARNET",
+    "AUBE-009-PERSONNES-NOUVELLES",
+    "AUBE-009-AVENTURES",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-008-FORGECIEL",
+    "AUBE-006-SKALOR",
+    "REG-MDA-004",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance : Keldrun — la Porte de l’Est",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

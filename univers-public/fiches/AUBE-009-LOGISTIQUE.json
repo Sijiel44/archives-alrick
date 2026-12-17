@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-009-LOGISTIQUE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Les Halles de Transit et de Répartition",
+  "description": "La plateforme logistique de Keldrun : entrepôts, groupage, conservation et coordination des transports.",
+  "introduction": "La plateforme logistique de Keldrun : entrepôts, groupage, conservation et coordination des transports.",
+  "sections": [
+    {
+      "title": "Recevoir et redistribuer",
+      "body": "Les halles accueillent des lots de marchandises, contrôlent leur intégrité, séparent les cargaisons fragiles et organisent la répartition vers les régions accessibles. Le réseau d’entrepôts privés et de services communs évite qu’une seule fermeture condamne toute l’activité."
+    },
+    {
+      "title": "Une mission économique",
+      "body": "Les professionnels vendent du stockage, de la manutention, de la planification et des garanties contractuelles. Ils travaillent avec les organismes de financement indépendants d’Aldhammar et les fabricants de Forgeciel. Ils ne détiennent pas les douanes."
+    },
+    {
+      "title": "L’hiver",
+      "body": "Des réserves rotatives répondent aux besoins ordinaires des habitants ; les services compétents organisent les urgences. Les conditions d’accès aux quais, voies et installations se consultent auprès des responsables. Aucun mode, horaire ni tracé n’est inventé."
+    }
+  ],
+  "links": [
+    "AUBE-009-COMMERCE",
+    "AUBE-009-RELAIS-BAS",
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-DOUANES",
+    "AUBE-007-BANQUE",
+    "AUBE-008-ECONOMIE",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Les Halles de Transit et de Répartition",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

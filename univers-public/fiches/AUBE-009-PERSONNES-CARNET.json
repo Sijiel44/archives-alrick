@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-009-PERSONNES-CARNET",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Keldrun — les visages du carnet",
+  "description": "Sept interlocuteurs urbains repris sans changer leurs identités ou leurs motivations.",
+  "introduction": "Sept interlocuteurs urbains repris sans changer leurs identités ou leurs motivations.",
+  "sections": [
+    {
+      "title": "Hilda, Urzha et Derek",
+      "body": "Hilda des Trois Portes, capitaine de garde, exige des preuves individuelles avant arrestation ; Urzha Route-Libre, caravanière orque, protège ses salariés et négocie les retards ; Derek Trace-Claire, scribe de douane, recherche les documents susceptibles de corriger une injustice."
+    },
+    {
+      "title": "Barel et Sibra",
+      "body": "Barel des Neiges, guide, sait quand renoncer à un raccourci ; Sibra Main-Seconde, formatrice de premier secours, organise des échanges entre défense, guides et convoyeurs. Ils n’ont aucun pouvoir ou contrat automatique avec Orin."
+    },
+    {
+      "title": "Rhumek et Jenna",
+      "body": "Rhumek de la Voie-Lente, convoyeur orque, veut l’équité de passage et conteste une taxe d’autorité expirée. Jenna Fil-de-Neige, formatrice humaine, ne garantit pas un col sans inspection et supporte une rumeur née d’un abandon de matériel lors d’un secours."
+    },
+    {
+      "title": "Les rencontres",
+      "body": "Ce sont des habitants autonomes à l’époque des Chroniques, issus des anciens carnets, non des personnes déjà rencontrées par Orin. Les quatre habitants des villages conservent leurs propres fiches de complément."
+    }
+  ],
+  "links": [
+    "AUBE-009-MARCHE",
+    "AUBE-009-QUARTIER-DOUANES",
+    "AUBE-009-CITADELLE",
+    "AUBE-009-GUIDES",
+    "AUBE-009-QUATRE-BORNES",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-AVENTURES",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Keldrun — les visages du carnet",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

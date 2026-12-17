@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-009-ENTREPRISES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Les entreprises et coopératives des passages",
+  "description": "Trois nouveaux acteurs économiques contemporains, complémentaires des artisans et guildes existants.",
+  "introduction": "Trois nouveaux acteurs économiques contemporains, complémentaires des artisans et guildes existants.",
+  "sections": [
+    {
+      "title": "Les Messageries du Vent-Clair",
+      "body": "Compagnie indépendante de transport et de coordination des lots ; sa direction cherche la fiabilité des livraisons plutôt que des départs à tout prix. Elle propose contrats d’apprentissage et missions de réception."
+    },
+    {
+      "title": "Les Ateliers du Pas-Sûr",
+      "body": "Manufacture de matériel de glisse, de sellerie et d’équipements de montagne. Elle teste qualité, réparation et confort des usagers et commande certains composants à Forgeciel ; aucune licence ni propriété d’Orin n’est inventée."
+    },
+    {
+      "title": "La Coopérative des Greniers du Col",
+      "body": "Producteurs et entreposeurs mutualisent une partie de leurs capacités de conservation. Les membres gardent leurs droits et négocient les parts ; Gurna peut être consultée comme commerçante sans devenir membre imposée."
+    },
+    {
+      "title": "Un projet de développement",
+      "body": "Les aventuriers apportent une étude de besoin, réceptionnent des prototypes ou aident à former des apprentis. Prêts, investissements et assurances sont contractuels ; la Banque d’Aldhammar peut être sollicitée, sans crédit garanti."
+    }
+  ],
+  "links": [
+    "AUBE-009-ECONOMIE",
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-009-SPORTS",
+    "AUBE-009-PERSONNES-NOUVELLES",
+    "AUBE-007-BANQUE-ENTREPRISES",
+    "AUBE-008-FORGECIEL",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/regions/chaine-ecarlate.webp",
+    "alt": "Illustration d’ambiance : Les entreprises et coopératives des passages",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

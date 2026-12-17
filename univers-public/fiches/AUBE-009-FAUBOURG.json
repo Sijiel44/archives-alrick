@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-009-FAUBOURG",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Faubourg des Éleveurs",
+  "description": "Les métiers des animaux de bât, du fourrage, du matériel et de l’apprentissage de terrain.",
+  "introduction": "Les métiers des animaux de bât, du fourrage, du matériel et de l’apprentissage de terrain.",
+  "sections": [
+    {
+      "title": "Les métiers",
+      "body": "Les familles travaillent avec vétérinaires, selliers, responsables de pâturages et réparateurs de véhicules. Les élevages suivent les saisons et les espaces autorisés ; le bien-être des animaux prime sur un départ prématuré."
+    },
+    {
+      "title": "L’École des Guides du Dégel",
+      "body": "L’école constitue un pôle de formation civile à proximité des professionnels. Des clubs empruntent du matériel et rencontrent les guides avant leurs activités."
+    },
+    {
+      "title": "Une scène locale",
+      "body": "Un lot de harnais doit être ajusté à ses utilisateurs. Les PJ aident à comparer réparations, coûts et qualité plutôt que d’imposer une course contre le temps."
+    }
+  ],
+  "links": [
+    "AUBE-009-QUARTIERS",
+    "AUBE-009-GUIDES",
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Le Faubourg des Éleveurs",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

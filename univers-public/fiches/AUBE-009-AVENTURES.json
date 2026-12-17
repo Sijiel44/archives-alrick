@@ -1,0 +1,71 @@
+{
+  "id": "AUBE-009-AVENTURES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Keldrun — huit nouveaux contrats et apprentissages",
+  "description": "Des situations de bas niveau utilisant les métiers, les habitants et les loisirs de la cité.",
+  "introduction": "Des situations de bas niveau utilisant les métiers, les habitants et les loisirs de la cité.",
+  "sections": [
+    {
+      "title": "Le convoi des écoliers",
+      "body": "Maëra demande d’accueillir une école retardée par un changement de transport ; interroger l’établissement et les relais, organiser un accueil adapté. Récompense : repas, honoraires ou initiation au métier de guide."
+    },
+    {
+      "title": "Le poids d’un reçu",
+      "body": "Dorian demande une vérification de documents pour une famille. Rechercher une copie, comparer les mandats, présenter les éléments au Bureau ; le dossier peut être une erreur et non une fraude. Récompense : rémunération ou cours de lecture des registres."
+    },
+    {
+      "title": "L’exercice des cimes",
+      "body": "Seldrik propose aux PJ d’aider à l’accueil d’une simulation de coordination civile. Ils observent, communiquent et font un retour d’expérience. Récompense : module de formation, sans grade ni valeur mécanique automatique."
+    },
+    {
+      "title": "La tournée des couvertures",
+      "body": "Méline et Yella souhaitent répartir du matériel de secours avant une période de froid. Les PJ recensent les besoins et livrent sur des trajets autorisés. Récompense : formation ou fourniture d’équipement selon accord."
+    },
+    {
+      "title": "Une livraison sans perte",
+      "body": "Varkel reçoit une cargaison fragile et cherche des volontaires pour contrôler l’état des colis à réception. Les PJ documentent les dommages et négocient une suite. Récompense : contrat ou stage logistique."
+    },
+    {
+      "title": "La première glisse",
+      "body": "Noëlie et Korrak préparent une journée d’initiation. Les PJ accueillent les familles et vérifient auprès des professionnels que le matériel leur convient. Récompense : prêt ou cours de sport encadré."
+    },
+    {
+      "title": "Les greniers solidaires",
+      "body": "Tessa propose d’aider deux villages à compiler leurs besoins et priorités avant les marchés. Les PJ peuvent découvrir des informations contradictoires sans chercher forcément un responsable malveillant. Récompense : repas, honoraires ou recommandation."
+    },
+    {
+      "title": "Une voix pour la Salle",
+      "body": "Un descendant propose un témoignage dont l’auteur n’a pas accepté la lecture publique. Les PJ peuvent rechercher le consentement, proposer une version anonymisée ou protéger le refus. Récompense : accès aux ressources publiques de mémoire et formation documentaire."
+    },
+    {
+      "title": "Continuité",
+      "body": "Le sac de secours, Les témoins du vieux col, La route sans tracé, Le tarif qui survit et La balise de trop restent disponibles, ainsi que les quatre quêtes et deux contrats des villages. Les huit scènes nouvelles sont non jouées ; aucune menace, Faille ou cause cachée imposée."
+    }
+  ],
+  "links": [
+    "AUBE-009-PERSONNES-CARNET",
+    "AUBE-009-PERSONNES-NOUVELLES",
+    "AUBE-009-QUATRE-BORNES",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-GUIDES",
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-TOURISME",
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Keldrun — huit nouveaux contrats et apprentissages",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

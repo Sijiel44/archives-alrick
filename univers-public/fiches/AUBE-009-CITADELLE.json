@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-009-CITADELLE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Citadelle du Col et la Salle des Noms Rendus",
+  "description": "Des fortifications actives et un espace de mémoire accessible selon les règles de visite.",
+  "introduction": "Des fortifications actives et un espace de mémoire accessible selon les règles de visite.",
+  "sections": [
+    {
+      "title": "Une silhouette de pierre",
+      "body": "La Citadelle abrite des services de défense et des lieux de travail protégés. Les espaces de circulation autorisés offrent des vues sur la haute montagne ; leur configuration précise reste inconnue."
+    },
+    {
+      "title": "La Salle des Noms Rendus",
+      "body": "Le lieu mémoriel du carnet accueille témoignages, documents et aide à l’orientation des blessés. Les noms et récits de personnes de toutes origines sont recueillis avec consentement."
+    },
+    {
+      "title": "À rencontrer",
+      "body": "Hilda des Trois Portes défend la présomption d’innocence ; les employés et archivistes peuvent orienter les visiteurs. Aucune permission de pénétrer dans les installations de défense n’est accordée aux PJ."
+    }
+  ],
+  "links": [
+    "AUBE-009-QUARTIERS",
+    "AUBE-009-DEFENSE",
+    "AUBE-009-HISTOIRE",
+    "AUBE-009-VETERANS",
+    "AUBE-009-PERSONNES-CARNET",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : La Citadelle du Col et la Salle des Noms Rendus",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

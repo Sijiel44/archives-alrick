@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-009-SECOURS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Service des Secours des Cimes",
+  "description": "Des équipes civiques coordonnées pour la protection, l’assistance et les accidents de montagne.",
+  "introduction": "Des équipes civiques coordonnées pour la protection, l’assistance et les accidents de montagne.",
+  "sections": [
+    {
+      "title": "Prévenir",
+      "body": "Les équipes diffusent l’état des parcours publics, les fermetures et les conditions de visite. Elles maintiennent des points d’accueil, travaillent avec les guides et orientent vers les soignants. Une annonce ne garantit pas l’absence de risque."
+    },
+    {
+      "title": "Répondre à l’urgence",
+      "body": "Les interventions privilégient la vie, les personnes isolées et le retour en sécurité. Les secours peuvent demander renforts aux gardes et spécialistes compétents, sans leur abandonner automatiquement le mandat civil."
+    },
+    {
+      "title": "Apprendre ensemble",
+      "body": "Sibra, Jenna et les formateurs des Guides organisent des ateliers et exercices encadrés. Les aventuriers peuvent porter du matériel, accueillir des rescapés et témoigner ; ils n’obtiennent pas un droit d’accès aux zones fermées."
+    }
+  ],
+  "links": [
+    "AUBE-009-GUIDES",
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-SERVICES",
+    "AUBE-009-PERSONNES-CARNET",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/frontieres/dernier-secours.webp",
+    "alt": "Illustration d’ambiance : Service des Secours des Cimes",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

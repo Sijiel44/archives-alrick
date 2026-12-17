@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-009-RELAIS-BAS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Relais-Bas et la Guilde des Roues et Lanternes",
+  "description": "Des relais accueillants, des ateliers et des professionnels de la circulation.",
+  "introduction": "Des relais accueillants, des ateliers et des professionnels de la circulation.",
+  "sections": [
+    {
+      "title": "Un quartier de service",
+      "body": "Les voyageurs trouvent abris, nourriture, réparations et informations publiques sur les départs. Les professionnels répartissent les temps de repos et les demandes de transport ; le quartier accueille aussi des habitants permanents."
+    },
+    {
+      "title": "La Guilde des Roues et Lanternes",
+      "body": "L’association du carnet représente convoyeurs et artisans, conseille sur contrats, organise formation et médiation. Elle n’est pas une guilde d’aventuriers et ne remplace ni les autorités ni les tribunaux."
+    },
+    {
+      "title": "Une scène locale",
+      "body": "Des conducteurs cherchent à partager une livraison fragile ; les PJ peuvent aider à rapprocher les parties et vérifier les engagements sans accéder aux listes privées des cargaisons."
+    }
+  ],
+  "links": [
+    "AUBE-009-QUARTIERS",
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-009-COMMERCE",
+    "AUBE-009-SECOURS",
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Les Relais-Bas et la Guilde des Roues et Lanternes",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

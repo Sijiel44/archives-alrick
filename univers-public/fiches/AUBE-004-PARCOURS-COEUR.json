@@ -34,6 +34,10 @@
     {
       "title": "Découvrir Forgeciel",
       "body": "Le parcours industriel peut associer ateliers ouverts, savoirs, thermalisme et patrimoine des métiers, selon accès et conditions réels."
+    },
+    {
+      "title": "Découvrir Keldrun",
+      "body": "Le séjour peut associer mémoire publique, marché des caravanes, initiation aux métiers et sports d’hiver encadrés. Il n’est pas un itinéraire géographique validé."
     }
   ],
   "links": [
@@ -54,7 +58,10 @@
     "AUBE-007-TOURISME",
     "AUBE-007-AVENTURES",
     "AUBE-008-FORGECIEL",
-    "AUBE-008-TOURISME"
+    "AUBE-008-TOURISME",
+    "AUBE-009-KELDRUN",
+    "AUBE-009-TOURISME",
+    "AUBE-009-SPORTS"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

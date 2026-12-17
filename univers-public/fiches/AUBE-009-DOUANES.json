@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-009-DOUANES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Douanes Hautes — procédures, pesées et recours",
+  "description": "Un service douanier majeur qui protège les échanges sans confondre voyageurs et menaces.",
+  "introduction": "Un service douanier majeur qui protège les échanges sans confondre voyageurs et menaces.",
+  "sections": [
+    {
+      "title": "Le passage normal",
+      "body": "Les agents contrôlent les documents, déclarations, poids et conditions d’importation prévus par les textes applicables. Les notices sont disponibles dans plusieurs langues, les frais donnent lieu à reçu et les voyageurs peuvent demander une explication."
+    },
+    {
+      "title": "La contestation",
+      "body": "Le Bureau des Trois Pesées recueille les erreurs de classement, les doubles demandes ou les désaccords de pesée. Il tente une correction dans son mandat ou transmet le litige à l’autorité judiciaire ; il n’accorde aucune immunité par faveur."
+    },
+    {
+      "title": "Un service public",
+      "body": "Les travailleurs frontaliers et familles ne sont pas traités comme suspects en raison de leur peuple. Les produits périssables et secours reçoivent un examen adapté ; aucune exonération permanente, tarif ou traité précis n’est créé."
+    }
+  ],
+  "links": [
+    "AUBE-009-QUARTIER-DOUANES",
+    "AUBE-009-CONSEIL",
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-002-JUSTICE",
+    "AUBE-002-DROITS",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Douanes Hautes — procédures, pesées et recours",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

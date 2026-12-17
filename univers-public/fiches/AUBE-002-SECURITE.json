@@ -18,6 +18,10 @@
     {
       "title": "Dans les Chroniques et à la table",
       "body": "Un accident industriel coupe une liaison régionale. Les PJ assistent les secours, aident à organiser une solution de transport et transmettent les observations utiles à l’enquête. La réponse publique ne suppose pas que la cité soit incapable de se protéger."
+    },
+    {
+      "title": "Le pôle de formation de Keldrun",
+      "body": "La cité accueille une académie supérieure de défense et de gestion de crise, des douanes et une école de guides. Les services civils préservent leur mandat et les structures nationales de commandement restent ouvertes."
     }
   ],
   "links": [
@@ -25,7 +29,11 @@
     "REG-MDA-004",
     "ATL-NOR-001",
     "AUBE-002-JUSTICE",
-    "AUBE-002-COURONNE"
+    "AUBE-002-COURONNE",
+    "AUBE-009-KELDRUN",
+    "AUBE-009-DEFENSE",
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-SECOURS"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",
