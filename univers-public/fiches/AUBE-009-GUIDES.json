@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-009-GUIDES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "École des Guides du Dégel",
+  "description": "Le lieu de formation civile en montagne du Faubourg des Éleveurs, repris du carnet.",
+  "introduction": "Le lieu de formation civile en montagne du Faubourg des Éleveurs, repris du carnet.",
+  "sections": [
+    {
+      "title": "Les parcours",
+      "body": "Guidage, météo et observation, réglementation des passages, secourisme validé, orientation, accueil des voyageurs et bien-être des animaux. L’école reçoit les apprentis locaux et les professionnels extérieurs."
+    },
+    {
+      "title": "Des métiers distincts",
+      "body": "Les guides connaissent leurs limites et les conditions de terrain ; les personnels de santé, les gardes et les ingénieurs gardent leurs compétences. Jenna Fil-de-Neige enseigne la prudence, Barel des Neiges insiste sur le droit de renoncer."
+    },
+    {
+      "title": "Un premier cours en jeu",
+      "body": "Les PJ apprennent à préparer un trajet sur une zone autorisée et à lire un bulletin. Le cours ne fixe pas un nouveau bonus 5d6 et n’accorde pas de certification officielle sans validation du MJ et des règles existantes."
+    }
+  ],
+  "links": [
+    "AUBE-009-FAUBOURG",
+    "AUBE-009-SECOURS",
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-PERSONNES-CARNET",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/frontieres/dernier-secours.webp",
+    "alt": "Illustration d’ambiance : École des Guides du Dégel",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

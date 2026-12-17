@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-009-SPORTS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Les sports d’hiver et les loisirs des Hautes-Cimes",
+  "description": "Ski, glisse, patinage et défis de montagne adaptés à une société prospère.",
+  "introduction": "Ski, glisse, patinage et défis de montagne adaptés à une société prospère.",
+  "sections": [
+    {
+      "title": "Des loisirs populaires",
+      "body": "La glisse sur neige, les courses encadrées, les jeux d’adresse hivernaux et le patinage sur des surfaces reconnues sûres occupent les jours de repos. Des clubs proposent apprentissage, prêt de matériel et sorties adaptées aux débutants."
+    },
+    {
+      "title": "Une économie spécialisée",
+      "body": "Les ateliers produisent vêtements isolants, semelles, skis, luges et pièces de remplacement. Les hébergeurs, guides et écoles coopèrent avec les artisans, notamment les fabricants de Forgeciel. Rien n’établit une technologie magique ou un mécanisme chiffré nouveau."
+    },
+    {
+      "title": "Les Jeux des Hautes-Cimes",
+      "body": "Une rencontre sportive contemporaine de clubs et délégations met l’accent sur fair-play, transmission et accueil. Les épreuves se tiennent sur les parcours autorisés, sans confondre compétition et mission de sauvetage. Les habitants disposent d’espaces de pratique ordinaire."
+    }
+  ],
+  "links": [
+    "AUBE-009-TOURISME",
+    "AUBE-009-FETES",
+    "AUBE-009-GUIDES",
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance : Les sports d’hiver et les loisirs des Hautes-Cimes",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

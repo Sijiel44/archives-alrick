@@ -22,6 +22,10 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Un passage devient inutilisable ; des villages, transporteurs et autorités cherchent une solution qui maintienne ravitaillement et sécurité. La difficulté est une occasion de coopération plutôt qu’un signe de faiblesse générale."
+    },
+    {
+      "title": "Keldrun à l’époque des Chroniques",
+      "body": "La ville est un grand pôle de logistique internationale, de défense et de secours en montagne, enrichi d’écoles, de quartiers de vie et de tourisme hivernal. L’héritage du débat sur le tunnel ne prouve aucune réalisation historique ; la carte reste ouverte."
     }
   ],
   "links": [
@@ -29,7 +33,13 @@
     "AUBE-004-COEUR",
     "REG-MDA-004",
     "AUBE-002-SECURITE",
-    "AUBE-003-HERITAGES"
+    "AUBE-003-HERITAGES",
+    "AUBE-009-KELDRUN",
+    "AUBE-009-QUARTIERS",
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-TOURISME",
+    "AUBE-009-AVENTURES"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",

@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-009-HISTOIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Keldrun — mémoire du col et des peuples",
+  "description": "La défense des Montagnes a laissé des traces, mais la cité moderne privilégie la coopération et la justice individuelle.",
+  "introduction": "La défense des Montagnes a laissé des traces, mais la cité moderne privilégie la coopération et la justice individuelle.",
+  "sections": [
+    {
+      "title": "L’ancien royaume",
+      "body": "L’Atlas historique décrit la cité orientale, ses garnisons, ses caravanes et les dilemmes de circulation. Les conflits ont touché les habitants et la famille d’Orin ; des Orques et Gobelins ont aussi aidé à défendre les Montagnes."
+    },
+    {
+      "title": "Une mémoire plurielle",
+      "body": "Les écoles visitent la Salle des Noms Rendus, confrontent des témoignages et expliquent la différence entre combattant, réfugié, civil et descendant. Une même communauté peut réunir des familles aux récits très différents."
+    },
+    {
+      "title": "Une mémoire tournée vers demain",
+      "body": "La commémoration honore les personnes qui ont protégé d’autres vies, sans exiger une tradition militaire familiale. Les historiens accueillent les documents et corrections volontaires. Aucune liste exhaustive des événements anciens n’est inventée."
+    }
+  ],
+  "links": [
+    "AUBE-003-HERITAGES",
+    "AUBE-009-HARALD",
+    "AUBE-009-CITADELLE",
+    "AUBE-009-VETERANS",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance : Keldrun — mémoire du col et des peuples",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

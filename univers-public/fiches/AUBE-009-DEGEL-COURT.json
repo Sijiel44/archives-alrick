@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-009-DEGEL-COURT",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Dégel-Court — guides et refuge de montagne",
+  "description": "Un village de guides, d’élevage et de secours, associé économiquement à Keldrun.",
+  "introduction": "Un village de guides, d’élevage et de secours, associé économiquement à Keldrun.",
+  "sections": [
+    {
+      "title": "Vie locale",
+      "body": "Les maisons groupées, l’entretien du fourrage et le relais Le Dernier Abri accueillent travailleurs et visiteurs. Des cours de guide et des séjours encadrés diversifient l’économie ; aucun emplacement exact n’est imposé."
+    },
+    {
+      "title": "Deux habitants conservés",
+      "body": "Istran de la Corniche, guide nain, ne risque pas des vies pour une caisse. Yella Brise-Pente, soigneuse elfe, souhaite une réserve partagée de couvertures et matériel de secours ; chacun a ses propres obligations."
+    },
+    {
+      "title": "Missions locales",
+      "body": "La balise trompeuse ; La pierre qui bouge ; La nuit des trois corniches. Le MJ choisit les causes avant la scène et privilégie le secours. Aucun monstre n’est installé par défaut."
+    }
+  ],
+  "links": [
+    "AUBE-009-GUIDES",
+    "AUBE-009-SECOURS",
+    "AUBE-009-SPORTS",
+    "AUBE-009-AVENTURES",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance : Dégel-Court — guides et refuge de montagne",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

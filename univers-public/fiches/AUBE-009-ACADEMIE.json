@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-009-ACADEMIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Académie supérieure de la Garde des Cimes",
+  "description": "Un établissement supérieur de référence pour le commandement, la protection territoriale et les métiers de la montagne.",
+  "introduction": "Un établissement supérieur de référence pour le commandement, la protection territoriale et les métiers de la montagne.",
+  "sections": [
+    {
+      "title": "Les cursus",
+      "body": "Les futurs cadres travaillent droit et responsabilité publique, histoire des conflits, gestion des ressources, coordination des secours, lecture du terrain, logistique et prise de décision collective. Des cycles spécialisés accueillent des agents et des élèves d’autres nations selon accords."
+    },
+    {
+      "title": "Deux voies",
+      "body": "Le parcours de défense et les modules civils de gestion de crise sont distincts. Des sessions communes réunissent gardes, médecins, ingénieurs, guides et représentants locaux. Les enseignements ne confèrent pas de grade, de mandat ou de pouvoir magique par leur seule fréquentation."
+    },
+    {
+      "title": "Institutions partenaires",
+      "body": "Skalor apporte sciences et histoire, Forgeciel contribue aux équipements validés, et l’École des Guides du Dégel conserve son expertise propre. Les élèves apprennent aussi auprès des villages et des vétérans volontaires."
+    },
+    {
+      "title": "À la table",
+      "body": "Un groupe débutant peut participer à une journée d’orientation, recevoir une formation, aider à un exercice sans danger ou documenter un problème de matériel ; la récompense peut être un cours, une recommandation ou un certificat de présence."
+    }
+  ],
+  "links": [
+    "AUBE-009-DEFENSE",
+    "AUBE-009-GUIDES",
+    "AUBE-009-HARALD",
+    "AUBE-009-SECOURS",
+    "AUBE-009-PERSONNES-NOUVELLES",
+    "AUBE-006-UNIVERSITE",
+    "AUBE-008-ECOLE",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Académie supérieure de la Garde des Cimes",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

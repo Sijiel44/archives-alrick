@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-009-DEFENSE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Keldrun — défense des cols et protection du royaume",
+  "description": "Une grande place de défense du royaume, sans militarisation systématique de la vie civile.",
+  "introduction": "Une grande place de défense du royaume, sans militarisation systématique de la vie civile.",
+  "sections": [
+    {
+      "title": "Une spécialité nationale",
+      "body": "Les garnisons de montagne, la formation des officiers, la préparation aux conditions extrêmes et l’entretien responsable des ouvrages constituent une expertise de Keldrun. La chaîne de commandement nationale, ses grades et effectifs seront précisés dans un dossier distinct."
+    },
+    {
+      "title": "Les compétences distinctes",
+      "body": "Défense territoriale, police civile, enquête judiciaire, douane et secours disposent de responsabilités différentes. Les services civils conservent la direction de leurs interventions ordinaires ; une mobilisation exceptionnelle ne transforme pas les habitants en soldats."
+    },
+    {
+      "title": "Coopération entre territoires",
+      "body": "Les unités échangent connaissances, matériels et retours d’expérience avec les autres villes et partenaires selon les accords valides. Aucune réquisition automatique de dragons ou de voyageurs ; aucune disposition tactique, route militaire ni plan d’accès privé n’est fixé."
+    }
+  ],
+  "links": [
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-CITADELLE",
+    "AUBE-009-CONSEIL",
+    "AUBE-002-SECURITE",
+    "AUBE-005-SECURITE",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Keldrun — défense des cols et protection du royaume",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -26,6 +26,10 @@
     {
       "title": "Voyager dans les Sept Cités",
       "body": "Les parcours du cœur permettent d’explorer patrimoine, ouvrages et milieux. Torngard dispose désormais d’un grand dossier urbain, relié aux institutions et aux villages."
+    },
+    {
+      "title": "Le pôle oriental",
+      "body": "Keldrun organise le passage des biens et voyageurs, entretient sa tradition de défense et développe des savoirs de montagne, des loisirs d’hiver et un grand marché de services."
     }
   ],
   "links": [
@@ -44,7 +48,10 @@
     "AUBE-004-CHARTES",
     "AUBE-004-CIRCULATION",
     "AUBE-004-PARCOURS-COEUR",
-    "AUBE-005-TORNGARD"
+    "AUBE-005-TORNGARD",
+    "AUBE-009-KELDRUN",
+    "AUBE-009-ECONOMIE",
+    "AUBE-009-TOURISME"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",

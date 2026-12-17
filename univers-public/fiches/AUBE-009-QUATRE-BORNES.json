@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-009-QUATRE-BORNES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Quatre-Bornes — relais des caravanes",
+  "description": "Un bourg d’étape contemporain, partenaire économique de Keldrun, sans localisation précise validée.",
+  "introduction": "Un bourg d’étape contemporain, partenaire économique de Keldrun, sans localisation précise validée.",
+  "sections": [
+    {
+      "title": "Vie locale",
+      "body": "Le village du carnet s’organise autour du fourrage, de la pesée, des remises et des ateliers. La Quatrième Borne accueille voyageurs et conducteurs. Les cours d’entretien et l’accueil des marchés fournissent des revenus diversifiés."
+    },
+    {
+      "title": "Deux habitants conservés",
+      "body": "Gurna Verre-de-Poids, marchande orque, réclame des frais correspondant aux charges réelles. Elden Talon-Froid, réparateur humain, entend éviter les accidents et doit mieux organiser les soins de nuit aux enclos."
+    },
+    {
+      "title": "Missions locales",
+      "body": "La quatrième taxe ; La piste sans oiseaux ; La caravane prise en tenaille. Ces amorces antérieures restent ouvertes. Les professionnels peuvent proposer une initiation à l’entretien des attelages, un repas ou une rémunération négociée."
+    }
+  ],
+  "links": [
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-009-MARCHE",
+    "AUBE-009-AVENTURES",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Illustration d’ambiance : Quatre-Bornes — relais des caravanes",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

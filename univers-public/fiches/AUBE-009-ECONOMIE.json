@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-009-ECONOMIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Keldrun — économie des cols et des services",
+  "description": "Une économie prospère, diversifiée et tournée vers les échanges, la formation et la montagne.",
+  "introduction": "Une économie prospère, diversifiée et tournée vers les échanges, la formation et la montagne.",
+  "sections": [
+    {
+      "title": "Les filières",
+      "body": "Transit, stockage, douanes, élevage, services aux voyageurs, matériel de montagne, écoles, sécurité publique et tourisme structurent les métiers. Les recettes commerciales soutiennent rémunérations, investissements et entretien contractuel ; les services publics suivent leurs budgets distincts."
+    },
+    {
+      "title": "Relations entre grandes cités",
+      "body": "La finance et les affaires d’Orin sont coordonnées à Aldhammar. Forgeciel fournit matériels et outils selon les commandes, Skalor les expertises, Dornaël les savoirs hydrauliques et Torngard les services nationaux. Keldrun garde sa propre économie, ses entreprises et ses habitants."
+    },
+    {
+      "title": "Résilience et niveau de vie",
+      "body": "Logements chauffés, santé, éducation, réserves et équipements publics permettent aux habitants de profiter de la prospérité. Le coût du logement, les préjudices liés aux fermetures et le partage des recettes restent de vrais sujets de politique locale. Ni population, PIB, taux ou monnaie nouvelle."
+    }
+  ],
+  "links": [
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-COMMERCE",
+    "AUBE-009-TOURISME",
+    "AUBE-009-SERVICES",
+    "AUBE-007-BANQUE",
+    "AUBE-008-ECONOMIE",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Keldrun — économie des cols et des services",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

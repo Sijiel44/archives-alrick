@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-009-TOURISME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Découvrir Keldrun — séjour de montagne",
+  "description": "Une destination de renommée mondiale : patrimoine, haute montagne, sports et hospitalité.",
+  "introduction": "Une destination de renommée mondiale : patrimoine, haute montagne, sports et hospitalité.",
+  "sections": [
+    {
+      "title": "Séjour de découverte",
+      "body": "Visiter les salles de mémoire ouvertes au public, découvrir les cuisines des caravanes, observer les artisans des roues et du cuir, puis séjourner dans un refuge autorisé. Les ouvrages militaires en service ne sont pas des attractions librement accessibles."
+    },
+    {
+      "title": "Saison des cimes",
+      "body": "Les visiteurs recherchent paysages enneigés, marchés d’hiver et activités encadrées ; en saison douce, promenades, randonnées et découverte des élevages. Les hôteliers et guides proposent des séjours selon météo et capacités réelles."
+    },
+    {
+      "title": "Tourisme durable",
+      "body": "Les visiteurs financent des métiers locaux sans exclure les habitants ni monopoliser les voies utiles. Le patrimoine reste accessible selon les droits de visite ; l’Atlas ne fixe aucune distance, tarif ou altitude chiffrée."
+    }
+  ],
+  "links": [
+    "AUBE-009-SPORTS",
+    "AUBE-009-FETES",
+    "AUBE-009-GUIDES",
+    "AUBE-009-QUATRE-BORNES",
+    "AUBE-009-DEGEL-COURT",
+    "AUBE-009-HISTOIRE",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance : Découvrir Keldrun — séjour de montagne",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-009-SIGRUN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Sigrun Varek — l’héritage du passage négocié",
+  "description": "Le dossier historique à l’origine des réflexions sur la séparation du trafic commercial et de la défense.",
+  "introduction": "Le dossier historique à l’origine des réflexions sur la séparation du trafic commercial et de la défense.",
+  "sections": [
+    {
+      "title": "Les sources de l’Odyssée",
+      "body": "A39-06 et CB42 décrivent une interlocutrice préoccupée par les retards et fermetures des axes orientaux ; un tunnel et deux bastions sont envisagés. Les reconnaissances, permis et accords ne sont pas acquis dans ces documents."
+    },
+    {
+      "title": "Dans les Chroniques",
+      "body": "La doctrine locale du passage motivé et des annonces coordonnées rappelle ce débat fondateur. Documents, droits des riverains et arbitrage public doivent précéder toute publicité ou investissement dans une voie nouvelle."
+    },
+    {
+      "title": "Ce qui reste ouvert",
+      "body": "Aucun mandat actuel, descendance, institution fondée par Sigrun Varek ou statut de survivante ne lui est attribué. Elle ne doit pas être confondue avec Sigrun Pierreval."
+    }
+  ],
+  "links": [
+    "PER-CB42-SIGRUN-VAREK",
+    "AUBE-009-TUNNEL",
+    "AUBE-009-CONSEIL",
+    "AUBE-009-DOUANES",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance : Sigrun Varek — l’héritage du passage négocié",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

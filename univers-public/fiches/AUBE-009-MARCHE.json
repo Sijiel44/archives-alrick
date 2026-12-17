@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-009-MARCHE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le Marché des Caravanes et la Courroie Souple",
+  "description": "Le cœur commercial et culturel où se rencontrent les voyageurs du monde.",
+  "introduction": "Le cœur commercial et culturel où se rencontrent les voyageurs du monde.",
+  "sections": [
+    {
+      "title": "Une grande place habitée",
+      "body": "Halles couvertes, étals de denrées, ateliers de sellerie et commerces d’équipement côtoient cuisines internationales, cours de conversation et logements. Les personnes de passage peuvent rencontrer des artisans et recruteurs."
+    },
+    {
+      "title": "La Courroie Souple",
+      "body": "L’auberge du carnet sert repas, couchages et abris autorisés pour les bêtes. Urzha et Rhumek y discutent les conditions de transport ; les travailleurs peuvent refuser un contrat dangereux."
+    },
+    {
+      "title": "Une scène locale",
+      "body": "Un cuisinier souhaite organiser un repas des caravaniers. Les PJ recherchent des fournisseurs ou interprètes et négocient des conditions équitables."
+    }
+  ],
+  "links": [
+    "AUBE-009-QUARTIERS",
+    "AUBE-009-COMMERCE",
+    "AUBE-009-FETES",
+    "AUBE-009-PERSONNES-CARNET",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Le Marché des Caravanes et la Courroie Souple",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

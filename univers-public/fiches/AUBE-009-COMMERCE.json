@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-009-COMMERCE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le grand comptoir oriental",
+  "description": "Le commerce de Keldrun relie les Montagnes aux voyageurs et marchés extérieurs.",
+  "introduction": "Le commerce de Keldrun relie les Montagnes aux voyageurs et marchés extérieurs.",
+  "sections": [
+    {
+      "title": "Le marché des provenances",
+      "body": "Produits manufacturés, textiles, denrées de montagne, équipements et marchandises venues d’autres régions changent de mains selon les accords et les saisons. Les courtiers vérifient provenance et disponibilité sans prétendre qu’une route précise est ouverte."
+    },
+    {
+      "title": "La chaîne de valeur",
+      "body": "Les revenus viennent aussi des services : transport, interprétariat, location, assurance contractuelle, réparations, hébergement et restauration. Aldhammar reste le centre financier international ; Keldrun est le grand spécialiste du transit."
+    },
+    {
+      "title": "Les petits acteurs",
+      "body": "Coopératives, exploitants familiaux, coursiers et artisans ont accès à des marchés à la mesure de leurs capacités. Un achat dans la cité ne suppose ni monopole royal ni participation obligatoire aux affaires d’Orin."
+    }
+  ],
+  "links": [
+    "AUBE-009-MARCHE",
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-009-ENTREPRISES",
+    "AUBE-009-ECONOMIE",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-007-AFFAIRES-ORIN",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Le grand comptoir oriental",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

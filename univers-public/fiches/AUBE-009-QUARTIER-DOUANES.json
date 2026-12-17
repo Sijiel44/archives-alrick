@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-009-QUARTIER-DOUANES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Le quartier des Douanes Hautes et les Trois Pesées",
+  "description": "Un quartier de registres, services, commerces et recours administratifs.",
+  "introduction": "Un quartier de registres, services, commerces et recours administratifs.",
+  "sections": [
+    {
+      "title": "Une journée",
+      "body": "Scribes et interprètes reçoivent déclarations ; marchands et familles fréquentent guichets, abris et cafés. Des tables publiques expliquent les démarches dans les langues disponibles."
+    },
+    {
+      "title": "Le Bureau des Trois Pesées",
+      "body": "Le lieu du carnet traite les divergences de documents, de poids ou de frais. Derek Trace-Claire recherche les traces utiles sans accéder à tous les dossiers ; une procédure peut être corrigée ou transmise au juge."
+    },
+    {
+      "title": "Pour les voyageurs",
+      "body": "Les PJ peuvent aider à traduire, comparer reçus ou retrouver un détenteur de mandat. Les agents respectent les accès aux archives ; une aventure ne confère pas la prérogative de douanier."
+    }
+  ],
+  "links": [
+    "AUBE-009-QUARTIERS",
+    "AUBE-009-DOUANES",
+    "AUBE-009-CONSEIL",
+    "AUBE-009-PERSONNES-CARNET",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Le quartier des Douanes Hautes et les Trois Pesées",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-009-CONSEIL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Conseil des Passages de Keldrun",
+  "description": "Une instance contemporaine de coordination permanente entre autorités, villages, transporteurs et services.",
+  "introduction": "Une instance contemporaine de coordination permanente entre autorités, villages, transporteurs et services.",
+  "sections": [
+    {
+      "title": "Mandat",
+      "body": "Réunir les informations publiques de circulation, coordonner les calendriers de travaux et les plans de ravitaillement, recueillir les avis des professionnels et des communes. Des délégations civiles et de voyageurs peuvent présenter des objections."
+    },
+    {
+      "title": "Séparation des responsabilités",
+      "body": "Le Conseil ne commande pas les soldats, ne juge pas les litiges, ne délivre pas seul les permis de construire et n’invente pas de péage. Les autorités compétentes prennent les décisions motivées ; un registre public consigne la mesure, sa raison, sa révision et le recours."
+    },
+    {
+      "title": "Une séance ordinaire",
+      "body": "Une fête hivernale demande des transports supplémentaires pendant une maintenance. Le Conseil propose des horaires et alternatives, publie un état du service et consulte les lieux de vie concernés."
+    }
+  ],
+  "links": [
+    "AUBE-009-DOUANES",
+    "AUBE-009-DEFENSE",
+    "AUBE-009-SECOURS",
+    "AUBE-009-LOGISTIQUE",
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-JUSTICE",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/couronnes/conseil-des-passages.webp",
+    "alt": "Illustration d’ambiance : Conseil des Passages de Keldrun",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

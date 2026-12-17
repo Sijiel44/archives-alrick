@@ -1,0 +1,41 @@
+{
+  "id": "AUBE-009-HARALD",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "L’héritage de Harald Forgecœur — mémoire de la défense",
+  "description": "Un repère de culture guerrière et de transmission, distinct de la personne et de ses décisions.",
+  "introduction": "Un repère de culture guerrière et de transmission, distinct de la personne et de ses décisions.",
+  "sections": [
+    {
+      "title": "Une figure de l’âge fondateur",
+      "body": "Le patrimoine des Montagnes conserve la mémoire de Harald Forgecœur, père d’Orin, dont l’armure de jeunesse est documentée. La guerre et les blessures de la famille sont présentes dans l’histoire de Keldrun. Aucun commandement, visite ou fondation locale supplémentaire n’est attribué à Harald."
+    },
+    {
+      "title": "Le devoir plutôt que la glorification",
+      "body": "À l’époque des Chroniques, des formateurs utilisent son nom comme repère de réflexion sur la discipline, la responsabilité d’un commandant et le respect de ceux qu’il protège. Le mérite d’une institution dépend de ses pratiques actuelles, pas d’une relation supposée avec Harald."
+    },
+    {
+      "title": "Une leçon de Keldrun",
+      "body": "Au terme d’un exercice de décision, les élèves justifient une priorité de secours, reconnaissent leurs erreurs et rendent des comptes. Les traditions martiales ne sont pas un culte obligatoire ; ces enseignements ne prétendent pas reproduire les méthodes personnelles de Harald."
+    }
+  ],
+  "links": [
+    "AUBE-009-HISTOIRE",
+    "AUBE-009-ACADEMIE",
+    "AUBE-009-KELDRUN",
+    "AUBE-004-KELDRUN"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : L’héritage de Harald Forgecœur — mémoire de la défense",
+    "credit": "Média public existant des Chroniques ; évocation, ni portrait spécifique ni plan du lieu."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-009, 16 décembre 2026. Socle : GEO-012 (Atlas V02 v1.8, III §515–527, A39-06), PER-CB42-SIGRUN-VAREK (CB42 P02762, P02840–02888), carnet de terrain et rencontres complémentaires de Keldrun, villages de Quatre-Bornes et Dégel-Court, AUBE-002 à 008. Le développement contemporain n'est ni une scène jouée ni une preuve de l’achèvement historique du tunnel. Les amorces sont des situations ouvertes. Le lien patrimonial repose sur la fiche publique de l’armure de Harald ; aucune information sous avertissement n’est reprise.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}
