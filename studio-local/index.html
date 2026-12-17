@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <link rel="stylesheet" href="./scenarios.css">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
@@ -41,6 +42,7 @@
         <div class="nav-group" role="group" aria-label="Ressources et création">
           <p class="eyebrow sidebar-label" aria-hidden="true">Ressources et création</p>
           <button id="nav-library" type="button" data-view="library"><span aria-hidden="true">▤</span> Bibliothèque</button>
+          <button id="nav-scenarios" type="button" data-view="scenarios"><span aria-hidden="true">✧</span> Scénarios</button>
           <button id="nav-creations" type="button" data-view="creations"><span aria-hidden="true">✧</span> Créations</button>
           <button id="nav-workshop" type="button" data-view="workshop"><span aria-hidden="true">✦</span> Bestiaire 5d6</button>
           <button id="nav-universe" type="button" data-view="universe"><span aria-hidden="true">✧</span> Univers</button>
@@ -589,6 +591,7 @@
             <button id="library-add-creation" type="button" data-view="creations">Atelier de création</button>
             <button id="library-add-image" type="button" hidden>Ajouter une image par lien</button>
             <button id="library-import-adventure" class="secondary" type="button" hidden disabled>Importer une aventure</button>
+            <button class="secondary" type="button" data-view="scenarios">Scénarios prêts à jouer</button>
             <button id="library-add-marker" type="button" disabled>Créer un repère</button>
             <button id="bestiary-quick-link" type="button" class="secondary" data-view="workshop" hidden>Ouvrir l’Atelier du Bestiaire</button>
           </div>
@@ -633,6 +636,8 @@
           </nav>
         </div>
       </section>
+
+      <section id="view-scenarios" aria-labelledby="scenarios-title" hidden></section>
 
       <section id="view-creations" aria-labelledby="creations-title" hidden>
         <header class="view-heading">
@@ -1512,3 +1517,4 @@
   </dialog>
 </body>
 </html>
+

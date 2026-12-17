@@ -9,6 +9,9 @@ import antagonistes from "./catalogue-antagonistes.json" with { type: "json" };
 import bestiaire from "./catalogue-bestiaire.json" with { type: "json" };
 
 export const studioAssets = new Map([
+  ["/scenarios.mjs", ["scenarios.mjs", "text/javascript"]],
+  ["/scenarios-ui.mjs", ["scenarios-ui.mjs", "text/javascript"]],
+  ["/scenarios.css", ["scenarios.css", "text/css"]],
   ['/quetes.mjs', ['quetes.mjs', 'text/javascript']],
   ['/quetes-ui.mjs', ['quetes-ui.mjs', 'text/javascript']],
   ['/utilisations.mjs', ['utilisations.mjs', 'text/javascript']],
