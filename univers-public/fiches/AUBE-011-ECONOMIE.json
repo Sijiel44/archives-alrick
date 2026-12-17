@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-011-ECONOMIE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Dornaël — une capitale économique des savoirs de l’eau",
+  "description": "Ingénierie, construction, thermalisme, mécanique, recherche et production artisanale nourrissent une économie internationale.",
+  "introduction": "Ingénierie, construction, thermalisme, mécanique, recherche et production artisanale nourrissent une économie internationale.",
+  "sections": [
+    {
+      "title": "Le commerce du savoir",
+      "body": "Les bureaux d’études réalisent relevés, dessins, diagnostics et suivi des chantiers pour des commanditaires du monde entier. Les graveurs et mécaniciens exportent instruments et pièces adaptés à des besoins définis. Les écoles attirent étudiants et mécénats."
+    },
+    {
+      "title": "La valeur des services",
+      "body": "Hôtellerie, bains, guides, restauration, verrerie, lanternes, transports et services de quartier soutiennent un vaste tissu d’entreprises. Les moulins, cultures en terrasses et pêche assurent emplois et produits selon ressources disponibles."
+    },
+    {
+      "title": "Les capitaux et marchés",
+      "body": "Aldhammar apporte son savoir financier, assurantiel et contractuel ; Forgeciel, ses fournisseurs industriels ; Skalor, la recherche ; Keldrun, les services de transport ; Nacrecombe, l’expertise des milieux et de l’alchimie. Dornaël conserve sa propre capacité de négocier et financer ses réalisations."
+    },
+    {
+      "title": "Les tensions du succès",
+      "body": "Une commande prestigieuse peut attirer la main-d’œuvre et faire monter les prix. Les institutions examinent les conséquences sur le service public, les apprentissages, l’accès à l’eau et la vie des quartiers. Ni monnaie locale inédite, ni PIB, ni monopole mondial ne sont affirmés."
+    }
+  ],
+  "links": [
+    "AUBE-011-ENTREPRISES",
+    "AUBE-011-METIERS",
+    "AUBE-011-TOURISME",
+    "AUBE-011-TERROIR",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-008-ECONOMIE",
+    "AUBE-009-ECONOMIE",
+    "AUBE-010-ECONOMIE",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Dornaël — une capitale économique des savoirs de l’eau",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

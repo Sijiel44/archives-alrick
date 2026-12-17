@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-011-THERMES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Maison des Thermes — bains et hospitalité",
+  "description": "L’établissement de coordination du thermalisme, de l’accueil et de la qualité des bains.",
+  "introduction": "L’établissement de coordination du thermalisme, de l’accueil et de la qualité des bains.",
+  "sections": [
+    {
+      "title": "La ville des bains",
+      "body": "Des bains de quartier accessibles aux familles aux maisons de séjour plus luxueuses, les établissements proposent repos, détente et services d’hospitalité adaptés aux personnes. La pierre chaude et la lumière d’ambre sont une signature esthétique, non une preuve d’enchantement."
+    },
+    {
+      "title": "Un équilibre économique",
+      "body": "La Maison des Thermes accompagne les établissements, rend lisibles les accès et conditions, et défend la présence de créneaux et services abordables. Les résidents ne doivent pas être expulsés des bains au profit des seuls visiteurs fortunés."
+    },
+    {
+      "title": "Bien-être et soins distincts",
+      "body": "Des professionnels de santé compétents peuvent accompagner des séjours lorsqu’indiqué ; une cure ne guérit pas automatiquement, une pratique de bien-être ne remplace pas un soin. L’alchimie et les ressources spécialisées de Nacrecombe sont complémentaires."
+    }
+  ],
+  "links": [
+    "AUBE-011-TOURISME",
+    "AUBE-011-QUALITE",
+    "AUBE-011-BASSIN",
+    "AUBE-011-CLAIR-REFLET",
+    "AUBE-003-SANTE",
+    "AUBE-010-SOIN",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : Maison des Thermes — bains et hospitalité",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-011-BASSIN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Bassin des Lanternes — thermes et Auberge des Deux Vapeurs",
+  "description": "Quartier de l’accueil, des bains et des commerces, au cœur du tourisme de Dornaël.",
+  "introduction": "Quartier de l’accueil, des bains et des commerces, au cœur du tourisme de Dornaël.",
+  "sections": [
+    {
+      "title": "Les bains et les rues",
+      "body": "Vitrages, cuivre, pierres chaudes et lanternes donnent aux passages une lumière accueillante. Des établissements populaires et luxueux cohabitent avec logements et commerces ordinaires."
+    },
+    {
+      "title": "L’Auberge des Deux Vapeurs",
+      "body": "Auberge et maison de thé du carnet : voyageurs, ouvriers et guides sèchent leurs manteaux en discutant du niveau des eaux. Sélia des Brumes-Chaudes travaille à un accueil de qualité sans exclure les travailleurs."
+    },
+    {
+      "title": "À jouer",
+      "body": "Une réservation de groupe menace de prendre toutes les places aux bains populaires. Les personnages peuvent chercher des créneaux alternatifs ou négocier un accueil respectueux des résidents."
+    }
+  ],
+  "links": [
+    "AUBE-011-THERMES",
+    "AUBE-011-TOURISME",
+    "AUBE-011-PERSONNES-CARNET",
+    "AUBE-011-DROITS",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Bassin des Lanternes — thermes et Auberge des Deux Vapeurs",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

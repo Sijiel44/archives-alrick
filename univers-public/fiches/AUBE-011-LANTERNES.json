@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-011-LANTERNES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "Les Lanternes d’Orin — une tradition locale de lumière",
+  "description": "Une tradition libre d’admiration pour Orin, née dans l’esprit du créateur parmi les artisans et spécialistes des runes.",
+  "introduction": "Une tradition libre d’admiration pour Orin, née dans l’esprit du créateur parmi les artisans et spécialistes des runes.",
+  "sections": [
+    {
+      "title": "L’intention",
+      "body": "À l’époque des Chroniques, habitants volontaires éclairent leurs ateliers ou se réunissent lors de veillées pour méditer sur la responsabilité du savoir, la solidarité et le soin porté aux ouvrages. Les lanternes sont des objets d’art et de mémoire ; toutes ne sont pas des objets de culte."
+    },
+    {
+      "title": "La liberté de conscience",
+      "body": "Aurielle des Lanternes défend une dévotion sincère sans autorité imposée. Des croyants peuvent prier, d’autres participer pour la beauté ou la convivialité, et d’autres ne pas y participer. L’accès à la magistrature, aux bains et aux métiers n’en dépend pas."
+    },
+    {
+      "title": "Les limites",
+      "body": "Cette pratique contemporaine n’implique ni fondation par Orin, ni présence attestée lors de l’Odyssée, ni miracle, ni rite donnant un pouvoir, ni temple ou officiant officiellement consacré. Le Sanctuaire des Premières Eaux reste distinct."
+    }
+  ],
+  "links": [
+    "AUBE-011-SANCTUAIRE",
+    "AUBE-011-FETES",
+    "AUBE-011-PERSONNES-CARNET",
+    "AUBE-011-PERSONNES-NOUVELLES",
+    "AUBE-003-RELIGIONS",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance : Les Lanternes d’Orin — une tradition locale de lumière",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

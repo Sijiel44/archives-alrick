@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-011-DROITS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "La charte des Premières Eaux",
+  "description": "Principes de partage des usages, droits des communautés et entretien des ouvrages.",
+  "introduction": "Principes de partage des usages, droits des communautés et entretien des ouvrages.",
+  "sections": [
+    {
+      "title": "Posséder une installation, non priver autrui",
+      "body": "Les ateliers, moulins, bains et canaux peuvent appartenir à des exploitants. Le droit de l’eau ne leur permet pas d’écarter arbitrairement les personnes qui dépendent du bassin. Les accès, usages autorisés et obligations de maintenance sont distingués."
+    },
+    {
+      "title": "Arbitrer un changement",
+      "body": "Un dossier décrit le bassin, les besoins en amont et en aval, les alternatives, les observations et le coût. Les habitants concernés sont entendus ; une décision motivée comporte responsable, durée de contrôle et possibilité de recours."
+    },
+    {
+      "title": "En cas de crise",
+      "body": "Les secours et besoins essentiels sont considérés avant les usages de confort. Les restrictions d’urgence sont temporaires et réexaminées. Les seuils, concessions et sanctions exacts relèvent du droit applicable, pas d’une règle chiffrée inventée."
+    }
+  ],
+  "links": [
+    "AUBE-011-CONSEIL",
+    "AUBE-011-VALBRUME",
+    "AUBE-011-QUALITE",
+    "AUBE-011-THERMES",
+    "AUBE-002-DROITS",
+    "AUBE-002-JUSTICE",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Illustration d’ambiance : La charte des Premières Eaux",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-011-BRUMECAILLE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Brumecaille — les observateurs de la montagne",
+  "description": "Village associé de terrasses, de culture et de surveillance des eaux de haute montagne.",
+  "introduction": "Village associé de terrasses, de culture et de surveillance des eaux de haute montagne.",
+  "sections": [
+    {
+      "title": "Le village contemporain",
+      "body": "Les familles vivent de cultures adaptées, de relevés saisonniers et de travaux d’entretien. À La Marmite sous la Brume, les habitants échangent les observations, les nouvelles et les besoins de la vallée. Le village garde ses usages et interlocuteurs propres."
+    },
+    {
+      "title": "Yrsa Veine-de-Pluie et Nial Fil-d’Étain",
+      "body": "Yrsa, naine attachée aux droits aval, demande que les projets de thermes écoutent les communautés. Nial, jeune mesureur humain, cherche à tenir des registres fiables malgré la météo. Ils proposent des apprentissages de terrain, pas des compétences automatiques."
+    },
+    {
+      "title": "Contrats du carnet",
+      "body": "Les heures dédoublées : comparer les relevés et faire préciser leur horaire. Le cerf du verger : protéger cultures et animal par des moyens adaptés, avec les habitants. Les plaques rongées : identifier l’usure et demander l’avis d’un spécialiste ; le Mâche-Rune demeure une option de rencontre selon bestiaire et milieu. Aucune issue imposée."
+    }
+  ],
+  "links": [
+    "AUBE-011-OBSERVATOIRE",
+    "AUBE-011-TERROIR",
+    "AUBE-011-DROITS",
+    "AUBE-011-AVENTURES",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance : Brumecaille — les observateurs de la montagne",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

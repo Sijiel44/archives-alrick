@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-011-EAUX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Dornaël — des glaciers aux résurgences",
+  "description": "Le paysage hydrologique de la Cité des Premières Eaux : torrents, lacs d’altitude, aquifères et bassins de rétention.",
+  "introduction": "Le paysage hydrologique de la Cité des Premières Eaux : torrents, lacs d’altitude, aquifères et bassins de rétention.",
+  "sections": [
+    {
+      "title": "Le socle de l’Atlas",
+      "body": "La neige, la glace, les torrents et les eaux souterraines alimentent des bassins aux rythmes différents. Les habitants distinguent l’eau de circulation, les réserves et les milieux vivants. Des résurgences rendent une partie du réseau visible."
+    },
+    {
+      "title": "Saisons et usages",
+      "body": "Le gel, le dégel et les précipitations modifient les niveaux et les besoins. Les agents observent en amont et en aval ; les cultivatrices, meuniers et habitants signalent les changements. Une mesure ne suffit pas à expliquer un phénomène."
+    },
+    {
+      "title": "Frontières du savoir",
+      "body": "Le tracé de chaque galerie, l’étendue des réserves et les connexions exactes ne sont pas établis. Le lien documenté avec une partie du système de Valbrume ne démontre aucun lien direct avec l’ensemble des lacs du royaume."
+    }
+  ],
+  "links": [
+    "AUBE-011-OBSERVATOIRE",
+    "AUBE-011-OUVRAGES",
+    "AUBE-011-VALBRUME",
+    "AUBE-011-TERROIR",
+    "AUBE-004-EAUX",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/regions/trois-fleuves.webp",
+    "alt": "Illustration d’ambiance : Dornaël — des glaciers aux résurgences",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

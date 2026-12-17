@@ -1,0 +1,57 @@
+{
+  "id": "AUBE-011-PERSONNES-NOUVELLES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Dornaël — arpenteurs, artisans et nouveaux interlocuteurs",
+  "description": "Deux figures des rencontres complémentaires et quatre nouveaux habitants pour la cité des Chroniques.",
+  "introduction": "Deux figures des rencontres complémentaires et quatre nouveaux habitants pour la cité des Chroniques.",
+  "sections": [
+    {
+      "title": "Irméa Bleu-Bassin",
+      "body": "Arpenteuse naine et mémorialiste des crues, liée à l’Observatoire. Elle écoute longuement avant de comparer les chiffres. Sa scène : une copie manque à un registre saisonnier ; elle demande de retrouver son auteur plutôt que d’accuser."
+    },
+    {
+      "title": "Véla Feu-Serein",
+      "body": "Artisane humaine de lanternes et de veillées, attentive à l’origine des pièces. Ses commanditaires peuvent appartenir à plusieurs traditions ; elle refuse un argument commercial qui transformerait chaque œuvre en objet béni."
+    },
+    {
+      "title": "Mirel Vanneclaire",
+      "body": "Ingénieure humaine chargée d’évaluer les demandes étrangères d’études. Méthodique et chaleureuse, elle fait distinguer budget de construction et budget d’entretien. Elle a besoin d’interprètes et de personnes sachant lire les plans."
+    },
+    {
+      "title": "Dagram Marteau-d’Eau",
+      "body": "Mécanicien nain de la Darse, formateur à la Halle des Vanniers. Son atelier veut rester indépendant tout en répondant à de grandes commandes ; il peut proposer une initiation professionnelle à des PJ fiables."
+    },
+    {
+      "title": "Saëlle Verre-de-Brume",
+      "body": "Guide elfe du Belvédère, passionnée par les récits des habitants autant que par le paysage. Elle veut des visites abordables et respectueuses des ouvrages fermés. Un client exige une excursion incompatible avec les accès."
+    },
+    {
+      "title": "Neris Pluie-Sereine",
+      "body": "Juriste de quartier, connue à la Chambre des Deux Bassins pour la clarté de ses résumés. Neris vérifie que les personnes n’ayant pas l’habitude des procédures ont été écoutées ; elle propose aux PJ des recherches d’archives simples."
+    }
+  ],
+  "links": [
+    "AUBE-011-OBSERVATOIRE",
+    "AUBE-011-FETES",
+    "AUBE-011-METIERS",
+    "AUBE-011-ECONOMIE",
+    "AUBE-011-CONSEIL",
+    "AUBE-011-AVENTURES",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Dornaël — arpenteurs, artisans et nouveaux interlocuteurs",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

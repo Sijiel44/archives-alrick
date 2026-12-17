@@ -1,0 +1,75 @@
+{
+  "id": "AUBE-011-DORNAEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Dornaël — la Cité des Premières Eaux",
+  "description": "Une grande cité de glaciers, de terrasses et de sources, capitale internationale de l’ingénierie hydraulique et runique et du thermalisme.",
+  "introduction": "Une grande cité de glaciers, de terrasses et de sources, capitale internationale de l’ingénierie hydraulique et runique et du thermalisme.",
+  "sections": [
+    {
+      "title": "L’arrivée dans la cité",
+      "body": "Des aqueducs et des jardins en gradins descendent des hautes eaux vers les quartiers habités. Le bleu des glaciers, l’argent, l’ardoise mouillée et le cuivre patiné dessinent ses façades. À l’intérieur, le feu, les vitres ambrées et les lanternes réchauffent les halls : les bains, les auberges et les ateliers font partie de la vie quotidienne."
+    },
+    {
+      "title": "Une puissance mondiale",
+      "body": "L’École supérieure d’ingénierie hydraulique et runique, l’Observatoire des Glaciers et des Premières Eaux et les entreprises locales attirent chercheurs, maîtres d’ouvrage, étudiants et voyageurs du monde entier. La cité vend des compétences, des équipements et des services, pas un droit absolu sur les rivières."
+    },
+    {
+      "title": "La montagne et les vallées",
+      "body": "Captages, retenues, aqueducs, résurgences, canaux, moulins et terrasses cultivées forment son paysage de travail. Une partie de ses bassins nourrit le système fluvial de Valbrume ; une rivalité de prestige et d’usage subsiste au sein d’une coopération nécessaire."
+    },
+    {
+      "title": "Les Premières Eaux",
+      "body": "La culture de Dornaël distingue la possession d’un ouvrage et le droit partagé à l’eau. La Maison des Thermes, la Chambre des Métiers et le Conseil des Sources organisent les usages selon les institutions communes du Royaume. Les sept quartiers ont leur propre rythme."
+    },
+    {
+      "title": "L’hospitalité et la lumière",
+      "body": "Des bains populaires aux séjours raffinés, la cité s’ouvre à des visiteurs de tous horizons. Les Lanternes d’Orin constituent une tradition volontaire d’admiration et de responsabilité des artisans ; elles ne sont ni le culte obligatoire de la ville ni la preuve d’un miracle historique."
+    }
+  ],
+  "links": [
+    "AUBE-011-EAUX",
+    "AUBE-011-OUVRAGES",
+    "AUBE-011-VALBRUME",
+    "AUBE-011-DROITS",
+    "AUBE-011-CONSEIL",
+    "AUBE-011-GARDE",
+    "AUBE-011-METIERS",
+    "AUBE-011-ECOLE",
+    "AUBE-011-OBSERVATOIRE",
+    "AUBE-011-RUNES",
+    "AUBE-011-ENERGIE",
+    "AUBE-011-QUALITE",
+    "AUBE-011-THERMES",
+    "AUBE-011-ECONOMIE",
+    "AUBE-011-ENTREPRISES",
+    "AUBE-011-TOURISME",
+    "AUBE-011-TERROIR",
+    "AUBE-011-LANTERNES",
+    "AUBE-011-SANCTUAIRE",
+    "AUBE-011-FETES",
+    "AUBE-011-SERVICES",
+    "AUBE-011-QUARTIERS",
+    "AUBE-011-BRUMECAILLE",
+    "AUBE-011-CLAIR-REFLET",
+    "AUBE-011-PERSONNES-CARNET",
+    "AUBE-011-PERSONNES-NOUVELLES",
+    "AUBE-011-AVENTURES",
+    "AUBE-004-VALBRUME",
+    "AUBE-004-COEUR",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/regions/sept-cites.webp",
+    "alt": "Illustration d’ambiance : Dornaël — la Cité des Premières Eaux",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

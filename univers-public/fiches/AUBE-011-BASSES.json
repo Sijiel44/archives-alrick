@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-011-BASSES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Basses-Eaux — Lavoir des Sept Arches",
+  "description": "Un quartier populaire de service, d’activité riveraine et de vie de voisinage.",
+  "introduction": "Un quartier populaire de service, d’activité riveraine et de vie de voisinage.",
+  "sections": [
+    {
+      "title": "Les métiers discrets",
+      "body": "Lavandières, pêcheurs, ouvriers de service, familles et petites boutiques participent à la vie urbaine. Les habitants supportent une partie des travaux et demandent un accès salubre et des logements convenables."
+    },
+    {
+      "title": "Le Lavoir des Sept Arches",
+      "body": "Lieu du carnet, le lavoir réunit travailleurs de nuit, voisins et familles. Hadrik des Basses-Eaux défend son usage et souhaite que les projets prévoient les alternatives réelles."
+    },
+    {
+      "title": "À jouer",
+      "body": "Le passage vers le lavoir doit fermer pour entretien. Les personnages peuvent recueillir les besoins et aider à organiser un service provisoire, sans s’aventurer dans les ouvrages."
+    }
+  ],
+  "links": [
+    "AUBE-011-SERVICES",
+    "AUBE-011-QUALITE",
+    "AUBE-011-CONSEIL",
+    "AUBE-011-PERSONNES-CARNET",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance : Basses-Eaux — Lavoir des Sept Arches",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}

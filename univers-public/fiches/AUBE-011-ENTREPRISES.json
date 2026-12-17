@@ -1,0 +1,45 @@
+{
+  "id": "AUBE-011-ENTREPRISES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les maisons d’ouvrage et entreprises de Dornaël",
+  "description": "Un réseau de constructeurs, ateliers, établissements de séjour et coopératives aux spécialités complémentaires.",
+  "introduction": "Un réseau de constructeurs, ateliers, établissements de séjour et coopératives aux spécialités complémentaires.",
+  "sections": [
+    {
+      "title": "Maisons d’ouvrage",
+      "body": "Les Ateliers du Cuivre des Résurgences fournissent et entretiennent des pièces ; les relevés de la Maison des Trois Mesures alimentent les études ; la Halle des Vanniers rapproche fabricants et installateurs. Ces maisons contemporaines peuvent concurrencer d’autres prestataires."
+    },
+    {
+      "title": "Verriers et hospitalité",
+      "body": "Véla Feu-Serein travaille avec artisans et commanditaires ; le Belvédère et l’Auberge des Deux Vapeurs soutiennent guides et fournisseurs locaux. Clair-Reflet fournit des verreries et services sans devenir une annexe des hôtels urbains."
+    },
+    {
+      "title": "Contractualiser",
+      "body": "Un marché précise usage attendu, limites d’essai, maintenance, responsabilités et conditions de réception. Les partenaires étrangers peuvent choisir leurs fournisseurs ; les litiges de qualité et paiements suivent les recours applicables."
+    }
+  ],
+  "links": [
+    "AUBE-011-ECONOMIE",
+    "AUBE-011-DARSE",
+    "AUBE-011-CLOS",
+    "AUBE-011-BASSIN",
+    "AUBE-011-CLAIR-REFLET",
+    "AUBE-011-PERSONNES-NOUVELLES",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance : Les maisons d’ouvrage et entreprises de Dornaël",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-011-SOURCE-HAUTE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Source-Haute — captages et Chambre des Deux Bassins",
+  "description": "Les ouvrages de haute source, jardins civiques et audiences du partage des eaux.",
+  "introduction": "Les ouvrages de haute source, jardins civiques et audiences du partage des eaux.",
+  "sections": [
+    {
+      "title": "Un quartier de responsabilité",
+      "body": "Les jardins et espaces publics accompagnent les captages surveillés. L’accès aux ouvrages suit les autorisations ; un promeneur ne traverse pas une enceinte technique."
+    },
+    {
+      "title": "La Chambre des Deux Bassins",
+      "body": "La salle d’audience du carnet accueille les communautés en amont et en aval, les équipes techniques et les porteurs de projet. Elyne Vhalor peut confronter leurs observations aux demandes de décision."
+    },
+    {
+      "title": "À jouer",
+      "body": "Une délégation arrive avec un registre incomplet. Les personnages peuvent faire retrouver les pièces manquantes, obtenir une traduction ou organiser une rencontre avec le bon interlocuteur."
+    }
+  ],
+  "links": [
+    "AUBE-011-CONSEIL",
+    "AUBE-011-VALBRUME",
+    "AUBE-011-OUVRAGES",
+    "AUBE-011-PERSONNES-CARNET",
+    "AUBE-011-DORNAEL",
+    "AUBE-004-DORNAEL"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Illustration d’ambiance : Source-Haute — captages et Chambre des Deux Bassins",
+    "credit": "Média public existant des Chroniques ; évocation thématique, ni vue exacte du lieu, ni portrait, ni plan."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; création éditoriale AUBE-011, 16 décembre 2026. Socle public : GEO-013 (Atlas V02 v1.7, III et XXI.1–2, v1.8), eaux et ouvrages, métiers et runes, institutions et vie civique, personnages et missions, carnet de terrain, rencontres complémentaires, villages de Brumecaille et Clair-Reflet ; dossiers AUBE-003/004. Les institutions et usages contemporains sont des créations des Chroniques ; aucun acte d’Orin ni résultat de quête n’est attesté par ce développement.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-COEUR",
+    "type": "guide"
+  }
+}
