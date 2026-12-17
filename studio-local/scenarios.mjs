@@ -39,8 +39,8 @@ export function makeScenario(spec) {
 const source = [
   {
     id: 'scn-refuge-deux-clefs', title: 'Le refuge aux deux clefs', format: 'one-shot', duration: '2–3 h', levelMin: 1, levelMax: 3,
-    region: 'Keldrun · Dégel-Court', tags: ['Médiation', 'Montagne', 'Entraide'], image: '../media/saisons/pont-hiver.webp',
-    alt: 'Pont et chemin de montagne en hiver', summary: 'Deux groupes ont réservé la même salle d’un refuge. À l’approche de la nuit, les aventuriers doivent trouver une solution équitable et sûre.',
+    region: 'Keldrun · Dégel-Court', tags: ['Médiation', 'Montagne', 'Entraide'], image: './media/entre-rives-accueil.webp',
+    alt: 'Vue d’Entre-Rives', summary: 'Deux groupes ont réservé la même salle d’un refuge. À l’approche de la nuit, les aventuriers doivent trouver une solution équitable et sûre.',
     hook: 'Sovan des Trois Feux demande aux PJ de l’aider à vérifier deux réservations incompatibles avant l’arrivée de la nuit.',
     notes: 'One-shot d’initiation librement adapté de AUBE-012-Q-REFUGE. Aucun criminel imposé. Décrire le froid, le feu et le soulagement d’un toit ; donner aux deux groupes des besoins légitimes. Ne faire ouvrir aucun passage fermé ou bâtiment non autorisé. Accueillir une proposition des joueurs si la capacité, le consentement et les conditions le permettent. Si les ressources manquent, une demande de relais aux guides suffit.',
     outcomes: 'Accord équitable, autre accueil confirmé, relais aux services, ou constat d’un problème de capacité. Rémunération ou hébergement, contact de guide et initiation à la préparation d’un séjour ; progression selon les règles existantes.',
@@ -63,7 +63,7 @@ const source = [
   },
   {
     id:'scn-belier-carriere',title:'Le bélier de la carrière',format:'one-shot',duration:'3–4 h',levelMin:1,levelMax:3,
-    region:'Aldhammar · Perron-Vieux',tags:['Exploration','Faune','Enquête'],image:'../media/atlas/grande-echine.webp',alt:'Versants et reliefs de la Grande Échine',
+    region:'Aldhammar · Perron-Vieux',tags:['Exploration','Faune','Enquête'],image:'./media/chevre-talus-calcaires.webp',alt:'Chèvre des talus calcaires',
     summary:'Une présence étrange inquiète des tailleurs de pierre. Les aventuriers observent les traces, protègent les passants et décident comment faire cesser le danger.',
     hook:'Hilde et Dervik ont reçu des signalements concernant les abords d’un ancien site de taille de pierre.',
     notes:'Adaptation de AUBE-012-Q-BELIER. Le MJ choisit la présence réelle : bélier ordinaire, bruit de travail ou Bélier de la dalle noire ESP-ER-030 si le milieu existant est approprié. Cette espèce n’a pas de profil 5d6 validé ; ne pas lui imposer de statistiques. Issue par observation, évitement, appel aux spécialistes ou repli. Aucun accès à l’excavation abandonnée.',
@@ -88,7 +88,7 @@ const source = [
   },
   {
     id:'scn-chemins-premieres-eaux',title:'Sur les chemins des Premières Eaux',format:'campaign',duration:'2–3 séances',levelMin:2,levelMax:4,
-    region:'Dornaël · Brumecaille · Clair-Reflet',tags:['Enquête','Villages','Ingénierie'],image:'../media/regions/trois-fleuves.webp',alt:'Rivières et montagnes du royaume',
+    region:'Dornaël · Brumecaille · Clair-Reflet',tags:['Enquête','Villages','Ingénierie'],image:'./media/cerf-sources-profondes.webp',alt:'Cerf des sources profondes',
     summary:'Les plaintes autour d’une fontaine révèlent des relevés saisonniers discordants. De village en village, les aventuriers aident les habitants à reconstituer les besoins réels du bassin.',
     hook:'Odrun demande un relevé d’usages avant une consultation publique. Irméa remarque que des copies saisonnières ne concordent pas.',
     notes:'Mini-aventure transversale publique, adaptation des fiches AUBE-012-Q-FONTAINE, AUBE-011-OBSERVATOIRE, AUBE-011-BRUMECAILLE et AUBE-011-CLAIR-REFLET. Le MJ décide si les contradictions tiennent à un horaire, à une recopie, à un changement d’usage ou à un intérêt déclaré ; aucun Déchu, crime ou magie n’est imposé. Le voyage est thématique, sans tracé homologué. Les PJ ne manipulent pas d’ouvrages.',
