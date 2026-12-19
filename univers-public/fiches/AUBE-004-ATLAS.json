@@ -21,7 +21,7 @@
     },
     {
       "title": "Prospérité, institutions et aventures",
-      "body": "Le royaume est une grande puissance de transformation, d’industrie magique, de savoirs et de commerce. Les bassins de vie permettent de développer ses institutions, logements, services et aventures sans réduire les communautés à leurs métiers. La prochaine étape détaillera Torngard, puis les autres cités."
+      "body": "Le royaume est une grande puissance de transformation, d’industrie magique, de savoirs et de commerce. Les bassins de vie permettent de développer ses institutions, logements, services et aventures sans réduire les communautés à leurs métiers."
     },
     {
       "title": "Les parcours régionaux",
@@ -30,6 +30,10 @@
     {
       "title": "Prendre un premier contrat dans les Montagnes",
       "body": "Huit annonces indépendantes et leurs sept commanditaires mettent en scène les chemins et communautés des Sept Cités. Le recueil renvoie aux lieux existants, sans nouvelle route tracée ni annonce d’exploration des régions suivantes."
+    },
+    {
+      "title": "Vivre dans les deux constellations",
+      "body": "Deux cités coordinatrices, quatorze lieux de rencontre et autant de personnages pour voyager du premier feu d’Aubegrise aux grandes tables de Bordeciel."
     }
   ],
   "links": [
@@ -49,14 +53,17 @@
     "AUBE-004-PARCOURS-COEUR",
     "AUBE-004-PARCOURS-SUD",
     "AUBE-004-PARCOURS-NORD",
-    "AUBE-012-CONTRATS"
+    "AUBE-012-CONTRATS",
+    "AUBE-013-CONSTELLATIONS",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-BORDECIEL"
   ],
   "art": {
     "src": "./media/atlas/grande-echine.webp",
     "alt": "Paysage de la Grande Échine, illustration d’ambiance et non carte",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. ; complément AUBE-004/005 du 13 décembre 2026.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. ; complément AUBE-004/005 du 13 décembre 2026. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

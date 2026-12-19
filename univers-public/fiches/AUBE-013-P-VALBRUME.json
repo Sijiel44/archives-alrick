@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-VALBRUME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Tévin Bois-Sonnant",
+  "description": "Charpentier de marine et musicien de cour — La cour des Coques-Chantantes.",
+  "introduction": "Charpentier de marine et musicien de cour — La cour des Coques-Chantantes.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Les charpentiers tapent sur les chutes de bordage suspendues aux balcons. À la veille du lancement d’un bateau, les familles composent une mélodie avec le bois de sa coque. Des gamins l’apprennent pour saluer le bateau à son premier retour."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Fermez les yeux. Maintenant, dites-moi lequel des deux bateaux revient. »"
+    },
+    {
+      "title": "Ce qui se joue pour Tévin",
+      "body": "Tévin veut réunir les familles des deux rives pour un lancement. Sa sœur, pilote, réclame d’abord le paiement des petites embarcations qui accompagnent la fête."
+    },
+    {
+      "title": "Le navire aux deux chansons",
+      "body": "Deux ateliers ont écrit la chanson du même navire. En recherchant son premier équipage, les PJ découvrent que les ouvriers du premier chantier ont été oubliés sur la plaque de lancement."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Une invitation au lancement et un cours de reconnaissance des bois."
+    }
+  ],
+  "links": [
+    "AUBE-004-VALBRUME",
+    "AUBE-004-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-VALBRUME, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

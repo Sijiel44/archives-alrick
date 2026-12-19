@@ -21,7 +21,19 @@
     },
     {
       "title": "À découvrir dans les Chroniques",
-      "body": "Une délégation d’habitants prépare un équipement commun. Les PJ comparent les besoins et défendent un aménagement durable. Le futur lot local fixera quartiers, institutions et personnalités."
+      "body": "Une délégation d’habitants prépare un équipement commun. Les PJ comparent les besoins et défendent un aménagement durable."
+    },
+    {
+      "title": "La cour des Trois-Hauteurs",
+      "body": "Une même halle ouvre sur trois terrasses. Au matin, les enfants passent d’une terrasse à l’autre pour récupérer les gants oubliés sur les bancs chauffés. Les pupitres des interprètes coulissent le long des rampes. À la criée, chacun voit la même table, quelle que soit sa taille."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "Les logements temporaires se louent aux délégations pendant les grandes audiences. Cette rentrée paie une partie du chauffage collectif. Quand le froid persiste, les familles de passage et les étudiants se disputent les chambres encore libres."
+    },
+    {
+      "title": "La chambre du dégel",
+      "body": "Yrvenne Courte-Marche peut faire appel à la compagnie. Une délégation réserve la dernière chambre adaptée à une famille déjà sur place. Trouver qui peut échanger son logement, consulter la logeuse et faire accepter une solution avant la fermeture des bains. Yrvenne propose une semaine de conversation dans la langue de leur choix parmi celles qu’elle enseigne."
     }
   ],
   "links": [
@@ -29,14 +41,17 @@
     "AUBE-004-NORD",
     "ATL-NOR-001",
     "AUBE-003-LOGEMENT",
-    "AUBE-003-NORD"
+    "AUBE-003-NORD",
+    "AUBE-013-P-AUBEGRISE",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/atlas/aubegrise-marches.webp",
     "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

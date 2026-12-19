@@ -13,7 +13,7 @@
     },
     {
       "title": "Organisation et habitants",
-      "body": "Dans les Chroniques, une cité productive peut accueillir ingénieurs, mécaniciens, familles ouvrières, fournisseurs et étudiants. Le développement urbain prévoit des quartiers mixtes, écoles professionnelles et services, distincts des emprises industrielles. Les acteurs et institutions nommés seront créés dans le lot local."
+      "body": "Dans les Chroniques, une cité productive peut accueillir ingénieurs, mécaniciens, familles ouvrières, fournisseurs et étudiants. Le développement urbain prévoit des quartiers mixtes, écoles professionnelles et services, distincts des emprises industrielles."
     },
     {
       "title": "Activités, réseaux et services",
@@ -22,6 +22,18 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Une commande de machine entraîne des échanges entre plusieurs cités ; les PJ peuvent choisir une solution fiable, réparable et adaptée aux besoins de l’utilisateur."
+    },
+    {
+      "title": "La rue des Petits-Volants",
+      "body": "Les jours de repos, les ouvriers roulent de minuscules locomotives à ressort sur des tables dressées entre les maisons. Les modèles les plus applaudis sont ceux que les enfants parviennent à remonter eux-mêmes."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "Les ateliers de série échangent avec Forgeciel et Skalor. Taagral fait remonter les défauts relevés après plusieurs hivers. Les constructeurs peuvent payer une prime aux réparateurs pour chaque amélioration adoptée, au prix d’interminables disputes sur le nom à graver."
+    },
+    {
+      "title": "Le dessin sous la boîte",
+      "body": "Briska Fil-de-Cuivre peut faire appel à la compagnie. Une enfant présente un mécanisme identique au modèle vedette. Suivre les marques d’atelier et rapprocher le jouet des carnets de réparation de Taagral. Un modèle d’étude et un cours de dessin d’atelier."
     }
   ],
   "links": [
@@ -29,14 +41,17 @@
     "AUBE-004-SUD",
     "ATL-SUD-001",
     "AUBE-002-PROSPERITE",
-    "AUBE-003-TRAVAIL"
+    "AUBE-003-TRAVAIL",
+    "AUBE-013-P-KHARVEN",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/regions/sept-cites.webp",
     "alt": "Paysage des Sept Cités, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

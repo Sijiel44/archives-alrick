@@ -22,6 +22,18 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Un équipage cherche une solution de transport pendant une saison difficile. Les joueurs peuvent travailler avec les marins, artisans et secours sans transformer chaque voyage en catastrophe."
+    },
+    {
+      "title": "La galerie des Retours",
+      "body": "Sous les hangars du rivage, les familles peignent sur des planchettes la couleur des voiles attendues. Quand un bateau rentre, on retourne sa planchette et la soupe est servie. Les jours de brume, la galerie reste ouverte jusque tard dans la nuit."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "Les cordiers utilisent les commandes de haute mer pour entretenir une flottille de petite pêche. Valbrume achète leurs cordages et leur envoie des maîtres de chantier. Un contrat lointain peut immobiliser tous les métiers à la veille de la pêche locale."
+    },
+    {
+      "title": "La voile sans couleur",
+      "body": "Kess des Brisants peut faire appel à la compagnie. Un équipage est rentré depuis deux jours, pourtant sa planchette reste du mauvais côté. Interroger les cuisines et les matelots pour savoir quel passager manque encore au repas. Kess offre une traversée côtière quand la saison le permet et une leçon de lecture des voiles."
     }
   ],
   "links": [
@@ -29,14 +41,17 @@
     "AUBE-004-NORD",
     "ATL-NOR-001",
     "AUBE-003-NORD-ROUTES",
-    "AUBE-003-NORD-ENTRELACS"
+    "AUBE-003-NORD-ENTRELACS",
+    "AUBE-013-P-RIVEBRUME",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/cultures/chantiers-de-valbrume.webp",
     "alt": "Chantiers de Valbrume, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

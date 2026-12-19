@@ -1,0 +1,57 @@
+{
+  "id": "AUBE-013-BORDECIEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Bordeciel — la ville à l’heure des jardins",
+  "description": "Au sortir de la gare, les voyageurs suivent une large allée plantée jusqu’aux canaux. Au-dessus des toitures, les ramures de la grande construction servent de repère dans toute la ville.",
+  "introduction": "Au sortir de la gare, les voyageurs suivent une large allée plantée jusqu’aux canaux. Au-dessus des toitures, les ramures de la grande construction servent de repère dans toute la ville.",
+  "sections": [
+    {
+      "title": "Le quartier des Correspondances",
+      "body": "Les gares donnent sur des maisons de séjour, des ateliers de bagages et des cantines où les menus indiquent le temps nécessaire pour manger avant son départ. Les apprentis de Kharven y côtoient les maraîchers d’Entre-Rives. Les porteurs font aussi métier de retrouver les familles que deux arrivées différentes ont séparées."
+    },
+    {
+      "title": "Les jardins de Relève",
+      "body": "Les écoles de médecine bordent des canaux peuplés de barques de quartier. Des salles de cours donnent directement sur les jardins. À la fin du service, les étudiants vont écouter les habitants raconter une journée ordinaire depuis leur retour à la maison. Les quartiers paient des bateliers pour ces trajets et se disputent les horaires du soir."
+    },
+    {
+      "title": "Le parvis et les hautes galeries",
+      "body": "L’Arbre-Monde de Bordeciel est une œuvre d’architecture. Dans ses galeries, les écoles exposent les travaux commandés par les communes. Les visiteurs reconnaissent les textiles d’Elenrith, les modèles des chantiers de Valbrume et les objets du quotidien prêtés par les marchés du Mérien. À terre, on tient les assemblées en plein air dans l’ombre des branches."
+    },
+    {
+      "title": "La fête des Longues Tables",
+      "body": "À la fin des récoltes, chaque rue propose un repas à une autre rue tirée au sort. Les étudiants servent les anciens, les invités fournissent la musique. Un couvert reste libre pour la personne qui a transporté les provisions. Les grandes maisons se font un honneur de recevoir un équipage entier."
+    },
+    {
+      "title": "La querelle du dernier départ",
+      "body": "Les institutions de recherche et les hôpitaux attirent des familles qui auraient autrefois fait un bref séjour. Les loyers montent autour des jardins. Les délégués des communes proposent de déplacer une partie des cours chez eux. Les logeurs de Bordeciel craignent une saison creuse, les étudiants craignent de payer deux logements. Les deux partis ont besoin de transporteurs."
+    }
+  ],
+  "links": [
+    "AUBE-004-BORDECIEL",
+    "AUBE-004-SUD",
+    "AUBE-013-P-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS",
+    "AUBE-004-PARCOURS-SUD",
+    "AUBE-004-VALBRUME",
+    "AUBE-004-ENTRE-RIVES",
+    "AUBE-004-MERIEN",
+    "AUBE-004-KHARVEN",
+    "AUBE-004-RIVECLAIRE",
+    "AUBE-004-ROCHEMOISSON",
+    "AUBE-004-ELENRITH"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Paysage méridional du Mérien, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-BORDECIEL, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

@@ -26,6 +26,14 @@
     {
       "title": "Voyager dans la constellation",
       "body": "Les circuits de reconstruction, de vivant et de circulation présentent les habitants et métiers du Nord, sans réduire les communautés à leurs origines."
+    },
+    {
+      "title": "Aubegrise — la cité des seuils",
+      "body": "Dans la brume du matin, les auvents d’Aubegrise dessinent plusieurs rues superposées. On y vient pour passer l’hiver, plaider une cause ou apprendre à bâtir pour son voisin."
+    },
+    {
+      "title": "Rencontrer les habitants",
+      "body": "Yrvenne Courte-Marche — La cour des Trois-Hauteurs • Darga Clou-de-Frêne — Les cours de la Reprise • Kess des Brisants — La galerie des Retours • Ossane des Mousses-Grises — Les tables de la Mue • Orvek Chant-de-Lait — Les caves aux Berceuses • Mève Tourne-Roue — La place des Attelages. Chaque bassin présente une mission locale et le portrait de son interlocuteur."
     }
   ],
   "links": [
@@ -40,14 +48,22 @@
     "AUBE-003-NORD",
     "AUBE-004-CHARTES",
     "AUBE-004-CIRCULATION",
-    "AUBE-004-PARCOURS-NORD"
+    "AUBE-004-PARCOURS-NORD",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS",
+    "AUBE-013-P-AUBEGRISE",
+    "AUBE-013-P-TAAGRAL",
+    "AUBE-013-P-RIVEBRUME",
+    "AUBE-013-P-SYLVEHAUTE",
+    "AUBE-013-P-FROIDES-RIVES",
+    "AUBE-013-P-SEPT-PONTS"
   ],
   "art": {
     "src": "./media/atlas/aubegrise-marches.webp",
     "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. ; complément AUBE-004/005 du 13 décembre 2026.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. ; complément AUBE-004/005 du 13 décembre 2026. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

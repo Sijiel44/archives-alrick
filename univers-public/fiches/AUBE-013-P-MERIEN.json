@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-MERIEN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Nérelle du Pli-Vert",
+  "description": "Brodeuse itinérante et porte-parole de son village — Les marchés de la Nappe-Verte.",
+  "introduction": "Brodeuse itinérante et porte-parole de son village — Les marchés de la Nappe-Verte.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Chaque communauté qui reçoit le marché coud une bande à la nappe du repas commun. Les visiteurs apprennent à reconnaître les hôtes aux broderies. Quand la nappe devient trop longue, les plus anciens racontent le premier marché dont ils se souviennent et on en commence une autre."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Je peux vous répondre pour ma table. La suivante a sa propre voix. »"
+    },
+    {
+      "title": "Ce qui se joue pour Nérelle",
+      "body": "Elle veut que les brodeuses touchent leur part quand une maison de commerce reproduit leurs motifs. Son apprenti rêve de voir le sien sur toutes les voiles de Valbrume."
+    },
+    {
+      "title": "Le bord manquant",
+      "body": "Une pièce manque à la nappe confiée à une exposition. Comparer les souvenirs des brodeuses et rencontrer le village qui a demandé son retrait avant de promettre une restitution."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Une invitation au marché suivant et une initiation aux motifs que les familles acceptent de transmettre."
+    }
+  ],
+  "links": [
+    "AUBE-004-MERIEN",
+    "AUBE-004-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-MERIEN, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

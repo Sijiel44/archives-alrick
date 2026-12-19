@@ -22,6 +22,18 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Une commune souhaite garantir la continuité d’un pont ou d’un relais. Les PJ évaluent les besoins et proposent une solution avec les usagers, artisans et autorités."
+    },
+    {
+      "title": "La place des Attelages",
+      "body": "Le soir, les voituriers dessinent à la craie sur les dalles ce qu’ils peuvent encore emporter. Les enfants jouent à faire traverser la place à toute une famille avec ses chèvres avant que la pluie efface les places libres."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "Les entrepôts facturent l’attente à la journée. Les auberges gagnent à voir arriver les convois tardifs, les maraîchers y perdent leur récolte. Les bateliers proposent des départs groupés quand plusieurs petites maisons partagent les frais."
+    },
+    {
+      "title": "Les places de craie",
+      "body": "Mève Tourne-Roue peut faire appel à la compagnie. Une averse efface les départs de la veille d’une foire. Retrouver les engagements grâce aux marques des auberges et convaincre les marchands de prendre aussi les musiciens. Une place dans un prochain convoi et une initiation à la conduite d’attelage."
     }
   ],
   "links": [
@@ -29,14 +41,17 @@
     "AUBE-004-NORD",
     "ATL-NOR-001",
     "AUBE-004-CIRCULATION",
-    "AUBE-002-METIERS"
+    "AUBE-002-METIERS",
+    "AUBE-013-P-SEPT-PONTS",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/regions/trois-fleuves.webp",
     "alt": "Paysage fluvial, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

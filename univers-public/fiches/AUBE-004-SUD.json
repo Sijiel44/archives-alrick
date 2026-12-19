@@ -26,6 +26,14 @@
     {
       "title": "Voyager dans la constellation",
       "body": "Les circuits de terroirs, de vivant et de commerce permettent de préparer des aventures régionales sans tracer de liaison fictive."
+    },
+    {
+      "title": "Bordeciel — la ville à l’heure des jardins",
+      "body": "Au sortir de la gare, les voyageurs suivent une large allée plantée jusqu’aux canaux. Au-dessus des toitures, les ramures de la grande construction servent de repère dans toute la ville."
+    },
+    {
+      "title": "Rencontrer les habitants",
+      "body": "Léone Sablefin — Le parvis des Ramures • Tévin Bois-Sonnant — La cour des Coques-Chantantes • Amaure Grain-Roux — Le four des Trois-Farines à Saulerive • Nérelle du Pli-Vert — Les marchés de la Nappe-Verte • Briska Fil-de-Cuivre — La rue des Petits-Volants • Sélian des Joncs — Le théâtre des Barques-Basses • Délie Trois-Épis — Le jardin des Glaneuses • Ilvane Fil-de-Pluie — La galerie des Tisserands de Pluie. Chaque bassin présente une mission locale et le portrait de son interlocuteur."
     }
   ],
   "links": [
@@ -44,14 +52,24 @@
     "REG-VAL-001",
     "AUBE-004-CHARTES",
     "AUBE-004-CIRCULATION",
-    "AUBE-004-PARCOURS-SUD"
+    "AUBE-004-PARCOURS-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS",
+    "AUBE-013-P-BORDECIEL",
+    "AUBE-013-P-VALBRUME",
+    "AUBE-013-P-ENTRE-RIVES",
+    "AUBE-013-P-MERIEN",
+    "AUBE-013-P-KHARVEN",
+    "AUBE-013-P-RIVECLAIRE",
+    "AUBE-013-P-ROCHEMOISSON",
+    "AUBE-013-P-ELENRITH"
   ],
   "art": {
     "src": "./media/regions/merien.webp",
     "alt": "Paysage méridional du Mérien, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. ; complément AUBE-004/005 du 13 décembre 2026.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. ; complément AUBE-004/005 du 13 décembre 2026. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

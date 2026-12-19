@@ -1,0 +1,55 @@
+{
+  "id": "AUBE-013-AUBEGRISE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Aubegrise — la cité des seuils",
+  "description": "Dans la brume du matin, les auvents d’Aubegrise dessinent plusieurs rues superposées. On y vient pour passer l’hiver, plaider une cause ou apprendre à bâtir pour son voisin.",
+  "introduction": "Dans la brume du matin, les auvents d’Aubegrise dessinent plusieurs rues superposées. On y vient pour passer l’hiver, plaider une cause ou apprendre à bâtir pour son voisin.",
+  "sections": [
+    {
+      "title": "La montée des Foyers",
+      "body": "Les maisons en gradins ont des entrées sur plusieurs rues. Une charrette de bois peut s’arrêter à hauteur du grenier pendant que les enfants rentrent par le jardin du bas. Les cuisines communes ouvrent sur des patios abrités. Les loyers se négocient souvent chauffage compris, ce qui rend le calendrier du premier feu aussi discuté que les prix du marché."
+    },
+    {
+      "title": "La cour des Trois-Hauteurs",
+      "body": "Les terrasses se rejoignent devant les pupitres. À l’audience, un artisan peut montrer une maquette grandeur nature de sa porte ou de son étal. Le matin appartient aux requêtes des habitants. L’après-midi, les délégations des autres bassins viennent chercher des interprètes, des médiateurs et des partenaires. Une commune peut refuser l’accord proposé et revenir avec une autre offre."
+    },
+    {
+      "title": "Le quartier des Maquettes",
+      "body": "À l’université, les étudiants en droit comparé travaillent avec les ateliers d’urbanisme. Leur épreuve la plus redoutée consiste à habiter une semaine un bâtiment conçu par une autre promotion, puis à défendre devant les futurs occupants les travaux à faire en priorité. Les meilleures maquettes deviennent des décors de théâtre pour les enfants."
+    },
+    {
+      "title": "La veillée des Portes ouvertes",
+      "body": "Le premier soir de grande neige, les habitants allument une lanterne à chaque entrée qu’ils peuvent encore dégager. Les aubergistes font le tour des maisons pour compter les places proposées. Une lanterne laissée éteinte chez un voisin habituellement généreux donne une excellente première scène à une compagnie."
+    },
+    {
+      "title": "Le prix de l’accueil",
+      "body": "Les pensions, les bourses de séjour et les commandes aux ateliers font circuler l’argent venu des cinq autres pôles. Les maisons de crédit d’Aldhammar peuvent avancer les frais de la saison. Les petites communes préfèrent parfois payer en produits ou en journées de métier. Qui décide de la valeur d’une semaine de travail quand les prix du bois doublent ?"
+    }
+  ],
+  "links": [
+    "AUBE-004-AUBEGRISE",
+    "AUBE-004-NORD",
+    "AUBE-013-P-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS",
+    "AUBE-004-PARCOURS-NORD",
+    "AUBE-004-TAAGRAL",
+    "AUBE-004-RIVEBRUME",
+    "AUBE-004-SYLVEHAUTE",
+    "AUBE-004-FROIDES-RIVES",
+    "AUBE-004-SEPT-PONTS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "city",
+    "region": "AUBE-004-NORD"
+  },
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-AUBEGRISE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-RIVEBRUME",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Kess des Brisants",
+  "description": "Kobolde, peintre de voiles et patronne d’une petite barque — La galerie des Retours.",
+  "introduction": "Kobolde, peintre de voiles et patronne d’une petite barque — La galerie des Retours.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Sous les hangars du rivage, les familles peignent sur des planchettes la couleur des voiles attendues. Quand un bateau rentre, on retourne sa planchette et la soupe est servie. Les jours de brume, la galerie reste ouverte jusque tard dans la nuit."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Une voile blanche, ça n’existe qu’avant le premier voyage. »"
+    },
+    {
+      "title": "Ce qui se joue pour Kess",
+      "body": "Elle veut conserver la galerie face à un négociant qui paierait volontiers pour en faire un dépôt. Elle reconnaît un bateau à la façon dont son équipage reprise la toile."
+    },
+    {
+      "title": "La voile sans couleur",
+      "body": "Un équipage est rentré depuis deux jours, pourtant sa planchette reste du mauvais côté. Interroger les cuisines et les matelots pour savoir quel passager manque encore au repas."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Kess offre une traversée côtière quand la saison le permet et une leçon de lecture des voiles."
+    }
+  ],
+  "links": [
+    "AUBE-004-RIVEBRUME",
+    "AUBE-004-NORD",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-RIVEBRUME, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

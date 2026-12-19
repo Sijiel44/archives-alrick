@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-SEPT-PONTS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Mève Tourne-Roue",
+  "description": "Ancienne voiturière et organisatrice de départs — La place des Attelages.",
+  "introduction": "Ancienne voiturière et organisatrice de départs — La place des Attelages.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Le soir, les voituriers dessinent à la craie sur les dalles ce qu’ils peuvent encore emporter. Les enfants jouent à faire traverser la place à toute une famille avec ses chèvres avant que la pluie efface les places libres."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Vous me donnez le poids des malles. Qui me donne le nom des gens ? »"
+    },
+    {
+      "title": "Ce qui se joue pour Mève",
+      "body": "Mève veut garder une liaison régulière pour les petites communes. Son ancien équipier ne peut plus payer ses bêtes si elle laisse trop de places gratuites."
+    },
+    {
+      "title": "Les places de craie",
+      "body": "Une averse efface les départs de la veille d’une foire. Retrouver les engagements grâce aux marques des auberges et convaincre les marchands de prendre aussi les musiciens."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Une place dans un prochain convoi et une initiation à la conduite d’attelage."
+    }
+  ],
+  "links": [
+    "AUBE-004-SEPT-PONTS",
+    "AUBE-004-NORD",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-SEPT-PONTS, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

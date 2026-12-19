@@ -22,6 +22,18 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Des villages souhaitent mettre en commun un service de formation ou une réserve de semences. Les PJ consultent les représentants réels plutôt que supposer une décision uniforme du Mérien."
+    },
+    {
+      "title": "Les marchés de la Nappe-Verte",
+      "body": "Chaque communauté qui reçoit le marché coud une bande à la nappe du repas commun. Les visiteurs apprennent à reconnaître les hôtes aux broderies. Quand la nappe devient trop longue, les plus anciens racontent le premier marché dont ils se souviennent et on en commence une autre."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "Les accords de récolte se négocient avec les communautés concernées. Certains savoirs se transmettent entre familles, d’autres sont enseignés en commun avec Elenrith. Un marchand doit préciser s’il achète une récolte, une leçon ou le droit de reproduire un motif."
+    },
+    {
+      "title": "Le bord manquant",
+      "body": "Nérelle du Pli-Vert peut faire appel à la compagnie. Une pièce manque à la nappe confiée à une exposition. Comparer les souvenirs des brodeuses et rencontrer le village qui a demandé son retrait avant de promettre une restitution. Une invitation au marché suivant et une initiation aux motifs que les familles acceptent de transmettre."
     }
   ],
   "links": [
@@ -30,14 +42,17 @@
     "REG-MER-001",
     "CULT-MER-001",
     "PEU-NAH-001",
-    "AUBE-002-STATUTS"
+    "AUBE-002-STATUTS",
+    "AUBE-013-P-MERIEN",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/regions/merien.webp",
     "alt": "Paysage méridional du Mérien, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

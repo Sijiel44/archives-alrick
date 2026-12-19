@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-FROIDES-RIVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Orvek Chant-de-Lait",
+  "description": "Éleveur hrímvaar et chef de chœur — Les caves aux Berceuses.",
+  "introduction": "Éleveur hrímvaar et chef de chœur — Les caves aux Berceuses.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Les familles reconnaissent leurs caves à la mélodie qu’elles chantent en descendant les marches. Aux premiers redoux, les plus jeunes reprennent les couplets au marché pour annoncer quels fromages sont prêts."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Si la dernière note est fausse, le fromage attendra. »"
+    },
+    {
+      "title": "Ce qui se joue pour Orvek",
+      "body": "Orvek doit financer la relève de sa ferme. Il chante en public avec assurance et perd tous ses moyens dès qu’il faut demander un prêt à ses voisins."
+    },
+    {
+      "title": "Le couplet perdu",
+      "body": "Un chant ancien décrit un lot de semences disparu des inventaires. Faire chanter les différentes versions et retrouver la ferme qui en conserve encore un échantillon."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Des provisions pour la route et les conseils des semenciers."
+    }
+  ],
+  "links": [
+    "AUBE-004-FROIDES-RIVES",
+    "AUBE-004-NORD",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-FROIDES-RIVES, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

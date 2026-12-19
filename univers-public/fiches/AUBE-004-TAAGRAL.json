@@ -22,6 +22,18 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Une équipe aide à restaurer un atelier ou à établir une formation de secours. Les scènes doivent valoriser les habitants et les choix locaux, sans faire de Taagral une ville réduite à son passé guerrier."
+    },
+    {
+      "title": "Les cours de la Reprise",
+      "body": "Entre les maisons de brique, on garde un morceau de mur ancien dans chaque cour reconstruite. Les familles y accrochent des outils hors d’usage gravés du nom de leur premier propriétaire. Les jours de noces, on emprunte un marteau encore bon pour poser l’enseigne du nouveau foyer."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "Les ateliers orques rachètent les machines de Kharven en fin de service. Ils vendent la remise en état avec une saison d’apprentissage. Une pièce facile à changer vaut ici davantage qu’une pièce qu’il faut renvoyer au fabricant."
+    },
+    {
+      "title": "Le marteau de personne",
+      "body": "Darga Clou-de-Frêne peut faire appel à la compagnie. Deux familles revendiquent le même marteau de noces. Une apprentie reconnaît sa marque sous une réparation. Retrouver les propriétaires successifs et décider avec eux si l’outil peut devenir le premier bien commun de la cour. Une journée de formation à la réparation et un accès à l’établi des visiteurs."
     }
   ],
   "links": [
@@ -29,14 +41,17 @@
     "AUBE-004-NORD",
     "ATL-NOR-001",
     "PEU-ORQ-001",
-    "AUBE-002-STATUTS"
+    "AUBE-002-STATUTS",
+    "AUBE-013-P-TAAGRAL",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/atlas/aubegrise-marches.webp",
     "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",
