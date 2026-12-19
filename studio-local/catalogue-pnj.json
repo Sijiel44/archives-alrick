@@ -375,7 +375,7 @@
     },
     {
       "id": "PER-CB44-BREGAN-BATISSEURS",
-      "version": "93697818e1140b6c951cbe5d83f05ec5ce2bcda9",
+      "version": "9bb73db4d475db56e9e878cce1587c65de62086b",
       "name": "Brégan",
       "description": "⚠ Révélations sur l’histoire d’Orin. Une puissance des bâtisseurs, autonome même lorsqu'elle accepte une alliance.",
       "kind": "npc",
@@ -755,7 +755,7 @@
     },
     {
       "id": "REV-08",
-      "version": "61f458f4a2797914bcf42251f151fef15742884f",
+      "version": "7ba6854a0dd9832c62ff5c7c7f7fc03b40aed3ba",
       "name": "Eamon",
       "description": "⚠ Révélations sur l’histoire d’Orin. Un professeur pour qui une histoire transmise doit aussi pouvoir être discutée.",
       "kind": "npc",
@@ -1174,7 +1174,7 @@
     },
     {
       "id": "REV-14",
-      "version": "a0e9246edbc9fce5c9bc58290a4cb13e9aa31747",
+      "version": "d8aeb8e2db494bebc3be1a2b856f5ee07a979cd8",
       "name": "Halstor",
       "description": "⚠ Révélations sur l’histoire d’Orin. Une personne changeante dont la métamorphose n'est pas une propriété universelle des compagnons.",
       "kind": "npc",
@@ -1236,7 +1236,7 @@
     },
     {
       "id": "REV-13",
-      "version": "3b881f9b9078210dc911ea6206ea5b7d823279ba",
+      "version": "64cb3083408786066a7cf5b6bed467570a9b3304",
       "name": "Harald le lion",
       "description": "⚠ Révélations sur l’histoire d’Orin. Un lion doté de sa propre conscience, distinct de l'homme dont il fut brièvement le relais.",
       "kind": "npc",
@@ -1981,7 +1981,7 @@
     },
     {
       "id": "PER-CB43-MIRELDA-CHENECLAIR",
-      "version": "5fb0fb25895184c870469b00c99a1fd89b250cde",
+      "version": "1781c05da1aa7923d398415a6b233338b2db1c5a",
       "name": "Mirelda Chêneclair",
       "description": "Tonnelière de Valbrume, elle cherche la juste alliance entre bois, levure et audace.",
       "kind": "npc",
@@ -2431,7 +2431,7 @@
     },
     {
       "id": "PER-CB39-SARIEL-VARN",
-      "version": "3371d29a4d437b5dd922cc150c78a40c4f541755",
+      "version": "8e30b33a026a6fbbb13df0b6f283688dfb0d3658",
       "name": "Sariel Varn",
       "description": "⚠ Révélations sur l’histoire d’Orin. Représenter un Conseil, c'est parfois devoir dire non au souverain.",
       "kind": "npc",
@@ -2850,7 +2850,7 @@
     },
     {
       "id": "IMP-12",
-      "version": "104e31e4ec844fd04bd93a04995b57307133d76a",
+      "version": "007b6550126f983a9d4ede9c037bbfa830ceb1b2",
       "name": "Tairin",
       "description": "⚠ Révélations sur l’histoire d’Orin. Un conseiller qui estime qu'une contradiction sincère exige un cadre où elle puisse être entendue.",
       "kind": "npc",

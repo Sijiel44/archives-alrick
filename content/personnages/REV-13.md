@@ -17,6 +17,10 @@ unlisted: true
 
 # Harald le lion
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+Sur la route d’Aurignac, Harald et Halstor expliquent leur lien originel à Orin. Le croquis A3 d’Eamon les distingue du rôle d’Irindra en A4. Il s’agit ici du lion, à distinguer d’Harald Forgecœur.
+
 > [!info] Repère de continuité
 > État documentaire préparé à partir du registre v2.3 et du Compendium après CB42. Les propositions, fonctions et décisions restent distinctes.
 

@@ -32,9 +32,9 @@ La magie alimente un mécanisme. Dès que les roues tournent, Vaëra peut juger 
 
 ## 2 · Trois jours et une voiture rouge
 
-**CDLIX–CDLXIV · Le premier circuit, De la liberté à l’industrie, Les richesses de demain.** L’essai devient un travail d’équipe. Tairin se verrait très bien continuer la recherche sportive au volant de la voiture rouge. Brégan a parfaitement compris pourquoi. Orin lui propose le rôle de pilote et les deux hommes doivent apprendre à travailler ensemble.
+**CDLIX–CDLXIV · Le premier circuit, De la liberté à l’industrie, Les richesses de demain.** Deux versions sportives de Liberté s’affrontent sur le circuit expérimental. La bleue de [[personnages/REV-04|Vaëra]] passe la ligne en tête. À la revanche, la rouge l’emporte de peu. Mesurer les temps intermédiaires permettrait de comprendre où chacune gagne du terrain. Tairin se verrait très bien continuer la recherche sportive au volant de la voiture rouge. Brégan a parfaitement compris pourquoi. Orin lui propose le rôle de pilote et les deux hommes doivent apprendre à travailler ensemble.
 
-Le [[projets/PROJ-CB46-CENTRE|Centre interuniversitaire]] devra trouver des gens capables d’écouter un spécialiste dont ils ne parlent pas encore le langage. Le recrutement s’ouvre aux candidatures étrangères. Au même atelier, les questions de rotation des cultures, d’eau, d’élevage et de fourrage ramènent la discussion vers les campagnes. Le circuit a fourni un terrain d’essai. Où trouver celui des agronomes ?
+Le [[projets/PROJ-CB46-CENTRE|Centre interuniversitaire]] devra trouver des gens capables d’écouter un spécialiste dont ils ne parlent pas encore le langage. Dans *Les prémices d’un âge d’or*, les travaux sur l’accumulateur autonome, les transports collectifs et la sustentation aboutissent notamment à un premier prototype de secours flottant. Sa fabrication en série reste à étudier. Le recrutement s’ouvre aux candidatures étrangères. Au même atelier, les questions de rotation des cultures, d’eau, d’élevage et de fourrage ramènent la discussion vers les campagnes. Le circuit a fourni un terrain d’essai. Où trouver celui des agronomes ?
 
 ## 3 · Les responsabilités d’un nom
 
@@ -58,17 +58,17 @@ De la caisse de bouteilles, la conversation passe au Grand Banquet d’Orinor, a
 
 **CDLXVIII · L’homme derrière la Couronne jusqu’à Des professeurs peu ordinaires.** Aux Treilles Dorées, Orin envisage de repartir en aventurier et même d’écrire. Le carnet circule. Chacun peut y laisser sa propre version de cet homme qui a déjà eu tant de visages. Pour relire le portrait d’Alrick, commencer par ceux qui le connaissent.
 
-Dans la cour, Yse et un couteau à beurre ramènent la compagnie à un autre exercice. Que reste-t-il de l’adresse du combattant lorsqu’il faut se retenir pour laisser l’autre apprendre ? La leçon se poursuit avec les Revenants, puis avec la magie.
+Dans la cour, le duel de Vaëra et d’Orin au couteau à beurre et les exercices des gardes d’Yse ramènent la compagnie à un autre exercice. Que reste-t-il de l’adresse du combattant lorsqu’il faut se retenir pour laisser l’autre apprendre ? La leçon se poursuit avec les Revenants, puis avec la magie.
 
 ## 7 · À qui appartient la lumière ?
 
 **CDLXIX · La force du collectif, La lumière appartient à celle qui la fait naître, La magie à la portée de tous.** Une fillette minimise ce qu’elle vient de faire. Il ne s’agit après tout que d’une lumière. Orin lui rend le mérite du geste. La prochaine fois, elle pourrait essayer une couleur. La discussion avec Madeleine, l’institutrice, donne une autre échelle à ce premier succès. Comment donner à chacun des bases solides et une occasion de travailler avec les autres ?
 
-Les échanges sur les bénédictions concernent notamment Torven. Une correction du joueur fixe le cas d’[[personnages/REV-08|Eamon]]. Il est bien vivant. Dans *Les premiers Pégases*, la conversation porte sur la naissance de l’espèce, le gardien des créatures magiques, Harald et Selena. Ce récit n’établit pas que les premiers Pégases naissent ce soir-là à Aurignac.
+Orin accorde sa bénédiction à [[personnages/REV-05|Torven]]. Tous deux, Torven et Eamon, rejoignent librement la suite divine. Le premier reçoit un bracelet, le second une broche. Une correction du joueur fixe le cas d’[[personnages/REV-08|Eamon]]. Il est bien vivant. Dans *Les premiers Pégases*, sur la terrasse de la taverne de Garrik, [[personnages/IMP-12|Tairin]] bénit Storm. D’autres Pégases apparaissent. Storm reste près d’Eamon. Orin confie à [[personnages/REV-14|Halstor]] le soin d’accueillir les créatures et de comprendre leurs besoins. Harald et Selena s’intéressent à cette tâche.
 
 ## 8 · Une compagnie à l’exercice
 
-**CDLXIX · Les Revenants au grand complet, puis séquences sans numéro.** Le problème posé à la compagnie est de mener une mission jusqu’à la dernière évacuation. Mathis Varenne prend part aux échanges. Le lendemain à Aurignac, l’entraînement change d’échelle. La forme A4 affronte un double créé pour l’exercice. Le double est désintégré. Les quatre participants reprennent ensuite leurs formes distinctes.
+**CDLXIX · Les Revenants au grand complet, puis séquences sans numéro.** Le problème posé à la compagnie est de mener une mission jusqu’à la dernière évacuation. Sariel prévoit une visite de l’école de Madeleine. Vaëra entraîne Mathis Varenne à l’observation et à la discrétion. Mathis veut ensuite voir ce que donne la compagnie avec le roi dans ses rangs. Au cours de la matinée, l’entraînement change d’échelle. La forme A4 affronte un double créé pour l’exercice. Le double est désintégré. Les quatre participants reprennent ensuite leurs formes distinctes.
 
 Torven s’intéresse au corps, Heimdall à la coordination. Sur la route, Eamon dessine ce qu’il a compris. Ses croquis distinguent la manifestation A3 d’Orin avec Harald et Halstor et l’union A4 à laquelle **Irindra consent**. Son individualité compte. Une réunion réussie ne présume jamais de son accord pour la suivante.
 

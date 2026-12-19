@@ -17,6 +17,10 @@ unlisted: true
 
 # Tairin
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+La version rouge de Liberté attire Tairin. Après les courses, Orin lui propose de devenir pilote. Dans *Les premiers Pégases*, il pose la main sur le front de Storm et lui accorde une bénédiction guerrière.
+
 > [!info] Repère de continuité
 > État documentaire préparé à partir du registre v2.3 et du Compendium après CB42. Les propositions, fonctions et décisions restent distinctes.
 

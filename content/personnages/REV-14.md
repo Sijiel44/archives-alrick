@@ -17,6 +17,10 @@ unlisted: true
 
 # Halstor
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+Dans *Les premiers Pégases*, Orin lui confie l’accueil et l’observation des créatures magiques. Il doit leur trouver une place adaptée à leurs besoins. À la tonnellerie, il reconnaît en Émile le profil recherché par le Centre, sans prononcer d’admission.
+
 > [!info] Repère de continuité
 > État documentaire préparé à partir du registre v2.3 et du Compendium après CB42. Les propositions, fonctions et décisions restent distinctes.
 
