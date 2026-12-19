@@ -1,0 +1,46 @@
+{
+  "id": "AUBE-014-CULTES",
+  "name": "La cour des Lampes et les maisons de mémoire",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "description": "À l’écart de la rue des Veillées, plusieurs maisons ouvrent sur une cour où les habitants peuvent rester en silence ou demander à quelqu’un de s’asseoir avec eux.",
+  "introduction": "À l’écart de la rue des Veillées, plusieurs maisons ouvrent sur une cour où les habitants peuvent rester en silence ou demander à quelqu’un de s’asseoir avec eux.",
+  "sections": [
+    {
+      "title": "Chez les artisans de Brégan",
+      "body": "Dans une chapelle d’atelier, on conserve le premier ouvrage que son auteur a jugé digne d’offrir. Un rabot mal équilibré y repose près d’une grille superbe. Les maîtres racontent quelle main leur a appris à reprendre une erreur sans jeter la pièce."
+    },
+    {
+      "title": "Les lampes de mémoire",
+      "body": "Des familles qui honorent Orin viennent lire le nom de ceux qui leur ont ouvert une porte à leur arrivée. Elles déposent une lampe ou une lettre que l’on peut reprendre plus tard. Les récits transmis ici expriment leur foi et leur gratitude. La maison conserve l’origine des témoignages."
+    },
+    {
+      "title": "D’autres présences",
+      "body": "Des fidèles de Tairin et d’autres traditions réservent des salles pour leurs propres célébrations. Les familles de plusieurs héritages peuvent tenir des veillées successives. Une pièce sans emblème accueille aussi les habitants qui désirent seulement tenir compagnie à un proche."
+    },
+    {
+      "title": "Quand quelqu’un meurt loin de chez lui",
+      "body": "La maison cherche les volontés confiées par la personne, puis les proches qu’elle a désignés. Les voisins se chargent des repas et des courses. Un voyageur peut se retrouver dépositaire d’une histoire à raconter dans une langue qu’il comprend à peine."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-MEMOIRE",
+    "AUBE-014-FETES",
+    "AUBE-003-RELIGIONS"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance pour La cour des Lampes et les maisons de mémoire",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

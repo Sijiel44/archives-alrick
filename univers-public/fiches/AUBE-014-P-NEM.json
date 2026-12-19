@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-014-P-NEM",
+  "name": "Néma Verre-de-Givre",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "description": "Responsable de l’accueil à la Buée-Claire, humaine des Caps-Froids. Elle a longtemps accompagné des familles de marins venues passer l’hiver dans la ville.",
+  "introduction": "Responsable de l’accueil à la Buée-Claire, humaine des Caps-Froids. Elle a longtemps accompagné des familles de marins venues passer l’hiver dans la ville.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Votre nom peut attendre. Qui doit savoir que vous êtes arrivé ? »"
+    },
+    {
+      "title": "Ce qu’on remarque",
+      "body": "Elle dessine un soleil sur une vitre quand une famille se retrouve. Elle prétend ne pas savoir dessiner, mais le livre des vues de fenêtres contient une trentaine de ses croquis."
+    },
+    {
+      "title": "Une obligation",
+      "body": "Elle cherche un logement pour les proches qui restent après la fin des séjours de repos. Méline lui livre des pommes de Braiseval. Les deux femmes aimeraient ouvrir une cuisine de retour près des Arrivées."
+    },
+    {
+      "title": "Lors de la première rencontre",
+      "body": "Elle demande aux PJ de porter un paquet de vêtements à leur propriétaire. Celui-ci a changé de pension et veut rester discret. Elle leur propose de passer par les Veilleurs pour lui transmettre un mot."
+    },
+    {
+      "title": "Après leur passage",
+      "body": "Elle offre un repas et un contact dans les maisons de repos. Si les PJ respectent les confidences, elle peut leur présenter des familles à la recherche d’une escorte."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-SOINS",
+    "AUBE-014-BRAISE",
+    "AUBE-014-GARDE",
+    "AUBE-014-Q-LANTERNE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Néma Verre-de-Givre",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

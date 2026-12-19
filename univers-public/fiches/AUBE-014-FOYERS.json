@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-014-FOYERS",
+  "name": "La montée des Foyers — des maisons entre deux rues",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "À la montée des Foyers, le facteur dépose le courrier à la porte du grenier, et la même adresse ouvre deux rues plus bas sur un jardin où sèchent les draps.",
+  "introduction": "À la montée des Foyers, le facteur dépose le courrier à la porte du grenier, et la même adresse ouvre deux rues plus bas sur un jardin où sèchent les draps.",
+  "sections": [
+    {
+      "title": "Une maison à traverser",
+      "body": "La maison Longe-Hiver appartient à cinq foyers. En haut se trouvent la réserve et la chambre des gens de passage. Au milieu, les pièces familiales s’ouvrent sur une cuisine que les voisins se partagent. En bas, un atelier de reliure et un jardin d’hiver paient une partie des charges. Un ruban de feutre au chambranle indique les pièces où frapper."
+    },
+    {
+      "title": "La galerie des Draps",
+      "body": "On y porte le linge à couvert, on y vend des pommes chaudes. Les pensionnaires s’y retrouvent pour relever les offres de travail. Les propriétaires aimeraient y louer des boutiques à l’année. Les locataires défendent la largeur libre dont ils ont besoin pour déplacer lits et coffres."
+    },
+    {
+      "title": "Le premier feu",
+      "body": "Au premier froid, un représentant de chaque foyer pose dans un bol un galet clair ou sombre. On discute ensuite de la dépense de chauffe et des pièces à ouvrir. Une chambre de convalescence peut rester chaude aux frais de la caisse commune, même quand les autres habitants ont choisi d’attendre."
+    },
+    {
+      "title": "Les clés du printemps",
+      "body": "Les baux saisonniers prennent souvent fin au dégel. Les mêmes locataires qui ont assuré la veille des entrées en janvier se retrouvent alors en concurrence avec les étudiants de la session de printemps. Yrvenne veut les réunir autour d’une résidence ouverte à l’année."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-PARCOURS",
+    "AUBE-014-SEUILS",
+    "AUBE-014-P-HAL",
+    "AUBE-014-ACCUEIL",
+    "AUBE-014-AUBERGES",
+    "AUBE-014-BRAISE",
+    "AUBE-003-LOGEMENT"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance pour La montée des Foyers — des maisons entre deux rues",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

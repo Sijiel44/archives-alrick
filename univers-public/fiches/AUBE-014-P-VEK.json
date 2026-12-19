@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-014-P-VEK",
+  "name": "Vek Tresse-Brève",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "description": "Kobold des Brisants, responsable des retours à la Balance des neiges. Il a quitté la côte pour apprendre la comptabilité et chante encore les départs comme sur un quai.",
+  "introduction": "Kobold des Brisants, responsable des retours à la Balance des neiges. Il a quitté la côte pour apprendre la comptabilité et chante encore les départs comme sur un quai.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Un panier vide, ça coûte le voyage de quelqu’un. »"
+    },
+    {
+      "title": "Ce qu’on remarque",
+      "body": "Il porte à son col une minuscule anse d’osier. Il la fait tourner entre ses doigts lorsqu’un compte tombe trop juste. Il garde le souvenir de chaque conducteur qui a accepté un retour à perte."
+    },
+    {
+      "title": "Une obligation",
+      "body": "Son premier maître de Haut-Vannier lui a confié les paniers de prêt. Sa compagne, propriétaire d’un attelage, lui demande de rémunérer le trajet des emballages vides."
+    },
+    {
+      "title": "Lors de la première rencontre",
+      "body": "Il laisse les PJ choisir entre un paiement immédiat et un trajet de retour offert. Puis il leur montre la montagne d’objets qui attend de repartir avec eux."
+    },
+    {
+      "title": "Après leur passage",
+      "body": "Il peut leur présenter des transporteurs de Sept-Ponts ou réclamer leur témoignage lors d’une assemblée sur le fret."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-ARRIVEES",
+    "AUBE-014-VANNIER",
+    "AUBE-014-GARDE",
+    "AUBE-014-Q-PANIER"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Vek Tresse-Brève",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

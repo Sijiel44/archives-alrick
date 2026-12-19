@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-014-MEMOIRE",
+  "name": "Aubegrise — la mémoire des premiers quartiers",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "description": "Sur les plans conservés à l’université, certains édifices n’ont qu’une façade. Les élèves apprennent à reconnaître ce qui fut dessiné, ce qui fut effectivement bâti et ce que les habitants ont transformé.",
+  "introduction": "Sur les plans conservés à l’université, certains édifices n’ont qu’une façade. Les élèves apprennent à reconnaître ce qui fut dessiné, ce qui fut effectivement bâti et ce que les habitants ont transformé.",
+  "sections": [
+    {
+      "title": "Les premières intentions",
+      "body": "À l’époque de L’Odyssée, le projet septentrional associe accueil, savoirs et coordination entre plusieurs bassins. Des chantiers commencent. Les plans de cette période témoignent déjà du souci de recevoir des habitants de tailles différentes. Leur existence ne permet pas de dater l’achèvement des quartiers actuels."
+    },
+    {
+      "title": "Le vieux nom dans les marges",
+      "body": "Sur des documents relatifs au projet industriel figure Keldrune. Les lecteurs retrouvent aujourd’hui cette fonction à Taagral. Les Jötnar de Keldrune gardent leur nom. À la bibliothèque, les deux notices se consultent ensemble pour éviter aux familles une recherche dans les archives de la mauvaise ville."
+    },
+    {
+      "title": "La ville reprise par ses habitants",
+      "body": "Les maisons traversantes de la montée gardent la trace de plusieurs générations de travaux. Ici une fenêtre murée servait à recevoir du bois. Là une ancienne porte donne sur une terrasse élevée depuis. Les archives de l’université collectionnent les baux annotés et les dessins d’enfants autant que les grands plans."
+    },
+    {
+      "title": "Deux récits du premier feu",
+      "body": "Pour les logeurs, la première lanterne fut celle d’une veuve qui attendait son fils. Les porteurs racontent qu’une équipe payée au poids avait besoin de retrouver sa pension sous la neige. Chaque année on joue les deux versions. Laquelle vient en premier dépend de qui a offert la toile du théâtre."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-003-NORD",
+    "AUBE-004-AUBEGRISE",
+    "ATL-NOR-001",
+    "AUBE-014-UNIVERSITE",
+    "AUBE-014-COUR"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance pour Aubegrise — la mémoire des premiers quartiers",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

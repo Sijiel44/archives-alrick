@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-014-UNIVERSITE",
+  "name": "La grande université du Nord — l’épreuve de la maison habitée",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "description": "L’université d’Aubegrise reçoit des bâtisseurs, juristes, enseignants et interprètes venus étudier la vie commune. Leurs travaux les plus réputés portent les annotations de celles et ceux qui devront vivre avec le résultat.",
+  "introduction": "L’université d’Aubegrise reçoit des bâtisseurs, juristes, enseignants et interprètes venus étudier la vie commune. Leurs travaux les plus réputés portent les annotations de celles et ceux qui devront vivre avec le résultat.",
+  "sections": [
+    {
+      "title": "Quatre traditions d’étude",
+      "body": "Le droit comparé confronte les chartes et les pratiques de médiation. L’administration étudie le coût des services lointains. Les ateliers d’urbanisme construisent des rues à l’échelle de leurs usagers. Les historiens du Nord confrontent archives, récits oraux et objets en indiquant d’où vient chaque version."
+    },
+    {
+      "title": "Entrer à l’université",
+      "body": "Un candidat peut présenter un ouvrage, une enquête de village ou une recommandation d’atelier. Les élèves qui n’ont jamais rédigé de mémoire sont accompagnés par une maison de lecture. Les bourses de séjour couvrent selon les cas le logement, la traduction, le voyage de retour et la garde des enfants."
+    },
+    {
+      "title": "La semaine habitée",
+      "body": "Une équipe s’installe dans la maison d’une autre promotion. Des habitants volontaires la rejoignent. Chacun tient un journal des gestes qui demandent un effort inattendu. Au dernier jour, le jury remet à l’équipe une bourse insuffisante pour tout refaire. Le groupe doit choisir ses priorités devant les occupants et expliquer comment chacun vivra pendant les travaux."
+    },
+    {
+      "title": "Le retour au pays",
+      "body": "Les équipes invitées de Bordeciel travaillent sur les trajets entre logement et soins. Les ateliers de Taagral observent l’usure des ferrures. Les guides de Sept-Ponts étudient le voyage jusque devant la porte. Les communes peuvent envoyer une lettre de reprise après le premier hiver et obtenir une seconde visite."
+    },
+    {
+      "title": "Entrer dans une partie",
+      "body": "Les PJ peuvent être engagés comme habitants d’essai, témoins d’une pratique étrangère ou accompagnateurs d’une tournée. Une bonne relation ouvre l’accès à des cours publics et à un maître de stage. La progression des personnages suit les règles de la table."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-MAQUETTES",
+    "AUBE-014-P-RUNA",
+    "AUBE-014-P-ISS",
+    "AUBE-014-SEUILS",
+    "AUBE-014-LANGUES",
+    "AUBE-014-MEMOIRE",
+    "AUBE-003-EDUCATION",
+    "AUBE-013-BORDECIEL"
+  ],
+  "art": {
+    "src": "./media/saisons/bibliotheque-hiver.webp",
+    "alt": "Illustration d’ambiance pour La grande université du Nord — l’épreuve de la maison habitée",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

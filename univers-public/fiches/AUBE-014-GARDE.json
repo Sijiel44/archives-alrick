@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-014-GARDE",
+  "name": "Les Veilleurs de galerie — secours et garde civile",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "description": "À la ceinture des Veilleurs, un carnet de trois couleurs indique les passages praticables, les salles ouvertes et les personnes qui prennent la relève. Les enfants les reconnaissent au tintement des anneaux de leurs lanternes.",
+  "introduction": "À la ceinture des Veilleurs, un carnet de trois couleurs indique les passages praticables, les salles ouvertes et les personnes qui prennent la relève. Les enfants les reconnaissent au tintement des anneaux de leurs lanternes.",
+  "sections": [
+    {
+      "title": "La tournée des seuils",
+      "body": "Les équipes municipales passent avec des voisins volontaires après les grosses chutes. Les premiers connaissent les accès publics, les seconds savent quelle porte donne sur un jardin sans issue. Les volontaires signalent les besoins et accompagnent les voyageurs. La garde civile prend en charge les conflits et les enquêtes."
+    },
+    {
+      "title": "Dans une ville à plusieurs niveaux",
+      "body": "Deux portes superposées peuvent avoir le même numéro. Les adresses de secours ajoutent le nom de la galerie et le signe de l’entrée. Les messagers répètent les deux renseignements, même lorsqu’ils pensent connaître le quartier. Les maisons récemment divisées font l’objet d’une visite avec les occupants."
+    },
+    {
+      "title": "Le registre des absents",
+      "body": "La permanence rapproche les demandes de nouvelles des messages laissés aux Arrivées. Elle propose de transmettre un mot à une personne retrouvée. Une personne qui souhaite garder son adresse confidentielle peut rassurer ses proches sans révéler son lieu de séjour."
+    },
+    {
+      "title": "Le rôle d’une compagnie",
+      "body": "Les PJ peuvent accompagner une famille entre deux salles, retrouver le propriétaire d’un chargement encombrant ou porter une demande de traduction. Une enseigne arrachée prend une importance inattendue lorsque trois voisins donnent trois noms différents à la même maison."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-ARRIVEES",
+    "AUBE-014-SOINS",
+    "AUBE-014-P-VEK",
+    "AUBE-014-Q-LANTERNE",
+    "AUBE-002-SECURITE"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance pour Les Veilleurs de galerie — secours et garde civile",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

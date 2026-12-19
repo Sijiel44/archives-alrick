@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-014-CUISINE",
+  "name": "À la table d’Aubegrise — la croûte, la vapeur et le sel",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "description": "Le plat que les expatriés réclament en rentrant est souvent le moins cher de l’auberge. Une croûte de pain retournée sur un bol de bouillon qui se déchire à la cuillère.",
+  "introduction": "Le plat que les expatriés réclament en rentrant est souvent le moins cher de l’auberge. Une croûte de pain retournée sur un bol de bouillon qui se déchire à la cuillère.",
+  "sections": [
+    {
+      "title": "La croûte renversée",
+      "body": "Les cuisines conservent les talons des grosses miches. Le soir, on les fait griller puis on les pose sur une soupe d’oignons et de racines. Les bonnes maisons offrent deux croûtes, l’une pour tremper tout de suite et l’autre à garder pour le fond du bol."
+    },
+    {
+      "title": "Les tables du littoral",
+      "body": "Des familles venues de Rivebrume émiettent du poisson salé sur de petites pommes de terre chaudes. Les jours de réception, les condiments restent dans des coupelles distinctes. Le convive compose son assiette, et les cuisines signalent le contenu des marmites dans plusieurs écritures."
+    },
+    {
+      "title": "Les douceurs du retour",
+      "body": "La pomme de Braiseval se vend séchée en spirale autour d’une tige. Les écoliers comparent la longueur de la pelure déroulée. Les étudiants en rapportent à leur famille dans des boîtes de fer où le couvercle représente une fenêtre de leur pension."
+    },
+    {
+      "title": "Recevoir un voisin",
+      "body": "Il est d’usage de laisser chacun choisir la taille de son bol puis de resservir tant que le pot circule. Un hôte qui se fie à l’apparence de son convive pour décider de sa portion risque de devenir le sujet de la prochaine satire des Maquettes."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-AUBERGES",
+    "AUBE-014-BRAISE",
+    "AUBE-014-FETES",
+    "AUBE-004-FROIDES-RIVES",
+    "AUBE-004-RIVEBRUME"
+  ],
+  "art": {
+    "src": "./media/saisons/atelier-mj-hiver.webp",
+    "alt": "Illustration d’ambiance pour À la table d’Aubegrise — la croûte, la vapeur et le sel",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

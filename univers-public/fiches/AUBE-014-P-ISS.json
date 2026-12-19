@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-014-P-ISS",
+  "name": "Issel des Deux Toiles",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "description": "Elfe de Brume-Pâle, machiniste des Ombres longues et auteur de satires. Ses spectacles tournent entre la rue des Veillées et les villages.",
+  "introduction": "Elfe de Brume-Pâle, machiniste des Ombres longues et auteur de satires. Ses spectacles tournent entre la rue des Veillées et les villages.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Vous préférez jouer le dragon ou la personne qui présente la facture du toit ? »"
+    },
+    {
+      "title": "Ce qu’on remarque",
+      "body": "Il écrit les répliques sur les manches de sa chemise et change de rôle en retournant ses poignets. Dans la vie ordinaire, il parle très bas."
+    },
+    {
+      "title": "Une obligation",
+      "body": "Il a appris son métier à Creux-de-Lice. Sa mère veut qu’il cesse d’utiliser les histoires de la famille. Il a promis de lui soumettre le prochain spectacle avant de le donner en public."
+    },
+    {
+      "title": "Lors de la première rencontre",
+      "body": "Il engage les PJ pour tenir les deux côtés d’une toile. À la répétition, une spectatrice reconnaît une discussion tenue à huis clos et demande qu’on arrête la scène."
+    },
+    {
+      "title": "Après leur passage",
+      "body": "Il peut transformer un exploit raconté avec accord en pièce de quartier. Les PJ auront à décider quelle part de leur propre histoire ils acceptent de voir jouer."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-LICE",
+    "AUBE-014-FETES",
+    "AUBE-014-Q-VOIX"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Issel des Deux Toiles",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

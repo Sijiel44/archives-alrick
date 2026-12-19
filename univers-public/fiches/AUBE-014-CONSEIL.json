@@ -1,0 +1,55 @@
+{
+  "id": "AUBE-014-CONSEIL",
+  "name": "La Maison des Bancs — gouverner Aubegrise",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "description": "Une longue banquette suit les murs de la Maison. Quand les anciens sièges s’usent, les quartiers choisissent le bois de remplacement et font graver dessous le nom d’une affaire qu’ils refusent d’oublier.",
+  "introduction": "Une longue banquette suit les murs de la Maison. Quand les anciens sièges s’usent, les quartiers choisissent le bois de remplacement et font graver dessous le nom d’une affaire qu’ils refusent d’oublier.",
+  "sections": [
+    {
+      "title": "Les affaires de la cité",
+      "body": "La Maison réunit les délégués des quartiers pour les budgets de voirie, les loyers des halles, les salles de quartier et les réserves municipales. Les habitants peuvent déposer une demande en personne, par un tiers mandaté ou lors des permanences itinérantes. Le rapporteur publie une réponse dans le quartier d’origine."
+    },
+    {
+      "title": "Une table pour six bassins",
+      "body": "Lorsqu’un service intéresse plusieurs pôles, Aubegrise invite les partenaires concernés à la table des Ententes. Chaque délégation annonce ce qu’elle est autorisée à offrir et ce qu’elle devra rapporter chez elle pour décision. Taagral peut engager un atelier alors que Sept-Ponts réserve sa réponse sur le transport. Les engagements acquis sont consignés séparément."
+    },
+    {
+      "title": "Qui peut parler pour qui ?",
+      "body": "Une communauté choisit la personne qui porte sa parole. Une même personne peut être locataire, représentante de métier et membre d’une famille de plusieurs origines. Le registre historique des vingt-trois communautés sert de mémoire politique. Sa liste ne détermine ni les sièges de la ville ni l’identité d’un habitant."
+    },
+    {
+      "title": "Un refus qui se discute",
+      "body": "Un collectif peut demander à voir la motivation d’une décision et saisir la juridiction compétente. Une question de charte peut remonter au Conseil des Peuples et Chartes. Pour les affaires intéressant plusieurs autorités du royaume, le secrétariat identifie les compétences des Terres, des Communes, des Métiers et Savoirs et des Peuples et Chartes."
+    },
+    {
+      "title": "Une affaire pour les PJ",
+      "body": "La commune paie le déneigement jusqu’au perron d’une pension privée. La galerie de cette pension constitue aussi le seul passage commode vers une école. Les familles demandent une convention de passage public. Le propriétaire présente le coût des réparations de l’hiver dernier. Qui s’engage à entretenir la galerie si l’école déménage ?"
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-COUR",
+    "AUBE-014-P-MAEL",
+    "AUBE-014-LANGUES",
+    "AUBE-014-ACCUEIL",
+    "AUBE-002-COMMUNES",
+    "AUBE-002-ADMINISTRATION",
+    "AUBE-002-GRAND-CONSEIL",
+    "AUBE-002-JUSTICE",
+    "AUBE-002-PEUPLES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance pour La Maison des Bancs — gouverner Aubegrise",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

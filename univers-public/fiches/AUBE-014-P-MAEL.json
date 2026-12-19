@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-014-P-MAEL",
+  "name": "Maëlde du Banc-Roux",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "description": "Greffière orque de Brumefroide. Elle reçoit les doléances des petites communes à la Maison des Bancs et tient la permanence des villages les jours de marché.",
+  "introduction": "Greffière orque de Brumefroide. Elle reçoit les doléances des petites communes à la Maison des Bancs et tient la permanence des villages les jours de marché.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Avant d’écrire « tout le monde », donnez-moi les noms de ceux qui sont repartis avant le vote. »"
+    },
+    {
+      "title": "Ce qu’on remarque",
+      "body": "Elle colle un morceau de papier rouge au bord des demandes qui attendent une réponse. Les enfants de la Cour surnomment son registre le hérisson."
+    },
+    {
+      "title": "Une obligation",
+      "body": "Ses parents viennent de prendre à bail un atelier des Fondeurs. Elle a demandé qu’une collègue traite les marchés qui concernent leur cour. Un dossier ancien qu’elle suivait depuis des années vient de changer de mains."
+    },
+    {
+      "title": "Lors de la première rencontre",
+      "body": "Elle présente aux PJ une décision parfaitement lisible dont le destinataire est parti avant la lecture. Elle veut leur confier la réponse et leur demande comment ils vérifieront que le message est compris."
+    },
+    {
+      "title": "Après leur passage",
+      "body": "Elle les met en relation avec les représentants des communes et leur indique comment obtenir une audience. Son estime ne leur garantit jamais la décision espérée."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-CONSEIL",
+    "AUBE-014-COUR",
+    "AUBE-014-VILLAGES",
+    "AUBE-014-ACCUEIL",
+    "AUBE-014-Q-VOIX"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Maëlde du Banc-Roux",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

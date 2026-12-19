@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-014-VEILLEES",
+  "name": "La rue des Veillées et le théâtre des Ombres longues",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Les soirs de neige, les silhouettes projetées sur les toiles tendues entre les galeries font passer de grands navires au-dessus des têtes.",
+  "introduction": "Les soirs de neige, les silhouettes projetées sur les toiles tendues entre les galeries font passer de grands navires au-dessus des têtes.",
+  "sections": [
+    {
+      "title": "Le théâtre des Ombres longues",
+      "body": "Les artistes empruntent aux voiliers de Rivebrume leurs étoffes rapiécées. Chaque couture devient une ligne du décor. Le public se déplace pour voir la même scène depuis la rue, où se joue la légende, puis depuis les balcons, où les machinistes incarnent les gens ordinaires qui ont nourri les héros."
+    },
+    {
+      "title": "La maison des parties lentes",
+      "body": "Une partie de plateau peut durer tout l’hiver. On range les positions dans des tiroirs à serrure. Un joueur qui repart au printemps choisit parfois un successeur parmi les enfants de la rue. Certaines rivalités ont survécu à plusieurs déménagements."
+    },
+    {
+      "title": "Les chambres du jour",
+      "body": "Des rideaux de laine épaisse et une cour intérieure permettent aux ouvriers de nuit de dormir pendant les répétitions. Le loyer est modeste. Les résidents rendent le service en gardant les instruments lors des tournées."
+    },
+    {
+      "title": "Une voix dans la salle",
+      "body": "Une vétérane du théâtre offre aux PJ sa loge si quelqu’un accepte de lire la réplique qu’elle n’ose plus prononcer. Le texte change de sens selon le côté de la toile où l’on se tient."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-PARCOURS",
+    "AUBE-014-FETES",
+    "AUBE-014-P-ISS",
+    "AUBE-014-CULTES",
+    "AUBE-014-AUBERGES",
+    "AUBE-004-RIVEBRUME"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance pour La rue des Veillées et le théâtre des Ombres longues",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

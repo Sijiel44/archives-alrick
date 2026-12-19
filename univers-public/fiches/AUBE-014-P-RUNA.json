@@ -1,0 +1,50 @@
+{
+  "id": "AUBE-014-P-RUNA",
+  "name": "Runa Deux-Cordeaux",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "description": "Architecte naine des Hautes-Failles, responsable de la semaine habitée de l’université. Elle dessine de la main gauche et gomme de la droite.",
+  "introduction": "Architecte naine des Hautes-Failles, responsable de la semaine habitée de l’université. Elle dessine de la main gauche et gomme de la droite.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Montrez-moi ce que vous faites de votre manteau quand les deux mains sont prises. »"
+    },
+    {
+      "title": "Ce qu’on remarque",
+      "body": "Elle demande à ses élèves de commencer un plan par le mobilier du résident. Un vieux fauteuil à bascule a ainsi décidé de la largeur d’une galerie entière."
+    },
+    {
+      "title": "Une obligation",
+      "body": "Une promotion a travaillé sur la future résidence d’Yrvenne. Runa veut lui laisser son premier chantier. Elle a également promis aux occupants que leur avis pourrait faire reprendre les plans."
+    },
+    {
+      "title": "Lors de la première rencontre",
+      "body": "Elle se présente à la porte avec un panier, une canne et un bouquet, puis demande à chacun de rentrer chez lui sans poser quoi que ce soit dans la neige."
+    },
+    {
+      "title": "Après leur passage",
+      "body": "Elle rémunère les journaux d’essai honnêtes et permet aux PJ de suivre une tournée de chantier. Elle se souviendra longtemps d’un échec qu’ils l’auront aidée à comprendre."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-MAQUETTES",
+    "AUBE-014-UNIVERSITE",
+    "AUBE-014-FONDEURS",
+    "AUBE-014-Q-MAISON"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Runa Deux-Cordeaux",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-014-ECONOMIE",
+  "name": "Le prix d’un hiver — les affaires d’Aubegrise",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "description": "Les ateliers vendent des équipements, les pensions des nuits, les écoles des formations. Une partie décisive de la richesse de la cité tient à sa capacité à réunir ces métiers dans une même commande.",
+  "introduction": "Les ateliers vendent des équipements, les pensions des nuits, les écoles des formations. Une partie décisive de la richesse de la cité tient à sa capacité à réunir ces métiers dans une même commande.",
+  "sections": [
+    {
+      "title": "Une commande de cent portes",
+      "body": "Voici un exemple de marché. Une association de logeurs commande cent portes pour plusieurs maisons. Les menuisiers du bassin fournissent les panneaux. Taagral livre une partie des ferrures. Les ateliers d’Aubegrise ajustent chaque ensemble à la maison, puis s’engagent à revenir au dégel. Les anciens vantaux sont proposés aux villages qui en demandent."
+    },
+    {
+      "title": "L’argent d’Aldhammar",
+      "body": "Une maison de crédit peut avancer les salaires avant la saison des séjours. Elle veut connaître les loyers attendus et le coût des réparations. Le logeur qui promet toutes ses chambres aux délégations obtient plus facilement une avance mais perd ses habitués. La ville négocie donc séparément les places qu’elle veut garantir aux familles. Les fonds privés de la Banque d’Orin et les crédits municipaux ont des comptes distincts."
+    },
+    {
+      "title": "Les cinq partenaires",
+      "body": "Taagral répare et fabrique. Rivebrume fournit huiles, toiles et salaisons. Sylvehaute négocie les récoltes de résine et l’accueil de praticiens. Froides-Rives conserve une part de ses récoltes pour les besoins locaux avant de conclure ses ventes. Sept-Ponts regroupe les petits envois et offre des départs de remplacement. Aubegrise leur vend aussi des études, des traductions et du temps d’atelier."
+    },
+    {
+      "title": "Ce que les chiffres cachent",
+      "body": "Une maison qui accepte une journée de métier contre une nuit doit préciser qui fournit la matière, qui garde les enfants et si l’on peut refuser le travail. Des couturières ont obtenu que les heures d’essayage figurent sur les devis. Les porteurs réclament la même reconnaissance pour le retour à vide."
+    },
+    {
+      "title": "Quand la neige tarde",
+      "body": "Une saison douce allège les dépenses de chauffe mais raccourcit les séjours. Les logeurs endettés cherchent d’autres clients, les vendeurs de bois gardent du stock et les étudiants retrouvent des chambres. Une même nouvelle fait donc monter des chants dans une rue et fermer les volets dans la suivante."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-FONDEURS",
+    "AUBE-014-ARRIVEES",
+    "AUBE-014-ACCUEIL",
+    "AUBE-014-VILLAGES",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-002-FINANCES",
+    "AUBE-004-NORD"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance pour Le prix d’un hiver — les affaires d’Aubegrise",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

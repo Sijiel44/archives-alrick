@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-014-LANGUES",
+  "name": "Le Bureau des paroles rendues",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "description": "Sur chaque contrat important, une marge reste libre pour écrire ce que les signataires pensent devoir faire le lendemain. Les interprètes appellent cette marge le retour.",
+  "introduction": "Sur chaque contrat important, une marge reste libre pour écrire ce que les signataires pensent devoir faire le lendemain. Les interprètes appellent cette marge le retour.",
+  "sections": [
+    {
+      "title": "Le retour",
+      "body": "Deux voisins s’accordent sur la livraison de bois « avant le premier feu ». L’un parle de la fête, l’autre du jour où sa mère aura froid. L’interprète demande à chacun de raconter la livraison avec ses propres mots. La marge indique alors un jour convenu et une personne à prévenir en cas de retard."
+    },
+    {
+      "title": "La salle des gestes",
+      "body": "Des artisans y font une démonstration de leur métier. Les apprentis recueillent les noms donnés aux outils, les signes de travail et les expressions d’atelier. Pour les termes contestés, le bureau conserve plusieurs usages avec l’accord de ceux qui les transmettent."
+    },
+    {
+      "title": "Le droit de se taire",
+      "body": "Les conversations confidentielles se tiennent dans des alcôves closes. Une interprète peut demander une relève si sa famille tire profit du contrat. Yrvenne se retire ainsi des négociations qui touchent à la pension de son frère. Un élève qui assiste à une séance publique n’a pas accès aux autres dossiers."
+    },
+    {
+      "title": "Une langue de la maison",
+      "body": "À la fin de la journée, des familles se retrouvent pour lire des lettres, enregistrer des chants avec permission ou inventer des jeux pour les plus petits. Le bureau prête ses salles. Les familles choisissent ce qui peut entrer dans les collections universitaires."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-COUR",
+    "AUBE-014-CONSEIL",
+    "AUBE-013-P-AUBEGRISE",
+    "AUBE-003-LANGUES",
+    "AUBE-014-Q-VOIX"
+  ],
+  "art": {
+    "src": "./media/saisons/bibliotheque-hiver.webp",
+    "alt": "Illustration d’ambiance pour Le Bureau des paroles rendues",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

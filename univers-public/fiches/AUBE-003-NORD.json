@@ -22,6 +22,10 @@
     {
       "title": "Une scène à jouer",
       "body": "En jeu : les PJ préparent une délégation à Aubegrise. Ils doivent demander aux habitants comment ils souhaitent être représentés, et non parler en leur nom."
+    },
+    {
+      "title": "Retrouver une voix dans la ville",
+      "body": "Le Bureau des paroles rendues reçoit les familles qui souhaitent transmettre un usage de leur langue. La Maison des Bancs consigne les mandats actuels des délégations. Les deux démarches ont des fins différentes."
     }
   ],
   "links": [
@@ -31,14 +35,17 @@
     "AUBE-003-NORD-MILIEUX",
     "AUBE-003-NORD-ENTRELACS",
     "AUBE-002-PEUPLES",
-    "ATL-NOR-001"
+    "ATL-NOR-001",
+    "AUBE-014-LANGUES",
+    "AUBE-014-MEMOIRE",
+    "AUBE-014-CONSEIL"
   ],
   "art": {
     "src": "./media/atlas/aubegrise-marches.webp",
     "alt": "Paysage de la constellation septentrionale",
     "credit": "Illustration publique existante du Site Chroniques, utilisée comme ambiance ou référence culturelle, non portrait inédit."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-003 du 13 décembre 2026 et orientations du créateur. Sources consultées : Atlas V02 v1.8 (GEO-001, Nacrecombe et Pacte des Hautes-Ailes) ; CB3.2 p.19–44 et réflexions sur l’intégration, éducation et infrastructures ; CB3.5, registre politique des vingt-trois ensembles, échange 119 dans la continuité V06, projet Aubegrise CB35 P29501–29600 ; CB3.6, autonomie et ratifications. Les modèles sociaux contemporains et exemples de table sont des créations non jouées. Les fiches publiques liées conservent leurs codes ; ne pas déduire la biologie, des statistiques ou des droits territoriaux non documentés. Développement local AUBE-014, décembre 2026.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

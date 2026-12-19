@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-014-Q-LANTERNE",
+  "name": "La lanterne sans anneau",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "description": "Une soirée d’hiver, entre la montée des Foyers et les bains. Contrat d’accueil et d’enquête pour un groupe débutant.",
+  "introduction": "Une soirée d’hiver, entre la montée des Foyers et les bains. Contrat d’accueil et d’enquête pour un groupe débutant.",
+  "sections": [
+    {
+      "title": "La demande",
+      "body": "Haldren compte une famille de plus que de chambres disponibles. Sur son carnet, une lanterne dessinée à côté d’une maison a été entourée d’un trait. Les PJ ont jusqu’au repas du soir pour obtenir une confirmation et trouver un hébergement."
+    },
+    {
+      "title": "Ce que les PJ peuvent découvrir",
+      "body": "Un voisin connaît le signe du chemin dégagé. Les enfants de la collecte se souviennent des anneaux reçus. Néma peut transmettre un message à la famille qui a quitté les bains. Interroger la personne qui a recopié le carnet ou comparer les marques avec une autre maison permet aussi de comprendre l’écart."
+    },
+    {
+      "title": "Une décision à prendre",
+      "body": "Le lit disponible est accessible par une galerie privée dont les occupants demandent le calme. On peut négocier une autre entrée, échanger deux logements avec accord ou faire ouvrir la salle de repos pour la nuit. Demander à la famille ce qui lui convient."
+    },
+    {
+      "title": "Paiement et suite",
+      "body": "Haldren offre le souper et les honoraires convenus. Yrvenne peut inviter la compagnie à une séance de traduction. Le lendemain, la permanence demande aux habitants de choisir un signe que la neige ne rendra pas ambigu."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-CONTRATS",
+    "AUBE-014-FOYERS",
+    "AUBE-014-P-HAL",
+    "AUBE-014-P-NEM",
+    "AUBE-014-ACCUEIL",
+    "AUBE-013-P-AUBEGRISE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour La lanterne sans anneau",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

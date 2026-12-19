@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-014-VANNIER",
+  "name": "Haut-Vannier — les paniers du retour",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Le bourg s’étage au-dessus de prés humides où l’on cultive l’osier. Les rangées taillées offrent en hiver des lignes rousses qui se voient de loin.",
+  "introduction": "Le bourg s’étage au-dessus de prés humides où l’on cultive l’osier. Les rangées taillées offrent en hiver des lignes rousses qui se voient de loin.",
+  "sections": [
+    {
+      "title": "Le pré commun",
+      "body": "Des familles se partagent les coupes selon l’état des tiges. Certaines bandes restent intactes une saison pour protéger les berges. Le village loue des emplacements de séchage et entretient une cour pour les animaux des voituriers."
+    },
+    {
+      "title": "La halle aux fonds doubles",
+      "body": "On expose les paniers ouverts, les doublures à côté. Les cuisiniers recherchent des paniers faciles à laver, les bibliothécaires des contenants qui gardent les feuillets à plat. Des anses à plusieurs prises permettent à des partenaires de tailles différentes de porter ensemble une charge."
+    },
+    {
+      "title": "Un objet qui revient",
+      "body": "Au fond de chaque panier de prêt, une tresse marque la famille qui l’a fabriqué. La dernière personne qui l’utilise peut le rendre à la Balance des neiges. Les vanniers comptent sur les retours pour former leurs élèves à la réparation. Le plus vieux panier en circulation a reçu sept fonds neufs."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-VILLAGES",
+    "AUBE-014-ARRIVEES",
+    "AUBE-014-P-VEK",
+    "AUBE-014-Q-PANIER"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-printemps.webp",
+    "alt": "Illustration d’ambiance pour Haut-Vannier — les paniers du retour",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

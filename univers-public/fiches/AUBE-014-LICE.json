@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-014-LICE",
+  "name": "Creux-de-Lice — le village aux fenêtres de laine",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Des rideaux de feutre coloré couvrent les entrées. Le vent fait battre les franges et les visiteurs ont l’impression que les maisons leur font signe.",
+  "introduction": "Des rideaux de feutre coloré couvrent les entrées. Le vent fait battre les franges et les visiteurs ont l’impression que les maisons leur font signe.",
+  "sections": [
+    {
+      "title": "Un métier de famille",
+      "body": "Les ateliers achètent de la laine aux éleveurs des Froides-Rives. Le feutre épais part aux pensions, les panneaux légers aux théâtres. Les petites chutes deviennent des pièces de jeu. Plusieurs familles vivent aussi de l’entretien annuel des tentures urbaines."
+    },
+    {
+      "title": "La salle du Chuchotement",
+      "body": "Au centre du village, des panneaux suspendus permettent de comparer la manière dont les sons se propagent dans une pièce. Les interprètes cherchent à entendre une voix sans perdre les mots. Les acteurs veulent qu’un soupir traverse toute la salle."
+    },
+    {
+      "title": "Une commande à entendre",
+      "body": "La couturière Osseline reçoit une plainte de la pension des Deux Linteaux. Depuis la pose des rideaux, les dormeurs n’entendent plus la cloche du repas. Un client de nuit demande précisément qu’on ne change rien. Les PJ peuvent essayer les chambres et proposer un service de réveil à la demande."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-VILLAGES",
+    "AUBE-014-SEUILS",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-P-ISS"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Illustration d’ambiance pour Creux-de-Lice — le village aux fenêtres de laine",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}
