@@ -20,6 +20,8 @@ tags: [cb46, odyssée, orinor]
 
 # Aurignac au fil des rencontres
 
+**Repère de lecture.** Aurignac est la graphie de CB46. CB45 et l’Atlas emploient [[lieux/ORI-REG-001|Orignac]] pour la région. Cette fiche suit un itinéraire de séance. Elle ne crée aucune région supplémentaire et ne permet pas d’identifier la ville à Bréval. Mirelda Chêneclair, la tonnelière, est distincte de Mirelda Sornac, qui dirige le relais des Marchands.
+
 **En chemin.** Chez Marceau et Éliane, l’année creuse compte autant que la récolte abondante. Le verger est sur la route. Son appartenance administrative à la ville reste à vérifier.
 
 **Au Clos des Trois Coteaux.** La dégustation fait entendre la différence entre le sol, le geste et la façon de le raconter à un visiteur.
