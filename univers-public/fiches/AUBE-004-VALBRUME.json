@@ -26,6 +26,18 @@
     {
       "title": "Coopérer avec Dornaël",
       "body": "La Cité des Premières Eaux travaille avec les communautés amont et aval sur les observations, besoins et ouvrages des bassins liés à Valbrume. La rivalité de prestige et d’usage n’efface ni les institutions propres de Valbrume ni son identité maritime."
+    },
+    {
+      "title": "La cour des Coques-Chantantes",
+      "body": "Les charpentiers tapent sur les chutes de bordage suspendues aux balcons. À la veille du lancement d’un bateau, les familles composent une mélodie avec le bois de sa coque. Des gamins l’apprennent pour saluer le bateau à son premier retour."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "Les ateliers reçoivent des commandes maritimes et fluviales. Le Grand Banc nourrit les échanges entre maisons de commerce, ouvriers et pilotes. Les observations des bateliers sur les eaux intéressent Dornaël, tandis que les cordiers de Rivebrume attendent le calendrier des lancements."
+    },
+    {
+      "title": "Le navire aux deux chansons",
+      "body": "Tévin Bois-Sonnant peut faire appel à la compagnie. Deux ateliers ont écrit la chanson du même navire. En recherchant son premier équipage, les PJ découvrent que les ouvriers du premier chantier ont été oubliés sur la plaque de lancement. Une invitation au lancement et un cours de reconnaissance des bois."
     }
   ],
   "links": [
@@ -36,14 +48,17 @@
     "AUBE-004-EAUX",
     "AUBE-011-DORNAEL",
     "AUBE-011-VALBRUME",
-    "AUBE-011-CONSEIL"
+    "AUBE-011-CONSEIL",
+    "AUBE-013-P-VALBRUME",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/cultures/chantiers-de-valbrume.webp",
     "alt": "Chantiers de Valbrume, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

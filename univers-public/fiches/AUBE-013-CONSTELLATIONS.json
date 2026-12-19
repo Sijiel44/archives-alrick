@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-013-CONSTELLATIONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les deux Constellations — du premier feu aux Longues Tables",
+  "description": "Au Nord, une chambre chauffée se paie parfois en journées de travail. Au Sud, un équipage entier peut être invité à dîner pour avoir livré le repas. Entre les deux, les Sept Cités font crédit, fabriquent, transportent et négocient.",
+  "introduction": "Au Nord, une chambre chauffée se paie parfois en journées de travail. Au Sud, un équipage entier peut être invité à dîner pour avoir livré le repas. Entre les deux, les Sept Cités font crédit, fabriquent, transportent et négocient.",
+  "sections": [
+    {
+      "title": "Deux façons de recevoir",
+      "body": "À Aubegrise, allumer une lanterne au seuil engage à offrir une place. À Bordeciel, laisser un couvert au transporteur rappelle qu’un repas a voyagé. Une délégation méridionale qui réserve une pension entière pour son personnel risque de découvrir pourquoi le geste passe pour une faute de courtoisie au premier gel."
+    },
+    {
+      "title": "Le voyage d’une machine",
+      "body": "Kharven vend une machine de série. Taagral en prolonge la vie et ses ouvriers réclament le droit de signer les améliorations. Forgeciel fournit un savoir de forge, Skalor des compétences industrielles et Aldhammar peut financer la commande. Les PJ sont invités à une course de jouets où une enfant présente une innovation que deux maisons revendiquent déjà."
+    },
+    {
+      "title": "Le voyage d’une graine",
+      "body": "Froides-Rives prête des semences, Entre-Rives en compare le goût et Rochemoisson en étudie la conservation. Les boulangers paient pour une farine qui voyage bien. Les familles veulent garder de quoi ressemer. À qui revient la récolte quand le grain a été prêté, le champ loué et le transport payé d’avance ?"
+    },
+    {
+      "title": "Le voyage d’une voile",
+      "body": "À Rivebrume, les cordiers veulent connaître la date du lancement. À Valbrume, les maîtres de chantier attendent un paiement. Une troupe de Riveclaire voudrait embarquer pour jouer à la fête. Une semaine de retard menace ces trois métiers de façon différente. Les liens décrivent les échanges, sans imposer de trajet direct."
+    },
+    {
+      "title": "Ce que promet une signature",
+      "body": "Aubegrise et Bordeciel réunissent des partenaires. Les engagements portent sur ce que chaque signataire peut offrir. Au Mérien, demander quelles communautés sont représentées. Riveclaire relève de sa charte. La Ligue des Trois-Fleuves est un partenaire extérieur. Une signature du marchand qui paie le fret à Aldhammar ne vaut pas consentement du village qui fournit les semences."
+    }
+  ],
+  "links": [
+    "AUBE-004-ATLAS",
+    "AUBE-004-NORD",
+    "AUBE-004-SUD",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-BORDECIEL",
+    "AUBE-004-CHARTES",
+    "AUBE-004-COEUR",
+    "AUBE-007-ALDHAMMAR",
+    "AUBE-004-PARCOURS-NORD",
+    "AUBE-004-PARCOURS-SUD"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide"
+  },
+  "art": {
+    "src": "./media/atlas/grande-echine.webp",
+    "alt": "Paysage de la Grande Échine, illustration d’ambiance et non carte",
+    "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-ATLAS, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

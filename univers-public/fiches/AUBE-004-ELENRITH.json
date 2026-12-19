@@ -22,6 +22,18 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Un projet architectural doit concilier croissance végétale, accès public et besoins de plusieurs familles. Les personnages peuvent rencontrer les artistes, botanistes et représentants concernés."
+    },
+    {
+      "title": "La galerie des Tisserands de Pluie",
+      "body": "Les jours de bruine, les tentures des galeries changent de teinte. Les artisans laissent des pans libres autour des branches en croissance. Au printemps, on découd ensemble les ourlets devenus trop étroits et on en fait des rubans pour les nouveaux apprentis."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "Les artistes travaillent avec les botanistes locaux et les teinturiers du Mérien. Les commandes de Bordeciel font vivre de nombreux métiers, mais une galerie demandée pour une cérémonie peut exiger plusieurs saisons de croissance."
+    },
+    {
+      "title": "La galerie trop courte",
+      "body": "Ilvane Fil-de-Pluie peut faire appel à la compagnie. Une commande de tentures arrive avant que la galerie puisse les recevoir. Concevoir une exposition provisoire avec l’apprentie et convaincre le commanditaire de revenir voir l’œuvre achevée. Une tenture de voyage et une initiation aux pigments de pluie."
     }
   ],
   "links": [
@@ -29,14 +41,17 @@
     "AUBE-004-SUD",
     "ATL-SUD-001",
     "PEU-ELF-001",
-    "AUBE-004-MERIEN"
+    "AUBE-004-MERIEN",
+    "AUBE-013-P-ELENRITH",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/regions/merien.webp",
     "alt": "Paysage méridional du Mérien, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

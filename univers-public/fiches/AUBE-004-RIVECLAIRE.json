@@ -22,6 +22,18 @@
     {
       "title": "À découvrir dans les Chroniques",
       "body": "Une communauté de bateliers demande la révision d’une règle d’usage des canaux. Les PJ examinent les droits locaux et les besoins du commerce, avec plusieurs résolutions possibles."
+    },
+    {
+      "title": "Le théâtre des Barques-Basses",
+      "body": "À la tombée du jour, des acteurs jouent de barque en barque. Les spectateurs des fenêtres répondent en chœur. La scène finale change avec le niveau des eaux et l’humeur des bateliers."
+    },
+    {
+      "title": "Gagner sa vie",
+      "body": "La cité à charte organise ses propres marchés fluviaux. Les compagnies de la Ligue des Trois-Fleuves, partenaire extérieur, négocient les conditions de tournée avec les acteurs locaux. Les habitants des marais tiennent à conserver leurs passages pendant les spectacles."
+    },
+    {
+      "title": "La scène qui dérive",
+      "body": "Sélian des Joncs peut faire appel à la compagnie. Trouver un balcon pour le dernier acte, consulter les riverains et décider avec la troupe comment accueillir les spectateurs qui ne possèdent aucune barque. Une soirée en coulisses et une leçon d’improvisation."
     }
   ],
   "links": [
@@ -30,14 +42,17 @@
     "REG-RIV-001",
     "REG-LIG-001",
     "AUBE-004-CHARTES",
-    "AUBE-004-EAUX"
+    "AUBE-004-EAUX",
+    "AUBE-013-P-RIVECLAIRE",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
   ],
   "art": {
     "src": "./media/regions/trois-fleuves.webp",
     "alt": "Paysage fluvial, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

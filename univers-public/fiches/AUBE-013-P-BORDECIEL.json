@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-BORDECIEL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Léone Sablefin",
+  "description": "Conductrice de barque et déléguée des jardins — Le parvis des Ramures.",
+  "introduction": "Conductrice de barque et déléguée des jardins — Le parvis des Ramures.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Les galeries de l’Arbre-Monde architectural projettent une ombre mobile sur les pavés. Les vendeurs de soupe changent de place avec elle. À midi, les malades en promenade, les élèves et les mécaniciens des gares y retrouvent leurs proches."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Je connais le trajet le plus court. Vous voulez celui où votre mère pourra descendre ? »"
+    },
+    {
+      "title": "Ce qui se joue pour Léone",
+      "body": "Elle défend la desserte des jardins de convalescence. Elle a convaincu des rameurs de la maintenir gratuitement un mois et le mois finit demain. Son fils travaille à la gare qui réclame une desserte supplémentaire."
+    },
+    {
+      "title": "L’ombre de midi",
+      "body": "On propose de déplacer le débarcadère des jardins. Accompagner trois usagers pendant une matinée, puis essayer avec les bateliers une desserte que les quartiers puissent financer."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Une semaine de passage sur les barques partenaires et une introduction auprès des écoles de médecine."
+    }
+  ],
+  "links": [
+    "AUBE-004-BORDECIEL",
+    "AUBE-004-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-BORDECIEL, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

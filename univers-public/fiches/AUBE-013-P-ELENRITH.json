@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-ELENRITH",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Ilvane Fil-de-Pluie",
+  "description": "Tisserande elfe et maîtresse de galerie — La galerie des Tisserands de Pluie.",
+  "introduction": "Tisserande elfe et maîtresse de galerie — La galerie des Tisserands de Pluie.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Les jours de bruine, les tentures des galeries changent de teinte. Les artisans laissent des pans libres autour des branches en croissance. Au printemps, on découd ensemble les ourlets devenus trop étroits et on en fait des rubans pour les nouveaux apprentis."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Je vous garantis la couleur. Pour la date, demandez à l’arbre. »"
+    },
+    {
+      "title": "Ce qui se joue pour Ilvane",
+      "body": "Ilvane a accepté de former une élève venue de Bordeciel. Une commande prestigieuse lui laisserait à peine le temps de tenir cet engagement. Elle dessine l’ombre des branches sur ses manches."
+    },
+    {
+      "title": "La galerie trop courte",
+      "body": "Une commande de tentures arrive avant que la galerie puisse les recevoir. Concevoir une exposition provisoire avec l’apprentie et convaincre le commanditaire de revenir voir l’œuvre achevée."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Une tenture de voyage et une initiation aux pigments de pluie."
+    }
+  ],
+  "links": [
+    "AUBE-004-ELENRITH",
+    "AUBE-004-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-ELENRITH, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

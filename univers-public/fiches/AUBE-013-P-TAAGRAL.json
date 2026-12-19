@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-TAAGRAL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Darga Clou-de-Frêne",
+  "description": "Maîtresse de cour orque et réparatrice de machines — Les cours de la Reprise.",
+  "introduction": "Maîtresse de cour orque et réparatrice de machines — Les cours de la Reprise.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Entre les maisons de brique, on garde un morceau de mur ancien dans chaque cour reconstruite. Les familles y accrochent des outils hors d’usage gravés du nom de leur premier propriétaire. Les jours de noces, on emprunte un marteau encore bon pour poser l’enseigne du nouveau foyer."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Quand tu l’auras démontée deux fois, je te dirai combien elle coûte. »"
+    },
+    {
+      "title": "Ce qui se joue pour Darga",
+      "body": "Darga réserve une place aux apprentis adultes. Elle a promis à sa fille de lui céder la cour, mais continue de signer chaque commande."
+    },
+    {
+      "title": "Le marteau de personne",
+      "body": "Deux familles revendiquent le même marteau de noces. Une apprentie reconnaît sa marque sous une réparation. Retrouver les propriétaires successifs et décider avec eux si l’outil peut devenir le premier bien commun de la cour."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Une journée de formation à la réparation et un accès à l’établi des visiteurs."
+    }
+  ],
+  "links": [
+    "AUBE-004-TAAGRAL",
+    "AUBE-004-NORD",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-TAAGRAL, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

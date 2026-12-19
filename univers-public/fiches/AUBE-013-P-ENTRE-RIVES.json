@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-ENTRE-RIVES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Amaure Grain-Roux",
+  "description": "Boulangère de Saulerive et enseignante saisonnière — Le four des Trois-Farines à Saulerive.",
+  "introduction": "Boulangère de Saulerive et enseignante saisonnière — Le four des Trois-Farines à Saulerive.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "À Saulerive, on garde le dernier feu du four pour les voyageurs. Les familles de Belle-Rive apportent les garnitures, celles des Coteaux de Mirabelle le miel. Les jours de pluie, on lit dans les croûtes les silhouettes des animaux de Hautes-Herbes."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Tout le monde a goûté le pain chaud. Revenez donc après trois jours de route. »"
+    },
+    {
+      "title": "Ce qui se joue pour Amaure",
+      "body": "Amaure voudrait faire reconnaître la recette des charretiers. Elle se méfie des concours où la dégustation commence dès la sortie du four."
+    },
+    {
+      "title": "Le pain du troisième jour",
+      "body": "Porter trois pains anonymes aux relais et rapporter les avis après le voyage. Un boulanger a offert ses pains à des enfants avant la dégustation. Comment lui rendre sa chance ?"
+    },
+    {
+      "title": "Après la mission",
+      "body": "Un atelier au four commun et une provision de pains de route."
+    }
+  ],
+  "links": [
+    "AUBE-004-ENTRE-RIVES",
+    "AUBE-004-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-ENTRE-RIVES, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

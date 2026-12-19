@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-ROCHEMOISSON",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Délie Trois-Épis",
+  "description": "Gardienne de semences et conteuse — Le jardin des Glaneuses.",
+  "introduction": "Gardienne de semences et conteuse — Le jardin des Glaneuses.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Au pied des remparts intérieurs, chaque maisonnée peut confier une poignée de graines à des jardinières qui cultivent côte à côte les anciennes variétés. Les enfants donnent aux épis des noms de chevaliers et racontent leurs exploits à la moisson."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Celui-là se couche à la première pluie. Il gagne tout de même à la fin. »"
+    },
+    {
+      "title": "Ce qui se joue pour Délie",
+      "body": "Sa variété favorite donne peu de grain, mais les familles en tirent une excellente pâte. Le jardin manque de place et Délie a promis de laisser les enfants défendre eux-mêmes leur sélection."
+    },
+    {
+      "title": "Le dernier carré",
+      "body": "Les PJ doivent présenter à la foire trois variétés menacées de perdre leur carré. Chercher des cultivateurs volontaires et négocier comment répartir les semences entre les fermes."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Une leçon de sélection des épis et des contacts de fermes accueillantes."
+    }
+  ],
+  "links": [
+    "AUBE-004-ROCHEMOISSON",
+    "AUBE-004-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-ROCHEMOISSON, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

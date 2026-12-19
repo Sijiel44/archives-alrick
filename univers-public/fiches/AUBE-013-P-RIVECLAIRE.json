@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-RIVECLAIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Sélian des Joncs",
+  "description": "Comédien et batelier de quartier — Le théâtre des Barques-Basses.",
+  "introduction": "Comédien et batelier de quartier — Le théâtre des Barques-Basses.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "À la tombée du jour, des acteurs jouent de barque en barque. Les spectateurs des fenêtres répondent en chœur. La scène finale change avec le niveau des eaux et l’humeur des bateliers."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Gardez vos applaudissements. Ce soir, j’ai surtout besoin d’une fenêtre. »"
+    },
+    {
+      "title": "Ce qui se joue pour Sélian",
+      "body": "Sélian a promis à sa troupe une première devant les invités de la Ligue. Son père transporte les riverains le soir et refuse que la fête leur coûte leur dernier départ."
+    },
+    {
+      "title": "La scène qui dérive",
+      "body": "Trouver un balcon pour le dernier acte, consulter les riverains et décider avec la troupe comment accueillir les spectateurs qui ne possèdent aucune barque."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Une soirée en coulisses et une leçon d’improvisation."
+    }
+  ],
+  "links": [
+    "AUBE-004-RIVECLAIRE",
+    "AUBE-004-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-RIVECLAIRE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

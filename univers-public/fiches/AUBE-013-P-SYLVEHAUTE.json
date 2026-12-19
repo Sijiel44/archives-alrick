@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-SYLVEHAUTE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Ossane des Mousses-Grises",
+  "description": "Trolle, intendante des récoltes itinérantes — Les tables de la Mue.",
+  "introduction": "Trolle, intendante des récoltes itinérantes — Les tables de la Mue.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "En forêt, les longues tables de bois suivent les récoltes de village en village. On s’y échange les nouvelles, les boutures et les histoires de l’année. Le dernier soir, chacun remet à son voisin une cuiller sculptée pendant les veillées."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Écrivez aussi ce que nous avons laissé pousser. »"
+    },
+    {
+      "title": "Ce qui se joue pour Ossane",
+      "body": "Ossane transmet les calendriers de repos des parcelles. Sa jeune associée cherche à vendre les résines à l’année pour garantir les salaires. Elle refuse de lui faire porter seule le risque d’un mauvais été."
+    },
+    {
+      "title": "La table absente",
+      "body": "Un hameau ne reçoit plus les tables depuis trois saisons. Suivre les invitations orales et écrites, puis organiser une halte qui respecte une zone de mise bas."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Un couvert permanent lors de la tournée et un apprentissage de la sculpture au couteau."
+    }
+  ],
+  "links": [
+    "AUBE-004-SYLVEHAUTE",
+    "AUBE-004-NORD",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-SYLVEHAUTE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-AUBEGRISE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Yrvenne Courte-Marche",
+  "description": "Interprète jötunn et ancienne logeuse — La cour des Trois-Hauteurs.",
+  "introduction": "Interprète jötunn et ancienne logeuse — La cour des Trois-Hauteurs.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Une même halle ouvre sur trois terrasses. Au matin, les enfants passent d’une terrasse à l’autre pour récupérer les gants oubliés sur les bancs chauffés. Les pupitres des interprètes coulissent le long des rampes. À la criée, chacun voit la même table, quelle que soit sa taille."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Je peux traduire sa phrase. Pour sa colère, vous allez devoir rester dîner. »"
+    },
+    {
+      "title": "Ce qui se joue pour Yrvenne",
+      "body": "Elle voudrait ouvrir une résidence étudiante permanente. Son frère tient une pension qui perdrait ses meilleurs locataires. Avant de traduire un engagement, elle le fait reformuler par celui qui devra le tenir."
+    },
+    {
+      "title": "La chambre du dégel",
+      "body": "Une délégation réserve la dernière chambre adaptée à une famille déjà sur place. Trouver qui peut échanger son logement, consulter la logeuse et faire accepter une solution avant la fermeture des bains."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Yrvenne propose une semaine de conversation dans la langue de leur choix parmi celles qu’elle enseigne."
+    }
+  ],
+  "links": [
+    "AUBE-004-AUBEGRISE",
+    "AUBE-004-NORD",
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-AUBEGRISE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}

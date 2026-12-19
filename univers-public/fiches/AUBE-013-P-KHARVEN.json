@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-013-P-KHARVEN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Briska Fil-de-Cuivre",
+  "description": "Dessinatrice mécanicienne et juge des courses de modèles — La rue des Petits-Volants.",
+  "introduction": "Dessinatrice mécanicienne et juge des courses de modèles — La rue des Petits-Volants.",
+  "sections": [
+    {
+      "title": "À la première rencontre",
+      "body": "Les jours de repos, les ouvriers roulent de minuscules locomotives à ressort sur des tables dressées entre les maisons. Les modèles les plus applaudis sont ceux que les enfants parviennent à remonter eux-mêmes."
+    },
+    {
+      "title": "Sa voix",
+      "body": "« Laissez la petite choisir la vis. C’est elle qui la changera. »"
+    },
+    {
+      "title": "Ce qui se joue pour Briska",
+      "body": "Briska cherche le nom d’une réparatrice du Nord dont le dessin a fait vivre son atelier. Son patron craint qu’un hommage public ne rouvre une querelle de rémunération."
+    },
+    {
+      "title": "Le dessin sous la boîte",
+      "body": "Une enfant présente un mécanisme identique au modèle vedette. Suivre les marques d’atelier et rapprocher le jouet des carnets de réparation de Taagral."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Un modèle d’étude et un cours de dessin d’atelier."
+    }
+  ],
+  "links": [
+    "AUBE-004-KHARVEN",
+    "AUBE-004-SUD",
+    "AUBE-013-BORDECIEL",
+    "AUBE-013-CONSTELLATIONS"
+  ],
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-SUD"
+  },
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Voyageurs des Chroniques, illustration d’ambiance",
+    "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-KHARVEN, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+}
