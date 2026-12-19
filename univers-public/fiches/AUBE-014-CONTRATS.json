@@ -1,0 +1,43 @@
+{
+  "id": "AUBE-014-CONTRATS",
+  "name": "Aubegrise — quatre contrats au premier feu",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "description": "Quatre missions indépendantes pour des personnages de niveaux 1 à 3 à titre indicatif. Les annonces se trouvent à la Balance des neiges et au tableau des pensions.",
+  "introduction": "Quatre missions indépendantes pour des personnages de niveaux 1 à 3 à titre indicatif. Les annonces se trouvent à la Balance des neiges et au tableau des pensions.",
+  "sections": [
+    {
+      "title": "Pour une première soirée",
+      "body": "La lanterne sans anneau ouvre la ville aux voyageurs. Les personnages cherchent une chambre et rencontrent les logeurs. La maison qui réussissait tous ses examens les invite ensuite à vivre dans un projet de pension. Les deux missions peuvent concerner les mêmes familles si la table le souhaite."
+    },
+    {
+      "title": "Pour un groupe qui aime discuter",
+      "body": "Deux voix pour une promesse place les aventuriers entre une troupe, les commerçants et des enfants impatients. Le septième fond permet de quitter la ville, de voyager avec deux familles et de raconter à leur retour ce qui fait la valeur d’un objet."
+    },
+    {
+      "title": "Faire revenir les habitants",
+      "body": "Après chaque mission, retenir le nom d’une personne qui a reçu de l’aide, celui d’une personne qui en a payé le coût et une promesse à vérifier au dégel. Les honoraires se conviennent avant le départ. Les formations proposées suivent les règles de progression habituelles."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-Q-LANTERNE",
+    "AUBE-014-Q-MAISON",
+    "AUBE-014-Q-VOIX",
+    "AUBE-014-Q-PANIER",
+    "AUBE-013-P-AUBEGRISE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Aubegrise — quatre contrats au premier feu",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

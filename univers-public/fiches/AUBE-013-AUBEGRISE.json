@@ -26,6 +26,22 @@
     {
       "title": "Le prix de l’accueil",
       "body": "Les pensions, les bourses de séjour et les commandes aux ateliers font circuler l’argent venu des cinq autres pôles. Les maisons de crédit d’Aldhammar peuvent avancer les frais de la saison. Les petites communes préfèrent parfois payer en produits ou en journées de métier. Qui décide de la valeur d’une semaine de travail quand les prix du bois doublent ?"
+    },
+    {
+      "title": "Au premier regard",
+      "body": "Une ligne de fenêtres flotte au-dessus de la brume. Puis une seconde apparaît sous vos pieds. La rue où vous venez d’arriver est le toit d’un marché. Au bout de la galerie, un porteur demande si vous cherchez quelqu’un, un lit, ou du travail. Il connaît trois maisons différentes pour chacune de ces réponses."
+    },
+    {
+      "title": "Une capitale régionale qui vit de ses visiteurs",
+      "body": "Les cinq autres pôles viennent chercher à Aubegrise des interprètes, des équipes d’étude, une audience ou une formation. La ville envoie en retour des maîtres de chantier et des praticiens du droit comparé. Les séjours font vivre les pensions et les cuisines. Ils rendent le logement difficile pour les habitants dont le travail exige une présence toute l’année."
+    },
+    {
+      "title": "La ville sous la neige",
+      "body": "Les lieux de la vie quotidienne changent avec la saison. En été, les terrasses forment des places publiques. En hiver, la rue se déplace dans les galeries et les vestibules. À chaque première neige, la question revient de savoir quels passages une famille peut ouvrir sans donner sa maison entière à la ville."
+    },
+    {
+      "title": "Découvrir Aubegrise à la table",
+      "body": "Pour une première visite, suivre Aubegrise en une journée. Pour un séjour, choisir une pension et une personne à retrouver au dégel. Le dossier des quatre contrats propose une soirée de recherche de logement, une épreuve universitaire, une médiation théâtrale et un voyage à Haut-Vannier."
     }
   ],
   "links": [
@@ -38,7 +54,29 @@
     "AUBE-004-RIVEBRUME",
     "AUBE-004-SYLVEHAUTE",
     "AUBE-004-FROIDES-RIVES",
-    "AUBE-004-SEPT-PONTS"
+    "AUBE-004-SEPT-PONTS",
+    "AUBE-014-PARCOURS",
+    "AUBE-014-MEMOIRE",
+    "AUBE-014-SEUILS",
+    "AUBE-014-ARRIVEES",
+    "AUBE-014-FOYERS",
+    "AUBE-014-COUR",
+    "AUBE-014-MAQUETTES",
+    "AUBE-014-FONDEURS",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-CONSEIL",
+    "AUBE-014-LANGUES",
+    "AUBE-014-UNIVERSITE",
+    "AUBE-014-ECONOMIE",
+    "AUBE-014-ACCUEIL",
+    "AUBE-014-GARDE",
+    "AUBE-014-SOINS",
+    "AUBE-014-AUBERGES",
+    "AUBE-014-CUISINE",
+    "AUBE-014-CULTES",
+    "AUBE-014-FETES",
+    "AUBE-014-VILLAGES",
+    "AUBE-014-CONTRATS"
   ],
   "geographie": {
     "territoire": "montagnes-de-laube",
@@ -51,5 +89,5 @@
     "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-AUBEGRISE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-AUBEGRISE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin. Développement local AUBE-014, décembre 2026."
 }

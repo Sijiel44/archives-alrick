@@ -1,0 +1,51 @@
+{
+  "id": "AUBE-014-P-HAL",
+  "name": "Haldren Courte-Marche",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "description": "Logeur jötunn des Deux Linteaux et frère d’Yrvenne. Il se rappelle les habitudes de chaque pensionnaire et oublie régulièrement de lui présenter la note.",
+  "introduction": "Logeur jötunn des Deux Linteaux et frère d’Yrvenne. Il se rappelle les habitudes de chaque pensionnaire et oublie régulièrement de lui présenter la note.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Le prix du lit, je vous le donne demain. Ce soir, dites-moi si vous dormez côté rue ou côté cour. »"
+    },
+    {
+      "title": "Ce qu’on remarque",
+      "body": "Il replie ses manches avec deux boutons de porcelaine dépareillés. Chacun vient d’un manteau qu’un ancien pensionnaire lui a laissé en gage. Il les rendrait avec joie."
+    },
+    {
+      "title": "Une obligation",
+      "body": "Il doit encore plusieurs saisons de remboursement pour ses chambres traversantes. La résidence voulue par sa sœur pourrait emporter sa clientèle étudiante. Il lui a pourtant prêté la salle où elle réunit ses premiers soutiens."
+    },
+    {
+      "title": "Lors de la première rencontre",
+      "body": "Il cherche une tablée prête à déplacer son souper pour accueillir une famille. Une voyageuse lui rappelle à haute voix qu’il a déjà promis la salle à des musiciens."
+    },
+    {
+      "title": "Après leur passage",
+      "body": "S’il garde sa clientèle, il peut ouvrir un service de repas aux résidents. Si elle part, il envisage de transformer une partie de la pension en atelier d’hébergement pour apprentis logeurs."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-013-P-AUBEGRISE",
+    "AUBE-014-AUBERGES",
+    "AUBE-014-FOYERS",
+    "AUBE-014-ACCUEIL",
+    "AUBE-014-Q-LANTERNE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Haldren Courte-Marche",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

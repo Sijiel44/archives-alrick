@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-014-AUBERGES",
+  "name": "Où dormir et manger à Aubegrise",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Le prix d’une chambre varie suivant la durée, le combustible compris et les repas servis. Les habitués demandent d’abord où l’on pourra laisser sécher leurs affaires.",
+  "introduction": "Le prix d’une chambre varie suivant la durée, le combustible compris et les repas servis. Les habitués demandent d’abord où l’on pourra laisser sécher leurs affaires.",
+  "sections": [
+    {
+      "title": "Le Gant Pendu · petit budget",
+      "body": "Au-dessus de la Balance, on loue une alcôve, un coffre et une place au séchoir. Une soupe est servie au départ de chaque relève. Les lits de différentes longueurs se réservent par des jetons de forme distincte. Les cloisons laissent passer les ronflements et presque toutes les rumeurs du marché."
+    },
+    {
+      "title": "Les Deux Linteaux · pension familiale",
+      "body": "Haldren Courte-Marche possède des chambres donnant sur deux rues et une salle à manger qui accueille les grandes tablées. Les clients au mois peuvent laisser une malle pendant leurs absences. Une famille de musiciens préfère payer en animant les soupers. Leur accord est rediscuté avant chaque saison."
+    },
+    {
+      "title": "La Verrière des Neiges · belle maison",
+      "body": "Les délégations louent un salon avec vestibule, cabinet de traduction et accès indépendant aux chambres. Les repas tardifs sont servis dans de lourdes cloches de faïence. Les clients paient pour la discrétion. Une domestique peut transmettre une invitation sans révéler le nom des autres hôtes."
+    },
+    {
+      "title": "La Clef froide · manger en ville",
+      "body": "On y sert le ragoût de la Cour, des galettes d’avoine et un lait chaud parfumé à la pomme. La table placée près du poêle est réservée aux conversations difficiles. Si le repas finit avant la querelle, la patronne pose une théière et s’en va."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-ARRIVEES",
+    "AUBE-014-FOYERS",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-P-HAL",
+    "AUBE-014-CUISINE"
+  ],
+  "art": {
+    "src": "./media/saisons/atelier-mj-hiver.webp",
+    "alt": "Illustration d’ambiance pour Où dormir et manger à Aubegrise",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-014-PARCOURS",
+  "name": "Aubegrise en une journée — six quartiers à parcourir",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Une coutume aide les nouveaux venus à trouver leur chemin. Pour demander une adresse, dites d’abord ce que vous portez. On ne conseille pas la même rue à un violoniste et à un déménageur.",
+  "introduction": "Une coutume aide les nouveaux venus à trouver leur chemin. Pour demander une adresse, dites d’abord ce que vous portez. On ne conseille pas la même rue à un violoniste et à un déménageur.",
+  "sections": [
+    {
+      "title": "Avant le jour · les Arrivées",
+      "body": "La brume masque les toits. Les lanternes suspendues à la file des convois paraissent flotter toutes seules. Prendre une tasse de bouillon à la Balance, confier les malles aux porteurs et demander un jeton de quartier. Son relief reproduit l’enseigne de la maison où se présenter."
+    },
+    {
+      "title": "Au matin · les Foyers et la Cour",
+      "body": "La galerie des Draps traverse les cuisines hautes de la montée des Foyers. Elle sent la pomme séchée et la cire chaude. Par temps clair, les marches donnent vue sur les trois terrasses de la Cour. Pour une voiture, suivre la longue rampe des Merciers jusqu’au même marché."
+    },
+    {
+      "title": "Après le repas · les Maquettes",
+      "body": "Un passage couvert relie le fond de la halle aux ateliers de l’université. Les étudiants louent des capes aux visiteurs qui acceptent de tester leurs vestiaires. Rendre la cape donne droit à une place au spectacle des décors de rebut."
+    },
+    {
+      "title": "Au changement d’équipe · les Fondeurs",
+      "body": "Les tôles qui vibrent dans les devantures annoncent la relève des ateliers. Les rues descendent jusqu’au carreau où les artisans essaient leurs commandes. Attendre la sortie des ouvriers pour acheter une pièce d’essai à bon prix."
+    },
+    {
+      "title": "À la nuit · les Veillées",
+      "body": "Des fils de laine tendus entre les auvents portent les programmes des salles. Les cordons noués désignent les récits chantés, les rubans plats les spectacles sans paroles. Une dernière galerie ramène vers les pensions des Arrivées. Si elle ferme pour neige, le vestibule du théâtre accueille les retardataires."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-ARRIVEES",
+    "AUBE-014-FOYERS",
+    "AUBE-014-COUR",
+    "AUBE-014-MAQUETTES",
+    "AUBE-014-FONDEURS",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-AUBERGES",
+    "AUBE-014-VILLAGES"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Illustration d’ambiance pour Aubegrise en une journée — six quartiers à parcourir",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

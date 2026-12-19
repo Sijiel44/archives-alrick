@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-014-Q-VOIX",
+  "name": "Deux voix pour une promesse",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "description": "Une audience le matin et une première théâtrale le soir. Enquête sociale à la cour des Trois-Hauteurs.",
+  "introduction": "Une audience le matin et une première théâtrale le soir. Enquête sociale à la cour des Trois-Hauteurs.",
+  "sections": [
+    {
+      "title": "La demande",
+      "body": "Maëlde a reçu deux comptes rendus d’une promesse de représentation gratuite. Les comédiens pensent que la ville paie les places. Les commerçants pensent que les artistes offrent leur travail. Issel a déjà invité trois classes."
+    },
+    {
+      "title": "Ce que les PJ peuvent découvrir",
+      "body": "Le brouillon du greffier porte la mention « sans frais pour les enfants ». Une marchande se souvient de la formule, et les élèves ont dessiné le geste d’une bourse passant de main en main. Chacune de ces pistes conduit à demander qui devait la tenir."
+    },
+    {
+      "title": "Une décision à prendre",
+      "body": "Les familles peuvent organiser une collecte, le théâtre proposer une seconde représentation payante ou les marchands couvrir les dépenses en échange d’un spectacle de marché. Qui paie les machinistes et les couturières si le temps se gâte ?"
+    },
+    {
+      "title": "Paiement et suite",
+      "body": "Une place en loge et une rémunération de médiation sont prévues. Si la séance doit attendre, les enfants peuvent présenter leurs propres ombres et réserver les artistes pour une date convenue."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-CONTRATS",
+    "AUBE-014-P-ISS",
+    "AUBE-014-P-MAEL",
+    "AUBE-014-LANGUES",
+    "AUBE-014-COUR",
+    "AUBE-014-VEILLEES"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Deux voix pour une promesse",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

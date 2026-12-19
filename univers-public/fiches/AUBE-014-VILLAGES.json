@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-014-VILLAGES",
+  "name": "Les trois villages des lisières d’Aubegrise",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Braiseval, Creux-de-Lice et Haut-Vannier font vivre une partie des marchés de la cité. Leurs habitants débattent chaque année de ce qu’ils souhaitent vendre en ville et de ce qu’ils veulent garder chez eux.",
+  "introduction": "Braiseval, Creux-de-Lice et Haut-Vannier font vivre une partie des marchés de la cité. Leurs habitants débattent chaque année de ce qu’ils souhaitent vendre en ville et de ce qu’ils veulent garder chez eux.",
+  "sections": [
+    {
+      "title": "Les paniers qui remontent",
+      "body": "Les charrettes de pommes reviennent avec des livres et des outils réparés. Les ateliers de feutre réservent du fret pour leurs voisins et les vanniers transportent leurs paniers emboîtés. La ville découvre vite le coût du voyage de retour quand un transporteur décide de ne plus le faire."
+    },
+    {
+      "title": "La chambre des villages",
+      "body": "Aux Arrivées, les trois communes partagent un local pour recevoir le courrier et loger leurs délégués. Chacune garde sa clé et son propre carnet de comptes. La garde du local change à chaque marché. Son titulaire n’a pas mandat pour vendre les récoltes de ses voisins."
+    },
+    {
+      "title": "Un séjour à préparer",
+      "body": "Les jours de marché, il est possible de prendre contact avec des habitants qui repartent. Les visites des vergers, des ateliers et des oseraies se conviennent à l’avance. Les exploitations limitent les séjours au temps des gros travaux. Le MJ peut faire de chaque village une halte indépendante."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-BRAISE",
+    "AUBE-014-LICE",
+    "AUBE-014-VANNIER",
+    "AUBE-014-ECONOMIE",
+    "AUBE-014-CONSEIL",
+    "AUBE-002-COMMUNES"
+  ],
+  "art": {
+    "src": "./media/regions/merien.webp",
+    "alt": "Illustration d’ambiance pour Les trois villages des lisières d’Aubegrise",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "guide",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

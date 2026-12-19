@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-014-Q-MAISON",
+  "name": "La maison qui réussissait tous ses examens",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "description": "Une journée d’essai au quartier des Maquettes. Observation, improvisation et choix collectifs.",
+  "introduction": "Une journée d’essai au quartier des Maquettes. Observation, improvisation et choix collectifs.",
+  "sections": [
+    {
+      "title": "La demande",
+      "body": "Runa recrute les PJ comme derniers occupants avant la présentation d’une pension. Chaque pièce a reçu une bonne appréciation. Pourtant les familles qui y passent la nuit veulent toutes changer de chambre."
+    },
+    {
+      "title": "Ce que les PJ peuvent découvrir",
+      "body": "Faire jouer trois gestes à la suite. Rentrer à plusieurs avec des affaires mouillées, préparer un repas puis sortir un lit du passage pour recevoir un voisin. Les marques au sol, les journaux des familles ou une répétition avec les élèves montrent à quel moment deux usages se gênent."
+    },
+    {
+      "title": "Une décision à prendre",
+      "body": "Le jury financera soit un vestibule supplémentaire, soit du mobilier mobile et un poste de gardien. Les habitants peuvent aussi proposer un autre plan avec ses frais et ses contraintes. Faire entendre une personne qui dort le jour et une famille nombreuse."
+    },
+    {
+      "title": "Paiement et suite",
+      "body": "Les PJ sont payés pour leur temps. Une initiation au dessin de plans ou une visite des Fondeurs complète la mission. À la saison suivante, inviter les joueurs à revenir constater ce qui a changé."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-CONTRATS",
+    "AUBE-014-UNIVERSITE",
+    "AUBE-014-P-RUNA",
+    "AUBE-014-MAQUETTES",
+    "AUBE-014-SEUILS"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour La maison qui réussissait tous ses examens",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-014-ACCUEIL",
+  "name": "La Caisse du premier feu — qui paie la chambre libre ?",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "description": "Les pensions qui gardent une chambre disponible au premier froid peuvent recevoir une avance. En échange, elles précisent ce qu’elles sont réellement capables d’offrir.",
+  "introduction": "Les pensions qui gardent une chambre disponible au premier froid peuvent recevoir une avance. En échange, elles précisent ce qu’elles sont réellement capables d’offrir.",
+  "sections": [
+    {
+      "title": "Le carnet des places",
+      "body": "Les logeurs déclarent les accès, le couchage, le chauffage et la possibilité de recevoir un accompagnateur ou un animal de travail. La permanence enregistre les contraintes de la chambre. Le voyageur indique en privé ce dont il a besoin. Les deux parties confirment l’accueil."
+    },
+    {
+      "title": "La nuit vide",
+      "body": "Une petite somme couvre la disponibilité. Le complément est versé pour une nuit occupée. En cas de désistement, la place revient à la permanence. Le quartier peut ainsi garder une chambre adaptée même lorsque personne ne la réclame pendant des semaines."
+    },
+    {
+      "title": "Le compte du printemps",
+      "body": "La Maison des Bancs publie le total des nuits offertes, des refus et des dépenses par quartier. Les associations de locataires réclament aussi le nombre des logements convertis en pensions. Une maison peut afficher tous ses lits occupés et avoir laissé ses anciens résidents sans adresse."
+    },
+    {
+      "title": "La résidence d’Yrvenne",
+      "body": "Yrvenne propose d’acheter une ancienne maison de commerce pour les étudiants et les familles de passage. Son frère demande que les petites pensions puissent fournir les repas et accueillir les visiteurs pendant les travaux. Le désaccord demeure ouvert. Une compagnie peut chercher des garanties de loyer, une autre maison ou des partenaires universitaires."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-FOYERS",
+    "AUBE-014-ECONOMIE",
+    "AUBE-014-CONSEIL",
+    "AUBE-014-P-HAL",
+    "AUBE-014-P-MAEL",
+    "AUBE-014-Q-LANTERNE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance pour La Caisse du premier feu — qui paie la chambre libre ?",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

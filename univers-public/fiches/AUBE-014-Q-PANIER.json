@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-014-Q-PANIER",
+  "name": "Le septième fond",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "description": "Une mission de voyage entre les Arrivées et Haut-Vannier, à jouer en une ou deux séances.",
+  "introduction": "Une mission de voyage entre les Arrivées et Haut-Vannier, à jouer en une ou deux séances.",
+  "sections": [
+    {
+      "title": "La demande",
+      "body": "Les élèves de Haut-Vannier attendent pour leur fête un vieux panier réparé sept fois. Vek possède deux paniers qui en portent la marque. Chacune des deux familles qui les lui ont rapportés souhaite l’accompagner au village."
+    },
+    {
+      "title": "Ce que les PJ peuvent découvrir",
+      "body": "Au marché, demander qui a refait les anses. Sur le chemin, un voiturier se souvient d’un hiver où l’on répartit une charge en deux paniers. À la halle, les élèves peuvent examiner les reprises et comparer les anciennes tresses. Deux de ces témoignages suffisent à proposer une histoire des réparations."
+    },
+    {
+      "title": "Une décision à prendre",
+      "body": "Les voyageurs doivent choisir ce qu’ils présenteront à la fête. Un panier dont le fond est le plus ancien, celui dont les anses ont fait le plus de voyages ou les deux avec le récit des familles. Une pluie soudaine peut obliger à chercher un abri et à demander l’aide des voisins."
+    },
+    {
+      "title": "Paiement et suite",
+      "body": "La guilde locale des vanniers offre le prix de la course ou un panier adapté au groupe et un cours de tressage. Les PJ peuvent rapporter à Vek une proposition sur le financement des retours à vide."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-CONTRATS",
+    "AUBE-014-P-VEK",
+    "AUBE-014-VANNIER",
+    "AUBE-014-ARRIVEES",
+    "AUBE-014-VILLAGES"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Le septième fond",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-014-ARRIVEES",
+  "name": "Le quartier des Arrivées et la Balance des neiges",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Les premiers toits abritent un marché de services. On y engage un guide, une interprète, une équipe de portage ou simplement quelqu’un qui connaît les maisons encore éclairées.",
+  "introduction": "Les premiers toits abritent un marché de services. On y engage un guide, une interprète, une équipe de portage ou simplement quelqu’un qui connaît les maisons encore éclairées.",
+  "sections": [
+    {
+      "title": "La Balance des neiges",
+      "body": "Dans la cour, on pèse les bagages en deux fois lorsque le voyage a été mauvais. Le second poids, pris après séchage, sert au règlement des porteurs. Les enfants du quartier collectionnent les vieux reçus et parient des noyaux de prune sur le poids de l’eau."
+    },
+    {
+      "title": "Les trois files",
+      "body": "Une file suit les bêtes, une autre les chargements et la troisième les voyageurs libres de leurs mains. Elles se retrouvent au même comptoir. Les porteurs de Sept-Ponts font graver deux moitiés d’un jeton de bois, l’une pour le client et l’autre pour la malle. Pour un groupe qui arrive séparé, la Balance garde les messages jusqu’à la relève du matin."
+    },
+    {
+      "title": "Le Temps perdu",
+      "body": "Une salle donne sur le marché. Les voyageurs bloqués y vendent une heure de traduction, de couture ou de musique. Le tenancier prélève son dû sur les repas. Les habitués savent qu’un maître de passage sans argent peut y donner la meilleure leçon de l’hiver."
+    },
+    {
+      "title": "À l’arrivée des personnages",
+      "body": "Un porteur rend aux PJ leur jeton avec une troisième moitié, parfaitement ajustée. Une ancienne propriétaire de la malle est assise dans le Temps perdu. Elle cherche la personne qui a doublé le fond de tissu et brodé le nom d’un enfant dans la doublure."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-PARCOURS",
+    "AUBE-014-FOYERS",
+    "AUBE-014-P-VEK",
+    "AUBE-014-AUBERGES",
+    "AUBE-014-GARDE",
+    "AUBE-004-SEPT-PONTS"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance pour Le quartier des Arrivées et la Balance des neiges",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

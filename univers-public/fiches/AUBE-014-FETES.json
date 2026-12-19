@@ -1,0 +1,47 @@
+{
+  "id": "AUBE-014-FETES",
+  "name": "Une année à Aubegrise — lanternes, dégel et ombres",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "description": "À Aubegrise, les plus grandes fêtes changent de jour avec le temps. On se souvient d’une année en disant « l’hiver où les portes se sont ouvertes avant la fin des pommes ».",
+  "introduction": "À Aubegrise, les plus grandes fêtes changent de jour avec le temps. On se souvient d’une année en disant « l’hiver où les portes se sont ouvertes avant la fin des pommes ».",
+  "sections": [
+    {
+      "title": "Première grande neige · les Portes ouvertes",
+      "body": "Une lanterne annonce une entrée dégagée. Les habitants qui offrent une place suspendent aussi un anneau de bois au crochet. Les enfants portent les anneaux à la permanence avec un adulte. Personne ne compte une chambre sur la seule foi d’une lumière."
+    },
+    {
+      "title": "Au creux de l’hiver · la Nuit des grandes ombres",
+      "body": "Les habitants fabriquent des silhouettes avec les étoffes des voiliers. Cette nuit-là, chaque conteur raconte l’histoire d’une autre rue, après avoir été invité à y souper. Au matin on lui remet les corrections du voisinage, souvent plus longues que le récit."
+    },
+    {
+      "title": "Au dégel · la Lessive des enseignes",
+      "body": "Les enseignes sont descendues et lavées dans les cours. Les anciens noms de boutique réapparaissent sous la peinture. C’est le moment de retrouver une adresse tirée d’une lettre ancienne, ou de constater que deux auberges se disputent le même emblème."
+    },
+    {
+      "title": "Pendant les jours clairs · le repas des toits",
+      "body": "On monte les tables sur les terrasses déjà ouvertes au public et l’on échange les places au milieu du repas pour changer de vue. Les villages apportent les paniers. Le quartier qui reçoit le plus de convives doit envoyer le plus de bras aux récoltes d’automne."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-FOYERS",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-P-ISS",
+    "AUBE-014-Q-LANTERNE",
+    "AUBE-014-CULTES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance pour Une année à Aubegrise — lanternes, dégel et ombres",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

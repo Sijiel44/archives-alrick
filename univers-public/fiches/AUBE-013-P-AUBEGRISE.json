@@ -26,13 +26,22 @@
     {
       "title": "Après la mission",
       "body": "Yrvenne propose une semaine de conversation dans la langue de leur choix parmi celles qu’elle enseigne."
+    },
+    {
+      "title": "Le prix de son projet",
+      "body": "Yrvenne connaît la pension des Deux Linteaux chambre par chambre. Elle y a travaillé avant que son frère Haldren n’en reprenne la gestion. Quand le projet de résidence est discuté, elle se présente comme porteuse de la proposition et demande à une collègue de tenir le pupitre de traduction."
     }
   ],
   "links": [
     "AUBE-004-AUBEGRISE",
     "AUBE-004-NORD",
     "AUBE-013-AUBEGRISE",
-    "AUBE-013-CONSTELLATIONS"
+    "AUBE-013-CONSTELLATIONS",
+    "AUBE-014-COUR",
+    "AUBE-014-LANGUES",
+    "AUBE-014-ACCUEIL",
+    "AUBE-014-P-HAL",
+    "AUBE-014-Q-LANTERNE"
   ],
   "geographie": {
     "territoire": "montagnes-de-laube",
@@ -45,5 +54,5 @@
     "alt": "Voyageurs des Chroniques, illustration d’ambiance",
     "credit": "Média des Chroniques. Évocation de la vie locale, sans portrait individuel."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-AUBEGRISE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin."
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-AUBEGRISE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin. Développement local AUBE-014, décembre 2026."
 }

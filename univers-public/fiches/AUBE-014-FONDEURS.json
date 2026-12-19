@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-014-FONDEURS",
+  "name": "Le carreau des Fondeurs — l’industrie à la mesure du voisin",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Les ateliers du carreau fabriquent les pièces ordinaires qui rendent la ville habitable, des ferrures de très grandes portes aux sonnettes qu’actionne un simple mouvement du menton.",
+  "introduction": "Les ateliers du carreau fabriquent les pièces ordinaires qui rendent la ville habitable, des ferrures de très grandes portes aux sonnettes qu’actionne un simple mouvement du menton.",
+  "sections": [
+    {
+      "title": "La relève",
+      "body": "La première équipe coule et prépare les pièces. La suivante les ajuste aux commandes. Une petite équipe de nuit prend les réparations dont dépend le lendemain d’une maison. Les cuisines restent ouvertes pour les familles qui n’ont qu’une heure commune entre les deux services."
+    },
+    {
+      "title": "Un chantier à quatre mains",
+      "body": "Taagral fournit des ferrures robustes, Kharven des séries de pièces mobiles. Ici les maisons de pose travaillent avec les occupants. Après une saison, le poseur revient chercher la pièce qui s’est usée la première et paie le client pour le temps du récit."
+    },
+    {
+      "title": "Le marché des pièces veuves",
+      "body": "Un tiroir sans meuble, un miroir à large cadre ou une poignée dont on a perdu la jumelle trouvent preneur le jour de repos. Les apprentis y gagnent leur premier argent. Les grandes maisons contestent la revente des pièces qu’elles croyaient avoir confiées à la fonte."
+    },
+    {
+      "title": "La soupe de cuivre",
+      "body": "Dans cette cantine, chaque table porte l’empreinte des mains des ouvriers qui l’ont assemblée. Un visiteur peut commander à manger en posant son jeton d’atelier dans une rainure. Quand un atelier ferme, ses anciens y conservent le droit de s’attabler pour chercher ensemble un repreneur."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-PARCOURS",
+    "AUBE-014-ECONOMIE",
+    "AUBE-014-P-RUNA",
+    "AUBE-014-P-VEK",
+    "AUBE-014-SEUILS",
+    "AUBE-004-TAAGRAL",
+    "AUBE-004-KHARVEN"
+  ],
+  "art": {
+    "src": "./media/saisons/atelier-mj-hiver.webp",
+    "alt": "Illustration d’ambiance pour Le carreau des Fondeurs — l’industrie à la mesure du voisin",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}

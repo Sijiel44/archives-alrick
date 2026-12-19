@@ -22,6 +22,10 @@
     {
       "title": "Scène à jouer",
       "body": "Des étudiants préparent une exposition sur les savoirs du Nord. Ils travaillent avec des personnes volontaires, rémunèrent les contributions convenues et laissent chaque communauté décider de ce qu’elle veut présenter."
+    },
+    {
+      "title": "Faire halte dans la cité des seuils",
+      "body": "Une journée relie les Arrivées aux Veillées. Pour prolonger le séjour, les voyageurs peuvent rencontrer les délégués des trois villages et préparer un départ de marché avec les voituriers."
     }
   ],
   "links": [
@@ -34,14 +38,17 @@
     "AUBE-004-RIVEBRUME",
     "AUBE-004-SYLVEHAUTE",
     "AUBE-004-FROIDES-RIVES",
-    "AUBE-004-SEPT-PONTS"
+    "AUBE-004-SEPT-PONTS",
+    "AUBE-014-PARCOURS",
+    "AUBE-014-VILLAGES",
+    "AUBE-014-AUBERGES"
   ],
   "art": {
     "src": "./media/atlas/aubegrise-marches.webp",
     "alt": "Paysage des marches septentrionales",
     "credit": "Média public existant du Site Chroniques ; illustration d’ambiance, pas une vue précise du lieu."
   },
-  "provenance": "Complément AUBE-004 du 13 décembre 2026 : GEO-001, atlas-schema-regional, Atlas V02 v1.5 et v1.8, continuité V06, dossier AUBE-004. Les parcours sont des circuits thématiques, non des routes confirmées ; les étapes de jeu sont des créations contemporaines.",
+  "provenance": "Complément AUBE-004 du 13 décembre 2026 : GEO-001, atlas-schema-regional, Atlas V02 v1.5 et v1.8, continuité V06, dossier AUBE-004. Les parcours sont des circuits thématiques, non des routes confirmées ; les étapes de jeu sont des créations contemporaines. Développement local AUBE-014, décembre 2026.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

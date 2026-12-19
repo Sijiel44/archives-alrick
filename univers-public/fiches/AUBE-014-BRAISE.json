@@ -1,0 +1,42 @@
+{
+  "id": "AUBE-014-BRAISE",
+  "name": "Braiseval — les vergers sous les murs chauds",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "description": "Les pommiers sont palissés contre de longs murs de pierre. À la fin de l’été, les enfants tracent à la craie la limite de l’ombre pour les jardiniers.",
+  "introduction": "Les pommiers sont palissés contre de longs murs de pierre. À la fin de l’été, les enfants tracent à la craie la limite de l’ombre pour les jardiniers.",
+  "sections": [
+    {
+      "title": "Le clos des Pépins",
+      "body": "Les familles cultivent des pommes à cuire, de petits fruits acides et des herbes de cuisine. Les murs abritent les arbres du vent. Les premières plantations sont protégées par des claies que les vanniers réparent en échange de paniers de fruits."
+    },
+    {
+      "title": "La maison du Four rond",
+      "body": "La grande étuve à fruits sert à tour de rôle. Les habitants y tiennent les réunions de la saison froide. La doyenne des séchoirs, Méline, garde une caisse de pommes pour les familles venues accompagner un proche aux bains de la Buée-Claire."
+    },
+    {
+      "title": "Le choix de Méline",
+      "body": "Une maison de la ville voudrait acheter toutes les spirales de pomme pour ses coffrets d’hiver. Elle propose un prix qui paierait la réfection du four. Les enfants du village défendent leur petite foire. Les PJ peuvent chercher un autre acheteur ou négocier un jour de vente réservé aux familles."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-014-VILLAGES",
+    "AUBE-014-CUISINE",
+    "AUBE-014-FOYERS",
+    "AUBE-014-P-NEM"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-printemps.webp",
+    "alt": "Illustration d’ambiance pour Braiseval — les vergers sous les murs chauds",
+    "credit": "Collection des Chroniques. Illustration thématique, sans valeur cartographique ni identification des personnes."
+  },
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "locality",
+    "region": "AUBE-004-NORD"
+  },
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+}
