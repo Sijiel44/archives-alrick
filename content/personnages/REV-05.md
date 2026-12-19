@@ -18,6 +18,10 @@ etat_editorial: en_cours
 
 # Torven Cendreval
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+Torven accepte puis reçoit la bénédiction d’Orin. Il rejoint librement la suite divine avec Eamon. Son insigne est un bracelet d’argent à pierre opalescente parcourue de fils dorés. À la tonnellerie, il s’intéresse à la prévention de l’usure physique.
+
 ## Mise à jour de continuité — CB42
 
 > **État établi dans le registre :** ; Torven demeure soignant et interlocuteur de l’hôpital, distinct de l’infirmerie du Palais. Une nouvelle sacoche médicale perfectionne rangement et protection des fournitures ; les dispositifs d’accès à l’hôpital existaient déjà. La transmission envisagée inclut secours et évacuation.

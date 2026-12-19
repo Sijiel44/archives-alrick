@@ -21,6 +21,11 @@ etat_editorial: en_cours
 
 # Sariel Varn
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+Dans *Ceux qui bâtiront demain*, Sariel consigne les critères de recrutement et reprend le dossier de visite du royaume. Cette préparation ne préjuge pas des nominations.
+
+
 Sariel Varn représente le Conseil d’Orinor auprès d’Orin à Valbrume. Elle accompagne une délégation chargée d’affaires de gouvernement et veille à ce que la rencontre politique n’absorbe pas les moments personnels autour du mariage d’Édric et Maëlya.
 
 Sariel affirme une limite institutionnelle importante : reconnaître Orin comme souverain ne signifie pas devoir lui donner raison. La délégation considère qu’il est sain de pouvoir le contredire et de devoir expliquer les décisions prises. Elle porte également une part de la responsabilité que le Conseil a confiée à Orin, même si celui-ci ne l’avait pas demandée.

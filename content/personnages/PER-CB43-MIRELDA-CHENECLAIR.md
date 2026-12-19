@@ -15,6 +15,11 @@ etat_editorial: en_cours
 
 # Mirelda Chêneclair
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+À Aurignac, Mirelda examine les croquis et travaille avec les Roncebois. Elle demande que les artisans participent à la conception des outils. Voir [[projets/PROJ-CB46-CENTRE|les cinq essais de tonnellerie]].
+
+
 Mirelda Chêneclair est tonnelière de formation et expérimente les procédés de fermentation. Ses intérêts particuliers sont les levures sauvages et l’influence du bois sur les boissons. Dans une scène de marché, un tonnelet expérimental de poires fermente plus vivement que prévu et couvre un marchand de mousse.
 
 Elle est une artisane passionnée par le bois, les tonneaux et les boissons fermentées. La scène confirme ses expériences, mais ne lui attribue pas encore de poste officiel à la Maison.

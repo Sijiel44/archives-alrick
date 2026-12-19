@@ -20,6 +20,11 @@ usage_en_jeu: ["reference", "rencontre"]
 
 # Brégan — Dieu des Bâtisseurs et allié de la Maison
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+Du premier circuit aux *Richesses de demain*, Brégan participe à la réflexion sur le recrutement et échange avec Tairin sur les essais sportifs. Le goût du pilote pour la voiture rouge n’échappe guère au Bâtisseur.
+
+
 ## Portrait
 
 Brégan est une divinité associée aux bâtisseurs, aux ateliers, aux matériaux et à la transmission des métiers. Il possède déjà sa propre Maison divine et des relations avec des artisans, compagnons et fidèles autonomes.

@@ -18,6 +18,11 @@ portee: "jdr_alrick"
 
 # Orin
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+Dans *La Couronne et le Divin*, Orin distingue l’autorité du roi de la foi des habitants. Aux Treilles Dorées, il rend à une élève le mérite de sa première lumière. À la fin de CB46, sa réponse à Émile reste à jouer.
+
+
 > [!info] Faits établis et limites
 > Le créateur confirme que **Harald est le père d’Orin** et qu’Orin utilise souvent **Alrick** comme nom de voyage pour ne pas être accaparé par les égards dus à un prince. Les éléments encore incertains sont signalés séparément et restent à confirmer.
 

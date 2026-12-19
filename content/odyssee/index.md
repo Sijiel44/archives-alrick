@@ -15,9 +15,15 @@ Orin, voyageur connu sous le nom d'**Alrick**, a traversé les royaumes, rencont
 > [!warning] Avertissement de campagne
 > Les pages du dossier personnel peuvent révéler des identités, des relations, des événements récents ou des enquêtes en cours. Ouvrez-les seulement si vous souhaitez connaître la continuité d'Orin.
 
-## Les derniers passages accessibles : CB45
+## Lire la suite · CB46
 
-La vallée des Saules, le domaine d’Orin et une étude des transports prolongent le récit dans les chapitres CDLIV–CDLVI. Le [[jdr-alrick/cb45-journal-canon|journal CB45]] distingue scènes vérifiées et passages manquants ; le [[jdr-alrick/cb46-passage-et-reprise|dossier de passage 4.6]] prépare la suite sans inventer la fin de séance. Les [[jdr-alrick/cb45-fiches-et-sources|fiches liées]] donnent les personnes, les lieux et leur état réel.
+[[jdr-alrick/cb46-journal|Du premier circuit aux mains du tonnelier]] · Neuf étapes de lecture, de la route expérimentale à Aurignac.
+
+[[jdr-alrick/cb46-rencontres|Retrouver les personnages et les lieux]] · [[jdr-alrick/cb47-reprise|Reprendre à la dernière scène]]
+
+## Avant le départ · CB45
+
+La vallée des Saules, le domaine d’Orin et une étude des transports prolongent le récit dans les chapitres CDLIV–CDLVI. Le [[jdr-alrick/cb45-journal-canon|journal CB45]] retrace la séance ; le [[jdr-alrick/cb46-passage-et-reprise|dossier de passage 4.6]] conserve la question d’Hector. Les [[jdr-alrick/cb45-fiches-et-sources|fiches liées]] donnent les personnes, les lieux et leur état réel.
 
 ## L’étape précédente : CB44
 

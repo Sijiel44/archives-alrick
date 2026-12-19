@@ -9,6 +9,11 @@ visibilite: "publique_avec_avertissement"
 
 # JDR d’Alrick — récit et continuité
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+[[jdr-alrick/cb46-rencontres|Personnes et lieux]] · [[jdr-alrick/cb47-reprise|Dernière scène jouée]]
+
+
 > [!warning] Zone de continuité de campagne
 > Cette rubrique rassemble des révélations, des événements joués et des pistes propres au récit d’Orin/Alrick.
 

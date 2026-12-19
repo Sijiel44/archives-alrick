@@ -18,6 +18,10 @@ etat_editorial: en_cours
 
 # Vaëra
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+Au premier essai sur circuit, la bleue de Vaëra passe devant la rouge. La revanche revient à la rouge. Aux Treilles Dorées, le duel au couteau à beurre se prolonge en exercices avec les gardes d’Yse. Le lendemain, elle prend Mathis Varenne sous son aile et travaille avec lui l’observation et la discrétion.
+
 ## Mise à jour de continuité — CB42
 
 > **État établi dans le registre :** ; Vaëra reste conjointe d’Orin et membre de la compagnie. Elle partage le Palais sans perdre sa vie propre, accompagne Vardhena puis les visites agricoles et les discussions botaniques. Son nouveau matériel comprend un insigne et un étui pour son couteau existant, avec chouette discrète ; Tevaer ne reçoit aucun lien forcé. La présence au Palais n’en fait ni gouvernante ni déesse automatiquement.

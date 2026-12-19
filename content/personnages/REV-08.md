@@ -18,6 +18,11 @@ etat_editorial: en_cours
 
 # Eamon
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+**Correction explicite du joueur, CB46 · La réponse d’Eamon — scène corrigée.** Eamon est vivant, mortel, archimage du huitième cercle et Revenant. Il n’est pas un Rappelé. Il rejoint librement la suite divine avec [[personnages/REV-05|Torven]]. Sa broche figure des cercles entrelacés autour d’un espace ouvert. Son adhésion ne vaut ni décès ni accession divine. Storm reste à ses côtés. Sur la route d’Aurignac, il dessine A3 et A4 en distinguant le consentement d’Irindra.
+
+
 ## Mise à jour de continuité — CB42
 
 > **État établi dans le registre :** ; Eamon discute enseignement transversal, histoire et analyse. La grande bibliothèque et les îles universitaires l’intéressent sans nomination automatique à leur direction. Il reçoit un carnet de recherche à annotation, classement et copie contrôlée. Son rôle dans la compagnie et son intérêt scientifique ne sont pas un contrat de responsable de toute l’université.
