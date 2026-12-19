@@ -18,6 +18,11 @@ periode: "L’Odyssée d’Orin, cinq siècles avant les Chroniques"
 
 # CB46 — Reprise exacte après CB45
 
+## CB46 · [[jdr-alrick/cb46-journal|Du circuit à la tonnellerie]]
+
+Ce document conserve le raccord historique entre CB45 et CB46. La séance a depuis continué jusqu’à Aurignac. [[jdr-alrick/cb47-reprise|Reprendre auprès d’Émile]].
+
+
 **Point exact : fin de CDLVI XII**, dans l’Atelier des Origines du Palais divin, en soirée, devant la carte tridimensionnelle d’Orinor. La fin complète est récupérée. Les messages suivants demandent seulement la maintenance des archives ; ils n’ajoutent pas de scène.
 
 ## La conversation laissée ouverte
