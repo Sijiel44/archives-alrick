@@ -3071,7 +3071,7 @@
     },
     {
       "id": "REV-05",
-      "version": "008564a86e5ebf4d58c3359191e18efd8af005aa",
+      "version": "9d1216c5ed91062e04b51153595d4393a77b04dc",
       "name": "Torven Cendreval",
       "description": "⚠ Révélations sur l’histoire d’Orin. Un soignant qui juge une victoire à ceux qu'elle laisse vivants.",
       "kind": "npc",
@@ -3110,7 +3110,7 @@
     },
     {
       "id": "REV-04",
-      "version": "33968d5d3111de1374025b226c1c60ae5ef0aedf",
+      "version": "126218432d022db364f3a94bcd71433fc8de707e",
       "name": "Vaëra",
       "description": "⚠ Révélations sur l’histoire d’Orin. Une éclaireuse dont la liberté compte autant que la finesse d'approche.",
       "kind": "npc",
