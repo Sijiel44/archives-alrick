@@ -4,8 +4,21 @@ import assert from 'node:assert/strict'
 
 // Liste éditoriale fermée. Aucun titre sensible ni extrait dans le sommaire.
 const parcours = [
+  ['CB1','chroniques/lecture-brumefer','Brumefer'],
+  ['CB1','chroniques/lecture-frene','Le vieux frêne'],
+  ['CB1','chroniques/lecture-marais','Sur le fleuve'],
+  ['CB1','chroniques/lecture-sigrid','Le Champ des Noms'],
+  ['CB1','chroniques/lecture-chale','L’atelier d’Elyra'],
+  ['CB1','chroniques/lecture-forge','Chez le forgeron'],
+  ['CB1','chroniques/lecture-carnets','À la bibliothèque'],
+  ['CB1','chroniques/lecture-echos','La cérémonie'],
+  ['CB1','chroniques/lecture-deux-plumes','La route de l’ouest'],
   ['CB1','chroniques/lecture-soren','La cité engloutie'],
+  ['CB1','chroniques/lecture-lys','Auprès du luthier'],
   ['CB1','chroniques/lecture-valbrume','Valbrume'],
+  ['CB1','chroniques/lecture-chantier','Le chantier'],
+  ['CB1','chroniques/lecture-pousses','Les jeunes arbres'],
+  ['CB1','chroniques/lecture-roue','Le retour'],
   ['CB2','chroniques/lecture-pont','Le vieux pont'],
   ['CB31','chroniques/evt-cb31-soiree-couronne','La Soirée de la Couronne'],
   ['CB32','chroniques/evt-cb32-colloque-royaume','Le colloque du Royaume'],

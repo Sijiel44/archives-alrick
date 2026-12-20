@@ -33,7 +33,7 @@
     add(row,'a','Dernier épisode →','',address(list.at(-1)))
     if(last)add(row,'button','Effacer le marque-page').onclick=()=>{save(null);box.replaceChildren();shelf(box);box.querySelector('a').focus()}
     add(box,'p','Les épisodes disponibles suivent l’ordre des sources, avec des ellipses entre les séances. Le marque-page reste sur cet appareil si le stockage est autorisé.')
-    for(const [title,start,end] of [['Les premiers voyages',1,2],['Fêtes et rencontres',31,39],['Les onze étapes de CB42',42,42],['Du domaine aux ateliers',44,46]]){
+    for(const [title,start,end] of [['Les routes d’Alrick · CB1',1,1],['Au-delà du pont · CB2',2,2],['Fêtes et rencontres',31,39],['Les onze étapes de CB42',42,42],['Du domaine aux ateliers',44,46]]){
       const group=list.filter(e=>+e.cb.slice(2)>=start&&+e.cb.slice(2)<=end)
       if(!group.length)continue
       const d=add(box,'details')

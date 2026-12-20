@@ -29,9 +29,17 @@ La vallée des Saules, le domaine d’Orin et une étude des transports prolonge
 
 La campagne brute 4.4 poursuit l'Odyssée jusqu'au **chapitre CCCLXXIII** : création d'îles, nouvelles amitiés, activités communes et grands projets d'un monde vivant. Les **faits joués et le point de reprise** sont conservés dans [[jdr-alrick/cb44-bilan-et-reprise|le bilan CB44]]. Une première [[chroniques/cb44-la-bicoque-le-canard-et-les-caves|chronique historisée]] rend accessibles les scènes familiales d'ouverture sans remplacer leur texte source.
 
-## Les premières étapes
+## Premier volume · Les routes d’Alrick
 
-[[chroniques/lecture-soren|La cité engloutie]] · [[chroniques/lecture-valbrume|Valbrume]] · [[chroniques/lecture-pont|Le vieux pont]]
+Le premier texte conservé s’ouvre pendant un combat à Brumefer, juste avant le chapitre II. Ces quinze épisodes suivent les passages disponibles jusqu’au retour à Skalor. Les numéros de lecture sont indépendants de ceux du manuscrit. Les deux chapitres IV sont conservés. Les sauts de scène et la reprise de la numérotation au livre II viennent du document de campagne. La graphie passe de Skallor à Skalor au fil du texte. Le nom de voyage Alrick apparaît aussi sous la forme Alrik Runemarche. Les illustrations proposent une interprétation des lieux et des personnages.
+
+- **Brumefer et le fleuve** · [[chroniques/lecture-brumefer|Brumefer]] · [[chroniques/lecture-frene|Le vieux frêne]] · [[chroniques/lecture-marais|Sur le fleuve]] · [[chroniques/lecture-sigrid|Le Champ des Noms]]
+- **Les métiers et la mémoire** · [[chroniques/lecture-chale|L’atelier d’Elyra]] · [[chroniques/lecture-forge|Chez le forgeron]] · [[chroniques/lecture-carnets|À la bibliothèque]] · [[chroniques/lecture-echos|La cérémonie]]
+- **Deux voyageurs en chemin** · [[chroniques/lecture-deux-plumes|La route de l’ouest]] · [[chroniques/lecture-soren|La cité engloutie]] · [[chroniques/lecture-lys|Auprès du luthier]]
+- **Valbrume** · [[chroniques/lecture-valbrume|Valbrume]] · [[chroniques/lecture-chantier|Le chantier]] · [[chroniques/lecture-pousses|Les jeunes arbres]]
+- **Le chemin du retour** · [[chroniques/lecture-roue|Le retour]]
+
+[[chroniques/lecture-pont|Poursuivre avec le vieux pont · CB2]]
 
 ## Suivre les aventures
 
