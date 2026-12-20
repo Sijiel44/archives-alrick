@@ -51,7 +51,9 @@ console.log(`ARCHIVES_OK · ${manifest.documents.length} pages sélectionnées �
 
 const reader=await readFile(path.join(root,'lecture.js'),'utf8')
 const entries=JSON.parse(reader.match(/const list=(\[.*\])/)[1])
-assert.equal(entries[0].slug,'chroniques/lecture-soren')
+assert.deepEqual(entries.filter(e=>e.cb==='CB1').map(e=>e.slug),
+  ["chroniques/lecture-brumefer","chroniques/lecture-frene","chroniques/lecture-marais","chroniques/lecture-sigrid","chroniques/lecture-chale","chroniques/lecture-forge","chroniques/lecture-carnets","chroniques/lecture-echos","chroniques/lecture-deux-plumes","chroniques/lecture-soren","chroniques/lecture-lys","chroniques/lecture-valbrume","chroniques/lecture-chantier","chroniques/lecture-pousses","chroniques/lecture-roue"])
+assert.equal(entries[0].slug,'chroniques/lecture-brumefer')
 assert(entries.some(e=>e.slug==='jdr-alrick/cb46-journal'))
 for(const {slug,minutes,warning} of entries){
   const text=await readFile(path.join(root,slug+'.html'),'utf8')
