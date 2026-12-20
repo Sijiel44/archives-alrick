@@ -5,6 +5,7 @@ import { mkdir, readFile, writeFile, rm, copyFile } from 'node:fs/promises';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { build } from 'esbuild';
+import { lecture } from './lecture-archives.mjs';
 import YAML from 'yaml';
 import { contentDocuments, isCampaignDocument } from './publication-scope.mjs';
 
@@ -120,6 +121,7 @@ await build({ entryPoints: ['publication/recuperation.mjs'], bundle: true, forma
     }));
   } }],
 });
+await lecture(output, pages);
 // L'ancienne adresse des Archives continue à servir les mêmes documents.
 await copyFile(path.join(output, 'index.html'), path.join(output, 'archives.html'));
 await writeFile(path.join(output, 'publication-manifest.json'), JSON.stringify({ profile: 'orin-campaign',
