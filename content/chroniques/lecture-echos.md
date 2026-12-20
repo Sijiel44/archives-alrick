@@ -52,7 +52,7 @@ La première note fut si claire qu’on put entendre d’où lui répondait la s
 
 Le carnet allait devenir le premier manuel de ceux qui garderaient la cérémonie.
 
-![Les lanternes de la Maison des Échos s’élèvent au-dessus des ateliers de Skallor.](../images/odyssee/maison-echos.png)
+![Les lanternes de la Maison des Échos s’élèvent au-dessus des ateliers de Skallor.](../images/odyssee/maison-echos.webp)
 
 *La Maison des Échos · Interprétation illustrée du dernier mécanisme.*
 

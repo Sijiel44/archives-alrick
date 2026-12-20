@@ -18,7 +18,7 @@ tags: [lecture, odyssée]
 
 # Une feuille dans la neige
 
-![Le voyageur pose la paume contre le vieux frêne de Brumefer au lever du jour.](../images/odyssee/brumefer-frene.png)
+![Le voyageur pose la paume contre le vieux frêne de Brumefer au lever du jour.](../images/odyssee/brumefer-frene.webp)
 
 *Brumefer à l’aube · Interprétation illustrée de la scène.*
 
