@@ -15,7 +15,7 @@ Orin, voyageur connu sous le nom d'**Alrick**, a traversé les royaumes, rencont
 > [!warning] Avertissement de campagne
 > Les pages du dossier personnel peuvent révéler des identités, des relations, des événements récents ou des enquêtes en cours. Ouvrez-les seulement si vous souhaitez connaître la continuité d'Orin.
 
-## Lire la suite · CB46
+## Dernière séance · CB46
 
 [[jdr-alrick/cb46-journal|Du premier circuit aux mains du tonnelier]] · Neuf étapes de lecture, de la route expérimentale à Aurignac.
 
@@ -28,6 +28,10 @@ La vallée des Saules, le domaine d’Orin et une étude des transports prolonge
 ## L’étape précédente : CB44
 
 La campagne brute 4.4 poursuit l'Odyssée jusqu'au **chapitre CCCLXXIII** : création d'îles, nouvelles amitiés, activités communes et grands projets d'un monde vivant. Les **faits joués et le point de reprise** sont conservés dans [[jdr-alrick/cb44-bilan-et-reprise|le bilan CB44]]. Une première [[chroniques/cb44-la-bicoque-le-canard-et-les-caves|chronique historisée]] rend accessibles les scènes familiales d'ouverture sans remplacer leur texte source.
+
+## Les premières étapes
+
+[[chroniques/lecture-soren|La cité engloutie]] · [[chroniques/lecture-valbrume|Valbrume]] · [[chroniques/lecture-pont|Le vieux pont]]
 
 ## Suivre les aventures
 

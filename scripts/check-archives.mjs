@@ -48,3 +48,14 @@ for (const file of files.filter(file => file.endsWith('.html'))) {
 }
 assert.deepEqual(failures, [], 'Liens locaux rompus');
 console.log(`ARCHIVES_OK · ${manifest.documents.length} pages sélectionnées · ${checked} liens · recherche sans univers hors campagne ni spoilers.`);
+
+const reader=await readFile(path.join(root,'lecture.js'),'utf8')
+const entries=JSON.parse(reader.match(/const list=(\[.*\])/)[1])
+assert.equal(entries[0].slug,'chroniques/lecture-soren')
+assert(entries.some(e=>e.slug==='jdr-alrick/cb46-journal'))
+for(const {slug,minutes,warning} of entries){
+  const text=await readFile(path.join(root,slug+'.html'),'utf8')
+  assert(text.includes('lecture.js') && text.includes('lecture.css') && minutes>=1,slug)
+  assert.equal(warning,text.includes('spoiler-disclosure'),slug)
+}
+console.log('LECTURE_OK',entries.length)
