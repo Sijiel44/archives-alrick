@@ -121,14 +121,23 @@
       status.textContent=save({slug,n})?'Marque-page automatique · '+(n+1)+' / '+units.length:'Stockage indisponible · copiez le lien'
       outline.value=[...outline.options].filter(o=>+o.value<=n).at(-1).value
     }
-    const jump=n=>{mark(n);units[n].style.scrollMarginTop=(tools.offsetHeight+78)+'px';units[n].scrollIntoView({block:'start',behavior:'instant'})}
-    outline.onchange=()=>jump(+outline.value)
+    let landed
+    const jump=n=>{
+      clearTimeout(timer)
+      mark(n)
+      units[n].style.scrollMarginTop=(tools.offsetHeight+34)+'px'
+      units[n].scrollIntoView({block:'start',behavior:'instant'})
+      landed=units[n].getBoundingClientRect().top
+    }
+    outline.onchange=()=>{ready=true;jump(+outline.value)}
     let timer,ready=false
     const scroll=()=>{
       if(!ready||gate&&!gate.open)return
       clearTimeout(timer)
       timer=setTimeout(()=>{
-        let n=units.findLastIndex(el=>el.getBoundingClientRect().top<=Math.max(tools.offsetHeight+85,tools.getBoundingClientRect().bottom+25))
+        if(landed!==undefined&&Math.abs(units[current].getBoundingClientRect().top-landed)<2)return
+        landed=undefined
+        let n=units.findLastIndex(el=>el.getBoundingClientRect().top<=Math.max(tools.offsetHeight+64,tools.getBoundingClientRect().bottom+25))
         if(n<0)n=0
         if(tools.getBoundingClientRect().top>110)n=0
         if(current!==n){mark(n);copy.textContent='Copier le lien'}
