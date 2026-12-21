@@ -46,7 +46,7 @@
       const copy=add(row,'button','Copier la référence')
       copy.onclick=async()=>{
         const meta=bar.querySelector('.document-meta')?.innerText||''
-        const ref=[title,meta.trim(),location.href].filter(Boolean).join('\n')
+        const ref=[title,meta.trim().replace(/\s*\n\s*/g,' · '),location.href].filter(Boolean).join('\n')
         try{await navigator.clipboard.writeText(ref);copy.textContent='Référence copiée'}
         catch{window.prompt('Copier la référence',ref)}
       }
@@ -54,7 +54,7 @@
     if(slug==='a-propos'){
       const q=document.querySelector('article blockquote')
       if(q&&!q.querySelector('button')){
-        const s=q.innerText
+        const s=q.innerText+'\n'+[...q.querySelectorAll('a')].map(a=>a.href).join('\n')
         const btn=add(q,'button','Copier le prompt de reprise')
         btn.dataset.orCopy=''
         btn.onclick=async()=>{try{await navigator.clipboard.writeText(s);btn.textContent='Prompt copié'}catch{window.prompt('Prompt',s)}}

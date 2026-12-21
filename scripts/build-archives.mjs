@@ -92,6 +92,18 @@ for (const document of pages.values()) {
     removedLinks.push({ from: document.path, target });
     return label ?? target.split('/').at(-1).split('#')[0];
   });
+  // Seules les anciennes consignes d'accès changent dans l'édition Pages.
+  // Conserver les réserves documentaires, les attributions et les statuts.
+  body = body.replace(/^> \[!warning\] (Révélations de la campagne fondatrice|Attention : éléments de continuité et révélations sur l'origine de Heimdall)\r?\n> [^\n]*\n/gm, '')
+    .replace('> [!warning] Spoilers de campagne', '> [!info] Source de la séance')
+    .replace('> [!warning] Projet de lore et spoilers de la campagne fondatrice', '> [!info] Projet de campagne')
+    .replace('Archives du maître du jeu — révélations et garde-fous', 'Archives du maître du jeu')
+    .replace('révélation de CB42, accès avec avertissement', 'CB42')
+    .replace('volet documentaire à avertissement', 'volet documentaire')
+    .replace('notes de continuité à spoilers', 'notes de continuité')
+    .replace(/Les pages à spoilers affichent un avertissement avant le contenu[^\n]*/, 'Les pages publiées sont désormais accessibles directement dans les Archives.')
+  if (typeof document.fm.description === 'string')
+    document.fm.description = document.fm.description.replace(' La fiche affiche un avertissement avant lecture.', '')
   // Les anciens parcours généraux ne restent pas des invitations sans destination.
   body = body.replace(/## Autres parcours[\s\S]*$/, '');
   body = body.replace(/(?<!!)\[([^\]]+)\]\(([^)]+)\)/g, (match, label, target) => {

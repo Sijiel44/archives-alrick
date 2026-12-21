@@ -59,3 +59,4 @@ body{--or-gold:#efc087;--or-edge:#465260;--or-dark:#111d29;--or-cream:#fff4e3}
 .or-ready article .lr-row{margin:4px 0;gap:4px}
 .or-ready article .lr-row a{font-size:13px;padding:8px;margin:0}
 }
+@media(max-width:800px){.or-ready #quartz-body .archive-nav:not(.or-expanded){grid-column:2;grid-row:1}.or-ready #quartz-body .alrick-brand{grid-column:1;grid-row:1}.or-ready #quartz-body .archive-intro{padding-top:16px}}
