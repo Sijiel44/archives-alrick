@@ -45,14 +45,16 @@ export const Navigation: QuartzComponent = (props) => {
   const base = root(props)
   const current = props.fileData.slug?.split("/")[0]
   if (campaignOnly) return <nav class="archive-nav" aria-label="L’Odyssée d’Orin">
+    <button type="button" data-or-search>Recherche <kbd>/</kbd></button>
+    <button type="button" class="or-menu" aria-expanded="false">Menu</button>
     <span class="nav-caption">ARCHIVES DE CAMPAGNE</span>
-    {[["/", "Accueil de l’Odyssée"], ["/odyssee/", "Lire l’Odyssée"], ["/bibliotheque", "Fiches de la campagne"], ["/a-propos", "Sources et mises à jour"]].map(([url, label]) =>
+    {[["/", "Accueil"], ["/jdr-alrick/cb47-reprise.html", "Reprendre la partie"], ["/odyssee/", "Lire l’Odyssée"], ["/bibliotheque", "Fiches de la campagne"], ["/a-propos", "Sources et mises à jour"]].map(([url, label]) =>
       <a class="internal" href={`${base}${url}`} key={url}>{label}</a>)}
     <details class="nav-domains"><summary>Personnes, lieux et mémoire</summary><div class="nav-domains-links">
       {sections.filter(([slug]) => props.allFiles.some(file => file.slug === `${slug}/index`)).map(([slug, title, , icon]) =>
         <a class="internal" href={`${base}/${slug}/`} key={slug}><span aria-hidden="true">{icon}</span>{title}</a>)}
     </div></details>
-    <details class="nav-domains nav-secrets"><summary>Continuité · révélations</summary><div class="nav-domains-links">
+    <details class="nav-domains nav-secrets"><summary>Continuité et dossiers</summary><div class="nav-domains-links">
       <a class="internal" href={`${base}/jdr-alrick/`}>Dossier d’Orin / Alrick</a>
       <a class="internal" href={`${base}/mj/`}>Dossiers MJ de campagne</a>
     </div></details>
@@ -114,8 +116,8 @@ export const PageIntro: QuartzComponent = (props) => {
   const hasSpoilers = fileData.slug?.startsWith("mj/") || fm?.spoilers === true
   if (fileData.slug === "index" || fileData.slug === "404") return null
   return <div class="archive-intro" id="archive-content" tabIndex={-1}>
-    <a class="internal back-link" href={`${root(props)}/`}>← Retour à la bibliothèque</a>
-    <span class="eyebrow">{hasSpoilers ? "AVERTISSEMENT · SPOILERS" : fileData.slug === "bestiaire" ? "ENCYCLOPÉDIE PUBLIQUE · FAUNE ET CRÉATURES" : "LES FEUILLETS DE L’ODYSSÉE"}</span>
+    <a class="internal back-link" href={`${root(props)}/${campaignOnly ? "bibliotheque" : ""}`}>← Retour à la bibliothèque</a>
+    <span class="eyebrow">{!campaignOnly && hasSpoilers ? "AVERTISSEMENT · SPOILERS" : fileData.slug === "bestiaire" ? "ENCYCLOPÉDIE PUBLIQUE · FAUNE ET CRÉATURES" : "LES FEUILLETS DE L’ODYSSÉE"}</span>
     <h1>{fm?.title}</h1>
     {fm?.code && (() => {
       const state = String(fm.etat_editorial ?? "en_chantier")
@@ -133,23 +135,39 @@ export const Library: QuartzComponent = (props) => {
   if (!isHome && !isCatalog && !isBestiary) return null
   const base = root(props)
   if (campaignOnly && isHome) return <div id="archive-content" tabIndex={-1}>
-    <section class="archive-hero home-hero" aria-labelledby="alrick-home-title">
-      <div class="hero-engraving" aria-hidden="true" />
-      <div class="hero-copy"><span class="eyebrow">LES ARCHIVES D’ALRICK · MÉMOIRE DE CAMPAGNE</span>
-        <h1 id="alrick-home-title">L’Odyssée<br /><em>d’Orin</em></h1>
-        <p>Les pas d’un voyageur, les visages rencontrés et les choix qui ont changé son histoire. Retrouvez ici le récit et les documents de cette campagne.</p>
-        <div class="hero-actions"><a class="archive-button internal" href={`${base}/odyssee/`}>Reprendre le récit →</a>
-          <a class="internal text-button" href={`${base}/bibliotheque`}>Chercher une fiche →</a></div>
-      </div><span class="hero-caption">UNE HISTOIRE JOUÉE<br /><small>Faits, intentions et sources distingués</small></span>
-    </section>
-    <section class="home-paths" aria-labelledby="home-paths-title"><span class="eyebrow">LES FEUILLETS DE LA CAMPAGNE</span>
-      <h2 id="home-paths-title">Retrouver le fil</h2><div class="home-path-grid">
-        <a class="home-path internal" href={`${base}/odyssee/`}><span class="home-path-icon">☼</span><h3>Le récit d’Orin</h3><p>Lire les épisodes et retrouver le dernier point de reprise.</p><span class="home-path-link">Ouvrir l’Odyssée →</span></a>
-        <a class="home-path internal" href={`${base}/bibliotheque`}><span class="home-path-icon">☷</span><h3>La mémoire des rencontres</h3><p>Personnages, lieux, objets et engagements documentés dans la campagne.</p><span class="home-path-link">Parcourir les fiches →</span></a>
-        <a class="home-path internal" href={`${base}/jdr-alrick/`}><span class="home-path-icon">◇</span><h3>La continuité</h3><p>Événements récents, relations et suites ouvertes. Contient des révélations.</p><span class="home-path-link">Consulter le dossier →</span></a>
-        <a class="home-path internal" href={`${base}/a-propos`}><span class="home-path-icon">✧</span><h3>Les textes de campagne</h3><p>Comprendre les sources et ajouter les prochaines séances avec ChatGPT.</p><span class="home-path-link">Sources et mise à jour →</span></a>
+    <section class="or-panorama">
+      <small>Les Archives d’Alrick</small>
+      <h1>L’Odyssée d’Orin</h1>
+      <div class="or-choices">
+        <a href={`${base}/jdr-alrick/cb47-reprise.html`}>Reprendre la partie →</a>
+        <a href={`${base}/odyssee/`} data-or-book>Lire l’Odyssée</a>
       </div>
     </section>
+    <div class="or-tools">
+      <button type="button" data-or-search>Rechercher une personne, un lieu, une séance… <kbd>/</kbd></button>
+      <a href={`${base}/a-propos`}>Sources et mise à jour ↗</a>
+    </div>
+    <div data-or-history />
+    <section class="or-now">
+      <small>Dernière séance · CB46</small>
+      <h2>Aurignac, dans la tonnellerie Roncebois</h2>
+      <p>Émile aimerait présenter ses inventions quand le Centre recrutera. La parole est à Orin.</p>
+      <div class="or-links">
+        <a href={`${base}/jdr-alrick/cb46-journal.html`}>Journal de séance</a>
+        <a href={`${base}/jdr-alrick/cb46-rencontres.html`}>Fiches liées</a>
+        <a href={`${base}/jdr-alrick/cb46-passage-et-reprise.html`}>Dossier de continuité</a>
+      </div>
+    </section>
+    <div class="or-cards">
+      {[
+        ["personnages/", "personnages/bram-concept", "Les personnages"],
+        ["lieux/", "odyssee/brumefer-frene", "Les lieux"],
+        ["odyssee/", "odyssee/maison-echos", "Les épisodes"],
+        ["bibliotheque", "odyssee/aldren", "Toutes les fiches"],
+      ].map(([href, image, label]) => <a key={href} href={`${base}/${href}`}>
+        <img alt="" src={`${base}/images/${image}.webp`} /><span>{label} →</span>
+      </a>)}
+    </div>
   </div>
   if (isBestiary) {
     // Une nouvelle fiche canonique, publique et illustrée est visible même avant son
@@ -267,12 +285,12 @@ export const Library: QuartzComponent = (props) => {
     </section>
   </div>
   const files = props.allFiles.filter(f =>
-    f.frontmatter?.code && f.frontmatter?.publish === true && !f.slug?.startsWith("mj/") && !f.unlisted && f.frontmatter?.spoilers !== true
+    f.frontmatter?.code && f.frontmatter?.publish === true && (campaignOnly || (!f.slug?.startsWith("mj/") && !f.unlisted && f.frontmatter?.spoilers !== true))
   ).sort((a,b)=>String(a.frontmatter?.title).localeCompare(String(b.frontmatter?.title),"fr"))
   return <div class="archive-library-page">
     <section class="archive-library" id="bibliotheque" aria-labelledby="library-title">
       <div class="library-heading"><div><span class="eyebrow">RECHERCHE ET CONSULTATION</span><h2 id="library-title">Explorer toutes les fiches accessibles</h2></div><span class="library-ornament" aria-hidden="true">— ◇ —</span></div>
-      <p>Les fiches contenant des révélations sont volontairement absentes de ce catalogue. Elles restent accessibles depuis leur parcours narratif, après avertissement.</p>
+      {campaignOnly ? <button type="button" data-or-search>Rechercher aussi dans les textes et les séances</button> : <p>Les fiches contenant des révélations sont volontairement absentes de ce catalogue. Elles restent accessibles depuis leur parcours narratif, après avertissement.</p>}
       <div class="library-controls">
         <label class="library-category-select">Domaine
           <select id="library-category">

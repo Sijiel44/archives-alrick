@@ -1,0 +1,62 @@
+body{--or-gold:#efc087;--or-edge:#465260;--or-dark:#111d29;--or-cream:#fff4e3}
+.left .search{display:none}
+.or-panorama,.or-now,.or-cards a,.or-dialog{border:1px solid var(--or-edge);border-radius:14px;overflow:hidden;box-sizing:border-box}
+.or-panorama{background:linear-gradient(90deg,#061522ab,transparent 78%),url(images/odyssee/accueil.webp) center right/cover;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(22px,4vw,60px);min-height:clamp(275px,24vw,430px)}
+.or-panorama h1,.or-now h2{font:normal clamp(2.5rem,4.6vw,5rem)/1.06 Georgia,serif;color:var(--or-cream);text-shadow:0 2px 14px #07121d;margin:.4em 0}
+.or-panorama small,.or-now small,[data-or-history] small,.or-dialog small{color:var(--or-gold);font:600 .74rem/1.5 system-ui;text-transform:uppercase;letter-spacing:.12em}
+.or-choices,.or-tools,.or-actions,.or-links,[data-or-history]{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.or-choices a,.or-tools a,.or-actions a,.or-links a,[data-or-history] a,.or-dialog a,.or-cards a{background:none;text-decoration:none;color:var(--or-gold);font:550 .95rem/1.45 system-ui}
+.or-choices a,[data-or-search],.or-dialog :is(button,input,select),.or-actions button,[data-or-copy]{cursor:pointer;border:1px solid #746552;background:#122030ee;color:var(--or-cream);padding:12px 15px;border-radius:8px;font:500 .95rem/1.4 system-ui;box-sizing:border-box;max-width:100%}
+.or-choices a:first-child{background:#f0c18d;color:#141e28;border-color:#efc995;font-weight:700}
+[data-or-search]{display:flex;justify-content:space-between;gap:12px;text-align:left;align-items:center}
+[data-or-search] kbd{color:var(--or-gold);padding:1px 8px;border:1px solid var(--or-edge);border-radius:5px}
+.archive-nav [data-or-search]{width:100%;margin-bottom:12px}
+.or-tools{margin:18px 0;gap:18px}
+.or-tools button{flex:1 1 340px}
+.or-actions{margin:14px 0}
+.or-actions :is(button,a){padding:8px 11px;font-size:.85rem}
+.or-now{padding:clamp(19px,2vw,32px);background:linear-gradient(115deg,#1b2b38,#101a24)}
+.or-now h2{font-size:clamp(1.55rem,2.3vw,2.4rem)}
+.or-now p{margin:0 0 15px;color:#d2dce6}
+.or-links{gap:10px 25px}
+.or-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}
+.or-cards a{background:var(--or-dark);color:var(--or-cream)}
+.or-cards img{display:block;width:100%;aspect-ratio:1.85;object-fit:cover;object-position:center 30%;margin:0;border-radius:0}
+.or-cards span{display:block;padding:13px;font:normal 1.15rem Georgia}
+[data-or-history]:not(:empty){margin-bottom:20px}
+[data-or-history] a{font-size:.85rem;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;max-width:min(23ch,90%);color:#ccdae6}
+.or-dialog{position:fixed;inset:0;width:min(840px,95vw);height:min(77dvh,790px);margin:7dvh auto auto;background:#0e1925;color:var(--or-cream);color-scheme:dark;padding:18px;box-shadow:0 20px 80px #0009}
+.or-dialog[open]{display:flex;flex-direction:column}
+.or-dialog::backdrop{background:#030910bb;backdrop-filter:blur(5px)}
+.or-dialog>div{display:flex;gap:8px;flex-wrap:wrap}
+.or-dialog input{flex:1;min-width:min(235px,100%);cursor:text}
+.or-dialog>p{color:#c4d4df;font:normal .86rem system-ui;margin:12px 0}
+.or-dialog section{overflow:auto;overscroll-behavior:contain}
+.or-dialog a{display:grid;gap:5px;padding:14px;border-top:1px solid #334452;overflow-wrap:anywhere}
+.or-dialog strong{color:var(--or-cream);font:normal 1.2rem Georgia}
+.or-dialog a span{font:400 .9rem/1.5 system-ui;color:#c6d1dd}
+.or-dialog a:hover,.or-dialog a:focus,.or-actions button:hover,[data-or-search]:hover,.or-cards a:hover{background:#233749;border-color:var(--or-gold)}
+.or-links a:hover,.or-tools a:hover,[data-or-history] a:hover{text-decoration:underline}
+@media(max-width:1000px){.or-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.or-panorama{background-image:linear-gradient(0deg,#07111ff5 0%,#07111f80 65%,transparent),url(images/odyssee/accueil.webp);justify-content:end;min-height:325px;padding:16px}.or-panorama h1{font-size:2.2rem}.or-choices a{padding:10px;font-size:.85rem}.or-dialog{padding:12px;height:88dvh;margin-top:4dvh}.or-dialog input{flex-basis:100%}.or-dialog select{flex:1;min-width:0}.or-dialog :is(select,button,input){font-size:16px;padding:10px}.or-cards{gap:8px}.or-cards span{font-size:1rem;padding:10px}.or-actions{gap:5px}.or-actions :is(button,a){padding:7px;font-size:.8rem}}
+
+.or-menu{display:none}
+.or-ready article h1[hidden]{display:none!important}
+@media(max-width:800px){
+.or-ready #quartz-body .left.sidebar{display:grid;grid-template-columns:auto 1fr;gap:6px;align-items:center;padding:10px 14px}
+.or-ready #quartz-body .alrick-brand{margin:0;padding:0}
+.or-ready #quartz-body .alrick-brand small,.or-ready #quartz-body .brand-sigil,.or-ready .archive-topbar,.or-ready .archive-intro>.eyebrow,.or-ready .archive-intro>.back-link{display:none}
+.or-ready #quartz-body .archive-nav{display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap;margin:0;padding:0}
+.or-ready #quartz-body .archive-nav:not(.or-expanded)>:not(button){display:none}
+.or-ready #quartz-body .archive-nav.or-expanded{grid-column:1/-1;justify-content:flex-start}
+.or-ready #quartz-body .archive-nav button{display:block;width:auto;margin:0;font:500 14px system-ui;color:#ffe2b9;background:#152333;border:1px solid #536475;border-radius:7px;padding:10px}
+.or-ready .archive-nav kbd{display:none}
+.or-ready #quartz-body .archive-nav>a{font-size:14px;line-height:1.4}
+.or-ready #quartz-body .archive-intro h1{margin:0 0 12px;font-size:1.8rem}
+.or-ready #quartz-body .archive-intro,.or-ready #quartz-body .page-header{margin:0;padding:0}
+.or-ready .or-actions button:first-child{display:none}
+.or-ready article .lr{padding:10px;margin:8px 0}
+.or-ready article .lr-row{margin:4px 0;gap:4px}
+.or-ready article .lr-row a{font-size:13px;padding:8px;margin:0}
+}
+@media(max-width:800px){.or-ready #quartz-body .archive-nav:not(.or-expanded){grid-column:2;grid-row:1}.or-ready #quartz-body .alrick-brand{grid-column:1;grid-row:1}.or-ready #quartz-body .archive-intro{padding-top:16px}}

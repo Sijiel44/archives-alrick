@@ -12,9 +12,6 @@ usage_en_jeu: ["chronique", "continuite"]
 
 Orin, voyageur connu sous le nom d'**Alrick**, a traversé les royaumes, rencontré des peuples et contribué à transformer les institutions et les connaissances de son temps. Cette porte d'entrée permet de suivre **la campagne fondatrice**, sans imposer ses personnages ni ses décisions à toutes les autres tables.
 
-> [!warning] Avertissement de campagne
-> Les pages du dossier personnel peuvent révéler des identités, des relations, des événements récents ou des enquêtes en cours. Ouvrez-les seulement si vous souhaitez connaître la continuité d'Orin.
-
 ## Dernière séance · CB46
 
 [[jdr-alrick/cb46-journal|Du premier circuit aux mains du tonnelier]] · Neuf étapes de lecture, de la route expérimentale à Aurignac.

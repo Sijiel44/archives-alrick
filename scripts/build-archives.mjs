@@ -39,7 +39,7 @@ function page(filename, title, body, extra = {}) {
 }
 for (const [group, files] of groups) {
   if (['jdr-alrick', 'mj'].includes(group) && pages.has(`${group}/index.md`)) continue;
-  const publicFiles = files.filter(file => !file.fm.spoilers && !file.fm.unlisted);
+  const publicFiles = files.slice();
   page(`${group}/index.md`, titles[group] ?? group,
     `# ${titles[group] ?? group}\n\nFiches documentées dans L’Odyssée d’Orin. Les états, intentions et faits joués restent distingués.\n\n` +
     publicFiles.sort((a, b) => a.fm.title.localeCompare(b.fm.title, 'fr')).map(file => `- [[${file.path.replace(/\.md$/, '')}|${file.fm.title}]]`).join('\n'));
@@ -62,9 +62,15 @@ Ce site est exclusivement consacré au JDR d’Alrick, **L’Odyssée d’Orin**
 
 Indiquer « Mettre à jour les Archives de L’Odyssée d’Orin », joindre le texte de campagne et préciser son code documentaire. L’assistant recherche les fiches liées, distingue les faits joués des intentions, prépare une modification relisible, exécute les contrôles puis publie le lot autorisé ici. Les textes privés restent hors du site.
 
+## Préparer la prochaine séance
+
+[[jdr-alrick/cb47-reprise|Reprendre la partie]] · [[jdr-alrick/cb46-rencontres|Fiches de la dernière séance]] · [[jdr-alrick/cb46-journal|Journal]]
+
+> Avant de répondre, recherche les noms, les lieux et les décisions dans les [Archives d’Alrick](https://sijiel44.github.io/archives-alrick/). Vérifie les sources de séance. Consulte les [Chroniques d’Entre-Rives](https://chroniques-entre-rives-studio.adaptableclove.chatgpt.site/) pour les échos possibles cinq siècles plus tard. Garde les deux époques distinctes. Reprends le chapitrage existant, corrige et reformule ma dictée avant de raconter la réaction du monde. Respecte mes intentions et laisse-moi décider des actions d’Orin. À la fin, relève les faits joués, les projets, les sources, les fiches à mettre à jour et le point de reprise.
+
 ## Lire les sources avec justesse
 
-Une intention n’est pas un événement accompli. Les propositions, déclarations et hypothèses gardent leur statut. Les pages signalées comme contenant des révélations demandent une ouverture explicite ; cet avertissement n’est pas un contrôle d’accès.
+Une intention n’est pas un événement accompli. Les propositions, déclarations et hypothèses gardent leur statut. Les fiches publiées sont en lecture directe. La recherche couvre le texte des pages de campagne.
 
 ## Périmètre
 
@@ -73,7 +79,7 @@ Les Chroniques d’Entre-Rives constituent un jeu et un univers distincts. Leurs
 [[odyssee/index|Lire l’Odyssée]] · [[bibliotheque|Rechercher une fiche]]`);
 const slugs = new Set([...pages.keys()].map(filename => filename.replace(/\.md$/, '')));
 const basename = new Map([...slugs].map(slug => [slug.split('/').at(-1), slug]));
-const assets = new Set();
+const assets = new Set(['/images/odyssee/accueil.webp']);
 const removedLinks = [];
 function available(target, from) {
   const raw = target.split('#')[0].replace(/\.md$/, '').replace(/^\//, '');
@@ -86,6 +92,18 @@ for (const document of pages.values()) {
     removedLinks.push({ from: document.path, target });
     return label ?? target.split('/').at(-1).split('#')[0];
   });
+  // Seules les anciennes consignes d'accès changent dans l'édition Pages.
+  // Conserver les réserves documentaires, les attributions et les statuts.
+  body = body.replace(/^> \[!warning\] (Révélations de la campagne fondatrice|Attention : éléments de continuité et révélations sur l'origine de Heimdall)\r?\n> [^\n]*\n/gm, '')
+    .replace('> [!warning] Spoilers de campagne', '> [!info] Source de la séance')
+    .replace('> [!warning] Projet de lore et spoilers de la campagne fondatrice', '> [!info] Projet de campagne')
+    .replace('Archives du maître du jeu — révélations et garde-fous', 'Archives du maître du jeu')
+    .replace('révélation de CB42, accès avec avertissement', 'CB42')
+    .replace('volet documentaire à avertissement', 'volet documentaire')
+    .replace('notes de continuité à spoilers', 'notes de continuité')
+    .replace(/Les pages à spoilers affichent un avertissement avant le contenu[^\n]*/, 'Les pages publiées sont désormais accessibles directement dans les Archives.')
+  if (typeof document.fm.description === 'string')
+    document.fm.description = document.fm.description.replace(' La fiche affiche un avertissement avant lecture.', '')
   // Les anciens parcours généraux ne restent pas des invitations sans destination.
   body = body.replace(/## Autres parcours[\s\S]*$/, '');
   body = body.replace(/(?<!!)\[([^\]]+)\]\(([^)]+)\)/g, (match, label, target) => {

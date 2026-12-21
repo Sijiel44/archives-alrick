@@ -43,7 +43,7 @@
         const a=add(d,'a','','lr-entry',address(e))
         add(a,'span',String(list.indexOf(e)+1).padStart(2,'0')+'   '+e.cb)
         add(a,'strong',e.title)
-        add(a,'span',(e.warning?'Révélations · ':'')+e.minutes+' min')
+        add(a,'span',e.minutes+' min')
       }
     }
   }
@@ -62,8 +62,7 @@
     const number=x=>/^\d{1,6}$/.test(x)?Number(x):0
     if(back){
       add(box,'a','← Revenir au passage · '+back.title,'lr-main',address(back,number(params.get('ligne'))))
-      const gate=article.closest('details.spoiler-disclosure')
-      ;(gate||article).before(box)
+      article.before(box)
       return
     }
     const i=list.findIndex(e=>e.slug===slug)
@@ -74,7 +73,6 @@
       add(box,'a','Sommaire','',home)
       article.prepend(box);return
     }
-    const gate=article.closest('details.spoiler-disclosure')
     const units=[...article.children].filter(node=>node.matches('p,h2,h3,ul,ol,blockquote,table,div'))
     if(!units.length)return
     const target=Math.min(number(params.get('lecture')),units.length-1)
@@ -132,7 +130,7 @@
     outline.onchange=()=>{ready=true;jump(+outline.value)}
     let timer,ready=false
     const scroll=()=>{
-      if(!ready||gate&&!gate.open)return
+      if(!ready)return
       clearTimeout(timer)
       timer=setTimeout(()=>{
         if(landed!==undefined&&Math.abs(units[current].getBoundingClientRect().top-landed)<2)return
@@ -144,13 +142,12 @@
       },120)
     }
     function begin(){
-      if(ready||gate&&!gate.open)return
+      if(ready)return
       ready=true;mark(target)
       if(target)requestAnimationFrame(()=>{if(article.isConnected)jump(target)})
     }
-    gate?.addEventListener('toggle',begin)
     window.addEventListener('scroll',scroll,true)
-    cleanup=()=>{clearTimeout(timer);window.removeEventListener('scroll',scroll,true);gate?.removeEventListener('toggle',begin)}
+    cleanup=()=>{clearTimeout(timer);window.removeEventListener('scroll',scroll,true)}
     begin()
   }
   document.addEventListener('nav',render)

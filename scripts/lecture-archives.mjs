@@ -59,19 +59,22 @@ export async function lecture(output,pages){
     const article=html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1]
     assert(article,slug)
     const words=article.replace(/<[^>]*>/g,' ').trim().split(/\s+/).length
-    episodes.push({cb,slug,title,minutes:Math.max(1,Math.ceil(words/210)),warning:html.includes('spoiler-disclosure')})
+    episodes.push({cb,slug,title,minutes:Math.max(1,Math.ceil(words/210))})
   }
   assert.equal(new Set(episodes.map(e=>e.slug)).size,episodes.length)
   const js=await readFile('publication/lecture.js','utf8')
   await writeFile(path.join(output,'lecture.js'),js.replace('/*PARCOURS*/[]',()=>JSON.stringify(episodes)))
   await copyFile('publication/lecture.css',path.join(output,'lecture.css'))
+  const { buildDesk } = await import('./recherche-archives.mjs')
+  await buildDesk(output,pages,episodes)
   // Le script reste présent lors des changements de page internes de Quartz.
   for(const slug of selected){
     const file=path.join(output,slug+'.html')
     const html=await readFile(file,'utf8')
     const root='../'.repeat(slug.split('/').length-1)||'./'
     const assets='<link rel="stylesheet" data-persist="true" href="'+root+'lecture.css"><script defer data-persist="true" src="'+root+'lecture.js"></script>'
-    await writeFile(file,html.replace('</head>',assets+'</head>'))
+    const desk='<link rel="stylesheet" data-persist="true" href="'+root+'campagne.css"><script defer data-persist="true" src="'+root+'campagne.js"></script>'
+    await writeFile(file,html.replace('</head>',assets+desk+'</head>'))
   }
   console.log('Lecture · '+episodes.length+' épisodes disponibles')
 }
