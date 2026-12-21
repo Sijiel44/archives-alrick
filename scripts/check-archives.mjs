@@ -21,7 +21,7 @@ for (const doc of documents) {
     assert(!Object.hasOwn(index, slug), `Document hors périmètre dans la recherche : ${slug}`);
   } else if (doc.fm.spoilers || doc.fm.unlisted) {
     const html = await readFile(path.join(root, `${slug}.html`), 'utf8');
-    assert(html.includes('spoiler-disclosure'), `Avertissement absent : ${slug}`);
+    assert(!html.includes('spoiler-disclosure') && html.includes('<article'), `Accès direct absent : ${slug}`);
     assert(!Object.hasOwn(index, slug), `Révélation indexée : ${slug}`);
   }
 }
@@ -47,7 +47,7 @@ for (const file of files.filter(file => file.endsWith('.html'))) {
   }
 }
 assert.deepEqual(failures, [], 'Liens locaux rompus');
-console.log(`ARCHIVES_OK · ${manifest.documents.length} pages sélectionnées · ${checked} liens · recherche sans univers hors campagne ni spoilers.`);
+console.log(`ARCHIVES_OK · ${manifest.documents.length} pages sélectionnées · ${checked} liens · recherche limitée à la campagne publiée.`);
 
 const reader=await readFile(path.join(root,'lecture.js'),'utf8')
 const entries=JSON.parse(reader.match(/const list=(\[.*\])/)[1])
@@ -55,12 +55,14 @@ assert.deepEqual(entries.filter(e=>e.cb==='CB1').map(e=>e.slug),
   ["chroniques/lecture-brumefer","chroniques/lecture-frene","chroniques/lecture-marais","chroniques/lecture-sigrid","chroniques/lecture-chale","chroniques/lecture-forge","chroniques/lecture-carnets","chroniques/lecture-echos","chroniques/lecture-deux-plumes","chroniques/lecture-soren","chroniques/lecture-lys","chroniques/lecture-valbrume","chroniques/lecture-chantier","chroniques/lecture-pousses","chroniques/lecture-roue"])
 assert.deepEqual(entries.filter(e=>e.cb==='CB2').map(e=>e.slug),
   ["chroniques/lecture-etreinte","chroniques/lecture-couronne-pierres","chroniques/lecture-moulin","chroniques/lecture-murets","chroniques/lecture-comptes","chroniques/lecture-pont","chroniques/lecture-volontes","chroniques/lecture-siege","chroniques/lecture-belle-rive","chroniques/lecture-brassin","chroniques/lecture-neuf","chroniques/lecture-porte","chroniques/lecture-arches","chroniques/lecture-rive-grise","chroniques/lecture-terrasses","chroniques/lecture-marges","chroniques/lecture-retour-possible","chroniques/lecture-aldren","chroniques/lecture-maquette","chroniques/lecture-appel","chroniques/lecture-marteau"])
-assert(entries.filter(e=>e.cb==='CB2').every(e=>e.warning))
+const desk=JSON.parse(await readFile(path.join(root,'campagne.json'),'utf8'))
+assert.deepEqual(desk.map(e=>e.slug).sort(),manifest.documents.map(x=>x.toLowerCase().replace(/\.md$/,'')).sort())
+assert(desk.find(e=>e.slug==='chroniques/lecture-aldren').body.includes('Heimdall'))
 assert.equal(entries[0].slug,'chroniques/lecture-brumefer')
 assert(entries.some(e=>e.slug==='jdr-alrick/cb46-journal'))
-for(const {slug,minutes,warning} of entries){
+for(const {slug,minutes} of entries){
   const text=await readFile(path.join(root,slug+'.html'),'utf8')
   assert(text.includes('lecture.js') && text.includes('lecture.css') && minutes>=1,slug)
-  assert.equal(warning,text.includes('spoiler-disclosure'),slug)
+  assert(!text.includes('spoiler-disclosure') && text.includes('campagne.js'),slug)
 }
 console.log('LECTURE_OK',entries.length)

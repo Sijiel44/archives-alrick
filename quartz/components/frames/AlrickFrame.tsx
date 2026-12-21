@@ -11,7 +11,7 @@ export const AlrickFrame: PageFrame = {
     }
     const fileData = props.componentData.fileData
     const hasSpoilers = fileData.slug?.startsWith("mj/") || fileData.frontmatter?.spoilers === true
-    if (!hasSpoilers) return DefaultFrame.render(props)
+    if (process.env.PUBLICATION_PROFILE === "orin-campaign" || !hasSpoilers) return DefaultFrame.render(props)
     const Content = props.pageBody
     return DefaultFrame.render({ ...props, pageBody: (componentProps) => <section class="mj-gate" aria-label="Avertissement de spoilers">
       <div class="spoiler-notice"><span class="eyebrow">AVERTISSEMENT · SPOILERS</span><h2>Certains secrets gagnent à être découverts en jeu.</h2><p>Cette fiche peut révéler des événements de campagne, des informations de continuité ou des pistes encore non jouées.</p><p>Si vous jouez cette campagne, vous pouvez revenir à la bibliothèque. Ouvrez la fiche seulement si vous acceptez ces révélations.</p></div>

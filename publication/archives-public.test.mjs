@@ -18,5 +18,8 @@ test('Publication Archives : campagne, continuité et récupération sans ancien
     assert.equal((await get(route)).status, 404, `Ancienne fonctionnalité encore publiée : ${route}`);
   }
   const continuity = await get('jdr-alrick/cb44-bilan-et-reprise.html'); assert.equal(continuity.status, 200);
-  assert.match(await continuity.text(), /spoiler-disclosure/);
+  const page = await continuity.text()
+  assert.doesNotMatch(page, /spoiler-disclosure/)
+  assert.match(page, /<article/)
+  assert.match(page, /campagne.js/)
 });
