@@ -39,7 +39,17 @@ Le premier texte conservé s’ouvre pendant un combat à Brumefer, juste avant 
 - **Valbrume** · [[chroniques/lecture-valbrume|Valbrume]] · [[chroniques/lecture-chantier|Le chantier]] · [[chroniques/lecture-pousses|Les jeunes arbres]]
 - **Le chemin du retour** · [[chroniques/lecture-roue|Le retour]]
 
-[[chroniques/lecture-pont|Poursuivre avec le vieux pont · CB2]]
+## Deuxième volume · Au-delà du pont
+
+Ces vingt et un épisodes suivent une sélection de scènes de Campagne Brut 2. Le numéro de page renvoie à la pagination de lecture du document. Les illustrations sont des interprétations. La fin du cycle précède le bilan hors jeu de la page 544.
+
+- **Le retour et les deux rives** · [[chroniques/lecture-etreinte|Les retrouvailles]] · [[chroniques/lecture-couronne-pierres|La fête du retour]] · [[chroniques/lecture-moulin|Les plans des deux rives]] · [[chroniques/lecture-murets|Chez les Nahrim]] · [[chroniques/lecture-comptes|Autour de la carte]]
+- **Les gardiens et la ville** · [[chroniques/lecture-pont|Le vieux pont]] · [[chroniques/lecture-volontes|À l’écoute]] · [[chroniques/lecture-siege|Les plans des enfants]] · [[chroniques/lecture-belle-rive|À Belle-Rive]] · [[chroniques/lecture-brassin|Chez Elda]]
+- **La route du Mérien** · [[chroniques/lecture-neuf|La Compagnie du Mérien]] · [[chroniques/lecture-porte|Sur la route]] · [[chroniques/lecture-arches|Les témoignages de Lethrann]] · [[chroniques/lecture-rive-grise|Au Seuil]]
+- **Famille et mémoire** · [[chroniques/lecture-terrasses|Sur les terrasses du Sud]] · [[chroniques/lecture-marges|Dans la bibliothèque]] · [[chroniques/lecture-retour-possible|Les cartes et les foyers]]
+- **Le départ** · [[chroniques/lecture-aldren|Dans les bois du Mérien]] · [[chroniques/lecture-maquette|Les projets du Mérien]] · [[chroniques/lecture-appel|La dernière écoute]] · [[chroniques/lecture-marteau|Vers les Montagnes de l’Aube]]
+
+Après CB2, le lecteur passe à CB31. Les séances intermédiaires restent à adapter.
 
 ## Suivre les aventures
 

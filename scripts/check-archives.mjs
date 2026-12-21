@@ -53,6 +53,9 @@ const reader=await readFile(path.join(root,'lecture.js'),'utf8')
 const entries=JSON.parse(reader.match(/const list=(\[.*\])/)[1])
 assert.deepEqual(entries.filter(e=>e.cb==='CB1').map(e=>e.slug),
   ["chroniques/lecture-brumefer","chroniques/lecture-frene","chroniques/lecture-marais","chroniques/lecture-sigrid","chroniques/lecture-chale","chroniques/lecture-forge","chroniques/lecture-carnets","chroniques/lecture-echos","chroniques/lecture-deux-plumes","chroniques/lecture-soren","chroniques/lecture-lys","chroniques/lecture-valbrume","chroniques/lecture-chantier","chroniques/lecture-pousses","chroniques/lecture-roue"])
+assert.deepEqual(entries.filter(e=>e.cb==='CB2').map(e=>e.slug),
+  ["chroniques/lecture-etreinte","chroniques/lecture-couronne-pierres","chroniques/lecture-moulin","chroniques/lecture-murets","chroniques/lecture-comptes","chroniques/lecture-pont","chroniques/lecture-volontes","chroniques/lecture-siege","chroniques/lecture-belle-rive","chroniques/lecture-brassin","chroniques/lecture-neuf","chroniques/lecture-porte","chroniques/lecture-arches","chroniques/lecture-rive-grise","chroniques/lecture-terrasses","chroniques/lecture-marges","chroniques/lecture-retour-possible","chroniques/lecture-aldren","chroniques/lecture-maquette","chroniques/lecture-appel","chroniques/lecture-marteau"])
+assert(entries.filter(e=>e.cb==='CB2').every(e=>e.warning))
 assert.equal(entries[0].slug,'chroniques/lecture-brumefer')
 assert(entries.some(e=>e.slug==='jdr-alrick/cb46-journal'))
 for(const {slug,minutes,warning} of entries){
