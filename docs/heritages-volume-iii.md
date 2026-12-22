@@ -7,6 +7,13 @@ publish: false
 
 Dossier de création pour le Studio existant. Les scènes d’ouverture sont des propositions de jeu à l’époque des Chroniques. Chaque source atteste uniquement le point de départ dans l’Odyssée. Les usages ont pu disparaître et renaître localement.
 
+## Retrouver les références
+
+- [Ouvrir le lecteur des Archives](https://sijiel44.github.io/archives-alrick/odyssee/). Le filtre accepte CB31 à CB39.
+- [Ylva](https://chroniques-entre-rives-studio.adaptableclove.chatgpt.site/#fiche/PER-CB31-YLVA) et [Astrid](https://chroniques-entre-rives-studio.adaptableclove.chatgpt.site/#fiche/PER-CB31-ASTRID) pour la table des toits.
+- [Bram](https://chroniques-entre-rives-studio.adaptableclove.chatgpt.site/#fiche/REV-01) et [Ragna](https://chroniques-entre-rives-studio.adaptableclove.chatgpt.site/#fiche/REV-02) pour la contre-visite.
+- [Le projet industriel](https://sijiel44.github.io/archives-alrick/projets/proj-cb38-industrie-outils.html) et [la démonstration](https://sijiel44.github.io/archives-alrick/chroniques/lecture-pompe.html?lecture=0) pour la pompe.
+
 ## HER-III-01 · La table des toits · Montagnes de l’Aube
 
 **Origine** — CB31, p. 527–529 et CB36, p. 326–333. Ylva maintient la fête. Un charpentier corrige une maquette. Voir PER-CB31-YLVA et PER-CB31-ASTRID.
@@ -49,7 +56,7 @@ Au retour, le groupe peut défendre un classement commun ou demander une reprise
 
 ## HER-III-05 · Les bottes du troisième jour · Relais de montagne
 
-**Origine** — REV-01, REV-02 et CB32, p. 133–136. Bram réclame un second examen après usage.
+**Origine** — REV-01, REV-02 et CB32, p. 133–136. Mara demande à Bram de revenir après trois jours de port pour lui indiquer ce qui fait mal.
 
 **À table** — Une caravane refuse de repartir. Tous les apprentis boitent du même pied. Le bottier jure avoir respecté le patron et réclame son dû.
 

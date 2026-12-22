@@ -33,6 +33,9 @@
     add(row,'a','Dernier épisode →','',address(list.at(-1)))
     if(last)add(row,'button','Effacer le marque-page').onclick=()=>{save(null);box.replaceChildren();shelf(box);box.querySelector('a').focus()}
     add(box,'p','Les épisodes disponibles suivent l’ordre des sources, avec des ellipses entre les séances. Le marque-page reste sur cet appareil si le stockage est autorisé.')
+    const paths=add(box,'div','','lr-row')
+    for(const [folder,label] of [['personnages','Personnages'],['lieux','Atlas'],['projets','Projets d’Orin']])
+      add(paths,'a',label,'',new URL(folder+'/',root).href)
     const search=add(box,'input','','or-filter')
     search.type='search'
     search.placeholder='Retrouver un titre ou une séance (CB37…)'

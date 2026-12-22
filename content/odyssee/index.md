@@ -64,6 +64,8 @@ Après la question d’Aionel, le prochain passage disponible appartient à CB42
 
 ## Suivre les aventures
 
+[[personnages/index|Galerie des personnages]] · [[lieux/index|Atlas illustré]] · [[projets/index|Projets d’Orin]]
+
 - [[jdr-alrick/index|Dossier de campagne et continuité]] — accès aux scènes et aux événements.
 - [[personnages/PER-CB2-ORIN|Orin / Alrick]] — identité, évolution et limites.
 - [[groupes/GRP-01|Les Revenants]] — compagnie et membres, sans les confondre avec les Rappelés.
