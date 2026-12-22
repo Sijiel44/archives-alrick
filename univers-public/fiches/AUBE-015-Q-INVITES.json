@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-015-Q-INVITES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "La soirée des portes étrangères",
+  "description": "Une réception dans la galerie des Pays invités, pour des aventuriers de niveaux 1 à 3. Les préparatifs révèlent plusieurs promesses que personne ne pourra tenir seul.",
+  "introduction": "Une réception dans la galerie des Pays invités, pour des aventuriers de niveaux 1 à 3. Les préparatifs révèlent plusieurs promesses que personne ne pourra tenir seul.",
+  "sections": [
+    {
+      "title": "L’engagement",
+      "body": "Cédranne demande aux PJ d’accueillir une petite troupe et son mécène. Osren a réservé une première à la Nef. Une délégation a payé des salons, mais ses invités arrivent avec des proches dont les logements n’ont pas été prévus. Les contrats des PJ indiquent quelles dépenses ils peuvent engager."
+    },
+    {
+      "title": "Ce que chacun attend",
+      "body": "Rencontrer les voyageurs, le personnel des maisons et les artistes. Un secrétaire peut partager la chambre d’un collègue s’il le souhaite. Une musicienne veut rester près de son enfant. Un équipage aimerait dîner avant la réception. Les solutions commencent par des questions précises, à poser aux personnes elles-mêmes."
+    },
+    {
+      "title": "Le programme bouleversé",
+      "body": "Un visiteur souhaite retrouver son ancienne maîtresse d’étude et manquer la réception. Le commanditaire craint un affront public. Les PJ peuvent transmettre un message, modifier l’ordre des discours ou convenir d’une visite à un autre moment. Demander l’accord du visiteur avant de communiquer ses raisons."
+    },
+    {
+      "title": "Au théâtre",
+      "body": "Les places promises aux habitants manquent si tous les nouveaux invités viennent ensemble. Osren propose une répétition ouverte, une seconde séance ou un salon de lecture. Les PJ aident les parties à choisir une solution et à annoncer ce qui change."
+    },
+    {
+      "title": "La suite",
+      "body": "Les maisons paient les honoraires convenus. La troupe peut écrire aux PJ depuis sa prochaine étape. Cédranne leur demande quels postes du budget avaient été oubliés, et Osren les invite à revenir avec quelqu’un qu’ils ont appris à connaître."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-CONTRATS",
+    "AUBE-015-AMBASSADES",
+    "AUBE-015-FOIRE",
+    "AUBE-015-P-CEDRANNE",
+    "AUBE-015-P-OSREN",
+    "AUBE-015-NEF-VOIX",
+    "AUBE-014-AUBERGES"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour La soirée des portes étrangères",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-015-P-OSREN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Osren Faneval — le manteau des artistes",
+  "description": "Humain, directeur d’accueil de la maison Faneval, Osren monte les soirées où les visiteurs d’Aubegrise découvrent des œuvres qu’ils n’étaient pas venus chercher.",
+  "introduction": "Humain, directeur d’accueil de la maison Faneval, Osren monte les soirées où les visiteurs d’Aubegrise découvrent des œuvres qu’ils n’étaient pas venus chercher.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Gardez une place à ceux qui ont porté les décors. Ils connaissent déjà la meilleure partie. » Il examine les coutures d’un costume avec autant d’attention que les mots d’une invitation."
+    },
+    {
+      "title": "Un nom qui ouvre les portes",
+      "body": "La maison Faneval possède et loue des salons, ateliers de couture et chambres de séjour. Osren en utilise les ressources pour recevoir des artistes. Des parents voient dans cette activité un commerce prometteur. Lui souhaite surtout qu’une petite troupe puisse revenir une seconde année avec une œuvre nouvelle."
+    },
+    {
+      "title": "Sa vie entre les soirées",
+      "body": "Il traverse régulièrement la ville pour rendre aux ateliers les costumes prêtés. Les apprentis lui lisent leurs textes. Il sait écouter un récit beaucoup plus longtemps qu’il ne sait remplir un livre de comptes, ce qui exaspère sa sœur associée."
+    },
+    {
+      "title": "Une réception difficile",
+      "body": "Une grande délégation offre de payer toute une soirée à la Nef. Elle souhaite choisir les invités. Osren a déjà promis une partie des places aux familles du quartier. Il cherche une autre façon de financer les artistes sans retirer ses invitations."
+    },
+    {
+      "title": "La rencontrer",
+      "body": "Il propose aux PJ de participer à une visite des coulisses, puis leur demande de trouver une personne dont un spectacle a repris les paroles. Elle pourrait aimer l’œuvre et vouloir que sa famille soit invitée. La manière de lui présenter la soirée compte autant que le résultat."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-MAISONS",
+    "AUBE-015-NEF-VOIX",
+    "AUBE-015-FOIRE",
+    "AUBE-015-P-CEDRANNE",
+    "AUBE-014-P-ISS"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Osren Faneval — le manteau des artistes",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

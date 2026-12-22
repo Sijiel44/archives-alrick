@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-015-P-CEDRANNE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Cédranne Orbe-Lent — déléguée aux Ententes",
+  "description": "Kharâne ayant grandi entre plusieurs maisons de séjour, Cédranne prépare les rencontres régionales et les réceptions d’invités mandatées par les partenaires.",
+  "introduction": "Kharâne ayant grandi entre plusieurs maisons de séjour, Cédranne prépare les rencontres régionales et les réceptions d’invités mandatées par les partenaires.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Cette phrase est dans mon mandat. La suivante mérite une lettre à ceux qui m’envoient. » Elle place sur la table les noms des personnes qui devront répondre lorsque la délégation sera repartie."
+    },
+    {
+      "title": "Ses journées",
+      "body": "Elle reçoit les lettres, fait préciser les invitations et travaille avec le Bureau des paroles rendues. Elle sait où logent les secrétaires et quels interprètes auront besoin d’une relève. Elle prend un repas avec l’équipage avant la première réception officielle."
+    },
+    {
+      "title": "Ce qu’elle aime",
+      "body": "Cédranne collectionne les petits menus que les maisons de séjour écrivent pour leurs hôtes. Elle cherche encore celui d’une pension de son enfance. Le dessin d’un bol à deux poignées lui rappelle sa mère. Elle revient au Temps perdu chaque fois qu’un collectionneur prétend le posséder."
+    },
+    {
+      "title": "Sa difficulté actuelle",
+      "body": "La Saison des Maisons ouvertes a reçu plus d’invitations acceptées que de places financées. Elle doit proposer des séjours plus courts, trouver des partenaires ou faire déplacer certaines rencontres. Osren lui prête des salons. Yrvenne lui demande de regarder d’abord les chambres."
+    },
+    {
+      "title": "La rencontrer",
+      "body": "Elle engage les PJ pour accueillir une petite délégation dont le programme vient de changer. L’un des visiteurs voudrait simplement retrouver le maître chez qui il a étudié. Cédranne souhaite savoir si la compagnie peut l’aider sans lui promettre une audience qu’il n’a pas demandée."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-AMBASSADES",
+    "AUBE-015-POLITIQUE",
+    "AUBE-015-P-OSREN",
+    "AUBE-014-LANGUES",
+    "AUBE-013-P-AUBEGRISE",
+    "AUBE-003-NORD-MILIEUX"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Cédranne Orbe-Lent — déléguée aux Ententes",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

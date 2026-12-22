@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-015-P-VELIN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Velin Brumevaux — le crédit des petites maisons",
+  "description": "Nain, associé de Brumevaux, Velin a commencé comme comptable dans un atelier de pièces récupérées. Il offre un siège aux artisans qui viennent vendre une idée dont ils ont déjà payé la matière.",
+  "introduction": "Nain, associé de Brumevaux, Velin a commencé comme comptable dans un atelier de pièces récupérées. Il offre un siège aux artisans qui viennent vendre une idée dont ils ont déjà payé la matière.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Qui sera payé avant le premier client ? C’est par cette ligne que nous allons commencer. » Il trace un petit cercle à côté des sommes destinées aux salaires."
+    },
+    {
+      "title": "Sa maison d’associés",
+      "body": "Brumevaux avance des fonds et prend des participations dans des commandes selon contrat. Les associés doivent expliquer leurs frais et les engagements qui durent après la vente. Des ateliers lui confient une partie de leur gestion. D’autres préfèrent garder un compte commun de métier et ne lui demandent qu’une avance de saison."
+    },
+    {
+      "title": "Sa conviction",
+      "body": "Velin aime les objets que leurs acheteurs savent entretenir et les écoles qui reçoivent des lettres de retour. Il s’impatiente devant les grands noms qui ne paient pas les petites factures. Ses contrats peuvent pourtant être difficiles à rompre quand un atelier souhaite changer de fournisseur."
+    },
+    {
+      "title": "La commande qui le retient",
+      "body": "Il finance une partie des pièces de la saison et espère obtenir des commandes étrangères. Deyra demande des garanties sur les heures d’entretien. Séréna veut limiter les charges qui reviendront chaque hiver. Velin peut accepter un gain moindre si une association d’ateliers partage avec lui le risque du voyage."
+    },
+    {
+      "title": "La rencontrer",
+      "body": "Un inventeur doit montrer une pièce à un client éloigné. Velin paie une escorte et une présentation fidèle. Il demande aux PJ de rapporter aussi les objections du client, même si elles compromettent la vente."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-MAISONS",
+    "AUBE-014-ECONOMIE",
+    "AUBE-015-CHAUFFE",
+    "AUBE-015-P-SERENA",
+    "AUBE-015-P-DEYRA",
+    "AUBE-007-ALDHAMMAR"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Velin Brumevaux — le crédit des petites maisons",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

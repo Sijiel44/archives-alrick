@@ -22,6 +22,10 @@
     {
       "title": "Le rôle d’une compagnie",
       "body": "Les PJ peuvent accompagner une famille entre deux salles, retrouver le propriétaire d’un chargement encombrant ou porter une demande de traduction. Une enseigne arrachée prend une importance inattendue lorsque trois voisins donnent trois noms différents à la même maison."
+    },
+    {
+      "title": "Travailler avec les Veilles septentrionales",
+      "body": "Le commandement militaire régional peut contribuer à des missions de défense ou apporter une aide exceptionnelle. Les Veilleurs de galerie conservent leur service quotidien, la garde civile ses enquêtes. Les responsables s’accordent sur l’objet, les moyens et le retour d’information de chaque coopération."
     }
   ],
   "links": [
@@ -30,7 +34,10 @@
     "AUBE-014-SOINS",
     "AUBE-014-P-VEK",
     "AUBE-014-Q-LANTERNE",
-    "AUBE-002-SECURITE"
+    "AUBE-002-SECURITE",
+    "AUBE-015-DEFENSE",
+    "AUBE-015-GARNISON",
+    "AUBE-015-P-BORVANN"
   ],
   "art": {
     "src": "./media/saisons/pont-hiver.webp",
@@ -43,5 +50,5 @@
     "type": "lore",
     "region": "AUBE-004-NORD"
   },
-  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes. Complément contemporain AUBE-015 du 21 décembre 2026."
 }

@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-015-CHAUFFE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les maisons de chauffe — payer la lumière et la chaleur",
+  "description": "Dans les Foyers, les premières lueurs du matin viennent des portes des chaufferies. Les équipes y prennent le repas avant de sortir dans les galeries encore froides.",
+  "introduction": "Dans les Foyers, les premières lueurs du matin viennent des portes des chaufferies. Les équipes y prennent le repas avant de sortir dans les galeries encore froides.",
+  "sections": [
+    {
+      "title": "Des feux de quartier",
+      "body": "Les chaudières et foyers brûlent les combustibles achetés pour la saison. Certains ateliers récupèrent une part de leur chaleur pour les pièces voisines. La chaleur peut être stockée temporairement dans des masses de pierre et de brique. Les distances de distribution restent celles que l’installation peut desservir. Les livraisons passent par Sept-Ponts et les fournisseurs du bassin."
+    },
+    {
+      "title": "Ce que les enchanteurs apportent",
+      "body": "Les maisons commandent des instruments de mesure et des commandes assistées pour les grands vantaux, clapets et charges. Le Collège cherche à rendre les réglages lisibles et les gestes moins pénibles. Chaque équipement a ses propres sources et conditions d’usage. Le carnet de service distingue la chaleur achetée, le travail des équipes et l’entretien magique."
+    },
+    {
+      "title": "La maison de chauffe des Draps",
+      "body": "Sous la galerie, les ouvriers ont aménagé une salle pour les familles qui attendent une réparation. On y sèche les manteaux, on y distribue des boissons chaudes et l’on peut voir le responsable de la relève. Deyra y présente un bilan de saison en montrant les pièces qu’il a fallu reprendre."
+    },
+    {
+      "title": "Le vote de janvier",
+      "body": "La ville paie une part des salles d’accueil et les logeurs règlent leur propre consommation selon leur contrat. Pendant un hiver long, Séréna doit arbitrer entre une commande de combustible et l’extension des heures publiques à la Haute-Marche. Des ouvriers proposent de modifier les horaires. Les commerçants veulent garder les mêmes départs."
+    },
+    {
+      "title": "Une aventure au premier gel",
+      "body": "Une livraison destinée à plusieurs maisons tarde. Les PJ peuvent retrouver le chargement, escorter les voituriers et organiser l’accueil dans les salles ouvertes. La disparition d’un reçu, l’épuisement des bêtes ou une attaque sur le convoi offrent des complications différentes. Le rôle des experts demeure visible quand le chargement arrive."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-P-DEYRA",
+    "AUBE-015-P-SERENA",
+    "AUBE-014-ECONOMIE",
+    "AUBE-014-ACCUEIL",
+    "AUBE-008-ENERGIE",
+    "AUBE-015-Q-FEU"
+  ],
+  "art": {
+    "src": "./media/saisons/atelier-mj-hiver.webp",
+    "alt": "Illustration d’ambiance pour Les maisons de chauffe — payer la lumière et la chaleur",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-015-P-DEYRA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Deyra Silex-de-Nuit — maîtresse des maisons de chauffe",
+  "description": "Trolle de Basalte, Deyra dirige les ateliers communs qui entretiennent plusieurs installations municipales. Elle aime les soirées où les galeries résonnent de gens rentrant chez eux.",
+  "introduction": "Trolle de Basalte, Deyra dirige les ateliers communs qui entretiennent plusieurs installations municipales. Elle aime les soirées où les galeries résonnent de gens rentrant chez eux.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Le maître peut vous parler de son ouvrage. Pour connaître sa journée, demandez à la personne qui le remet en route le matin. » Elle tient ses mains autour de sa tasse même lorsque la boisson est froide."
+    },
+    {
+      "title": "Son métier appris",
+      "body": "Deyra s’est formée aux matériaux et à l’assistance arcanotechnique, puis à l’organisation des équipes. Ses savoirs viennent de ce parcours. Elle apprend le nom des nouveaux préposés avant celui des nouveaux fournisseurs. Son tablier porte des reprises cousues par les apprentis des promotions successives."
+    },
+    {
+      "title": "Un désaccord avec les siens",
+      "body": "Les équipes veulent être payées pour les interventions nocturnes et les heures d’apprentissage. Deyra porte leur demande devant les Bancs. Certains ouvriers pensent qu’elle passe désormais trop de temps en audience. Elle leur promet une semaine à l’atelier, à un moment où les délégations réclament sa présence."
+    },
+    {
+      "title": "Le prochain hiver",
+      "body": "Elle souhaite reprendre deux salles d’accueil et renouveler des pièces d’une chaufferie. Séréna lui demande d’étaler les travaux. Brumevaux propose de financer les pièces contre un contrat plus long. Deyra cherche une offre qui permette aux jeunes préposés de rester dans le quartier."
+    },
+    {
+      "title": "La rencontrer",
+      "body": "Une équipe a posé sa première plaque de service dans une galerie. Deyra invite les PJ à la fête de relève et leur demande de recueillir les avis des voisins pendant qu’elle parle aux apprentis. Leur retour peut changer le calendrier d’un chantier."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-CHAUFFE",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-P-SERENA",
+    "AUBE-015-P-VELIN",
+    "AUBE-014-FONDEURS"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Deyra Silex-de-Nuit — maîtresse des maisons de chauffe",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

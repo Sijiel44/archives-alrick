@@ -1,0 +1,55 @@
+{
+  "id": "AUBE-015-POLITIQUE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les dirigeants d’Aubegrise — des bancs de quartier à la Couronne",
+  "description": "Le jour d’une grande audience, les serviteurs des délégations mangent souvent avant leurs maîtres. Ils savent déjà quels manteaux resteront jusqu’au soir et quels équipages ont préparé le départ.",
+  "introduction": "Le jour d’une grande audience, les serviteurs des délégations mangent souvent avant leurs maîtres. Ils savent déjà quels manteaux resteront jusqu’au soir et quels équipages ont préparé le départ.",
+  "sections": [
+    {
+      "title": "Séréna Vauren à la Maison des Bancs",
+      "body": "Les délégués des quartiers désignent en leur sein la première déléguée pour un mandat de quatre ans. Ils peuvent renouveler le mandat ou choisir une autre personne. Séréna prépare le budget, répartit les travaux de séance et représente les engagements adoptés. Une décision de dépense revient aux Bancs selon leurs compétences. Maëlde continue de recevoir et de suivre les demandes des communes."
+    },
+    {
+      "title": "La vie entre deux votes",
+      "body": "Les assemblées de quartier choisissent leurs délégués selon leurs usages publics et peuvent leur demander un compte rendu. Les associations de locataires, ateliers et écoles présentent des pétitions. Les audiences restent des lieux de travail, mais les soupes de la Clef froide et les premières du théâtre deviennent vite des occasions de sonder les avis."
+    },
+    {
+      "title": "Ulméa et les maîtres",
+      "body": "La rectrice est choisie par l’assemblée de l’université. Les maîtres répondent de leurs enseignements et les représentants des élèves et personnels portent leurs demandes devant cette assemblée. Le financement de la ville donne lieu à des conventions. Séréna peut demander des places de formation pour les quartiers sans choisir les résultats des examens."
+    },
+    {
+      "title": "Cédranne à la table des Ententes",
+      "body": "Les partenaires concernés confient à Cédranne des mandats écrits pour préparer une rencontre ou représenter un engagement commun. Elle précise à chaque audience qui l’a mandatée. Une cité peut participer à une exposition tout en gardant sa décision sur un marché de transport. Les lettres d’accord reviennent aux autorités qui doivent les signer."
+    },
+    {
+      "title": "Borvann et la défense",
+      "body": "Le commandant tient sa mission de la Couronne dans le cadre de la défense commune. Pour les moyens apportés par les territoires partenaires, il travaille avec les responsables autorisés par leurs chartes. Le logement des soldats de passage et la participation à une fête se négocient avec la ville. Une intervention de défense ou une aide exceptionnelle s’accompagne d’un compte rendu aux autorités concernées."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-014-CONSEIL",
+    "AUBE-002-COURONNE",
+    "AUBE-002-CHARTES",
+    "AUBE-014-P-MAEL",
+    "AUBE-015-P-SERENA",
+    "AUBE-015-P-ULMEA",
+    "AUBE-015-P-CEDRANNE",
+    "AUBE-015-P-BORVANN"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance pour Les dirigeants d’Aubegrise — des bancs de quartier à la Couronne",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

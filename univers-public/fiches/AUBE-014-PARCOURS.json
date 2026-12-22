@@ -26,6 +26,10 @@
     {
       "title": "À la nuit · les Veillées",
       "body": "Des fils de laine tendus entre les auvents portent les programmes des salles. Les cordons noués désignent les récits chantés, les rubans plats les spectacles sans paroles. Une dernière galerie ramène vers les pensions des Arrivées. Si elle ferme pour neige, le vestibule du théâtre accueille les retardataires."
+    },
+    {
+      "title": "Prolonger la visite au crépuscule",
+      "body": "Depuis les Maquettes, prendre la Haute-Marche jusqu’aux galeries publiques des Trois Tours pendant leurs heures d’ouverture. Redescendre vers la Nef des Voix pour une lecture ou une représentation annoncée. La programmation précise l’accueil, les places disponibles et la manière de réserver."
     }
   ],
   "links": [
@@ -37,7 +41,10 @@
     "AUBE-014-FONDEURS",
     "AUBE-014-VEILLEES",
     "AUBE-014-AUBERGES",
-    "AUBE-014-VILLAGES"
+    "AUBE-014-VILLAGES",
+    "AUBE-015-HAUTE-MARCHE",
+    "AUBE-015-TROIS-TOURS",
+    "AUBE-015-NEF-VOIX"
   ],
   "art": {
     "src": "./media/atlas/aubegrise-marches.webp",
@@ -50,5 +57,5 @@
     "type": "guide",
     "region": "AUBE-004-NORD"
   },
-  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes. Complément contemporain AUBE-015 du 21 décembre 2026."
 }

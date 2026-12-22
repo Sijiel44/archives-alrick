@@ -42,6 +42,14 @@
     {
       "title": "Découvrir Aubegrise à la table",
       "body": "Pour une première visite, suivre Aubegrise en une journée. Pour un séjour, choisir une pension et une personne à retrouver au dégel. Le dossier des quatre contrats propose une soirée de recherche de logement, une épreuve universitaire, une médiation théâtrale et un voyage à Haut-Vannier."
+    },
+    {
+      "title": "Les couronnes de cuivre",
+      "body": "Les Trois Tours et la Haute-Marche dessinent la silhouette d’Aubegrise au crépuscule. Elles réunissent enseignement de l’enchantement, collections de maquettes et mémoire des communautés. La Nef des Voix reçoit les lectures et les artistes de la Saison des Maisons ouvertes."
+    },
+    {
+      "title": "Les responsabilités de la cité",
+      "body": "Séréna Vauren préside la Maison des Bancs, Ulméa l’université. Borvann Ardel répond de sa mission septentrionale auprès de la Couronne. Cédranne prépare les rencontres selon les mandats reçus des partenaires. Leurs fiches présentent leurs projets, leurs relations et des occasions de les rencontrer."
     }
   ],
   "links": [
@@ -76,7 +84,15 @@
     "AUBE-014-CULTES",
     "AUBE-014-FETES",
     "AUBE-014-VILLAGES",
-    "AUBE-014-CONTRATS"
+    "AUBE-014-CONTRATS",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-TROIS-TOURS",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-POLITIQUE",
+    "AUBE-015-DEFENSE",
+    "AUBE-015-AMBASSADES",
+    "AUBE-015-FOIRE",
+    "AUBE-015-CONTRATS"
   ],
   "geographie": {
     "territoire": "montagnes-de-laube",
@@ -89,5 +105,5 @@
     "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-AUBEGRISE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin. Développement local AUBE-014, décembre 2026."
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Création éditoriale AUBE-013, décembre 2026, d’après AUBE-004-AUBEGRISE, AUBE-004-NORD, AUBE-004-SUD et AUBE-004-CHARTES. Les scènes sont des possibilités de jeu. Aucun épisode attribué à Orin. Développement local AUBE-014, décembre 2026. Complément contemporain AUBE-015 du 21 décembre 2026."
 }

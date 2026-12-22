@@ -22,6 +22,10 @@
     {
       "title": "Pendant les jours clairs · le repas des toits",
       "body": "On monte les tables sur les terrasses déjà ouvertes au public et l’on échange les places au milieu du repas pour changer de vue. Les villages apportent les paniers. Le quartier qui reçoit le plus de convives doit envoyer le plus de bras aux récoltes d’automne."
+    },
+    {
+      "title": "La Saison des Maisons ouvertes",
+      "body": "Les conférences, expositions et spectacles attirent des visiteurs pendant l’hiver. Les journées d’ouvrage présentent les réalisations des communes, et les nuits de la Nef font circuler artistes et récits. Les quartiers reçoivent des invitations et participent aux choix des œuvres montrées."
     }
   ],
   "links": [
@@ -30,7 +34,10 @@
     "AUBE-014-VEILLEES",
     "AUBE-014-P-ISS",
     "AUBE-014-Q-LANTERNE",
-    "AUBE-014-CULTES"
+    "AUBE-014-CULTES",
+    "AUBE-015-FOIRE",
+    "AUBE-015-NEF-VOIX",
+    "AUBE-015-P-OSREN"
   ],
   "art": {
     "src": "./media/cultures/memoires-vivantes.webp",
@@ -43,5 +50,5 @@
     "type": "lore",
     "region": "AUBE-004-NORD"
   },
-  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes. Complément contemporain AUBE-015 du 21 décembre 2026."
 }

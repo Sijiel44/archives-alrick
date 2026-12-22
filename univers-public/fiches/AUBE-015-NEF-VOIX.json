@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-015-NEF-VOIX",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Nef des Voix — la salle où le Nord prend la parole",
+  "description": "Un plafond de bois clair monte en plis au-dessus d’un parterre de tables mobiles. Au fond, les conteurs suspendent les manteaux que leurs hôtes leur ont prêtés pendant les tournées.",
+  "introduction": "Un plafond de bois clair monte en plis au-dessus d’un parterre de tables mobiles. Au fond, les conteurs suspendent les manteaux que leurs hôtes leur ont prêtés pendant les tournées.",
+  "sections": [
+    {
+      "title": "Un bâtiment à écouter",
+      "body": "La Nef prolonge les galeries proches de la Cour. Des passages de plain-pied distribuent les différentes parties de la salle. Les tisserands de Creux-de-Lice ont fourni les panneaux mobiles. Les artistes peuvent rechercher une voix douce ou une réponse collective en changeant la disposition du parterre."
+    },
+    {
+      "title": "Les débats et les récits",
+      "body": "Les organisateurs réservent le lieu pour des assemblées publiques, des lectures et des représentations. Des tables permettent aux interprètes de travailler auprès des participants. Une alcôve abrite les visiteurs qui veulent suivre une partie de la rencontre avant de rejoindre le parterre."
+    },
+    {
+      "title": "La tenture des voyages",
+      "body": "Chaque troupe invitée propose une pièce à coudre à la tenture commune, avec la permission de ses auteurs. Les visiteurs reconnaissent les couleurs des marchés du Mérien et les voiles de Rivebrume. Une famille peut demander qu’un motif offert par un aïeul soit expliqué autrement sur le cartel."
+    },
+    {
+      "title": "La place d’honneur",
+      "body": "Les grandes délégations achètent des soirées complètes. Les habitants veulent conserver des séances où l’entrée reste accessible. Osren loue les salons de réception pour payer la venue de petites troupes. Une dispute sur le meilleur soir de la semaine peut ainsi opposer deux façons de faire vivre la même salle."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-FOIRE",
+    "AUBE-015-AMBASSADES",
+    "AUBE-015-P-OSREN",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-LICE",
+    "AUBE-014-LANGUES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance pour La Nef des Voix — la salle où le Nord prend la parole",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "locality"
+  }
+}

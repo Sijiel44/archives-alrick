@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-015-Q-NOMS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Les noms sous le cuivre",
+  "description": "Une enquête de foire pour un groupe débutant. À la tour des Noms, une liste de contributeurs doit être lue le soir même devant plusieurs clients étrangers.",
+  "introduction": "Une enquête de foire pour un groupe débutant. À la tour des Noms, une liste de contributeurs doit être lue le soir même devant plusieurs clients étrangers.",
+  "sections": [
+    {
+      "title": "Le contrat",
+      "body": "Ulméa engage les PJ pour retrouver les ateliers qui ont participé à une grande commande. Un maître a remis une première liste où figurent surtout les responsables de maison. Des apprentis demandent que la lecture présente aussi les personnes dont les essais ont fait évoluer l’ouvrage."
+    },
+    {
+      "title": "Trois façons de chercher",
+      "body": "Les carnets d’essai indiquent des visites et des travaux. Les familles possèdent des lettres de commande. Une équipe des Fondeurs peut expliquer la pièce qu’elle a refaite après le premier hiver. Chaque source donne une entrée vers les autres. Une piste manquée peut coûter du temps ou nécessiter une faveur."
+    },
+    {
+      "title": "Un nom que personne ne trouve",
+      "body": "Une réparation porte seulement une marque de métier. Son auteur peut avoir quitté la ville, travaillé sous un autre nom d’atelier ou demandé à rester anonyme. Le MJ choisit ce que les recherches établissent. Les PJ doivent présenter ce qu’ils savent et proposer comment honorer le travail sans inventer une identité."
+    },
+    {
+      "title": "La lecture publique",
+      "body": "Le maître accepte d’entendre les contributions retrouvées. Il peut demander de distinguer la conception, l’installation et l’entretien. Les élèves veulent un récit compréhensible par leurs familles. Les PJ présentent un texte ou font venir les personnes qui souhaitent parler. Une nouvelle découverte peut rester ouverte pour la saison suivante."
+    },
+    {
+      "title": "Ce que les PJ emportent",
+      "body": "La mission offre des honoraires et des introductions au Collège. Les ateliers peuvent proposer une formation. La manière dont les PJ ont écouté les apprentis détermine ceux qui reviendront leur demander de l’aide."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-CONTRATS",
+    "AUBE-015-TROIS-TOURS",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-P-ULMEA",
+    "AUBE-008-LICENCES",
+    "AUBE-014-FONDEURS"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Les noms sous le cuivre",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

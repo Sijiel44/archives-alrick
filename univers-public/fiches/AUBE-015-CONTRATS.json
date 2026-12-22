@@ -1,0 +1,44 @@
+{
+  "id": "AUBE-015-CONTRATS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Aubegrise — une saison d’escortes, de cuivre et de paroles",
+  "description": "Quatre aventures relient les nouvelles institutions de la cité à ses quartiers. Le MJ peut les jouer séparément ou en faire une saison entière de relations.",
+  "introduction": "Quatre aventures relient les nouvelles institutions de la cité à ses quartiers. Le MJ peut les jouer séparément ou en faire une saison entière de relations.",
+  "sections": [
+    {
+      "title": "Commencer au premier froid",
+      "body": "Le convoi des premiers feux présente les maisons de chauffe et les attentes des logeurs. La soirée des portes étrangères place le groupe au milieu des visiteurs et des artistes. Dans les deux cas, les PNJ rencontrés peuvent ensuite recommander les aventuriers à l’université ou au commandement."
+    },
+    {
+      "title": "Une affaire de confiance",
+      "body": "Les noms sous le cuivre interroge la mémoire d’un ouvrage et la place des apprentis. La bannière dans la bourrasque permet au groupe de faire ses preuves auprès d’une escorte. Les récits qui en sortent peuvent être invités à la Nef avec l’accord des personnes concernées."
+    },
+    {
+      "title": "Faire évoluer la campagne",
+      "body": "À chaque retour, noter une rémunération, une personne dont la confiance a grandi et une promesse à revoir. Le groupe peut demander des formations ou participer à un projet de quartier. Les scènes de combat se préparent avec les profils et règles de la table, et les niveaux indiqués servent à choisir une aventure adaptée."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-Q-FEU",
+    "AUBE-015-Q-BANNIERE",
+    "AUBE-015-Q-NOMS",
+    "AUBE-015-Q-INVITES",
+    "AUBE-014-CONTRATS"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Aubegrise — une saison d’escortes, de cuivre et de paroles",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

@@ -26,6 +26,10 @@
     {
       "title": "Une affaire pour les PJ",
       "body": "La commune paie le déneigement jusqu’au perron d’une pension privée. La galerie de cette pension constitue aussi le seul passage commode vers une école. Les familles demandent une convention de passage public. Le propriétaire présente le coût des réparations de l’hiver dernier. Qui s’engage à entretenir la galerie si l’école déménage ?"
+    },
+    {
+      "title": "Les titulaires contemporains",
+      "body": "Les délégués des quartiers désignent Séréna Vauren comme première déléguée selon le mandat municipal. Cédranne Orbe-Lent prépare les rencontres interterritoriales selon les pouvoirs qui lui sont confiés. Maëlde du Banc-Roux continue de suivre les demandes déposées à la Maison."
     }
   ],
   "links": [
@@ -38,7 +42,10 @@
     "AUBE-002-ADMINISTRATION",
     "AUBE-002-GRAND-CONSEIL",
     "AUBE-002-JUSTICE",
-    "AUBE-002-PEUPLES"
+    "AUBE-002-PEUPLES",
+    "AUBE-015-POLITIQUE",
+    "AUBE-015-P-SERENA",
+    "AUBE-015-P-CEDRANNE"
   ],
   "art": {
     "src": "./media/cultures/serments-de-pierre.webp",
@@ -51,5 +58,5 @@
     "type": "lore",
     "region": "AUBE-004-NORD"
   },
-  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes. Complément contemporain AUBE-015 du 21 décembre 2026."
 }
