@@ -17,7 +17,7 @@ etat_editorial: valide
 
 Le mariage d’Édric et Maëlya est célébré à Valbrume après plusieurs semaines de préparatifs. La ville accueille la famille, les artisans qui ont préparé les tenues et plusieurs délégations venues féliciter les mariés. La délégation d’Orinor remet en leur nom un ouvrage collectif des ateliers du royaume.
 
-La cérémonie et les festivités ont lieu. La délégation d’Orinor remet aux mariés une œuvre collective des ateliers du royaume.
+[[chroniques/lecture-deux-maries|Retrouver le moment entre amis]] · [[chroniques/lecture-pompe|Poursuivre à l’atelier]]
 
 ## Sources
 

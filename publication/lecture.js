@@ -33,7 +33,35 @@
     add(row,'a','Dernier épisode →','',address(list.at(-1)))
     if(last)add(row,'button','Effacer le marque-page').onclick=()=>{save(null);box.replaceChildren();shelf(box);box.querySelector('a').focus()}
     add(box,'p','Les épisodes disponibles suivent l’ordre des sources, avec des ellipses entre les séances. Le marque-page reste sur cet appareil si le stockage est autorisé.')
-    for(const [title,start,end] of [['Les routes d’Alrick · CB1',1,1],['Au-delà du pont · CB2',2,2],['Fêtes et rencontres',31,39],['Les onze étapes de CB42',42,42],['Du domaine aux ateliers',44,46]]){
+    const paths=add(box,'div','','lr-row')
+    for(const [folder,label] of [['personnages','Personnages'],['lieux','Atlas'],['projets','Projets d’Orin']])
+      add(paths,'a',label,'',new URL(folder+'/',root).href)
+    const search=add(box,'input','','or-filter')
+    search.type='search'
+    search.placeholder='Retrouver un titre ou une séance (CB37…)'
+    search.setAttribute('aria-label',search.placeholder)
+    const count=add(box,'small','')
+    count.setAttribute('aria-live','polite')
+    const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+    search.oninput=()=>{
+      const q=norm(search.value.trim())
+      let n=0
+      for(const d of box.querySelectorAll('details')){
+        if(!d.dataset.saved)d.dataset.saved=String(d.open)
+        let hits=0
+        for(const a of d.querySelectorAll('.lr-entry')){
+          const show=norm(a.textContent).includes(q)
+          a.style.display=show?'':'none'
+          if(show)hits++
+        }
+        d.hidden=!hits
+        d.open=q?!!hits:d.dataset.saved==='true'
+        if(!q)delete d.dataset.saved
+        n+=hits
+      }
+      count.textContent=q?n+' / '+list.length+' épisodes':''
+    }
+    for(const [title,start,end] of [['Les routes d’Alrick · CB1',1,1],['Au-delà du pont · CB2',2,2],['Volume III · Ce qui se transmet',31,39],['Les onze étapes de CB42',42,42],['Du domaine aux ateliers',44,46]]){
       const group=list.filter(e=>+e.cb.slice(2)>=start&&+e.cb.slice(2)<=end)
       if(!group.length)continue
       const d=add(box,'details')

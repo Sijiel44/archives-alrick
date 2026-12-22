@@ -60,3 +60,14 @@ body{--or-gold:#efc087;--or-edge:#465260;--or-dark:#111d29;--or-cream:#fff4e3}
 .or-ready article .lr-row a{font-size:13px;padding:8px;margin:0}
 }
 @media(max-width:800px){.or-ready #quartz-body .archive-nav:not(.or-expanded){grid-column:2;grid-row:1}.or-ready #quartz-body .alrick-brand{grid-column:1;grid-row:1}.or-ready #quartz-body .archive-intro{padding-top:16px}}
+
+.or-filter{box-sizing:border-box;width:100%;padding:.8rem 1rem;margin:.7rem 0;color:var(--dark);background:var(--light);border:1px solid #aa7957;border-radius:.45rem;font:inherit}
+.or-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));margin:1rem 0 2rem}
+.or-grid>section{border:1px solid #ad805968;background:linear-gradient(145deg,#bb875614,transparent);border-radius:.6rem;overflow:hidden}
+.or-grid>section>div{padding:1rem}
+.or-grid>section>a img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:50% 24%;margin:0}
+.or-grid small{color:var(--secondary);letter-spacing:.08em;text-transform:uppercase}
+.or-grid h3{margin:.4rem 0}
+.or-grid p{line-height:1.45}
+.or-grid>section>div>a{display:block;padding:.42rem 0;border-top:1px solid #ad80594d;font-size:.94rem}
+.or-atlas [hidden],.lr details[hidden]{display:none!important}
