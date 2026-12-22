@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-015-FOIRE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "cultures",
+  "name": "La Saison des Maisons ouvertes — l’hiver des visiteurs",
+  "description": "Une fois l’hiver installé, les Trois Tours accueillent une saison d’expositions et de rencontres. Dans les auberges, on reconnaît les nouveaux arrivants aux carnets encore plats qui débordent de papiers une semaine plus tard.",
+  "introduction": "Une fois l’hiver installé, les Trois Tours accueillent une saison d’expositions et de rencontres. Dans les auberges, on reconnaît les nouveaux arrivants aux carnets encore plats qui débordent de papiers une semaine plus tard.",
+  "sections": [
+    {
+      "title": "Les journées d’ouvrage",
+      "body": "Des communes présentent un bâtiment ou un service devant les habitants qui l’ont essayé. Les démonstrations d’enchantement s’inscrivent avec leur durée de service et leurs équipes. Les visiteurs peuvent prendre rendez-vous dans un atelier, puis retrouver le soir la même équipe au théâtre."
+    },
+    {
+      "title": "Les nuits de la Nef",
+      "body": "Les troupes se succèdent à la Nef des Voix. Les organisateurs réservent des invitations pour les quartiers et les villages. Une partie des soirées payantes finance les artistes en résidence. Issel propose chaque année de jouer dehors une scène que les toiles de la salle rendent trop sage."
+    },
+    {
+      "title": "Le marché des premiers contrats",
+      "body": "Les élèves rencontrent leurs futurs clients. Des maisons d’Aldhammar préparent les avances, les ateliers de Taagral demandent des essais de longue durée et les guides de Sept-Ponts proposent de visiter plusieurs sites pendant le même voyage. Des œuvres de Bordeciel et d’Elenrith attirent les collectionneurs venus pour les études d’architecture."
+    },
+    {
+      "title": "Le goûter des lanternes",
+      "body": "Les enfants du quartier échangent des modèles de maison avec les visiteurs. Un parent doit pouvoir expliquer comment on entre, où l’on s’assied et ce qu’il ferait en rentrant sous la neige. C’est souvent la démonstration la plus exigeante de la semaine."
+    },
+    {
+      "title": "La dernière réception",
+      "body": "Séréna reçoit à la Cour les équipes qui repartent. Chaque maison peut laisser une question à l’université pour la saison suivante. Ulméa les lit en public et les maîtres annoncent lesquelles ils peuvent prendre en charge. Les PJ peuvent voir leur aventure devenir une de ces questions."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-P-OSREN",
+    "AUBE-015-P-SERENA",
+    "AUBE-015-P-ULMEA",
+    "AUBE-015-MAISONS",
+    "AUBE-015-NEF-VOIX",
+    "AUBE-015-CONTRATS",
+    "AUBE-014-FETES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance pour La Saison des Maisons ouvertes — l’hiver des visiteurs",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

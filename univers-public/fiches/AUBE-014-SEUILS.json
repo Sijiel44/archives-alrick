@@ -26,6 +26,10 @@
     {
       "title": "Les visiteurs du dehors",
       "body": "L’université publie des carnets de réalisations avec le coût annuel d’entretien et les témoignages des occupants. Ce sont les pages les plus copiées par les artisans de passage. La page laissée vide à la fin invite la cité destinataire à raconter ce qu’elle a dû changer."
+    },
+    {
+      "title": "Les ascenseurs de la Haute-Marche",
+      "body": "Des cabines et plates-formes relient les terrasses du quartier des Maquettes aux accès des Trois Tours. Leur service réunit structures, mécanismes, assistance arcanotechnique et personnels d’accueil. Les visiteurs peuvent demander une place selon leurs besoins et connaître les autres parcours publics disponibles."
     }
   ],
   "links": [
@@ -36,7 +40,9 @@
     "AUBE-014-FONDEURS",
     "AUBE-014-UNIVERSITE",
     "AUBE-003-LOGEMENT",
-    "AUBE-003-NORD-TAILLES"
+    "AUBE-003-NORD-TAILLES",
+    "AUBE-015-HAUTE-MARCHE",
+    "AUBE-015-COLLEGE"
   ],
   "art": {
     "src": "./media/cultures/serments-de-pierre.webp",
@@ -49,5 +55,5 @@
     "type": "lore",
     "region": "AUBE-004-NORD"
   },
-  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes. Complément contemporain AUBE-015 du 21 décembre 2026."
 }

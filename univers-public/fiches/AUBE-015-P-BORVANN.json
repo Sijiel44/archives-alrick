@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-015-P-BORVANN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Borvann Ardel — commandant des Veilles septentrionales",
+  "description": "Skeldr de haute taille, Borvann a servi dans plusieurs détachements du royaume avant sa nomination au Nord. Il préfère les repas où chacun peut dire pourquoi il se réjouit de rentrer.",
+  "introduction": "Skeldr de haute taille, Borvann a servi dans plusieurs détachements du royaume avant sa nomination au Nord. Il préfère les repas où chacun peut dire pourquoi il se réjouit de rentrer.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Je peux vous confier une mission. Dites-moi d’abord ce que vous avez promis ailleurs. » Il ne hausse presque jamais la voix et laisse son aide de camp finir les questions auxquelles il a répondu trop vite."
+    },
+    {
+      "title": "Sa charge",
+      "body": "Il répond à la Couronne des moyens et des missions qui lui sont confiés. Il travaille avec les responsables des territoires partenaires et avec Keldrun pour les formations. Les comptes rendus des équipes lui importent autant que les présentations des chefs. Il veut savoir quels engagements seront encore à tenir après le retour des soldats."
+    },
+    {
+      "title": "Les difficultés du retour",
+      "body": "Son conjoint dirige un atelier qui emploie d’anciens soldats. Borvann a vu des vétérans trouver une place de prestige dans une cérémonie et aucune place dans la chambre qu’ils louaient avant leur départ. Il soutient un service de retour aux métiers et souhaite que les pensions s’y associent."
+    },
+    {
+      "title": "Ce qui l’oppose à la ville",
+      "body": "La grande foire réclame des escortes au moment où certaines équipes ont besoin de repos. Séréna cherche un accord avec des transporteurs. Borvann demande aux organisateurs de choisir les missions qui exigent réellement ses soldats. Il ne veut pas promettre aux familles une date qu’il sait déjà fragile."
+    },
+    {
+      "title": "La rencontrer",
+      "body": "Il assiste à une journée de métiers dans la cour des Bannières. Les PJ peuvent lui raconter un trajet, proposer une escorte ou accepter d’accompagner une relève. Un groupe qui revient avec les personnes attendues et un récit honnête gagne un interlocuteur durable."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-DEFENSE",
+    "AUBE-015-COMPAGNIES",
+    "AUBE-015-GARNISON",
+    "AUBE-015-POLITIQUE",
+    "AUBE-015-Q-BANNIERE",
+    "AUBE-009-ACADEMIE",
+    "AUBE-003-NORD-TAILLES"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Borvann Ardel — commandant des Veilles septentrionales",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

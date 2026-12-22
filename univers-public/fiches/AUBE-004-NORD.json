@@ -38,6 +38,10 @@
     {
       "title": "Séjourner à Aubegrise",
       "body": "La cour des Trois-Hauteurs réunit les voyageurs des cinq autres pôles. À la Maison des Bancs, chacun précise quels engagements il peut prendre. À la Balance des neiges, les habitants affichent les contrats de la saison."
+    },
+    {
+      "title": "Les rencontres d’Aubegrise",
+      "body": "Le Collège des Veines claires et la Saison des Maisons ouvertes accueillent les équipes des autres pôles. La Maison des Bancs prépare les engagements municipaux, la table des Ententes ceux de ses partenaires. Le commandement des Veilles septentrionales présente le volet régional de la défense commune selon les chartes."
     }
   ],
   "links": [
@@ -63,14 +67,17 @@
     "AUBE-013-P-SEPT-PONTS",
     "AUBE-014-PARCOURS",
     "AUBE-014-UNIVERSITE",
-    "AUBE-014-CONTRATS"
+    "AUBE-014-CONTRATS",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-DEFENSE",
+    "AUBE-015-AMBASSADES"
   ],
   "art": {
     "src": "./media/atlas/aubegrise-marches.webp",
     "alt": "Paysage des marches d’Aubegrise, illustration d’ambiance",
     "credit": "Média public existant du Site Chroniques, illustration d’ambiance ; non carte ni vue exacte du lieu sauf mention contraire."
   },
-  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. ; complément AUBE-004/005 du 13 décembre 2026. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales. Développement local AUBE-014, décembre 2026.",
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; développement AUBE-004 du 13 décembre 2026. Sources consultées : GEO-001, GEO-008, GEO-013, atlas-schema-regional ; Atlas historique v1.3, XXI, Atlas V02 v1.5 et v1.8 ; continuité V06 (index des villes et localités) ; CB35 P29501–29600, CB36 (constellations, ratifications et chantiers). Les bassins de coordination et les usages contemporains sont des constructions éditoriales pour les Chroniques, sans attribuer leur réalisation à une scène d’Orin. Les tracés, distances, limites et populations ne sont pas homologués. ; complément AUBE-004/005 du 13 décembre 2026. Complément AUBE-013, décembre 2026. Vie quotidienne contemporaine et pistes de jeu originales. Développement local AUBE-014, décembre 2026. Complément contemporain AUBE-015 du 21 décembre 2026.",
   "geographie": {
     "territoire": "montagnes-de-laube",
     "nomTerritoire": "Royaume des Montagnes de l’Aube",

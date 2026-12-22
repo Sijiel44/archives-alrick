@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-015-Q-BANNIERE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "La bannière dans la bourrasque",
+  "description": "Une aventure de protection et de choix collectifs pour des personnages de niveaux 3 à 5. Une relève rentre au moment où plusieurs délégations attendent de repartir.",
+  "introduction": "Une aventure de protection et de choix collectifs pour des personnages de niveaux 3 à 5. Une relève rentre au moment où plusieurs délégations attendent de repartir.",
+  "sections": [
+    {
+      "title": "La demande de Borvann",
+      "body": "Le commandant souhaite une compagnie capable de voyager avec une petite relève et des civils. Le groupe rencontre les personnes qui demandent à partir, recueille leurs besoins et convient d’un point où transmettre les nouvelles. Les guides choisissent le trajet en fonction du monde de la table et des conditions."
+    },
+    {
+      "title": "Le changement de programme",
+      "body": "Une halte prévue ne peut plus accueillir tout le monde. L’équipe qui attend les voyageurs doit déplacer ses préparatifs. Les PJ peuvent chercher de l’aide auprès d’habitants, contacter une autre escorte ou convaincre la délégation de reporter sa cérémonie. Faire jouer les échanges avec ceux qui devront rester plus longtemps sur place."
+    },
+    {
+      "title": "Une scène héroïque",
+      "body": "Pour une table qui souhaite combattre, des maraudeurs tentent de retenir une partie des voyageurs pendant la bourrasque. Les alliés se répartissent leurs responsabilités avec les PJ. Protéger les personnes, soutenir un compagnon isolé et obtenir une issue de départ donnent plusieurs façons d’agir. La victoire se mesure au sort des voyageurs et aux choix du groupe. Les profils et conséquences relèvent de la préparation 5d6."
+    },
+    {
+      "title": "Ce qui revient à la cité",
+      "body": "La délégation voudrait lire un récit de victoire à la Nef. Certaines familles ont surtout retenu le retard, le froid et l’aide d’un voisin. Borvann demande aux PJ quelle histoire ils souhaitent donner en public et quelles informations transmettre seulement aux proches concernés."
+    },
+    {
+      "title": "Les récompenses",
+      "body": "Prévoir la rémunération de la mission, une recommandation et l’accès à une journée de formation auprès des personnels de Keldrun. Les habitants peuvent inviter les PJ à la prochaine fête de retour. Leur témoignage peut aussi inspirer une demande de logement portée par les vétérans."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-CONTRATS",
+    "AUBE-015-DEFENSE",
+    "AUBE-015-COMPAGNIES",
+    "AUBE-015-GARNISON",
+    "AUBE-015-P-BORVANN",
+    "AUBE-015-NEF-VOIX",
+    "AUBE-009-ACADEMIE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour La bannière dans la bourrasque",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

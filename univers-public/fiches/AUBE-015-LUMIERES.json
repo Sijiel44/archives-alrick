@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-015-LUMIERES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "magie",
+  "name": "Les lanternes de verre et le souffle des galeries",
+  "description": "La nuit, les lentilles des galeries dessinent des bassins de lumière ambrée entre les maisons. Les vitres gravées projettent sur le sol des motifs que les enfants reconnaissent avant de savoir lire.",
+  "introduction": "La nuit, les lentilles des galeries dessinent des bassins de lumière ambrée entre les maisons. Les vitres gravées projettent sur le sol des motifs que les enfants reconnaissent avant de savoir lire.",
+  "sections": [
+    {
+      "title": "Des lumières que l’on entretient",
+      "body": "Les lanternes ordinaires côtoient des modèles enchantés issus des ateliers du royaume. Les éclairages se choisissent selon leur alimentation, la durée de service, les moyens de recharge ou de remplacement et les compétences de l’équipe locale. Les commandes publiques comprennent leur entretien. Au matin, des apprentis dessinent sur leur carnet les endroits où la lumière n’a pas atteint le passage."
+    },
+    {
+      "title": "La lumière du théâtre",
+      "body": "Issel associe sources lumineuses, lentilles et grandes toiles pour faire passer des silhouettes dans les rues. Les enchanteurs interviennent sur certains mécanismes de décor et appareils de réglage. La troupe conserve aussi des dispositifs qu’elle peut emporter et manier loin des ateliers de la capitale."
+    },
+    {
+      "title": "Le souffle ordinaire",
+      "body": "Les grandes galeries utilisent leur forme, leurs ouvertures et leurs cloisons pour ménager le passage de l’air. L’université étudie les usages des salles et travaille avec les praticiens des bains. Une démonstration lumineuse remplit vite une salle. Les préposés décident alors combien de visiteurs peuvent encore entrer."
+    },
+    {
+      "title": "Une enseigne différente",
+      "body": "Un artisan étranger paie pour que son motif apparaisse dans les jeux de lumière de la foire. Les habitants le prennent pour le nouveau signe d’une salle publique et s’y rendent avec leurs enfants. Les PJ sont engagés pour retrouver l’origine de l’annonce et aider la troupe à faire connaître la véritable programmation."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-014-VEILLEES",
+    "AUBE-014-P-ISS",
+    "AUBE-014-SEUILS",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-FOIRE"
+  ],
+  "art": {
+    "src": "./media/univers/archetypes.webp",
+    "alt": "Illustration d’ambiance pour Les lanternes de verre et le souffle des galeries",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

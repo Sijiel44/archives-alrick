@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-015-AMBASSADES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La galerie des Pays invités — recevoir le monde à Aubegrise",
+  "description": "Chaque porte de salon porte le nom de l’institution qui a réservé la salle. Une délégation remplace parfois son enseigne à la dernière minute, après avoir reçu une nouvelle lettre de chez elle.",
+  "introduction": "Chaque porte de salon porte le nom de l’institution qui a réservé la salle. Une délégation remplace parfois son enseigne à la dernière minute, après avoir reçu une nouvelle lettre de chez elle.",
+  "sections": [
+    {
+      "title": "Des maisons de séjour diplomatique",
+      "body": "Les délégations accueillies par la Couronne peuvent disposer de salons de travail et de résidences pour une mission régionale. Des représentations d’universités, de villes et de maisons de commerce occupent d’autres espaces. Le registre de réception indique l’institution invitante et la nature du séjour. Une discussion de contrat et une audience diplomatique ont leurs interlocuteurs propres."
+    },
+    {
+      "title": "Le cabinet de Cédranne",
+      "body": "Les appartements de réception communiquent avec une salle de traduction et une pièce pour les équipages. La préparation commence par les personnes qui voyageront, les repas, les accès et le temps de repos demandé. Cédranne aime qu’un chef de délégation voie aussi le logement de son secrétaire avant d’arrêter son programme."
+    },
+    {
+      "title": "Les partenaires du royaume",
+      "body": "Les écoles de Bordeciel, les ateliers des Sept Cités et les communes du Nord viennent y rencontrer leurs partenaires. Orinor et Freya conservent leurs propres autorités diplomatiques. Une invitation d’Aubegrise précise dans quel cadre elle est adressée. La ville laisse les délégations choisir les traditions qu’elles souhaitent présenter."
+    },
+    {
+      "title": "Ce qui se négocie au dîner",
+      "body": "Un accord de formation peut promettre dix séjours d’élèves puis buter sur le logement de leurs proches. Un contrat de livraison peut exiger une traduction que personne n’a financée. Les PJ engagés pour accueillir les équipages découvrent ces difficultés avant qu’elles n’atteignent la grande table."
+    },
+    {
+      "title": "Le soir des fenêtres étrangères",
+      "body": "Pendant une soirée de la foire, les maisons qui le souhaitent ouvrent une pièce au public. On y montre une lecture, un métier ou une façon de recevoir. Les hôtes choisissent ce qui peut être dessiné, raconté ou emporté. Osren organise ensuite des visites entre artistes qui aimeraient travailler ensemble."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-P-CEDRANNE",
+    "AUBE-015-P-OSREN",
+    "AUBE-015-FOIRE",
+    "AUBE-015-NEF-VOIX",
+    "AUBE-005-AMBASSADES",
+    "AUBE-013-BORDECIEL",
+    "AUBE-014-LANGUES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Illustration d’ambiance pour La galerie des Pays invités — recevoir le monde à Aubegrise",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "locality"
+  }
+}

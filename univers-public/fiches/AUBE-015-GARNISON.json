@@ -1,0 +1,48 @@
+{
+  "id": "AUBE-015-GARNISON",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La cour des Bannières — la garnison habitée d’Aubegrise",
+  "description": "Les jours de retour, les cordes à linge disparaissent sous les rubans. Les enfants y suspendent les couleurs des unités avant de reconnaître les silhouettes dans le portail.",
+  "introduction": "Les jours de retour, les cordes à linge disparaissent sous les rubans. Les enfants y suspendent les couleurs des unités avant de reconnaître les silhouettes dans le portail.",
+  "sections": [
+    {
+      "title": "Les bâtiments et leur voisinage",
+      "body": "Les salles de rassemblement, ateliers de matériel et logements entourent une grande cour. La chapelle de souvenir et le réfectoire familial ouvrent lors des visites annoncées. Une maison d’accompagnement reçoit les familles qui préparent un départ ou attendent un retour. Les commerces voisins travaillent aussi pour les soldats, parfois à crédit jusqu’à la prochaine paie."
+    },
+    {
+      "title": "La salle des retours",
+      "body": "Une table porte les noms des personnes qui souhaitent recevoir une lettre. Les soldats y trouvent papier, interprètes sur demande et petites boîtes de souvenirs achetées aux artisans. Les proches peuvent laisser un message sans devoir rester à la porte pendant des heures."
+    },
+    {
+      "title": "La veillée des noms manquants",
+      "body": "Les familles qui attendent encore des nouvelles se réunissent avec les personnes chargées de leur transmettre les réponses disponibles. Des bénévoles préparent un repas. Le commandement sépare cette rencontre des cérémonies publiques. Les habitants viennent surtout pour pouvoir demander, une nouvelle fois, ce que l’on sait."
+    },
+    {
+      "title": "La cour en fête",
+      "body": "Lors d’une réception publique, des équipes présentent du matériel et racontent leurs métiers. Les ateliers de Taagral montrent leurs réparations. Les élèves peuvent rencontrer les guides. Les PJ sont invités à participer à une épreuve de transport ou à une lecture de lettres avec le consentement de leurs auteurs."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-DEFENSE",
+    "AUBE-015-COMPAGNIES",
+    "AUBE-015-P-BORVANN",
+    "AUBE-015-P-OSREN",
+    "AUBE-014-CULTES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance pour La cour des Bannières — la garnison habitée d’Aubegrise",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "locality"
+  }
+}

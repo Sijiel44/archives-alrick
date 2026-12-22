@@ -1,0 +1,49 @@
+{
+  "id": "AUBE-015-HAUTE-MARCHE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "La Haute-Marche — les ascenseurs et la galerie du ciel",
+  "description": "La cabine monte lentement le long des piliers. La brume emporte le marché, puis les voyageurs découvrent les toits où des jardiniers secouent la neige des auvents.",
+  "introduction": "La cabine monte lentement le long des piliers. La brume emporte le marché, puis les voyageurs découvrent les toits où des jardiniers secouent la neige des auvents.",
+  "sections": [
+    {
+      "title": "Les cages de cuivre",
+      "body": "Les cabines de plusieurs formats et les plates-formes de chargement relient les terrasses du quartier des Maquettes. Treuils, contrepoids et assistance arcanotechnique travaillent sur des structures conçues pour leurs charges. Les attendants annoncent le service et accompagnent ceux qui le demandent. Une cabine réunit autant que possible familles et équipages voyageant ensemble."
+    },
+    {
+      "title": "Une promenade en hauteur",
+      "body": "La galerie publique relie les accès aux Trois Tours. Des bancs de tailles différentes regardent les toits. Dans les parties abritées, les boutiques vendent des carnets de voyage, des instruments d’étude et de petites maquettes de maison. Une large alcôve reçoit les assemblées qui veulent sortir des salles universitaires."
+    },
+    {
+      "title": "La vie des attendants",
+      "body": "La maison Vauren a longtemps exploité des cabines de fret. Ses anciens employés participent à l’école des préposés, où les élèves apprennent à accueillir les voyageurs, reconnaître une charge et annoncer un arrêt de service. Les modèles et marchés contemporains appartiennent à des acteurs différents, dont les rôles figurent aux comptoirs."
+    },
+    {
+      "title": "L’heure d’un choix",
+      "body": "Quand une plate-forme doit être réservée à un équipement lourd, des visiteurs sont invités à attendre ou à prendre la galerie. Les PJ peuvent aider un groupe à suivre un autre chemin, accompagner les travailleurs ou écouter un marchand dont la journée de vente est en jeu. Runa demande ensuite au groupe de raconter où le parcours a cessé d’être commode."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-014-MAQUETTES",
+    "AUBE-014-SEUILS",
+    "AUBE-014-P-RUNA",
+    "AUBE-015-TROIS-TOURS",
+    "AUBE-015-MAISONS",
+    "AUBE-015-P-SERENA"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Illustration d’ambiance pour La Haute-Marche — les ascenseurs et la galerie du ciel",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "locality"
+  }
+}

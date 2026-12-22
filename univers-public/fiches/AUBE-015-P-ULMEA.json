@@ -1,0 +1,52 @@
+{
+  "id": "AUBE-015-P-ULMEA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Ulméa des Pluies grises — rectrice du Nord",
+  "description": "Elfe de Brume-Pâle, Ulméa a étudié les récits de chantier avant d’enseigner le droit des ouvrages. Elle garde les lettres de ceux qui lui ont écrit après être rentrés chez eux.",
+  "introduction": "Elfe de Brume-Pâle, Ulméa a étudié les récits de chantier avant d’enseigner le droit des ouvrages. Elle garde les lettres de ceux qui lui ont écrit après être rentrés chez eux.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Le client a remercié l’équipe. Maintenant, lisons ce qu’il écrit après son premier hiver. » Elle parle avec douceur et pose ses questions dans l’ordre où l’on espère qu’elle les oubliera."
+    },
+    {
+      "title": "Son bureau",
+      "body": "Les rayonnages contiennent des mémoires reliés avec des chutes de cuir, des maquettes ébréchées et des enveloppes ouvertes au couteau. Une lettre restée sans réponse trône sur son pupitre. Elle vient d’un ancien élève qui a quitté la ville avant d’achever ses études."
+    },
+    {
+      "title": "La promesse du Collège",
+      "body": "Ulméa soutient l’enseignement de l’enchantement appliqué. Elle veut que les futurs maîtres connaissent les personnes qui utiliseront leurs œuvres. Elle réserve une part des résidences aux élèves envoyés par de petites communes et cherche comment payer le séjour de leurs proches."
+    },
+    {
+      "title": "Ses relations",
+      "body": "Deyra lui apporte les difficultés des installations réelles. Runa défend le temps nécessaire à l’essai des maisons. Osren voudrait remplir la saison de démonstrations spectaculaires. Ulméa accepte de présenter de grandes œuvres si les écoles peuvent aussi montrer ce qu’elles ont dû reprendre."
+    },
+    {
+      "title": "La rencontrer",
+      "body": "Elle demande aux PJ de porter une réponse à un ancien étudiant ou de visiter une commande avant l’arrivée d’une délégation. Une relation de confiance ouvre l’accès à une bibliothèque, à une introduction ou à un cycle de formation conforme aux règles de progression de la table."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-TROIS-TOURS",
+    "AUBE-015-POLITIQUE",
+    "AUBE-015-P-DEYRA",
+    "AUBE-014-P-RUNA"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Ulméa des Pluies grises — rectrice du Nord",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-015-Q-FEU",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "aventures",
+  "name": "Le convoi des premiers feux",
+  "description": "Une mission d’hiver pour des aventuriers de niveaux 2 à 4, à adapter au groupe. Une livraison de combustible et de pièces doit rejoindre Aubegrise pendant la semaine des réceptions.",
+  "introduction": "Une mission d’hiver pour des aventuriers de niveaux 2 à 4, à adapter au groupe. Une livraison de combustible et de pièces doit rejoindre Aubegrise pendant la semaine des réceptions.",
+  "sections": [
+    {
+      "title": "Le départ",
+      "body": "Deyra attend des pièces, plusieurs pensions attendent du combustible et les voituriers réclament une réponse sur l’escorte. Un service militaire peut prêter une équipe pour une partie de la mission. Les PJ conviennent de leur tâche, des personnes qui voyagent avec eux et de la façon dont on donnera des nouvelles en cas de retard."
+    },
+    {
+      "title": "Trois étapes à jouer",
+      "body": "Le groupe commence par rencontrer les familles et les ateliers destinataires. Il rejoint ensuite le chargement sur un trajet choisi avec les guides de la table. Enfin, il participe à l’arrivée et entend les attentes des différents quartiers. Des messages transmis par des voyageurs ou un relais connu permettent aussi de retrouver la livraison."
+    },
+    {
+      "title": "L’opposition",
+      "body": "Le MJ peut choisir une difficulté de transport, une rupture de contrat ou des pillards qui veulent emporter une part du chargement. Pour un combat, le groupe protège les voituriers, garde les bêtes ensemble et cherche à conserver assez de moyens pour repartir. Préparer les profils, le nombre d’adversaires et les difficultés avec le Studio 5d6 selon la compagnie. Des négociations ou un repli accompagné peuvent changer la scène."
+    },
+    {
+      "title": "La décision d’arrivée",
+      "body": "Un salon de réception a payé pour être livré avant les autres. Une pension abrite des familles qui ont besoin d’une pièce chauffée. Les organisateurs peuvent déplacer un repas, louer une autre salle ou accepter une livraison réduite. Demander aux PJ d’expliquer leur proposition à Deyra et aux personnes concernées."
+    },
+    {
+      "title": "Après la mission",
+      "body": "Les honoraires d’escorte sont convenus avant le départ. Deyra peut proposer une visite d’atelier, les voituriers une place dans un prochain convoi et les pensionnaires un repas de retrouvailles. Garder le nom de la personne qui a cédé une part de sa commande."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-CONTRATS",
+    "AUBE-015-CHAUFFE",
+    "AUBE-015-P-DEYRA",
+    "AUBE-015-P-BORVANN",
+    "AUBE-014-ACCUEIL",
+    "AUBE-014-ECONOMIE"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Le convoi des premiers feux",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-015-COLLEGE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Le Collège des Veines claires — l’enchantement des ouvrages",
+  "description": "Dans la tour la plus basse, les élèves portent leurs travaux à la main jusqu’au jury. On estime qu’une présentation commence dès la porte de l’atelier.",
+  "introduction": "Dans la tour la plus basse, les élèves portent leurs travaux à la main jusqu’au jury. On estime qu’une présentation commence dès la porte de l’atelier.",
+  "sections": [
+    {
+      "title": "Une nouvelle maison d’étude",
+      "body": "Le Collège est rattaché à la grande université du Nord. Il complète le droit, l’administration, l’urbanisme et l’histoire par une formation professionnelle à l’enchantement appliqué. Forgeciel lui envoie des équipes pour les travaux sur les matériaux, les assemblages et la répartition des charges. Les élèves étudient les réalisations qui fonctionnent dans les quartiers."
+    },
+    {
+      "title": "Les veines claires",
+      "body": "Des fils de verre traversent les modèles de démonstration. Ils rendent visibles les chemins que les concepteurs ont prévus pour les efforts et les pièces mobiles. Les ateliers confrontent ensuite ces modèles à des matériaux réels. La mémoire d’usure et la répartition dynamique étudiées à Forgeciel servent de socle aux travaux. L’ouvrage doit garder une structure viable et des pièces remplaçables."
+    },
+    {
+      "title": "Le mémoire des mains ordinaires",
+      "body": "Un diplômant remet un ouvrage, son carnet de mise en service et le témoignage des personnes qui s’en servent. Le jury demande qui peut l’activer, qui sait le réparer et ce qu’il devient quand son enchantement est épuisé. Les temps de travail, consommables et besoins d’énergie figurent dans le devis adressé au client."
+    },
+    {
+      "title": "Les commandes d’hiver",
+      "body": "Les pensions demandent des vantaux moins lourds à manœuvrer. Les théâtres cherchent à déplacer leurs décors avec de petits équipages. Les transporteurs veulent charger les objets encombrants sans vider toute leur voiture. Les contrats de recherche prévoient le crédit des contributeurs et le droit de reprendre une amélioration, selon les licences convenues."
+    },
+    {
+      "title": "Une place pour les PJ",
+      "body": "Un praticien peut étudier au Collège après examen de son savoir. Une compagnie peut être rémunérée pour essayer une commande, accompagner ses installateurs ou retrouver un fournisseur. La rectrice demande parfois une présentation publique de l’échec le plus instructif du semestre. Les compétences et effets chiffrés se règlent avec le système de la table."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-014-UNIVERSITE",
+    "AUBE-008-ARCANOTECH",
+    "AUBE-008-LICENCES",
+    "AUBE-008-INSTITUT",
+    "AUBE-015-TROIS-TOURS",
+    "AUBE-015-P-ULMEA",
+    "AUBE-015-P-DEYRA"
+  ],
+  "art": {
+    "src": "./media/archives/savoirs-entrecroises.webp",
+    "alt": "Illustration d’ambiance pour Le Collège des Veines claires — l’enchantement des ouvrages",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

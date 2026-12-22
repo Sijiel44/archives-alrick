@@ -26,6 +26,10 @@
     {
       "title": "Entrer dans une partie",
       "body": "Les PJ peuvent être engagés comme habitants d’essai, témoins d’une pratique étrangère ou accompagnateurs d’une tournée. Une bonne relation ouvre l’accès à des cours publics et à un maître de stage. La progression des personnages suit les règles de la table."
+    },
+    {
+      "title": "Le Collège des Veines claires",
+      "body": "Une maison de formation professionnelle approfondit l’enchantement appliqué aux ouvrages. La rectrice Ulméa des Pluies grises travaille avec Forgeciel, les ateliers locaux et les maîtres de la semaine habitée. Les collections de maquettes et de mémoires se visitent aux Trois Tours."
     }
   ],
   "links": [
@@ -37,7 +41,10 @@
     "AUBE-014-LANGUES",
     "AUBE-014-MEMOIRE",
     "AUBE-003-EDUCATION",
-    "AUBE-013-BORDECIEL"
+    "AUBE-013-BORDECIEL",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-TROIS-TOURS",
+    "AUBE-015-P-ULMEA"
   ],
   "art": {
     "src": "./media/saisons/bibliotheque-hiver.webp",
@@ -50,5 +57,5 @@
     "type": "lore",
     "region": "AUBE-004-NORD"
   },
-  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes. Complément contemporain AUBE-015 du 21 décembre 2026."
 }

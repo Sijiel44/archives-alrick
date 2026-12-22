@@ -1,0 +1,55 @@
+{
+  "id": "AUBE-015-DEFENSE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les Veilles septentrionales — la défense commune du Nord",
+  "description": "Dans la cour de la garnison, les soldats présentent les bannières prêtées par les villes partenaires. Sur chacune, une pièce de tissu rappelle un équipage qui a pu rentrer.",
+  "introduction": "Dans la cour de la garnison, les soldats présentent les bannières prêtées par les villes partenaires. Sur chacune, une pièce de tissu rappelle un équipage qui a pu rentrer.",
+  "sections": [
+    {
+      "title": "La mission du commandement",
+      "body": "Le commandement des Veilles septentrionales coordonne les forces qui lui sont confiées pour la défense commune, l’accompagnement de missions et la préparation des relèves. Aubegrise accueille son état-major régional et les services qui reçoivent les unités de passage. La Couronne demeure l’autorité nationale de défense selon les compétences communes. Les institutions territoriales apportent les concours prévus par les chartes."
+    },
+    {
+      "title": "Le travail des saisons calmes",
+      "body": "Les équipes inspectent leur matériel avec les ateliers, préparent les voyages, accueillent les vétérans et échangent leurs récits d’expérience avec les nouvelles recrues. Des unités peuvent être éloignées plusieurs mois. Les familles suivent les annonces de retour et cherchent des logements dont le bail supporte l’absence."
+    },
+    {
+      "title": "Les liens avec Keldrun",
+      "body": "L’Académie de Keldrun reçoit des cadres en formation. Les officiers du Nord y apportent leurs expériences d’hiver et de coopération entre unités de plusieurs territoires. Au retour, des journées communes réunissent militaires, guides et services civils autour de leurs responsabilités respectives."
+    },
+    {
+      "title": "La coopération avec les secours",
+      "body": "Les Veilleurs de galerie gardent leurs services d’accueil et la garde civile ses enquêtes. Des transports militaires ou des équipes de génie peuvent apporter une aide demandée par l’autorité compétente. Borvann veut que les habitants sachent qui répond à leur demande et à qui s’adresser après le départ de l’unité."
+    },
+    {
+      "title": "Une place dans l’aventure",
+      "body": "Les PJ peuvent accompagner un courrier, chercher une équipe dont les nouvelles tardent ou tenir un engagement auprès de familles de soldats. Pour un affrontement, l’officier leur confie une mission définie avec le groupe. Le niveau et les moyens de l’opposition se préparent dans le Studio selon les règles 5d6 de la table."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-P-BORVANN",
+    "AUBE-015-COMPAGNIES",
+    "AUBE-015-GARNISON",
+    "AUBE-002-SECURITE",
+    "AUBE-009-DEFENSE",
+    "AUBE-009-ACADEMIE",
+    "AUBE-014-GARDE",
+    "AUBE-002-CHARTES"
+  ],
+  "art": {
+    "src": "./media/cultures/serments-de-pierre.webp",
+    "alt": "Illustration d’ambiance pour Les Veilles septentrionales — la défense commune du Nord",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

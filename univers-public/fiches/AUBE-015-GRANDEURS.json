@@ -1,0 +1,56 @@
+{
+  "id": "AUBE-015-GRANDEURS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Aubegrise — les tours de cuivre et les feux de l’hiver",
+  "description": "À la nuit tombante, trois couronnes de cuivre émergent au-dessus de la brume. Leurs lanternes s’allument l’une après l’autre. Sous les tours, les dernières leçons s’achèvent et la ville accueille les équipages venus pour la foire.",
+  "introduction": "À la nuit tombante, trois couronnes de cuivre émergent au-dessus de la brume. Leurs lanternes s’allument l’une après l’autre. Sous les tours, les dernières leçons s’achèvent et la ville accueille les équipages venus pour la foire.",
+  "sections": [
+    {
+      "title": "Une capitale que l’on vient étudier",
+      "body": "On vient à Aubegrise pour comparer des chartes, faire construire une maison, traduire une œuvre ou apprendre l’enchantement des ouvrages. Les quartiers de la cité vivent des visiteurs, de leurs commandes et de leurs questions. Au premier regard, les Trois Tours affirment cette ambition. À leur pied, un atelier peut consacrer une semaine à refaire la prise d’un bol pour une seule personne."
+    },
+    {
+      "title": "Des monuments habités",
+      "body": "La Haute-Marche relie plusieurs galeries publiques par de grands élévateurs. La Nef des Voix accueille les orateurs et les troupes. Aux Trois Tours, les vitres des ateliers restent éclairées bien après le coucher du soleil. Les monuments se visitent, se louent pour des fêtes et réclament chaque année du travail aux métiers de la ville."
+    },
+    {
+      "title": "Qui tient la cité",
+      "body": "Séréna Vauren préside la Maison des Bancs. La rectrice Ulméa dirige l’université. Le commandant Borvann Ardel répond de sa mission septentrionale auprès de la Couronne. Leurs responsabilités se rencontrent lorsqu’une grande foire réclame des logements, une démonstration magique et une escorte pour les convois. Chacun arrive avec ses moyens et ses obligations."
+    },
+    {
+      "title": "Une saison pour les aventuriers",
+      "body": "Pendant la Saison des Maisons ouvertes, les PJ peuvent escorter une délégation, essayer un ouvrage ou défendre un convoi. Les meilleurs contrats laissent une porte ouverte dans la cité. Un apprenti devenu ami, une famille qui les héberge ou un officier qui sait comment ils se comportent sous la neige valent parfois autant que les honoraires."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-CHAUFFE",
+    "AUBE-015-LUMIERES",
+    "AUBE-015-HAUTE-MARCHE",
+    "AUBE-015-TROIS-TOURS",
+    "AUBE-015-NEF-VOIX",
+    "AUBE-015-POLITIQUE",
+    "AUBE-015-MAISONS",
+    "AUBE-015-DEFENSE",
+    "AUBE-015-GARNISON",
+    "AUBE-015-COMPAGNIES",
+    "AUBE-015-AMBASSADES",
+    "AUBE-015-FOIRE",
+    "AUBE-015-CONTRATS"
+  ],
+  "art": {
+    "src": "./media/atlas/aubegrise-marches.webp",
+    "alt": "Illustration d’ambiance pour Aubegrise — les tours de cuivre et les feux de l’hiver",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "guide"
+  }
+}

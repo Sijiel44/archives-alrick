@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-015-COMPAGNIES",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Trois compagnies du Nord — la Porte, le Cairn et la Lanterne",
+  "description": "Les recrues apprennent d’abord à reconnaître les gens qui voyagent avec elles. Dans une longue colonne, un cuisinier, un soldat et un soigneur peuvent se retrouver chaque soir à la même table.",
+  "introduction": "Les recrues apprennent d’abord à reconnaître les gens qui voyagent avec elles. Dans une longue colonne, un cuisinier, un soldat et un soigneur peuvent se retrouver chaque soir à la même table.",
+  "sections": [
+    {
+      "title": "La compagnie de la Porte",
+      "body": "Des soldats professionnels assurent la protection des missions qui leur sont confiées et l’accueil des détachements de passage. Lors d’un exercice, les élèves de l’université jouent les habitants venus poser des questions. La compagnie entretient des équipements adaptés aux membres qu’elle recrute et travaille régulièrement avec les ateliers de la ville."
+    },
+    {
+      "title": "La compagnie du Cairn",
+      "body": "Guides, techniciens et équipes de transport travaillent avec elle pendant les missions prévues. Les soldats connaissent le prix d’une bête épuisée et d’une caisse mal répartie. Ils aiment inviter les jeunes apprentis des villages au repas d’étape. Leur tradition veut que le dernier paquet ouvert contienne quelque chose à partager."
+    },
+    {
+      "title": "La compagnie de la Lanterne",
+      "body": "Cette compagnie réunit les personnels affectés à la liaison, au soutien médical de campagne, à l’orientation des équipages et au regroupement des personnes. Elle emploie des professionnels formés à leurs métiers. Pour un transfert vers les soins civils, les responsables se parlent et demandent l’accord des personnes concernées lorsque la situation le permet."
+    },
+    {
+      "title": "Des recrutements mélangés",
+      "body": "Les trois compagnies accueillent plusieurs peuples selon les qualifications et les engagements individuels. Les mêmes soldats peuvent connaître des langues, des histoires familiales et des obligations très différentes. Les grades viennent de leur parcours et de leur nomination. Les bannières servent à reconnaître une unité au milieu des délégations."
+    },
+    {
+      "title": "Pour une scène de groupe",
+      "body": "Pendant un exercice, confier aux PJ un paquet fragile, des voyageurs à accompagner et une décision à rapporter. La Porte peut ouvrir la route, le Cairn aider au transport et la Lanterne accueillir à l’arrivée. Les aventuriers choisissent leur manière de travailler avec ces interlocuteurs."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-DEFENSE",
+    "AUBE-015-GARNISON",
+    "AUBE-015-P-BORVANN",
+    "AUBE-015-Q-BANNIERE",
+    "AUBE-003-NORD",
+    "AUBE-009-ACADEMIE"
+  ],
+  "art": {
+    "src": "./media/saisons/pont-hiver.webp",
+    "alt": "Illustration d’ambiance pour Trois compagnies du Nord — la Porte, le Cairn et la Lanterne",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

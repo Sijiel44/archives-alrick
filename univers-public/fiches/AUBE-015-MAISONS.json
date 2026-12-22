@@ -1,0 +1,54 @@
+{
+  "id": "AUBE-015-MAISONS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "factions",
+  "name": "Les maisons influentes — Vauren, Faneval et Brumevaux",
+  "description": "Dans les invitations d’Aubegrise, le nom d’une maison peut désigner une famille, ses associés et plusieurs ateliers. Le menu est souvent un meilleur indice de la personne qui reçoit que l’emblème sur la porte.",
+  "introduction": "Dans les invitations d’Aubegrise, le nom d’une maison peut désigner une famille, ses associés et plusieurs ateliers. Le menu est souvent un meilleur indice de la personne qui reçoit que l’emblème sur la porte.",
+  "sections": [
+    {
+      "title": "La maison Vauren",
+      "body": "Elle s’est développée autour du fret et des équipements de montée. Aujourd’hui, plusieurs parents de Séréna détiennent des parts dans des entreprises de service. Sa sœur Aude dirige une société de location de plates-formes. Leurs intérêts sont déclarés lors des marchés publics concernés. La première déléguée se retire de ces dossiers. Les voisins savent que les deux sœurs s’accordent mieux autour d’une vieille machine qu’à la table des fêtes."
+    },
+    {
+      "title": "La maison Faneval",
+      "body": "Ses membres travaillent dans le textile, la réception et le spectacle. Osren en a fait une maison d’accueil pour les artistes étrangers. Les revenus des salons paient une partie des tournées, des résidences et des apprentissages. Des parents préféreraient développer des séjours de grand prix. Les couturières demandent surtout une programmation qui leur donne du travail toute l’année."
+    },
+    {
+      "title": "La maison Brumevaux",
+      "body": "C’est une maison d’associés issue du commerce de marchandises et des avances aux petits ateliers. Ses parts peuvent appartenir à des personnes de plusieurs familles et origines. Velin Brumevaux reçoit les artisans avant les grandes commandes. Il aime les projets qui ont déjà des clients. Les compagnons d’un atelier peuvent lui préférer un prêt collectif obtenu auprès d’une caisse de métier."
+    },
+    {
+      "title": "Les influences que l’on voit moins",
+      "body": "Les maîtres qui recommandent des élèves, les propriétaires qui logent des délégations et les cuisines qui donnent crédit aux ouvriers ont leur propre pouvoir. Haldren et Yrvenne peuvent faire entendre une question que les grandes maisons avaient laissée hors de leurs invitations. Les trois maisons présentées ici partagent la ville avec beaucoup d’autres activités et voix locales."
+    },
+    {
+      "title": "Une alliance pour une saison",
+      "body": "Pour la foire, Faneval loue une partie des salons, Brumevaux avance la fabrication de plusieurs stands et un atelier lié aux Vauren soumissionne pour leur transport. Une compagnie engagée par l’un découvre vite que ses comptes rendus intéressent les deux autres. Elle peut gagner plusieurs contacts ou perdre la confiance d’un quartier."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-P-SERENA",
+    "AUBE-015-P-OSREN",
+    "AUBE-015-P-VELIN",
+    "AUBE-015-FOIRE",
+    "AUBE-015-HAUTE-MARCHE",
+    "AUBE-014-P-HAL",
+    "AUBE-013-P-AUBEGRISE"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Illustration d’ambiance pour Les maisons influentes — Vauren, Faneval et Brumevaux",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

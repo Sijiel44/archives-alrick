@@ -26,6 +26,10 @@
     {
       "title": "Quand la neige tarde",
       "body": "Une saison douce allège les dépenses de chauffe mais raccourcit les séjours. Les logeurs endettés cherchent d’autres clients, les vendeurs de bois gardent du stock et les étudiants retrouvent des chambres. Une même nouvelle fait donc monter des chants dans une rue et fermer les volets dans la suivante."
+    },
+    {
+      "title": "Les marchés de la saison",
+      "body": "Les maisons Vauren, Faneval et Brumevaux participent aux commandes et séjours selon leurs activités. La Saison des Maisons ouvertes attire des acheteurs d’études, d’ouvrages et de spectacles. Le carnet des maisons de chauffe aide à comprendre la part des salaires, du combustible et de l’entretien dans le prix d’un séjour."
     }
   ],
   "links": [
@@ -36,7 +40,11 @@
     "AUBE-014-VILLAGES",
     "AUBE-007-ALDHAMMAR",
     "AUBE-002-FINANCES",
-    "AUBE-004-NORD"
+    "AUBE-004-NORD",
+    "AUBE-015-MAISONS",
+    "AUBE-015-CHAUFFE",
+    "AUBE-015-P-VELIN",
+    "AUBE-015-FOIRE"
   ],
   "art": {
     "src": "./media/cultures/balances-des-fleuves.webp",
@@ -49,5 +57,5 @@
     "type": "lore",
     "region": "AUBE-004-NORD"
   },
-  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes."
+  "provenance": "AUBE-014 · Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Appuis publics AUBE-004-AUBEGRISE, AUBE-013-AUBEGRISE, AUBE-013-P-AUBEGRISE et dossiers thématiques liés. Les pistes de jeu restent ouvertes. Complément contemporain AUBE-015 du 21 décembre 2026."
 }

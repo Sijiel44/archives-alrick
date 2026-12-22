@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-015-P-SERENA",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "personnages",
+  "name": "Séréna Vauren — première déléguée des Bancs",
+  "description": "Humaine née aux Arrivées, Séréna a passé sa jeunesse dans les cabines de fret. Elle sait reconnaître une équipe qui attend depuis trop longtemps avant qu’elle n’ouvre la bouche.",
+  "introduction": "Humaine née aux Arrivées, Séréna a passé sa jeunesse dans les cabines de fret. Elle sait reconnaître une équipe qui attend depuis trop longtemps avant qu’elle n’ouvre la bouche.",
+  "sections": [
+    {
+      "title": "Sa voix",
+      "body": "« Donnez-moi le nom de la rue. Je veux savoir qui devra vivre avec notre décision. » Elle écoute d’abord les personnes qui ont préparé la salle et relit volontiers une estimation de frais pendant le repas."
+    },
+    {
+      "title": "Un parcours de quartier",
+      "body": "Ancienne administratrice d’un service de transport, elle est devenue déléguée des Arrivées puis première déléguée de la cité. Elle conserve une petite maison dans son quartier et une table au Temps perdu. Les interprètes savent qu’elle préfère une question précise à un long compliment."
+    },
+    {
+      "title": "Ce qu’elle veut réussir",
+      "body": "Elle veut financer un accueil d’hiver durable, des logements pour les travailleurs et l’entretien de la Haute-Marche. La foire doit apporter des contrats à la ville. Elle craint qu’une dépense consacrée aux visiteurs ne se traduise par un départ supplémentaire de famille au dégel."
+    },
+    {
+      "title": "Ses proches et ses contradicteurs",
+      "body": "Sa sœur Aude dirige une entreprise liée aux équipements de montée. Séréna déclare ce lien et se retire des marchés concernés. Yrvenne demande des chambres à l’année. Velin veut des garanties avant d’avancer l’argent. Maëlde lui rappelle les demandes que les cérémonies ont fait attendre."
+    },
+    {
+      "title": "La rencontrer",
+      "body": "Les PJ la trouvent à une table où l’on sert déjà le dessert à la délégation. Elle vient de recevoir une plainte des porteurs. Elle peut offrir une audience, une mission rémunérée ou l’appui d’un service. Lorsqu’elle promet une réponse, elle fait écrire devant eux la date à laquelle ils reviendront."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-POLITIQUE",
+    "AUBE-015-MAISONS",
+    "AUBE-015-CHAUFFE",
+    "AUBE-015-P-VELIN",
+    "AUBE-013-P-AUBEGRISE",
+    "AUBE-014-P-MAEL"
+  ],
+  "art": {
+    "src": "./media/archives/chemins-et-gens.webp",
+    "alt": "Illustration d’ambiance pour Séréna Vauren — première déléguée des Bancs",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "lore"
+  }
+}

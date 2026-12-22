@@ -1,0 +1,53 @@
+{
+  "id": "AUBE-015-TROIS-TOURS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "atlas",
+  "name": "Les Trois Tours — le cuivre, le verre et les noms",
+  "description": "Sous la neige, les toits de cuivre prennent une teinte presque noire. À l’approche du soir, les lanternes de chaque couronne se reflètent dans les verrières voisines.",
+  "introduction": "Sous la neige, les toits de cuivre prennent une teinte presque noire. À l’approche du soir, les lanternes de chaque couronne se reflètent dans les verrières voisines.",
+  "sections": [
+    {
+      "title": "La tour du Cuivre",
+      "body": "Elle abrite le Collège des Veines claires et ses salles d’essai. Le grand escalier entoure un vide où l’on présente les assemblages de plusieurs étages. Les cours les plus fréquentés ont lieu en bas. Une passerelle permet de voir les travaux suspendus à hauteur de leurs attaches, en compagnie d’un maître d’atelier."
+    },
+    {
+      "title": "La tour du Verre",
+      "body": "Les collections de maquettes et les salles de lecture reçoivent la lumière des verrières. Un balcon intérieur permet de comparer les modèles sans les déplacer. Les artistes louent la salle haute pour des concerts de jour. On y entend la pluie avant de l’apercevoir."
+    },
+    {
+      "title": "La tour des Noms",
+      "body": "On y consulte des copies des chartes, des témoignages, des lexiques et les mémoires de chantier déposés par les communes. Les documents confidentiels ont leurs salles de consultation. Le public parcourt un grand mur de plaques renouvelables. Chaque nouvelle œuvre y prend place avec les noms des équipes qui l’ont rendue possible."
+    },
+    {
+      "title": "Les couronnes au crépuscule",
+      "body": "Les lanternes se mettent en service à l’heure annoncée sur les places. Les habitants reconnaissent ainsi le début des conférences du soir. Un spectateur peut les voir depuis une pension et décider de monter. Pendant la foire, une des tours reçoit les dessins des enfants du quartier."
+    },
+    {
+      "title": "Une page qui attend",
+      "body": "Une commande présentée à la tour des Noms porte la signature d’un grand maître, suivie d’un espace vide. Une ouvrière demande aux PJ de retrouver les ateliers qui avaient promis d’y inscrire leurs apprentis. Ils peuvent préparer une lecture publique, chercher les témoins ou convaincre le maître de rouvrir sa liste."
+    }
+  ],
+  "links": [
+    "AUBE-013-AUBEGRISE",
+    "AUBE-015-GRANDEURS",
+    "AUBE-015-COLLEGE",
+    "AUBE-015-HAUTE-MARCHE",
+    "AUBE-015-NEF-VOIX",
+    "AUBE-015-P-ULMEA",
+    "AUBE-015-Q-NOMS",
+    "AUBE-014-MEMOIRE"
+  ],
+  "art": {
+    "src": "./media/saisons/bibliotheque-hiver.webp",
+    "alt": "Illustration d’ambiance pour Les Trois Tours — le cuivre, le verre et les noms",
+    "credit": "Collection publique des Chroniques. Évocation thématique des lieux et des activités, sans portrait individuel ni plan de la cité."
+  },
+  "provenance": "AUBE-015, 21 décembre 2026. Création contemporaine des Chroniques, environ cinq siècles après L’Odyssée. Socle consulté AUBE-013-AUBEGRISE, AUBE-014 et dossiers publics de Forgeciel, Keldrun et des institutions liés à cette fiche. Personnalités et institutions locales originales. Les scènes proposées attendent les décisions de la table.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "region": "AUBE-004-NORD",
+    "type": "locality"
+  }
+}
