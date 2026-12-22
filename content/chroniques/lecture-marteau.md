@@ -48,7 +48,7 @@ Vaëra se tut un instant.
 
 Derrière eux, Haldrek avait déjà repris l’entraînement au marteau.
 
-*Fin du deuxième cycle. La reconnaissance du Nord reste à décider. Le prochain épisode disponible dans le lecteur reprend bien plus tard, en CB31.*
+*Fin du deuxième cycle. La reconnaissance du Nord reste à décider. Le volume III reprend sur la route des Montagnes de l’Aube.*
 
 ---
 

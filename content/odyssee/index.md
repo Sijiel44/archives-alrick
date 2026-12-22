@@ -46,7 +46,21 @@ Ces vingt et un épisodes suivent une sélection de scènes de Campagne Brut 2. 
 - **Famille et mémoire** · [[chroniques/lecture-terrasses|Sur les terrasses du Sud]] · [[chroniques/lecture-marges|Dans la bibliothèque]] · [[chroniques/lecture-retour-possible|Les cartes et les foyers]]
 - **Le départ** · [[chroniques/lecture-aldren|Dans les bois du Mérien]] · [[chroniques/lecture-maquette|Les projets du Mérien]] · [[chroniques/lecture-appel|La dernière écoute]] · [[chroniques/lecture-marteau|Vers les Montagnes de l’Aube]]
 
-Après CB2, le lecteur passe à CB31. Les séances intermédiaires restent à adapter.
+## Volume III · Ce qui se transmet
+
+Neuf documents, de Campagne Brut 3.1 à 3.9. Les scènes sont une sélection. Cinq dossiers d’événements complètent les récits. L’ordre suit les sources.
+
+- **CB31** · [[chroniques/lecture-beurre|Le couteau à beurre]] · [[chroniques/lecture-gorge|La carte et la roche]] · [[chroniques/lecture-portes|Pour une nuit, le palais]] · [[chroniques/EVT-CB31-SOIREE-COURONNE|La Soirée de la Couronne]]
+- **CB32** · [[chroniques/EVT-CB32-COLLOQUE-ROYAUME|Le colloque du Royaume]] · [[chroniques/lecture-essayage|Revenez dans trois jours]] · [[chroniques/EVT-CB32-JEUX-UNIVERSITAIRES|Les Jeux universitaires]] · [[chroniques/lecture-chevres|Une carte incomplète]]
+- **CB33** · [[chroniques/lecture-parente|Le mot le moins mauvais]] · [[chroniques/lecture-chaises|Encore une chaise]]
+- **CB34** · [[chroniques/lecture-forgeciel|Quelques amis à Forgeciel]] · [[chroniques/lecture-irindra|Est-ce que je peux le garder ?]] · [[chroniques/lecture-crayon|L’histoire d’une main]]
+- **CB35** · [[chroniques/lecture-peche|À la pêche, méthodiquement]] · [[chroniques/lecture-accueil-divin|La liberté de repartir]]
+- **CB36** · [[chroniques/lecture-toiture|Le charpentier de la Couronne]] · [[chroniques/lecture-etagere|La liste de Marek]]
+- **CB37** · [[chroniques/lecture-barre|Le poids du trophée]] · [[chroniques/EVT-CB37-FESTIVAL-METIERS-MER|Le festival des Métiers de la Mer]] · [[chroniques/lecture-skeldvik|La rue entre les tavernes]]
+- **CB38** · [[chroniques/lecture-canard|La boîte du voyageur]] · [[chroniques/lecture-cassian|Ce que voit Cassian]]
+- **CB39** · [[chroniques/lecture-deux-maries|Avant que la salle ne les réclame]] · [[chroniques/EVT-CB39-MARIAGE-EDRIC-MAELYA|Un mariage à Valbrume]] · [[chroniques/lecture-pompe|La pièce de rechange]] · [[chroniques/lecture-aionel|Même pour vous ?]]
+
+Après la question d’Aionel, le prochain passage disponible appartient à CB42.
 
 ## Suivre les aventures
 

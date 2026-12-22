@@ -58,6 +58,7 @@ assert.deepEqual(entries.filter(e=>e.cb==='CB2').map(e=>e.slug),
 const desk=JSON.parse(await readFile(path.join(root,'campagne.json'),'utf8'))
 assert.deepEqual(desk.map(e=>e.slug).sort(),manifest.documents.map(x=>x.toLowerCase().replace(/\.md$/,'')).sort())
 assert(desk.find(e=>e.slug==='chroniques/lecture-aldren').body.includes('Heimdall'))
+assert.deepEqual(entries.filter(e=>/^CB3[1-9]$/.test(e.cb)).map(e=>e.slug),["chroniques/lecture-beurre","chroniques/lecture-gorge","chroniques/lecture-portes","chroniques/evt-cb31-soiree-couronne","chroniques/evt-cb32-colloque-royaume","chroniques/lecture-essayage","chroniques/evt-cb32-jeux-universitaires","chroniques/lecture-chevres","chroniques/lecture-parente","chroniques/lecture-chaises","chroniques/lecture-forgeciel","chroniques/lecture-irindra","chroniques/lecture-crayon","chroniques/lecture-peche","chroniques/lecture-accueil-divin","chroniques/lecture-toiture","chroniques/lecture-etagere","chroniques/lecture-barre","chroniques/evt-cb37-festival-metiers-mer","chroniques/lecture-skeldvik","chroniques/lecture-canard","chroniques/lecture-cassian","chroniques/lecture-deux-maries","chroniques/evt-cb39-mariage-edric-maelya","chroniques/lecture-pompe","chroniques/lecture-aionel"])
 assert.equal(entries[0].slug,'chroniques/lecture-brumefer')
 assert(entries.some(e=>e.slug==='jdr-alrick/cb46-journal'))
 for(const {slug,minutes} of entries){
@@ -66,3 +67,13 @@ for(const {slug,minutes} of entries){
   assert(!text.includes('spoiler-disclosure') && text.includes('campagne.js'),slug)
 }
 console.log('LECTURE_OK',entries.length)
+
+const galleryJS=await readFile(path.join(root,'campagne.js'),'utf8')
+const routes=JSON.parse(galleryJS.match(/const paths=(\{.*\})/)[1])
+const scenes=JSON.parse(galleryJS.match(/const scenes=(\{.*\})/)[1])
+assert.equal(routes.personnages.length,14)
+for(const [slug,,,ids,img] of Object.values(routes).flat()){
+  if(img)await stat(path.join(root,img))
+  if(slug)await stat(path.join(root,slug+'.html'))
+  for(const id of ids.split(' ').filter(Boolean))assert(entries.some(e=>e.slug===scenes[id][0]),id)
+}
