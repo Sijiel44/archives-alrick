@@ -1,0 +1,40 @@
+{
+  "id": "AUBE-002-METIERS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le Conseil des Métiers et des Savoirs",
+  "description": "Mineurs, ouvriers, cultivateurs, transporteurs, artisans, guérisseurs, chercheurs et enseignants participent à la conduite des sujets qui touchent le travail et le savoir. La prospérité nationale dépend de leurs compétences.",
+  "introduction": "Mineurs, ouvriers, cultivateurs, transporteurs, artisans, guérisseurs, chercheurs et enseignants participent à la conduite des sujets qui touchent le travail et le savoir. La prospérité nationale dépend de leurs compétences.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "Mineurs, ouvriers, cultivateurs, transporteurs, artisans, guérisseurs, chercheurs et enseignants participent à la conduite des sujets qui touchent le travail et le savoir. La prospérité nationale dépend de leurs compétences."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "L’institution est issue des délibérations de CB32. Dans les Chroniques, elle instruit formation, normes de fabrication, conditions de travail, certification, recherche et innovation. Une entreprise, une guilde ou une université ne parle pas nécessairement pour toute une profession. Les intérêts des travailleurs, apprentis, indépendants et usagers sont entendus ; un expert déclare ses intérêts dans le dossier. Les normes communes n’interdisent pas les traditions techniques locales lorsqu’elles satisfont les mêmes exigences de sécurité."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "Un nouveau dispositif runique pourrait diminuer la pénibilité dans les forges. Le Conseil doit entendre les utilisateurs, fabricants et chercheurs avant de recommander un usage. Aucun nouvel effet magique ni règle 5d6 n’est créé."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "REG-MDA-003",
+    "AUBE-002-GRAND-CONSEIL",
+    "AUBE-002-PROSPERITE"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et transmission des savoirs",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

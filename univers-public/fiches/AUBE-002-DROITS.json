@@ -1,0 +1,40 @@
+{
+  "id": "AUBE-002-DROITS",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Citoyenneté, libertés et égalité des habitants",
+  "description": "La citoyenneté du royaume ne se confond pas avec une appartenance naine, un titre de noblesse ou une religion. L’héritage nain est communément reconnu, sans constituer une condition de dignité.",
+  "introduction": "La citoyenneté du royaume ne se confond pas avec une appartenance naine, un titre de noblesse ou une religion. L’héritage nain est communément reconnu, sans constituer une condition de dignité.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "La citoyenneté du royaume ne se confond pas avec une appartenance naine, un titre de noblesse ou une religion. L’héritage nain est communément reconnu, sans constituer une condition de dignité."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "Orientations contemporaines retenues : égalité civile, liberté de conscience, accès à la justice et aux services, protection de l’identité culturelle, droit de critique et de saisine. Les habitants de plusieurs ascendances n’ont pas à choisir une seule identité pour accéder à un métier ou une responsabilité. Des aménagements liés aux langues, tailles, physiologies et rythmes de vie rendent les droits effectifs. Les modalités de citoyenneté, résidence et naturalisation doivent être définies dans le prochain lot social ; aucun droit biologique ou capacité 5d6 nouveau n’est créé."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "Une personne née dans une famille mixte sollicite une formation, un logement ou un mandat local. Une administration doit évaluer les critères utiles à la demande, non présumer ses capacités à partir de son origine."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-PEUPLES",
+    "AUBE-002-JUSTICE",
+    "AUBE-002-DIVERSITE"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée réunie pour délibérer",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

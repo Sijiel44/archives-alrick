@@ -1,0 +1,40 @@
+{
+  "id": "AUBE-002-ADMINISTRATION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Une administration commune au service de plusieurs autorités",
+  "description": "Les habitants ne devraient pas devoir recommencer leurs démarches chaque fois qu’un service change de ressort territorial. Le royaume s’est construit autour de cadres administratifs compatibles.",
+  "introduction": "Les habitants ne devraient pas devoir recommencer leurs démarches chaque fois qu’un service change de ressort territorial. Le royaume s’est construit autour de cadres administratifs compatibles.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "Les habitants ne devraient pas devoir recommencer leurs démarches chaque fois qu’un service change de ressort territorial. Le royaume s’est construit autour de cadres administratifs compatibles."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "CB32 distingue l’autorité administrative, la Couronne, de l’autorité de compétence, celle qui a décidé. Les Chroniques prolongent ce principe : archives, statistiques, recrutement, secours, travaux, services de santé et d’éducation utilisent des méthodes communes, tout en respectant les administrations propres garanties par les chartes. Les agents rendent compte à l’autorité compétente. Une contradiction suspend seulement la part du service touchée et déclenche un arbitrage ; les prestations possibles continuent."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "Dans un district, une autorité finance une école mais deux services contestent la maintenance. Les PJ peuvent identifier les responsabilités, retrouver l’acte d’origine et proposer une continuité de service, plutôt que résoudre l’affaire par une faveur royale."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-COURONNE",
+    "AUBE-002-JUSTICE",
+    "AUBE-002-FINANCES"
+  ],
+  "art": {
+    "src": "./media/cultures/memoires-vivantes.webp",
+    "alt": "Bibliothèque et transmission des savoirs",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}

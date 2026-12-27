@@ -1,0 +1,40 @@
+{
+  "id": "AUBE-002-SAISINE",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le droit de saisine et la voix des habitants",
+  "description": "Une proposition née dans une auberge, un atelier ou une assemblée de village peut atteindre les autorités nationales sans que son auteur doive disposer d’un siège permanent.",
+  "introduction": "Une proposition née dans une auberge, un atelier ou une assemblée de village peut atteindre les autorités nationales sans que son auteur doive disposer d’un siège permanent.",
+  "sections": [
+    {
+      "title": "La place de l’institution",
+      "body": "Une proposition née dans une auberge, un atelier ou une assemblée de village peut atteindre les autorités nationales sans que son auteur doive disposer d’un siège permanent."
+    },
+    {
+      "title": "Héritage et fonctionnement contemporain",
+      "body": "La chaîne issue du Colloque et associée à Caelvar distingue saisir, instruire, décider, contrôler et réviser. Le modèle historique prévoit inscription et réponse administrative, examen obligatoire par un Conseil, puis Grand Conseil ou exceptionnellement Couronne lorsque les conditions sont remplies. Dans les Chroniques, les guichets locaux et les relais de traduction aident à déposer une demande, à retrouver son état et à comprendre la réponse. Un refus doit être motivé. Les seuils de soutiens et délais légaux ne sont pas chiffrés."
+    },
+    {
+      "title": "Dans les Chroniques et à la table",
+      "body": "Un groupe de mineurs et de familles constate que les horaires de transport empêchent l’accès à une formation. Les PJ collectent les témoignages, distinguent intérêt individuel et problème commun, puis présentent plusieurs solutions. Une pétition ne vaut pas adoption automatique."
+    }
+  ],
+  "links": [
+    "AUBE-002-INSTITUTIONS",
+    "AUBE-002-COMMUNES",
+    "AUBE-002-GRAND-CONSEIL",
+    "AUBE-002-REVISION"
+  ],
+  "art": {
+    "src": "./media/couronnes/assemblee-des-droits.webp",
+    "alt": "Assemblée réunie pour délibérer",
+    "credit": "Illustration d’ambiance publique existante du Site Chroniques."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée. Développement AUBE-002 du 13 décembre 2026, orientations du créateur ; sources consultées : CB3.2 p.14–44 et 160–168 (Conseils, saisine, administration), INST-CB32-CONSEILS-ROYAUME (CB32 P00266–00918, P03429–03710), CB3.5 p.1073–1074 (états des négociations), CB3.6 p.313–314 et Atlas V02 v1.7, XXII (clôture, ratifications, doctrine fiscale), Atlas V02 v1.8 (institutions et Sept Cités). Les développements contemporains ne sont pas des scènes jouées ; modalités chiffrées et titulaires non documentés restent ouverts.",
+  "geographie": {
+    "territoire": "montagnes-de-laube",
+    "nomTerritoire": "Royaume des Montagnes de l’Aube",
+    "type": "lore"
+  }
+}
