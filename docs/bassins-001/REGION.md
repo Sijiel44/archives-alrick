@@ -1,0 +1,7 @@
+# Démographie et filières
+
+Hypothèse de 340 000 habitants permanents : Pontelier 155 000, couronne 25 000, Ressenne 28 000, Trois-Moulins 6 500, Verranne 19 000, Rivegran 8 500, Ferroue 4 200, autres villages et fermes 93 800. Total 340 000. Les établissements ne sont pas des localités supplémentaires. Pas de frontière, superficie ou implantation métrique. Conserver les codes ORI existants.
+
+Quatre filières : agriculture et alimentation (Rivegran, Trois-Moulins) ; logistique et commerce (Ressenne) ; verrerie et précision (Verranne) ; métal, réparation et mécanique (Ferroue, Pontelier). Pontelier coordonne la recherche et les infrastructures sans monopole industriel. Montagnes de l'Aube : complémentarité des métaux et compétences, non annexion de Forgeciel/Skalor. Côtes lumineuses : pièces, verre, équipements de plaisance selon contrats ; Hautes Terres : remontées assistées et équipements à étudier ; Aurignac : fournitures agricoles, équipements et conservation, pas de volumes établis. Les noms existants restent inchangés, sauf décision ultérieure.
+
+La mémoire de Duchêne reste possible dans cette région, contrairement à la fondation neuve des Hautes Terres. Ne pas inventer d'ancienneté pour un bâtiment particulier. Les communes disposent de services, jardins et logements ; la production ne confisque pas les rives publiques ni l'eau des cultures.
