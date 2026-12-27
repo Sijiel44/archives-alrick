@@ -1,0 +1,59 @@
+{
+  "id": "ESP-FAI-014",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Veine-lueur",
+  "description": "Organisme vermiforme segmenté, long d'un avant-bras, dont les veines lumineuses produisent des impulsions à travers les tissus translucides.",
+  "introduction": "Points lumineux alignés, changement de cadence et parois couvertes de dépôts gélatineux. Les individus se rétractent devant une lumière fixe et cessent d'émettre quand leurs tissus sont desséchés.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-014.webp",
+    "alt": "Ver translucide de la longueur d'un avant-bras, réseau de veines lumineuses dorées et bleues sur une paroi humide.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il se nourrit de micro-organismes des parois humides. Les adultes forment des réseaux de voisinage sans conscience collective. Lorsqu'un prédateur approche, ils synchronisent brièvement leurs émissions lumineuses. Les larves se dispersent dans les écoulements."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Points lumineux alignés, changement de cadence et parois couvertes de dépôts gélatineux. Les individus se rétractent devant une lumière fixe et cessent d'émettre quand leurs tissus sont desséchés."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Éclat de diversion : gêne visuelle proposée, conditionnée à la perception de la lumière et soumise à validation. Contact irritant : attaque physique de référence si manipulé brutalement. Aucun contrôle mental ni étourdissement automatique. Les individus peuvent se replier avant une confrontation."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Colonies denses ou individus isolés, même espèce ; la puissance d'une colonie dépend de l'effectif. Des mineurs prennent les impulsions pour un signal de secours : les PJ doivent distinguer le phénomène des appels humains. Les enveloppes rejetées intéressent l'optique magique."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 6, plage habituelle 6–8, archétype mystique, rôle soutien. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse"
+    ],
+    "habitats": [
+      "souterrain",
+      "confins"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "mystique",
+      "role": "soutien",
+      "niveau": 6,
+      "min": 6,
+      "max": 8
+    }
+  }
+}

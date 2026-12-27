@@ -1,0 +1,62 @@
+{
+  "id": "ESP-FAI-020",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Pisteur des secondes perdues",
+  "description": "Prédateur élancé à quatre pattes, dont les membranes latérales frémissent lorsque de petites perturbations temporelles traversent son milieu. Ses traces paraissent parfois suivre un rythme irrégulier.",
+  "introduction": "Pas entendus à cadence étrange, empreintes interrompues près d'une anomalie, membranes vibrant avant certains déplacements. Ces phénomènes sont des indices à confronter avec des repères physiques, pas des preuves certaines de voyage temporel.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-020.webp",
+    "alt": "Prédateur élancé quadrupède aux membranes latérales translucides, sol de ruine avec traces de pas discontinues, lumière froide.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il chasse les proies qui empruntent des zones où les rythmes locaux sont perturbés. Son alimentation reste matérielle. Des adultes établissent des abris proches de ces zones ; la reproduction est saisonnière dans leur milieu d'origine. Il ne se nourrit pas du temps et ne le commande pas."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Pas entendus à cadence étrange, empreintes interrompues près d'une anomalie, membranes vibrant avant certains déplacements. Ces phénomènes sont des indices à confronter avec des repères physiques, pas des preuves certaines de voyage temporel."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Morsure du guetteur : attaque physique de référence. Anticipation locale : aptitude magique proposée à tester, limitée aux perturbations perceptibles à proximité, sans lecture du futur ni annulation de tours. Un environnement stable réduit son avantage ; la fermeture de l'anomalie ne tue pas l'animal."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Individus plus ou moins sensibles aux perturbations, même espèce. Des voyageurs disparaissent près d'un ancien ouvrage aux horloges discordantes ; évacuer, poser des repères, identifier le prédateur et étudier l'anomalie sont des objectifs distincts. Les membranes de mue intéressent la recherche."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 10, plage habituelle 8–10, archétype mystique, rôle offensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "confins",
+      "souterrain",
+      "habite"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION",
+      "COSMIQUE"
+    ],
+    "profil": {
+      "archetype": "mystique",
+      "role": "offensif",
+      "niveau": 10,
+      "min": 8,
+      "max": 10
+    }
+  }
+}

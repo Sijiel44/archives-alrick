@@ -1,0 +1,60 @@
+{
+  "id": "ESP-FAI-018",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Fend-écume",
+  "description": "Prédateur marin de deux mètres, à corps profilé et nageoires rigides, dont les écailles latérales produisent des sillages pâles lorsqu'il accélère.",
+  "introduction": "Deux sillages convergent vers un banc de poissons, nageoires abîmées sur les proies échouées, petits claquements sous les pontons. L'animal attaque surtout depuis l'eau et n'a aucune raison de poursuivre sur terre.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-018.webp",
+    "alt": "Prédateur aquatique fuselé aux nageoires rigides et écailles nacrées, sillage lumineux discret, eau sombre près de rochers.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il chasse les poissons et petits animaux marins dans les zones où deux courants se rencontrent. Les adultes se reproduisent en eaux abritées ; les jeunes évitent les grandes profondeurs. Il peut suivre une proie à travers une Faille submergée sans contrôler le passage."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Deux sillages convergent vers un banc de poissons, nageoires abîmées sur les proies échouées, petits claquements sous les pontons. L'animal attaque surtout depuis l'eau et n'a aucune raison de poursuivre sur terre."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Percée d'écume : attaque physique de référence à portée de nage. Virage latéral : manœuvre tactique dépendante d'une zone d'eau libre. Aucune noyade automatique ; les règles de déplacement et de secours s'appliquent. Les eaux trop peu profondes limitent sa mobilité."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Juvéniles côtiers et adultes de courant, même espèce. Un bac fluvial est immobilisé après l'apparition d'un individu dans un bassin relié à la mer : sécuriser les traversées et offrir une sortie aquatique. Écailles de mue et nageoires d'animaux morts pour étude."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 9, plage habituelle 7–10, archétype predateur, rôle offensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "aquatique",
+      "littoral"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "predateur",
+      "role": "offensif",
+      "niveau": 9,
+      "min": 7,
+      "max": 10
+    }
+  }
+}

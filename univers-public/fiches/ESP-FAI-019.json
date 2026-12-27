@@ -1,0 +1,61 @@
+{
+  "id": "ESP-FAI-019",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Porte-épines de la brèche",
+  "description": "Animal trapu d'un mètre cinquante, à carapace organique et rangées d'épines creuses rabattables, dont la posture change nettement lorsqu'il se sent menacé.",
+  "introduction": "Épines cassées dans les buissons, sillons de fouille, terre fraîche autour des terriers. Il avertit en secouant sa carapace, se replie puis riposte si l'intrus reste à portée.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-019.webp",
+    "alt": "Animal massif et trapu à carapace organique, rangées d'épines creuses rabattables, terrier au bord d'un chemin forestier.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il consomme graines dures, racines et invertébrés. Il creuse des terriers dans les sols friables et défend sa portée ; plusieurs individus peuvent occuper des terriers voisins. Les épines sont renouvelées progressivement par croissance, pas créées instantanément."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Épines cassées dans les buissons, sillons de fouille, terre fraîche autour des terriers. Il avertit en secouant sa carapace, se replie puis riposte si l'intrus reste à portée."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Heurt d'épines : attaque physique de référence. Posture hérissée : défense proposée, sans réflexion automatique des dégâts. Projection courte d'une épine détachée : aptitude optionnelle à valider, munition limitée et récupération non instantanée. Le ventre reste exposé pendant un retournement."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Adulte protecteur et adulte errant, même espèce. Des terriers menacent un chemin de secours près d'une Faille ; déplacer le balisage et laisser une issue peut suffire. Les épines de mue sont des ressources potentielles, sans recette homologuée."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 10, plage habituelle 8–10, archétype gardien, rôle defensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "foret",
+      "ouvert",
+      "habite"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "gardien",
+      "role": "defensif",
+      "niveau": 10,
+      "min": 8,
+      "max": 10
+    }
+  }
+}

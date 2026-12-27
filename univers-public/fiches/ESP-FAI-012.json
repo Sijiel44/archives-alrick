@@ -1,0 +1,62 @@
+{
+  "id": "ESP-FAI-012",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Aiguille de contreciel",
+  "description": "Animal volant au corps fuselé, de près d'un mètre d'envergure, muni de quatre ailes étroites qui lui permettent de freiner brusquement dans les courants ascendants.",
+  "introduction": "Sifflement aigu suivi d'une ombre étroite, plumes raides fichées dans les sols et petites proies abandonnées sur les rebords. Une attaque est plus probable si un groupe marche sous un nid ou transporte des aliments à découvert.",
+  "provenance": "Création originale BEST-FAI-002, atelier 22.2, 3 décembre 2026 (heure locale). Cadre MON-FAI-02 ; contrat public et moteur M03 sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à Orin. Profil mécanique proposé et aptitudes spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-012.webp",
+    "alt": "Animal volant fuselé à quatre ailes étroites couleur ardoise, long bec aigu, au-dessus d'une corniche rocheuse.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Dans son milieu d'origine, il capture des insectes et de petits animaux portés par des vents irréguliers. Les couples nichent dans les corniches et défendent un espace restreint. La gravité ordinaire ne l'empêche pas de voler, mais réduit ses manœuvres extrêmes."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Sifflement aigu suivi d'une ombre étroite, plumes raides fichées dans les sols et petites proies abandonnées sur les rebords. Une attaque est plus probable si un groupe marche sous un nid ou transporte des aliments à découvert."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Piqué d'aiguille : attaque physique à partir d'une trajectoire dégagée ; pas de dégâts de chute ajoutés sans règle. Freinage inversé : manœuvre narrative pour se désengager si l'espace le permet. Un plafond bas ou un filet adapté réduit sa mobilité ; aucune manipulation générale de la gravité."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Juvéniles aux ailes plus larges, adultes nicheurs et individus migrateurs. Une Faille s'ouvre au-dessus d'un col ; une paire s'installe près d'un refuge. Les PJ peuvent sécuriser le sentier ou déplacer les provisions. Plumes tombées et mues intéressent les artisans."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace locale, niveau de référence 6, plage habituelle 6–8, archétype predateur, rôle offensif. Valeurs générées par M03 ; les attaques physiques de référence utilisent les paramètres du moteur, les aptitudes supplémentaires ne déclenchent aucun effet automatique. Le danger d'une rencontre dépend également des effectifs, de la situation et des objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "ouvert",
+      "montagne",
+      "confins"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION",
+      "COSMIQUE"
+    ],
+    "profil": {
+      "archetype": "predateur",
+      "role": "offensif",
+      "niveau": 6,
+      "min": 6,
+      "max": 8
+    }
+  }
+}
