@@ -1,0 +1,73 @@
+# BASSINS-002.B — Pontelier et sa région, steampunk arcanique
+
+Suite des lots #205–206. Le créateur demande des fiches individuelles, conserve les idées antérieures et établit l'origine ancienne de Pontelier, l'essor industriel et la demeure exceptionnelle offerte par Orin à son ami Brégan. Les noms, chiffres et détails nouveaux sont des propositions de l'atelier. Mandat permanent de publication reconnu, maintien du chantier en prépublication.
+
+- [Pontelier — Capitale de l'ingénierie magique](atlas/pontelier.md) — ORI-CIT-005
+- [Le Cœur des Ponts](quartiers/coeur-ponts.md) — BAS002B-COEUR-PONTS
+- [Les Rives Ouvrières](quartiers/rives-ouvrieres.md) — BAS002B-RIVES-OUVRIERES
+- [Le Quartier des Verrières](quartiers/verrieres.md) — BAS002B-VERRIERES
+- [Le Quartier des Ateliers Réunis](quartiers/ateliers-reunis.md) — BAS002B-ATELIERS-REUNIS
+- [Le Quartier des Écoles](quartiers/ecoles.md) — BAS002B-ECOLES
+- [Le Quartier des Jardins des Canaux](quartiers/jardins-canaux.md) — BAS002B-JARDINS-CANAUX
+- [Les Hautes Terrasses](quartiers/hautes-terrasses.md) — BAS002B-HAUTES-TERRASSES
+- [Les Faubourgs des Roues](quartiers/faubourgs-roues.md) — BAS002B-FAUBOURGS-ROUES
+- [L'Hôtel de la Cité](institutions/hotel-cite.md) — BAS002B-HOTEL-CITE
+- [La Maison des Registres](institutions/maison-registres.md) — BAS002B-MAISON-REGISTRES
+- [La Chambre des Accords Marchands](institutions/accords-marchands.md) — BAS002B-ACCORDS-MARCHANDS
+- [La Maison des Contrôles Techniques](institutions/controles-techniques.md) — BAS002B-CONTROLES-TECHNIQUES
+- [La Bibliothèque des Savoirs Appliqués](institutions/bibliotheque-appliquee.md) — BAS002B-BIBLIOTHEQUE-APPLIQUEE
+- [L'Académie des Dessins et Plans](institutions/academie-dessins.md) — BAS002B-ACADEMIE-DESSINS
+- [Le Grand Hôpital des Rives](institutions/hopital-rives.md) — BAS002B-HOPITAL-RIVES
+- [La Maison des Apprentis](institutions/maison-apprentis.md) — BAS002B-MAISON-APPRENTIS
+- [La Maison des Familles des Métiers](institutions/familles-metiers.md) — BAS002B-FAMILLES-METIERS
+- [Le Bureau des Logements des Compagnons](institutions/logements-compagnons.md) — BAS002B-LOGEMENTS-COMPAGNONS
+- [La Caisse des Ouvrages et Secours des Ateliers](institutions/caisse-ouvrages.md) — BAS002B-CAISSE-OUVRAGES
+- [Le Palais des Expositions](institutions/palais-expositions.md) — BAS002B-PALAIS-EXPOSITIONS
+- [Le Théâtre des Inventions](institutions/theatre-inventions.md) — BAS002B-THEATRE-INVENTIONS
+- [La Maison des Routes et des Ouvrages](institutions/maison-guilde.md) — BAS002B-MAISON-GUILDE
+- [La Maison de Justice de Pontelier](institutions/maison-justice.md) — BAS002B-MAISON-JUSTICE
+- [Les Tramways de Pontelier](infrastructures/tramways.md) — BAS002B-TRAMWAYS
+- [Les Ascenseurs de Quai](infrastructures/ascenseurs-quais.md) — BAS002B-ASCENSEURS-QUAIS
+- [Les Écluses de la Reprise](infrastructures/ecluses.md) — BAS002B-ECLUSES
+- [Le Réseau des Lanternes](infrastructures/reseau-lumiere.md) — BAS002B-RESEAU-LUMIERE
+- [Le Réseau des Chaleurs](infrastructures/reseau-thermique.md) — BAS002B-RESEAU-THERMIQUE
+- [Les Horloges et Signaux de Pontelier](infrastructures/horloges-signaux.md) — BAS002B-HORLOGES-SIGNAUX
+- [La Manufacture Veyrac](manufactures/manufacture-veyrac.md) — BAS002B-MANUFACTURE-VEYRAC
+- [Les Forges de Bellorne](manufactures/forges-bellorne.md) — BAS002B-FORGES-BELLORNE
+- [La Maison Luminelle](manufactures/maison-luminelle.md) — BAS002B-MAISON-LUMINELLE
+- [Les Mécaniques d'Orsel](manufactures/manufacture-orsel.md) — BAS002B-MANUFACTURE-ORSEL
+- [La Maison des Nacelles](manufactures/maison-nacelle.md) — BAS002B-MAISON-NACELLE
+- [Les Foyers Clairs](manufactures/atelier-foyers-clairs.md) — BAS002B-ATELIER-FOYERS-CLAIRS
+- [Ressenne](localites/ressenne.md) — ORI-LOC-007
+- [Verranne](localites/verranne.md) — ORI-LOC-020
+- [Rivegran](localites/rivegran.md) — ORI-LOC-021
+- [Trois-Moulins](localites/trois-moulins.md) — ORI-LOC-008
+- [Ferroue](localites/ferroue.md) — ORI-LOC-022
+- [Néravel](localites/neravel.md) — BAS002B-NERAVEL
+- [Orsanne](localites/orsanne.md) — BAS002B-ORSANNE
+- [Maërel](localites/maerel.md) — BAS002B-MAEREL
+- [La Maison des Courtiers](etablissements/maison-courtiers.md) — BAS002B-MAISON-COURTIERS
+- [La Maison des Lentilles](etablissements/maison-lentilles.md) — BAS002B-MAISON-LENTILLES
+- [Le Comptoir des Récoltes](etablissements/comptoir-recoltes.md) — BAS002B-COMPTOIR-RECOLTES
+- [L'Atelier de la Petite Roue](etablissements/petite-roue.md) — BAS002B-PETITE-ROUE
+- [La Coopérative des Gestes](etablissements/cooperative-gestes.md) — BAS002B-COOPERATIVE-GESTES
+- [Aline Morvant](pnj/aline-morvant.md) — BAS002B-ALINE-MORVANT
+- [Savia Renel](pnj/savia-renel.md) — BAS002B-SAVIA-RENEL
+- [Orian Tessac](pnj/orian-tessac.md) — BAS002B-ORIAN-TESSAC
+- [Alban Veyrac](pnj/alban-veyrac.md) — BAS002B-ALBAN-VEYRAC
+- [Rhéa Bellorne](pnj/rhea-bellorne.md) — BAS002B-RHEA-BELLORNE
+- [Célian Avers](pnj/celian-avers.md) — BAS002B-CELIAN-AVERS
+- [Édren Orsel](pnj/edren-orsel.md) — BAS002B-EDREN-ORSEL
+- [Nahla Verne](pnj/nahla-verne.md) — BAS002B-NAHLA-VERNE
+- [Sélian Maret](pnj/selian-maret.md) — BAS002B-SELIAN-MARET
+- [Naëlle Ferrand](pnj/naelle-ferrand.md) — BAS002B-NAELLE-FERRAND
+- [Maëlys Serrane](pnj/maelys-serrane.md) — BAS002B-MAELYS-SERRANE
+- [Néris Valonne](pnj/neris-valonne.md) — BAS002B-NERIS-VALONNE
+- [Edria Lorn](pnj/edria-lorn.md) — BAS002B-EDRIA-LORN
+- [Brégan — Ami d'Orin et maître des Bâtisseurs](divinites/bregan.md) — BAS002A-BREGAN
+- [Le Domaine des Mille Œuvres — Chef-d'œuvre d'Orin pour Brégan](lieux/domaine-mille-oeuvres.md) — BAS002A-DOMAINE
+- [La Ville aux trois âges](aventures/ville-trois-ages.md) — BAS002B-VILLE-TROIS-AGES
+- [L'Atelier des communes](aventures/atelier-communes.md) — BAS002B-ATELIER-COMMUNES
+- [L'Œuvre offerte](aventures/oeuvre-ami.md) — BAS002B-OEUVRE-AMI
+
+[Organisation régionale](REGION.md) · [Continuité et réconciliation](CONTINUITE.md) · [Sources et recette](RECETTE.md)
