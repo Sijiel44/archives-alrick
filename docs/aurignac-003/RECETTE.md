@@ -1,0 +1,17 @@
+# Sources et recette
+
+## Sources réellement consultées
+- `main@da1562c340b186f473377285238a62dce7240371` : AGENTS.md, CONTRIBUTING.md et CONTRAT_EDITORIAL.md, règles de séparation des publications et maintien des brouillons explicites.
+- AURIGNAC-001_PREPUBLICATION.zip, fiches ORI-CIT-003, PROV-AMA-REG, PROV-AMA-RES, PROV-AUR-FAUNE et TERROIRS_COMPLEMENTS.md : sources locales lues directement.
+- [PR #184](https://github.com/Sijiel44/archives-alrick/pull/184), registre et fiches de lieux déjà examinés ; théâtre et pont réutilisés, pas de nouvelle identité de ville.
+- [PR #188](https://github.com/Sijiel44/archives-alrick/pull/188), RESEAU.md à `f764ed53e8ffffdefe2bfddadccff811c1183f4c` lu ; les personnes et établissements du lot 002 sont des références croisées sans duplication. PR #188 non fusionnée lors du démarrage.
+- [Verrier des clairières](https://github.com/Sijiel44/archives-alrick/blob/603fde12f0469474251cf06c9742f33911369caf/docs/bestiaire/BEST_ER_009_SITES/fiches/BEST-ER-009-051-verrier-des-clairieres.md), [Ronce-pèlerine](https://github.com/Sijiel44/archives-alrick/blob/603fde12f0469474251cf06c9742f33911369caf/docs/bestiaire/BEST_ER_009_SITES/fiches/BEST-ER-009-045-ronce-pelerine.md) et [Sourdine des citernes](https://github.com/Sijiel44/archives-alrick/blob/9d94f5ea4f05e010f727a2158da27d664dbfb9b5/docs/bestiaire/BEST_ER_010_SITES/fiches/BEST-ER-010-054-sourdine-des-citernes.md) : fiches intégrales consultées. ESP-ER-020, 022, 008 lues lors de AURIGNAC-001 ; présence locale non attestée. Source intégrale d'Amassar et Lamassus non retrouvée.
+
+## Recette du paquet
+12 fiches distinctes sous fiches/, chacune publish:false ; 4 documents complémentaires (index, parcours, charte, manifeste) et ce rapport, soit 17 fichiers. Vérifier que les liens relatifs des deux index pointent sur des fichiers existants, que les 12 slugs sont uniques, et que l'arbre de la PR ne touche que docs/aurignac-003/. Les sept lieux précédemment nommés conservent leurs intitulés et leurs liens parents. Recherche de sept noms sur main sans résultat, mais catalogue Sites complet non consulté : absence de doublons globaux non certifiée. Aucun code permanent n'est attribué. Les chiffres du lot 001 restent ajustables, aucun nouveau chiffre de population, coût, distance ou profil. Aucun secret MJ, passage privé détaillé, source de séance ou sauvegarde ajouté.
+
+## Avant toute publication
+Reprendre le lot local 001, les PR #184 et #188 et le catalogue Sites le plus récent ; résoudre les dépendances et les collisions de codes avant attribution d'IDs. Les sept approfondissements doivent être reliés aux parents, et non dupliqués si une fiche existe déjà. Transformer les notices en JSON du format officiel, attribuer la catégorie atlas et rattacher au territoire orinor / région ORI-REG-001. Pour les guides, réutiliser l'architecture de la Bibliothèque. Contrôler les images réelles, les liens et filtres ; lancer npm test et les scripts de publication/contrôle sur une copie du site, puis vérifier une fiche publique seulement après autorisation de déploiement. Aucune fusion ni publication autorisée par ce lot. Tests applicatifs et recette navigateur non exécutés dans ce travail.
+
+## Passation
+Bestiaire : étudier les implantations proposées et obtenir la source Lamassu/Amassar. PNJ : réconcilier les visages du lot 002. Magie : préciser les enchantements seulement si requis pour jouer. Atlas : fixer la géographie et préparer le prochain lot régional après réconciliation des trois lots Aurignac. Aucun mandat externe lancé.
