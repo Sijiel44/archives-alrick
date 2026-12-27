@@ -1,0 +1,2 @@
+# Décompte proposé
+Ville : 450000 (12 quartiers). Couronne : 98000 dans cinq communes, 52000 dans les autres communes, villages et campagnes, total 150 000. District : 600 000. Cinq régions : Orignac/Aurignac 360 000, Côtes 400 000, Hautes Terres 220 000, Bassins 340 000, Marches 280 000 = 1 600 000 hors district. Royaume : 2 200 000. Hypothèse de décompte séparé à valider avec la future carte. Les quartiers ne sont pas des communes, les monuments n'ajoutent pas de population. Les chiffres sont des estimations de création, pas un recensement historique.
