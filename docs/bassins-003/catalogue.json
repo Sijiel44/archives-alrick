@@ -1,0 +1,247 @@
+{
+  "lot": "BASSINS-003",
+  "publish": false,
+  "identifiants": "travail",
+  "produits": [
+    {
+      "code": "BAS003-IRIS",
+      "nom": "Veyrac Iris",
+      "categorie": "transport",
+      "gamme": "collectif",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-MANUFACTURE-VEYRAC",
+      "description": "Voiture de tramway urbaine à grandes baies, intérieur modulable, bois verni et cuivre, destinée aux services de passagers. Propulsion assistée arcanique sur rails ; pas de lévitation.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-VEYRAC-ATELIER",
+      "nom": "Veyrac Atelier",
+      "categorie": "transport",
+      "gamme": "professionnel",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-MANUFACTURE-VEYRAC",
+      "description": "Voiture ferroviaire de service pour matériel et équipes d'entretien du réseau urbain, compartiments séparés des charges. Non destinée au service régulier de passagers.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-VEYRAC-CELESTE",
+      "nom": "Veyrac Céleste",
+      "categorie": "transport",
+      "gamme": "prestige",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-MANUFACTURE-VEYRAC",
+      "description": "Voiture panoramique de tramway à sièges confortables et verrières décoratives ; peut servir à des visites de la cité sans privatiser les lignes populaires.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-BELLORNE-AXES",
+      "nom": "Bellorne Série B",
+      "categorie": "mecanique",
+      "gamme": "professionnel",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-FORGES-BELLORNE",
+      "description": "Gamme de pièces d'assemblage, axes et ferrures repérés par modèle. Les dimensions et usages sont propres à chaque commande, pas de compatibilité universelle.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-BELLORNE-ETABLI",
+      "nom": "Établi des Compagnons",
+      "categorie": "mecanique",
+      "gamme": "courant",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-FORGES-BELLORNE",
+      "description": "Établi réglable pour plusieurs métiers, outils et accessoires remplaçables, sans force magique autonome.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-LUCIOLE",
+      "nom": "Luminelle Luciole",
+      "categorie": "confort",
+      "gamme": "courant",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-MAISON-LUMINELLE",
+      "description": "Petite lampe de table à lumière runique douce et réglable, module entretenu par un artisan. N'utilise aucun insecte vivant.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-PRISME-ORBE",
+      "nom": "Luminelle Orbe",
+      "categorie": "optique",
+      "gamme": "prestige",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-MAISON-LUMINELLE",
+      "description": "Luminaire d'intérieur à verre facetté et reflets variables, commandé manuellement. Ne produit ni image mentale ni effet de charme.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-LENTILLE-CLARIS",
+      "nom": "Lentille Claris",
+      "categorie": "optique",
+      "gamme": "professionnel",
+      "origine": "Verranne",
+      "referenceFiliere": "BAS002B-MAISON-LENTILLES",
+      "description": "Instrument grossissant de table pour observer petites pièces, fibres et échantillons, éclairage d'appoint. Ne révèle pas automatiquement la magie ni les mensonges.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-LUNETTE-ARPENTEUR",
+      "nom": "Lunette de l'Arpenteur",
+      "categorie": "equipement",
+      "gamme": "intermediaire",
+      "origine": "Verranne",
+      "referenceFiliere": "BAS002B-MAISON-LENTILLES",
+      "description": "Longue-vue pliante à lentilles protégées, pour observation à distance selon visibilité et réglage. Aucun bonus 5d6 garanti.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-ORSEL-SILLON",
+      "nom": "Orsel Sillon",
+      "categorie": "agriculture",
+      "gamme": "professionnel",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-MANUFACTURE-ORSEL",
+      "description": "Machine agricole de préparation du sol à assistance mécanique et runique, conduite par un opérateur. Modèles adaptés aux terrains et exploitations ; pas de récolte garantie.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-ORSEL-GRAIN",
+      "nom": "Orsel Grainclair",
+      "categorie": "agriculture",
+      "gamme": "professionnel",
+      "origine": "Rivegran",
+      "referenceFiliere": "BAS002B-MANUFACTURE-ORSEL",
+      "description": "Appareil de tri des grains et résidus, réglable selon lots, entretenu et surveillé. Pas de détection infaillible de contaminants.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-ORSEL-RIVELLE",
+      "nom": "Orsel Rivelle",
+      "categorie": "agriculture",
+      "gamme": "professionnel",
+      "origine": "Néravel",
+      "referenceFiliere": "BAS002B-MANUFACTURE-ORSEL",
+      "description": "Pompe d'irrigation assistée destinée aux jardins et petites exploitations, avec commande locale. Prélèvements selon conventions d'eau ; ne crée pas d'eau.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-PETITE-ROUE-MODULE",
+      "nom": "Module de la Petite Roue",
+      "categorie": "mecanique",
+      "gamme": "professionnel",
+      "origine": "Trois-Moulins",
+      "referenceFiliere": "BAS002B-PETITE-ROUE",
+      "description": "Ensemble de régulation et de transmission adaptable à un moulin compatible, assistance runique locale. Pas de débit infini ni fonctionnement dans un bief asséché.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-NACELLE-AERELLE",
+      "nom": "Nacelle Aérelle",
+      "categorie": "transport",
+      "gamme": "professionnel",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-MAISON-NACELLE",
+      "description": "Cabine panoramique pour remontée suspendue sur infrastructure compatible, bois, métal et verre protégés ; la cabine seule ne vole pas.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-NACELLE-QUAIS",
+      "nom": "Nacelle Rivehaute",
+      "categorie": "mecanique",
+      "gamme": "professionnel",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-MAISON-NACELLE",
+      "description": "Plateforme de manutention de quai intégrée à un équipement de levage compatible. Modèle distinct pour personnes, non interchangeable sans étude.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-FOYER-AMBRE",
+      "nom": "Foyer d'Ambre",
+      "categorie": "confort",
+      "gamme": "intermediaire",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-ATELIER-FOYERS-CLAIRS",
+      "description": "Appareil domestique de chaleur réglable à assistance runique et source d'énergie adaptée ; modèles de maison et d'atelier distincts.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-ARMOIRE-FRAICHE",
+      "nom": "Armoire des Fraîcheurs",
+      "categorie": "confort",
+      "gamme": "prestige",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-ATELIER-FOYERS-CLAIRS",
+      "description": "Armoire isolée avec assistance arcanique pour maintenir un environnement frais dans ses limites d'usage. Température et durée restent contrôlées ; aucun aliment conservé éternellement.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-BOUILLOIRE-MARET",
+      "nom": "Bouilloire Maret",
+      "categorie": "confort",
+      "gamme": "courant",
+      "origine": "Pontelier",
+      "referenceFiliere": "BAS002B-ATELIER-FOYERS-CLAIRS",
+      "description": "Bouilloire de cuivre à chauffe assistée et commande manuelle, adaptée à une source d'énergie compatible. Pas d'usage sans surveillance ni d'eau créée par magie.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-FIL-ORSANNE",
+      "nom": "Fil d'Orsanne",
+      "categorie": "textile",
+      "gamme": "courant",
+      "origine": "Orsanne",
+      "referenceFiliere": "BAS002B-ORSANNE",
+      "description": "Fil de fibres cultivées et préparées localement, grades selon usage ; matière et origine déclarées, pas de propriétés enchantées.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-SAC-RIVE",
+      "nom": "Sac des Rives",
+      "categorie": "equipement",
+      "gamme": "intermediaire",
+      "origine": "Orsanne",
+      "referenceFiliere": "BAS002B-ORSANNE",
+      "description": "Sac de voyage en toile dense et cuir avec compartiments réparables, protection ordinaire contre les éclaboussures, pas de volume extradimensionnel.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-CLE-FERROUE",
+      "nom": "Clé des Gestes",
+      "categorie": "equipement",
+      "gamme": "courant",
+      "origine": "Ferroue",
+      "referenceFiliere": "BAS002B-COOPERATIVE-GESTES",
+      "description": "Outil de réglage modulaire pour certaines familles de pièces, repères de compatibilité. Ne convient pas à tous les mécanismes ni ne répare seul.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-FARINE-BIEFS",
+      "nom": "Farine des Biefs",
+      "categorie": "gastronomie",
+      "gamme": "courant",
+      "origine": "Trois-Moulins",
+      "referenceFiliere": "BAS002B-PETITE-ROUE",
+      "description": "Farine de céréales sélectionnées, types selon mouture et provenance. L'atelier de mécanique est partenaire technique, pas propriétaire des moulins alimentaires.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-PAIN-ARCADES",
+      "nom": "Pain des Arcades",
+      "categorie": "gastronomie",
+      "gamme": "courant",
+      "origine": "Ressenne",
+      "referenceFiliere": "BAS002B-MAISON-COURTIERS",
+      "description": "Pain à croûte dorée, céréales de la région et graines selon recette locale. La Maison des Courtiers facilite éventuellement les échanges, ne fabrique pas le pain.",
+      "publish": false
+    },
+    {
+      "code": "BAS003-TARTE-NERAVEL",
+      "nom": "Tarte de Néravel",
+      "categorie": "gastronomie",
+      "gamme": "courant",
+      "origine": "Néravel",
+      "referenceFiliere": "BAS002B-NERAVEL",
+      "description": "Tarte de légumes de saison et fromage selon version ; option sans fromage, composition indiquée.",
+      "publish": false
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+# BASSINS-003 — Machines, terroirs et navigation
+Suite de #205–207 : capitale industrielle steampunk arcanique et région complémentaire. Maintien en prépublication, mandat permanent reconnu. Les noms, modèles et usages sont des créations originales, aucune scène d'Orin ajoutée.
+
+- [Veyrac Iris](produits/iris.md) — BAS003-IRIS
+- [Veyrac Atelier](produits/veyrac-atelier.md) — BAS003-VEYRAC-ATELIER
+- [Veyrac Céleste](produits/veyrac-celeste.md) — BAS003-VEYRAC-CELESTE
+- [Bellorne Série B](produits/bellorne-axes.md) — BAS003-BELLORNE-AXES
+- [Établi des Compagnons](produits/bellorne-etabli.md) — BAS003-BELLORNE-ETABLI
+- [Luminelle Luciole](produits/luciole.md) — BAS003-LUCIOLE
+- [Luminelle Orbe](produits/prisme-orbe.md) — BAS003-PRISME-ORBE
+- [Lentille Claris](produits/lentille-claris.md) — BAS003-LENTILLE-CLARIS
+- [Lunette de l'Arpenteur](produits/lunette-arpenteur.md) — BAS003-LUNETTE-ARPENTEUR
+- [Orsel Sillon](produits/orsel-sillon.md) — BAS003-ORSEL-SILLON
+- [Orsel Grainclair](produits/orsel-grain.md) — BAS003-ORSEL-GRAIN
+- [Orsel Rivelle](produits/orsel-rivelle.md) — BAS003-ORSEL-RIVELLE
+- [Module de la Petite Roue](produits/petite-roue-module.md) — BAS003-PETITE-ROUE-MODULE
+- [Nacelle Aérelle](produits/nacelle-aerelle.md) — BAS003-NACELLE-AERELLE
+- [Nacelle Rivehaute](produits/nacelle-quais.md) — BAS003-NACELLE-QUAIS
+- [Foyer d'Ambre](produits/foyer-ambre.md) — BAS003-FOYER-AMBRE
+- [Armoire des Fraîcheurs](produits/armoire-fraiche.md) — BAS003-ARMOIRE-FRAICHE
+- [Bouilloire Maret](produits/bouilloire-maret.md) — BAS003-BOUILLOIRE-MARET
+- [Fil d'Orsanne](produits/fil-orsanne.md) — BAS003-FIL-ORSANNE
+- [Sac des Rives](produits/sac-rive.md) — BAS003-SAC-RIVE
+- [Clé des Gestes](produits/cle-ferroue.md) — BAS003-CLE-FERROUE
+- [Farine des Biefs](produits/farine-biefs.md) — BAS003-FARINE-BIEFS
+- [Pain des Arcades](produits/pain-arcades.md) — BAS003-PAIN-ARCADES
+- [Tarte de Néravel](produits/tarte-neravel.md) — BAS003-TARTE-NERAVEL
+- [L'Ondine de Maërel](navires/ondine.md) — BAS003-ONDINE
+- [Le Fil de l'Eau](navires/fil-eau.md) — BAS003-FIL-EAU
+- [L'Aubeline](navires/aubeline.md) — BAS003-AUBELINE
+- [Le Miroir du Soleil](navires/miroir-soleil.md) — BAS003-MIROIR-SOLEIL
+- [Le Grand Accord](navires/grand-accord.md) — BAS003-GRAND-ACCORD
+- [Automate Mésange](automates/mesange.md) — BAS003-MESANGE
+- [Automate Compas](automates/compas.md) — BAS003-COMPAS
+- [Automate Porteclaire](automates/porteclaire.md) — BAS003-PORTECLAIRE
+- [Automate des Jardins](automates/jardinier.md) — BAS003-JARDINIER
+- [Les Orfèvres de Bronze](automates/orfevre-divin.md) — BAS003-ORFEVRE-DIVIN
+- [La Maison Arvellan](etablissements/maison-arvellan.md) — BAS003-MAISON-ARVELLAN
+- [Les Chantiers de Maërel](etablissements/chantiers-maerel.md) — BAS003-CHANTIERS-MAEREL
+- [La Maison des Fils d'Orsanne](etablissements/maison-fils.md) — BAS003-MAISON-FILS
+- [La Halle des Terroirs des Bassins](etablissements/halle-terroirs.md) — BAS003-HALLE-TERROIRS
+- [Liora Arvellan](pnj/liora-arvellan.md) — BAS003-LIORA-ARVELLAN
+- [Iven Maërel](pnj/iven-maerel.md) — BAS003-IVEN-MAEREL
+- [Saria Nelv](pnj/saria-nelv.md) — BAS003-SARIA-NELV
+- [Nima Rellac](pnj/nima-rellac.md) — BAS003-NIMA-RELLAC
+- [Elric Nerval](pnj/elric-nerval.md) — BAS003-ELRIC-NERVAL
+- [Maëlle Veyrac](pnj/maelle-veyrac.md) — BAS003-MAELLE-VEYRAC
+- [Orinelle Bellorne](pnj/orinelle-bellorne.md) — BAS003-ORINELLE-BELLORNE
+- [Tessane Avrel](pnj/tessane-avrel.md) — BAS003-TESSANE-AVREL
+- [L'Aulnaie de Vélisse](atlas/aulnaie-velisse.md) — BAS003-AULNAIE-VELISSE
+- [Les Jardins d'Irisel](atlas/jardins-iris.md) — BAS003-JARDINS-IRIS
+- [Les Gorges de Rouvel](atlas/gorges-rouille.md) — BAS003-GORGES-ROUILLE
+- [Les Méandres de Saëlen](atlas/meandres-saules.md) — BAS003-MEANDRES-SAULES
+- [Le premier automate](aventures/premier-automate.md) — BAS003-PREMIER-AUTOMATE
+- [La Foire des Terroirs](aventures/foire-bassins.md) — BAS003-FOIRE-BASSINS
+- [Les Riverains et les Roues](aventures/riverains.md) — BAS003-RIVERAINS
+- [Un voyage sur le Grand Accord](aventures/voyage-grand-accord.md) — BAS003-VOYAGE-GRAND-ACCORD
+
+[Catalogue](catalogue.json) · [Filières et traditions](FILIERE.md) · [Faune](FAUNE.md) · [Recette](RECETTE.md)
