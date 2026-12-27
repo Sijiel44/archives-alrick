@@ -1,0 +1,8 @@
+# Seiran dans les Hautes Terres
+
+Population de travail régionale inchangée : 220 000, Brumehaute 85 000. Sur les 78 250 habitants encore non ventilés après BRUMES-003, 2 500 sont attribués à Seiran : 75 750 restent à détailler. Naraël 1 100, Tessen 850, Hauts 550 = 2 500. Les séjours d'élèves ne sont pas ajoutés automatiquement à la population permanente ; pas de capacité d'hébergement fixée. Kyorann et le Mont Kairash ne sont pas des communes supplémentaires. Les nouvelles localités restent post-Duchêne, dans le projet initié par Lyaor ; son identité n'est pas résolue ici.
+
+Seiran coopère avec Brumehaute (Guilde, formation, soins, ingénierie), Avelenn (thermes et hébergement), Kervan (équipement), Pâture-Ronde et Tirenn (laine et alimentation), Névara (bois et instruments). Routes, délais, tarifs et conventions à établir. Trois activités saisonnières : printemps jardins et ateliers, été promenades et formation, hiver jeux de neige, bains et Lanternes Blanches ; la Rencontre des Cimes conserve son identité. Les habitants ont leurs propres métiers et institutions ; Kaïshan n'administre pas le village. Aucune nouvelle résidence divine ni statut de protecteur officiel attribué.
+
+## Vie de la formation
+La Voie des Cimes BRU004-VOIE-CIMES reste le cursus flexible. Ajouter la formation en soutien et force, les entraînements d'équipe et les séjours familiaux à Seiran. Ren, Nerya et Odran assurent la continuité lors des absences de Kaïshan. Les familles disposent des services ordinaires ; les travaux régionaux sont volontaires ou contractualisés. Les ateliers Combat, Magie et MATH pourront construire les règles spécifiques avec M01–M05, sans imposer un séjour pour accéder à une progression équivalente ailleurs.
