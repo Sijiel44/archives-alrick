@@ -1,0 +1,6 @@
+# Faune des Côtes lumineuses — réemploi prudent
+
+Fiches sources lues sur main : ESP-ER-013 Crabe des vases bleues (eau douce, explicitement pas eaux salées), ESP-ER-001 Loutre aux anneaux de cuivre (berges et affluents), ESP-ER-027 Grèbe à col d'orage (étangs, roselières, bras calmes), bestiaire-lamproie-de-nacre (prototype de cavernes lacustres, non espèce canonique). Aucune n'est déclarée espèce océanique par ce lot. Les trois premières pourraient être examinées pour des mares et cours d'eau douce compatibles à l'intérieur de la région, sans extension d'habitat attestée. La Lamproie de nacre reste un prototype non retenu pour la mer.
+
+## Mandat candidat Bestiaire
+Développer ou retrouver une faune réellement marine : petits crustacés de roche et sable, poissons de baie, oiseaux marins, grands nageurs, créatures des récifs et des profondeurs. Préciser salinité, profondeur, régime, migration, indices, comportement et cohabitation avec pêcheurs/plaisanciers. Ne pas inventer un lien de parenté avec une espèce d'eau douce ni déclarer un être avatar de Thalassar. Les manifestations de la Galerie des Merveilles Marines sont artistiques et éducatives, non preuves biologiques. Aucun nom d'espèce, code permanent, capacité ou profil 5d6 nouveau ici. Aucun mandat externe lancé.
