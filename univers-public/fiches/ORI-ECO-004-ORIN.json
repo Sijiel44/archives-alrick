@@ -1,0 +1,37 @@
+{
+  "id": "ORI-ECO-004-ORIN",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les apports d’Orin et le pacte de transmission",
+  "description": "Le créateur établit qu’Orin a soutenu massivement la fondation du royaume. Au cours des siècles, une quote-part volontaire de ses revenus de licences et des contributions qui lui sont destinées rejoint les finances publiques selon convention explicite. Les dons des fidèles gardent leur finalité et ne peuvent être redirigés sans autorisation appropriée.",
+  "introduction": "Le créateur établit qu’Orin a soutenu massivement la fondation du royaume. Au cours des siècles, une quote-part volontaire de ses revenus de licences et des contributions qui lui sont destinées rejoint les finances publiques selon convention explicite. Les dons des fidèles gardent leur finalité et ne peuvent être redirigés sans autorisation appropriée.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Le créateur établit qu’Orin a soutenu massivement la fondation du royaume. Au cours des siècles, une quote-part volontaire de ses revenus de licences et des contributions qui lui sont destinées rejoint les finances publiques selon convention explicite. Les dons des fidèles gardent leur finalité et ne peuvent être redirigés sans autorisation appropriée."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Illustration non homologuée : 0,50 Md UM/an de licences affectées au Trésor, 0,15 Md de contributions librement affectables, soit 0,65 Md en sus du budget ordinaire. Le montant effectif dépend des recettes, des engagements et du mandat ; aucun taux universel ni conversion des lingots historiques. Priorité aux projets durables et aux réserves ; pas d’obligation de foi."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-LICENCES",
+    "ORI-ECO-001-CONTRIBUTION",
+    "ORI-ECO-001-FONDS-ORIN",
+    "ORI-ECO-004-RESERVES"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

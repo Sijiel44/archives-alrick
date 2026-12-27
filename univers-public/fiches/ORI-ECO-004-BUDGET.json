@@ -1,0 +1,35 @@
+{
+  "id": "ORI-ECO-004-BUDGET",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Le budget public consolidé d’Orinor",
+  "description": "Le Trésor reçoit les recettes légales, le Grand Conseil vote les crédits, les collectivités exécutent leurs missions et la Chambre des Comptes contrôle. Aucun transfert interne n’est compté deux fois. Les recettes de gestion publique n’incluent pas le chiffre d’affaires brut des compagnies.",
+  "introduction": "Le Trésor reçoit les recettes légales, le Grand Conseil vote les crédits, les collectivités exécutent leurs missions et la Chambre des Comptes contrôle. Aucun transfert interne n’est compté deux fois. Les recettes de gestion publique n’incluent pas le chiffre d’affaires brut des compagnies.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Le Trésor reçoit les recettes légales, le Grand Conseil vote les crédits, les collectivités exécutent leurs missions et la Chambre des Comptes contrôle. Aucun transfert interne n’est compté deux fois. Les recettes de gestion publique n’incluent pas le chiffre d’affaires brut des compagnies."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Masse salariale brute 31,323 Md UM ; nette 28,260 ; retenues 3,063 ; employeurs 3,132 ; TVA 3,122 ; bénéfices 1,575 ; autres 1,050. Recettes 11,943 ; dépenses 11,200 ; solde 0,743 Md UM. Dépenses : santé 2,55 ; social/retraites 2,25 ; éducation 2 ; infrastructures 1,5 ; sécurité/défense 0,9 ; justice 0,45 ; administration 0,45 ; économie/recherche appliquée 0,45 ; culture/sports 0,4 ; imprévus 0,25 (Md UM). Les dons d’Orin sont exclus de ce budget ordinaire. Autres recettes 1,05 : dividendes publics 0,45, loyers/redevances de biens publics 0,35, autres recettes 0,25 ; assiettes à confirmer."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-TRESOR",
+    "ORI-ECO-004-RESERVES"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

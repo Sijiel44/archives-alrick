@@ -1,0 +1,35 @@
+{
+  "id": "ORI-ECO-004-SOCIAL",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les contributions sociales et les pensions",
+  "description": "La protection sociale repose sur des contributions de travail et des crédits publics. Le salarié verse 4 % du brut et l’employeur 10 % dans le scénario ; le coût employeur est le brut augmenté de sa part. Ne pas déduire celle-ci du net.",
+  "introduction": "La protection sociale repose sur des contributions de travail et des crédits publics. Le salarié verse 4 % du brut et l’employeur 10 % dans le scénario ; le coût employeur est le brut augmenté de sa part. Ne pas déduire celle-ci du net.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "La protection sociale repose sur des contributions de travail et des crédits publics. Le salarié verse 4 % du brut et l’employeur 10 % dans le scénario ; le coût employeur est le brut augmenté de sa part. Ne pas déduire celle-ci du net."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Retraite de base et droits liés à la durée d’activité, pénibilité et capacité ; les peuples à longévité différente nécessitent une étude actuarielle adaptée, sans âge unique arbitraire. Prestations et contributions sont des flux distincts ; les droits ne sont pas garantis à partir d’une seule projection annuelle."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-004-IMPOT-REVENU",
+    "ORI-ECO-004-BUDGET"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

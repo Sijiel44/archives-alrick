@@ -113,5 +113,15 @@ edit('contribuer.html',/<p class="lead">Un personnage, un lieu ou une créature 
 
 for (const file of ['orinor-lecture.mjs','atlas-territoires.mjs','atlas-orinor-retour.mjs']) pending.set(file,readFileSync(join(root,'publication',file),'utf8'));
 pending.set('atlas-orinor.html','<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orinor · Atlas des Chroniques</title><script type="module" src="./atlas-orinor-retour.mjs"></script><main><h1>Orinor</h1><a href="./bibliotheque.html?category=atlas&amp;territoire=orinor#recherche">Ouvrir Orinor dans l’Atlas des Chroniques</a></main></html>\n');
+// ÉCONOMIE-004 : module local, insertion dans le lecteur existant, idempotente.
+pending.set('orinor-economie.mjs',readFileSync(join(root,'publication','orinor-economie.mjs'),'utf8'));
+const economyApp=pending.get('app.mjs') ?? read('app.mjs');
+const economyImport="import { ajouterSimulateursOrinor } from './orinor-economie.mjs';";
+const economyHook="  ajouterSimulateursOrinor(article,entry.id);";
+if (!economyApp.includes(economyHook)) {
+  const marker="  if (entry.links.length) {";
+  assert(economyApp.includes(marker) && economyApp.indexOf(marker)===economyApp.lastIndexOf(marker),'Point de montage économie absent ou ambigu');
+  pending.set('app.mjs',economyImport+'\n'+economyApp.replace(marker,economyHook+'\n'+marker));
+}
 for (const [name, content] of pending) writeFileSync(join(dist,name),content);
 console.log(rows.length+' fiche(s) GitHub intégrée(s), '+entries.length+' notices dans le catalogue.');

@@ -1,0 +1,36 @@
+{
+  "id": "ORI-ECO-004-RELIGION",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les pèlerinages et l’économie des institutions religieuses",
+  "description": "Les sanctuaires, fêtes, lieux de mémoire et rencontres spirituelles attirent des visiteurs. Hébergements, guides, transports, artisanat, restauration et culture génèrent une activité locale. Les institutions religieuses réinvestissent aussi une part de leurs ressources dans les œuvres, services et métiers d’Orinor.",
+  "introduction": "Les sanctuaires, fêtes, lieux de mémoire et rencontres spirituelles attirent des visiteurs. Hébergements, guides, transports, artisanat, restauration et culture génèrent une activité locale. Les institutions religieuses réinvestissent aussi une part de leurs ressources dans les œuvres, services et métiers d’Orinor.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Les sanctuaires, fêtes, lieux de mémoire et rencontres spirituelles attirent des visiteurs. Hébergements, guides, transports, artisanat, restauration et culture génèrent une activité locale. Les institutions religieuses réinvestissent aussi une part de leurs ressources dans les œuvres, services et métiers d’Orinor."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "Les dons sont volontaires et comptabilisés selon leurs affectations. Une offrande ne devient pas automatiquement un impôt ; dépenses des communautés et dons effectivement transférés au Trésor sont distincts. L’économie du pèlerinage appartient à la filière tourisme et n’est pas ajoutée une seconde fois au PIB. Aucun avantage civique conditionné à la foi."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-ECO-001-CONTRIBUTION",
+    "ORI-ECO-004-TOURISME",
+    "ORI-ECO-004-ORIN"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}

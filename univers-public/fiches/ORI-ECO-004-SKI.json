@@ -1,0 +1,36 @@
+{
+  "id": "ORI-ECO-004-SKI",
+  "portee": "univers_partage",
+  "publish": true,
+  "category": "univers",
+  "name": "Les domaines de montagne et les sports d’hiver",
+  "description": "Les Hautes Terres brumeuses accueillent les domaines de montagne d’Orinor : enseignement, pistes selon conditions naturelles, remontées, matériel, hébergement, restauration, secours et activités estivales. Réutiliser la Maison des Neiges, les Jardins des Neiges, les Premières Neiges et les Skis de Kervan ; ne pas créer de second établissement homonyme.",
+  "introduction": "Les Hautes Terres brumeuses accueillent les domaines de montagne d’Orinor : enseignement, pistes selon conditions naturelles, remontées, matériel, hébergement, restauration, secours et activités estivales. Réutiliser la Maison des Neiges, les Jardins des Neiges, les Premières Neiges et les Skis de Kervan ; ne pas créer de second établissement homonyme.",
+  "sections": [
+    {
+      "title": "Organisation dans les Chroniques",
+      "body": "Les Hautes Terres brumeuses accueillent les domaines de montagne d’Orinor : enseignement, pistes selon conditions naturelles, remontées, matériel, hébergement, restauration, secours et activités estivales. Réutiliser la Maison des Neiges, les Jardins des Neiges, les Premières Neiges et les Skis de Kervan ; ne pas créer de second établissement homonyme."
+    },
+    {
+      "title": "Modèle, conditions et limites",
+      "body": "CB37 P20301–20400 et P20901–21000 : conception d’un domaine près de Taagral/Hauts-Rocs et discussion avec Garrik, Maëlys, Édric, Alice, Freya et Tairin. Les stations oridoriennes sont une extension contemporaine de ce savoir-faire, sans supposer neige permanente partout. Les autres régions montagneuses restent à repérer dans l’Atlas ; sécurité, capacité d’accueil, eau et entretien sont des conditions d’exploitation."
+    }
+  ],
+  "links": [
+    "ORI-ECO-004-RAPPORT",
+    "ORI-REG-003",
+    "ATL-BRUMES-004-2A99A3F596",
+    "ATL-BRUMES-004-BFD9C66BCB"
+  ],
+  "art": {
+    "src": "./media/cultures/balances-des-fleuves.webp",
+    "alt": "Marché fluvial, péniches au confluent et balance de laiton",
+    "credit": "Illustration d’ambiance du Site Chroniques, réalisée avec ImageGen ; média public existant."
+  },
+  "provenance": "Chroniques, environ cinq siècles après L’Odyssée ; décisions du créateur du 6 décembre 2026, modèle ÉCONOMIE-004. ÉCONOMIE-001 à 003 ; CB35 cadre fiscal, CB37 P17001–17100 et P20301–20400/P20901–21000, CB38 P15601–15700, CB3.9 p.170–171. Les taux et chiffres sont des hypothèses de simulation, pas des faits de séance.",
+  "geographie": {
+    "territoire": "orinor",
+    "nomTerritoire": "Saint Royaume d’Orinor",
+    "type": "lore"
+  }
+}
