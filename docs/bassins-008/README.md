@@ -1,0 +1,49 @@
+# BASSINS-008 — Héritage médical et inventions
+
+- [L'hôpital de l'Espace sur demande — Héritage médical](lore/heritage-hopital.md) — BAS008-HERITAGE-HOPITAL
+- [Le Grand Hôpital des Rives — Héritage de Torven](institutions/hopital-rives.md) — BAS002B-HOPITAL-RIVES
+- [L'Institut Cendreval des Arts du Soin](institutions/institut-cendreval.md) — BAS008-INSTITUT-CENDREVAL
+- [La Maison des Soins de Ressenne](institutions/maison-soins-ressenne.md) — BAS008-MAISON-SOINS-RESSENNE
+- [La Clinique des Verrières](institutions/clinique-verranne.md) — BAS008-CLINIQUE-VERRANNE
+- [Les Maisons de Soins des Rives](institutions/maisons-soins-rurales.md) — BAS008-MAISONS-SOINS-RURALES
+- [La Maison des Étalons Médicaux](institutions/atelier-etalons.md) — BAS008-ATELIER-ETALONS
+- [Les Instruments Serein](institutions/manufacture-serein.md) — BAS008-MANUFACTURE-SEREIN
+- [La Maison des Jardins Calmes](institutions/maison-convalescence.md) — BAS008-MAISON-CONVALESCENCE
+- [Serein Confort](produits/lit-serein.md) — BAS008-LIT-SEREIN
+- [Plaque Cendreval — gamme Anatomia](produits/plaque-anatomique.md) — BAS008-PLAQUE-ANATOMIQUE
+- [Bras Serein — interface universelle de gamme](produits/bras-serein.md) — BAS008-BRAS-SEREIN
+- [Table Anatomia](produits/table-anatomia.md) — BAS008-TABLE-ANATOMIA
+- [Témoin des Constantes](produits/temoin-constantes.md) — BAS008-TEMOIN-CONSTANTES
+- [Pince de Juste Mesure](produits/pince-mesure.md) — BAS008-PINCE-MESURE
+- [Attelle Serein](produits/attelle-serein.md) — BAS008-ATTELLE-SEREIN
+- [Lampe de Champ Clair](produits/lampe-claire.md) — BAS008-LAMPE-CLAIRE
+- [Coffret des Témoinages](produits/coffret-temoin.md) — BAS008-COFFRET-TEMOIN
+- [Plateau des Instruments Repérés](produits/plateau-ordre.md) — BAS008-PLATEAU-ORDRE
+- [Sacoche des Rives](produits/sacoche-secours.md) — BAS008-SACOCHE-SECOURS
+- [Crayon Voix-Claire](produits/crayon-voix.md) — BAS008-CRAYON-VOIX
+- [Copiste Fidèle](produits/copiste-fidele.md) — BAS008-COPISTE-FIDELE
+- [Four Accord](produits/four-accord.md) — BAS008-FOUR-ACCORD
+- [Sorbetière des Jardins](produits/sorbetiere-soleil.md) — BAS008-SORBETIERE-SOLEIL
+- [Armoire des Fraîcheurs — gamme régulée](produits/armoire-fraiche.md) — BAS003-ARMOIRE-FRAICHE
+- [Chariot des Climats](produits/chariot-frais.md) — BAS008-CHARIOT-FRAIS
+- [Chariot des Compagnons](produits/chariot-assiste.md) — BAS008-CHARIOT-ASSISTE
+- [Surfaces Clair-Geste](produits/surface-claire.md) — BAS008-SURFACE-CLAIRE
+- [Vigie des Conduits](produits/air-temoin.md) — BAS008-AIR-TEMOIN
+- [Outil Bellorne — geste assisté](produits/outil-assiste.md) — BAS008-OUTIL-ASSISTE
+- [Éline Varel](pnj/eline-varel.md) — BAS008-ELINE-VAREL
+- [Naïa Serein](pnj/naia-serein.md) — BAS008-NAIA-SEREIN
+- [Hadrien Mels](pnj/hadrien-mels.md) — BAS008-HADRIEN-MELS
+- [Ilyane Ressol](pnj/ilyane-ressol.md) — BAS008-ILYANE-RESSOL
+- [Délian Rouve](pnj/delian-rouve.md) — BAS008-DELIAN-ROUVE
+- [Salma Érivel](pnj/salma-erivel.md) — BAS008-SALMA-ERIVEL
+- [Aveline Dorn](pnj/aveline-dorn.md) — BAS008-AVELINE-DORN
+- [Marius Vell](pnj/marius-vell.md) — BAS008-MARIUS-VELL
+- [Céline Ardel](pnj/celine-ardel.md) — BAS008-CELINE-ARDEL
+- [Orian Melven](pnj/orian-melven.md) — BAS008-ORIAN-MELVEN
+- [Des soins près de chez soi](aventures/soins-proches.md) — BAS008-SOINS-PROCHES
+- [L'Instrument juste](aventures/instrument-juste.md) — BAS008-INSTRUMENT-JUSTE
+- [Le Voyage des Saveurs](aventures/chaine-fraiche.md) — BAS008-CHAINE-FRAICHE
+- [La Plume et les Archives](aventures/plume-archives.md) — BAS008-PLUME-ARCHIVES
+- [Le Recours des Rives](aventures/recours-espace.md) — BAS008-RECOURS-ESPACE
+
+[Sources](SOURCES.md) · [Continuité](CONTINUITE.md) · [Recette](RECETTE.md)
