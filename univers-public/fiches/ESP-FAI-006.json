@@ -1,0 +1,60 @@
+{
+  "id": "ESP-FAI-006",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Croque-os translucide",
+  "description": "Charognard compact à mâchoire large et peau translucide sur les flancs, laissant deviner des plaques internes opaques.",
+  "introduction": "Os polis et rongés, claquements de mâchoires, amas blanchâtres. Il tente surtout de défendre une carcasse et de voler les provisions ; il devient agressif quand une ressource est disputée.",
+  "provenance": "Création originale BEST-FAI-001, atelier 22.2, 3 décembre 2026. Cadre MON-FAI-02 et modèle public sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à l’Odyssée. Profil de référence M03 proposé, capacités spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-006.webp",
+    "alt": "Charognard trapu de soixante centimètres, peau semi-translucide, mâchoire épaisse, près d'os animaux dans une cavité.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Consomme des os et restes organiques anciens grâce à une digestion minérale lente. Les jeunes vivent dans des caches d'ossements ; plusieurs adultes peuvent partager un site si la nourriture suffit. Il n'est pas un mort-vivant."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Os polis et rongés, claquements de mâchoires, amas blanchâtres. Il tente surtout de défendre une carcasse et de voler les provisions ; il devient agressif quand une ressource est disputée."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Mâchoire broyeuse : attaque physique de mêlée ; pas de destruction automatique d'armure. Protection de carcasse : défend une zone proche ; détourner son attention avec une ressource appropriée est possible."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Jeunes et adultes dominants, même espèce. Des restes animaux disparaissent près d'une brèche ; la guilde peut déterminer si les disparitions humaines supposées relèvent d'une autre cause. Les plaques rejetées peuvent être étudiées."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace mineure. Référence N4, plage habituelle N2–5, archétype predateur, rôle offensif. Les valeurs numériques sont calculées par le moteur M03 existant. Les aptitudes spéciales sont des suggestions de jeu, sans effet numérique automatique. Le MJ adapte l'effectif, le terrain et les objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "souterrain",
+      "ouvert"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "predateur",
+      "role": "offensif",
+      "niveau": 4,
+      "min": 2,
+      "max": 5
+    }
+  }
+}

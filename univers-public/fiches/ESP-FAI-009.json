@@ -1,0 +1,60 @@
+{
+  "id": "ESP-FAI-009",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Sifflet de givre",
+  "description": "Petit animal bipède à plumage ivoire, dont les évents du cou produisent un sifflement qui refroidit légèrement l'air expiré.",
+  "introduction": "Buée persistante, petits trous dans la neige, sifflements alternés. Il se méfie des mouvements rapides et cherche ses congénères en cas de danger.",
+  "provenance": "Création originale BEST-FAI-001, atelier 22.2, 3 décembre 2026. Cadre MON-FAI-02 et modèle public sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à l’Odyssée. Profil de référence M03 proposé, capacités spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-009.webp",
+    "alt": "Petit bipède ailé au plumage ivoire, évents latéraux du cou, rochers froids et légère buée.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Il consomme des lichens et graines dans des milieux froids. Les petits se blottissent dans des abris pierreux ; les adultes signalent leurs congénères par des notes brèves. Il ne commande pas les tempêtes."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Buée persistante, petits trous dans la neige, sifflements alternés. Il se méfie des mouvements rapides et cherche ses congénères en cas de danger."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Sifflet d'alarme : signale un danger aux proches qui l'entendent. Picorement physique de référence si acculé. Le refroidissement local reste descriptif et ne confère aucun dégât de froid sans effet validé."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Variantes de plumage saisonnier. Des bergers entendent des alarmes près d'un passage ancien ; suivre les sifflets peut mener à des animaux égarés. Plumes tombées utilisables pour étude et décoration."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace mineure. Référence N2, plage habituelle N1–3, archétype faune, rôle soutien. Les valeurs numériques sont calculées par le moteur M03 existant. Les aptitudes spéciales sont des suggestions de jeu, sans effet numérique automatique. Le MJ adapte l'effectif, le terrain et les objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse"
+    ],
+    "habitats": [
+      "montagne",
+      "ouvert",
+      "confins"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "faune",
+      "role": "soutien",
+      "niveau": 2,
+      "min": 1,
+      "max": 3
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ESP-FAI-004",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Sangsue astrale",
+  "description": "Animal annelé de 12 à 25 cm, à membrane opaline et bouche ventrale, qui s'accroche aux organismes traversant les eaux chargées de magie.",
+  "introduction": "Petites traînées irisées au bord de l'eau, sensation de froid local, ventouses laissées sur les bottes. Une sangsue isolée fuit la lumière forte ; les groupes s'accrochent aux animaux immobiles.",
+  "provenance": "Création originale BEST-FAI-001, atelier 22.2, 3 décembre 2026. Cadre MON-FAI-02 et modèle public sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à l’Odyssée. Profil de référence M03 proposé, capacités spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-004.webp",
+    "alt": "Sangsue opaline annelée avec ventouses, petite lueur bleue dans une flaque de grotte, échelle naturelle.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Les adultes filtrent des micro-organismes dans les eaux stagnantes et recherchent parfois un hôte pour leur reproduction. Les œufs restent dans des poches humides ; la dessiccation les menace. Son attirance pour les flux magiques ne constitue pas une détection universelle."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Petites traînées irisées au bord de l'eau, sensation de froid local, ventouses laissées sur les bottes. Une sangsue isolée fuit la lumière forte ; les groupes s'accrochent aux animaux immobiles."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Fixation : attaque physique au contact ; un hôte peut se dégager. Affaiblissement astral : effet magique proposé avec résistance, durée courte et coût à établir par MATH ; aucun retrait automatique de mana. Sécher le terrain limite son déplacement."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Forme aquatique et forme de berge, même espèce. Une équipe de secours peut retirer les parasites d'un voyageur et chercher le bassin d'origine. Membranes abandonnées et sécrétions intéressent des chercheurs ; pas de potion validée."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace mineure. Référence N3, plage habituelle N1–4, archétype mystique, rôle offensif. Les valeurs numériques sont calculées par le moteur M03 existant. Les aptitudes spéciales sont des suggestions de jeu, sans effet numérique automatique. Le MJ adapte l'effectif, le terrain et les objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse",
+      "monstres"
+    ],
+    "habitats": [
+      "aquatique",
+      "souterrain",
+      "confins"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION"
+    ],
+    "profil": {
+      "archetype": "mystique",
+      "role": "offensif",
+      "niveau": 3,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

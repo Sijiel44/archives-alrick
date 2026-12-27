@@ -1,0 +1,60 @@
+{
+  "id": "ESP-FAI-001",
+  "portee": "univers_partage",
+  "publish": false,
+  "category": "bestiaire",
+  "name": "Phalène du Néant",
+  "description": "Insecte de la taille d'une paume, aux ailes mates ponctuées de lacunes translucides. Les poussières de ses ailes absorbent momentanément les lueurs faibles.",
+  "introduction": "Les lanternes paraissent ternes à proximité d'un groupe ; de petites poussières noires se déposent sur les rebords. Les phalènes évitent les vibrations et les courants d'air. Leur présence seule ne prouve pas une Faille active.",
+  "provenance": "Création originale BEST-FAI-001, atelier 22.2, 3 décembre 2026. Cadre MON-FAI-02 et modèle public sur main 6e729563fd69448abed0cf4720a24f8388692050. Aucun événement attribué à l’Odyssée. Profil de référence M03 proposé, capacités spéciales non homologuées.",
+  "links": [],
+  "art": {
+    "src": "./media/creatures/esp-fai-001.webp",
+    "alt": "Petite merveille à six pattes, ailes noires veloutées aux zones translucides, posée sur une roche fissurée dans une caverne, halo faible.",
+    "credit": "Illustration originale à produire ; chemin réservé, non livré."
+  },
+  "sections": [
+    {
+      "title": "Habitat et écologie",
+      "body": "Les adultes se nourrissent de dépôts minéraux chargés de résidus magiques, sans absorber directement les réserves d'un mage. Ils pondent sur la roche poreuse ; les larves raclent les dépôts. Les essaims quittent les lieux secs après l'épuisement de leur nourriture."
+    },
+    {
+      "title": "Indices et comportement",
+      "body": "Les lanternes paraissent ternes à proximité d'un groupe ; de petites poussières noires se déposent sur les rebords. Les phalènes évitent les vibrations et les courants d'air. Leur présence seule ne prouve pas une Faille active."
+    },
+    {
+      "title": "Capacités et limites",
+      "body": "Voile d'ailes : un groupe peut gêner brièvement la vue à proximité. Battement de fuite : un individu se dérobe plutôt que combattre. Aucun effet automatique sur le mana ni obscurité totale ; si acculé, morsure physique de référence."
+    },
+    {
+      "title": "Rencontres, variantes et ressources",
+      "body": "Individu isolé, rassemblement reproducteur ou essaim affamé ; un essaim nécessite sa propre évaluation de rencontre. Une guilde peut suivre les dépôts vers une sortie, protéger un refuge ou recueillir des mues pour étude. Les poussières ne sont pas une recette validée."
+    },
+    {
+      "title": "Profil de jeu",
+      "body": "Menace mineure. Référence N1, plage habituelle N1–2, archétype faune, rôle soutien. Les valeurs numériques sont calculées par le moteur M03 existant. Les aptitudes spéciales sont des suggestions de jeu, sans effet numérique automatique. Le MJ adapte l'effectif, le terrain et les objectifs."
+    }
+  ],
+  "bestiaire": {
+    "collections": [
+      "failles",
+      "merveilleuse"
+    ],
+    "habitats": [
+      "souterrain",
+      "confins"
+    ],
+    "failles": [
+      "EXPEDITION",
+      "INCURSION",
+      "COSMIQUE"
+    ],
+    "profil": {
+      "archetype": "faune",
+      "role": "soutien",
+      "niveau": 1,
+      "min": 1,
+      "max": 2
+    }
+  }
+}
