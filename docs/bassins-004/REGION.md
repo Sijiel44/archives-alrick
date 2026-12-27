@@ -1,0 +1,7 @@
+# Habiter les Bassins
+
+Population de travail inchangée : 340 000 habitants, Pontelier 155 000, couronne 25 000 ; aucune nouvelle commune, 91 130 ruraux non ventilés. Les familles, demeures, produits et établissements ne créent pas de population supplémentaire. Pontelier préexistait à Duchêne, modernisée sur environ cinq siècles ; ne pas inventer de date de fondation des familles. Les six familles s'appuient sur les personnages existants et leurs proches contemporains ; pas de dynastie vieille de cinq siècles supposée. Les noms de famille ne donnent ni noblesse ni autorité civile.
+
+La vie familiale, les écoles, les soins, les loisirs et les métiers ordinaires sont des axes autonomes. Les grandes maisons emploient et coopèrent avec des artisans indépendants ; les familles populaires et rurales ont leurs propres projets. Les traditions proposées : soirées du Salon des Horloges, représentations des Mécaniques Fantasques, Foire des Terroirs, rencontre des bateliers. Conserver les événements #206–208. Les services civils restent indépendants des employeurs et des cultes.
+
+Le Domaine des Mille Œuvres, cadeau d'Orin à Brégan, conserve sa résidence, ses espaces et programmes. Le chemin de fer est un nouveau projet, non une infrastructure en service ; la cité conserve ses tramways. La contribution éventuelle de Brégan reste autonome et volontaire. Aucune date, vitesse, capacité, route, propriété ou financement chiffré.
