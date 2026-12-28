@@ -27,6 +27,8 @@
     const v=bookmark(), last=list.find(e=>e.slug===v?.slug)
     add(box,'small','CARNET DE VOYAGE   /   '+list.length+' ÉPISODES')
     add(box,'h2','Lire l’Odyssée')
+    add(box,'a','Lire mes campagnes intégrales · Word ou texte','lr-main',new URL('integrale.html',root).href)
+    add(box,'p','Ouvrez les fichiers de votre appareil pour retrouver tous les échanges. Les épisodes ci-dessous sont une sélection adaptée.')
     const row=add(box,'div','','lr-row')
     if(last)add(row,'a','Reprendre · '+last.title,'lr-main',address(last,v.n))
     add(row,'a','Commencer au premier épisode',last?'':'lr-main',address(list[0]))
@@ -61,7 +63,7 @@
       }
       count.textContent=q?n+' / '+list.length+' épisodes':''
     }
-    for(const [title,start,end] of [['Les routes d’Alrick · CB1',1,1],['Au-delà du pont · CB2',2,2],['Volume III · Ce qui se transmet',31,39],['Les onze étapes de CB42',42,42],['Du domaine aux ateliers',44,46]]){
+    for(const [title,start,end] of [['Les routes d’Alrick · CB1',1,1],['Au-delà du pont · CB2',2,2],['Volume III · Ce qui se transmet',31,39],['Volume IV · Le temps des autres · CB41 à CB46',41,46]]){
       const group=list.filter(e=>+e.cb.slice(2)>=start&&+e.cb.slice(2)<=end)
       if(!group.length)continue
       const d=add(box,'details')

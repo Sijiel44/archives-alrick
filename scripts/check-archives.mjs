@@ -77,3 +77,7 @@ for(const [slug,,,ids,img] of Object.values(routes).flat()){
   if(slug)await stat(path.join(root,slug+'.html'))
   for(const id of ids.split(' ').filter(Boolean))assert(entries.some(e=>e.slug===scenes[id][0]),id)
 }
+
+assert.deepEqual(entries.filter(e=>['CB41','CB43'].includes(e.cb)).map(e=>e.slug),["chroniques/lecture-dix-mille","chroniques/lecture-poignet","chroniques/lecture-loisir","chroniques/lecture-pavillon","chroniques/lecture-receptacle","chroniques/lecture-inventaire","chroniques/lecture-poire","chroniques/lecture-terres"])
+assert(reader.includes('integrale.html'))
+for(const file of ['integrale.js','integrale.html'])await stat(path.join(root,file))

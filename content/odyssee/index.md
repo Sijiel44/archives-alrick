@@ -60,7 +60,14 @@ Neuf documents, de Campagne Brut 3.1 à 3.9. Les scènes sont une sélection. Ci
 - **CB38** · [[chroniques/lecture-canard|La boîte du voyageur]] · [[chroniques/lecture-cassian|Ce que voit Cassian]]
 - **CB39** · [[chroniques/lecture-deux-maries|Avant que la salle ne les réclame]] · [[chroniques/EVT-CB39-MARIAGE-EDRIC-MAELYA|Un mariage à Valbrume]] · [[chroniques/lecture-pompe|La pièce de rechange]] · [[chroniques/lecture-aionel|Même pour vous ?]]
 
-Après la question d’Aionel, le prochain passage disponible appartient à CB42.
+## Volume IV · Le temps des autres
+
+- **CB41** · [[chroniques/lecture-dix-mille|Dans dix mille ans]] · [[chroniques/lecture-poignet|À hauteur de poignet]] · [[chroniques/lecture-loisir|L’objection de Corven]]
+- **CB42** · Onze étapes de Corven au Conseil, dans le lecteur.
+- **CB43** · [[chroniques/lecture-pavillon|Les fenêtres du Palais]] · [[chroniques/lecture-receptacle|Avant de dire oui]] · [[chroniques/lecture-inventaire|Trois jours de vivres]] · [[chroniques/lecture-poire|L’avis de Phénix]] · [[chroniques/lecture-terres|Une carte avant les promesses]]
+- **CB44 à CB46** · De la Bicoque à la tonnellerie, dans les journaux de séance.
+
+Le parcours public rassemble des adaptations et des dossiers. Pour le texte intégral, ouvrez vos propres documents dans le lecteur local en haut de cette page.
 
 ## Suivre les aventures
 
