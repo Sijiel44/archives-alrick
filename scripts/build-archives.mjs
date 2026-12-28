@@ -140,6 +140,7 @@ await build({ entryPoints: ['publication/recuperation.mjs'], bundle: true, forma
   } }],
 });
 await lecture(output, pages);
+for(const filename of ['integrale.js','integrale.html'])await copyFile(path.join('publication',filename),path.join(output,filename));
 // L'ancienne adresse des Archives continue à servir les mêmes documents.
 await copyFile(path.join(output, 'index.html'), path.join(output, 'archives.html'));
 await writeFile(path.join(output, 'publication-manifest.json'), JSON.stringify({ profile: 'orin-campaign',

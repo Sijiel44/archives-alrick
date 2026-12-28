@@ -1,0 +1,14 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Lecture intégrale · L’Odyssée d’Orin</title>
+<style>
+*{box-sizing:border-box}body{max-width:940px;margin:auto;padding:20px;background:#101e24;color:#f9ebd6;font:16px/1.6 system-ui;color-scheme:dark}a,h1,h2,small{color:#efbe89}h1,h2,article{font-family:Georgia,serif}h1{font-size:clamp(28px,5vw,50px);line-height:1.1}section{padding:18px;background:#203139;border-radius:16px;margin:16px 0}input,button,select{border:1px solid #a88867;background:#13232a;border-radius:8px;padding:10px;font:inherit;color:inherit;max-width:100%;min-width:0}button,input[type=file],select{cursor:pointer}button:disabled{opacity:.45}nav,div{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:.6rem 0}label{display:block}select,input[type=search]{flex:1 1 230px;width:100%}article{margin:auto;max-width:65ch;font-size:1.2rem;overflow-wrap:anywhere;white-space:pre-wrap}article p{margin:.65em 0}small{font-size:14px}mark{background:#facb88;color:#142127}footer{padding:2rem 0}#status{overflow-wrap:anywhere}#status:empty{display:none}
+</style>
+<a href="./odyssee/">Retour aux épisodes adaptés</a><h1>L’Odyssée d’Orin</h1>
+<section><strong>Lecture intégrale sur cet appareil</strong><p>Sélectionnez vos documents de campagne ensemble. Le lecteur affiche le texte du corps des fichiers Word, y compris les apartés. Les images et la mise en page ne sont pas reprises. Les fichiers restent dans cet onglet. Seule la position de lecture est mémorisée sur cet appareil si le navigateur le permet.</p>
+<label>Fichiers .docx, .txt ou .md <input id="files" type="file" multiple accept=".docx,.txt,.md"></label>
+<p id="status" role="status"></p></section>
+<section id="desk" hidden>
+<div><select id="book" aria-label="Document"></select><select id="chap" aria-label="Chapitre ou passage"></select></div>
+<div><input id="query" type="search" aria-label="Chercher dans tous les textes" placeholder="Rechercher dans toute la campagne"><button id="prevHit">Résultat précédent</button><button id="nextHit">Suivant</button></div>
+<small id="hits" role="status"></small>
+<nav><button id="prev">Page précédente</button><span id="pos"></span><button id="next">Page suivante</button><button id="forget">Effacer le repère</button></nav></section>
+<article id="text"></article><footer hidden id="foot"><button id="more">Poursuivre la lecture</button></footer><script src="./integrale.js"></script></html>

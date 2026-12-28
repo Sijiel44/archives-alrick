@@ -42,7 +42,7 @@ Puis il revint sur une confidence d’Orin à Osaryn. Certains êtres qui vivent
 
 Orin s’arrêta. Aionel attendit.
 
-*La transcription de CB39 s’arrête sur cette question. Le lecteur rejoint ensuite CB42. Le point de reprise de la partie actuelle reste celui de [[jdr-alrick/cb47-reprise|la tonnellerie Roncebois]].*
+*La transcription de CB39 s’arrête sur cette question. La conversation reprend dans [[chroniques/lecture-dix-mille|Dans dix mille ans]], au début de CB41.*
 
 ---
 
